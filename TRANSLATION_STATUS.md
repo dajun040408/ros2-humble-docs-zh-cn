@@ -414,3 +414,9 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 上述文件已提交 main；本轮统一构建和 Pages 部署验收仍在等待最新 GitHub Actions。
 
 - `Security/Deployment-Guidelines.rst` 从 164 行补充至 225 行，补齐 listener/talker 两个容器中部署后的密钥库目录树示例、各文件用途差异说明和教程总结，明确 `private/` 保留在组织内部、目标设备仅包含公开证书与最小 enclave 文件集合。提交：`ba82bf6d727dc15fc6fab5f68ed23e4c75d8610e`。
+
+## 2026-12-04 Webots 仿真教程补译
+
+- `Simulators/Webots/Setting-Up-Simulation-Webots-Basic.rst` 从 100 行扩充至 484 行，补齐 Python/C++ 功能包创建、目录结构、世界文件、Python/C++ 自定义驱动插件、URDF、launch 文件、setup.py/CMakeLists.txt 配置、Linux/Windows/macOS 构建运行、速度命令测试及碰撞现象说明。保留全部 literalinclude、图片和下载资源引用。提交：`9633c63598354799fbf87ee5aee6aaff5059f97e`。
+- `Simulators/Webots/Setting-Up-Simulation-Webots-Advanced.rst` 从 57 行扩充至 223 行，补齐 Python/C++ DistanceSensor URDF 配置、ObstacleAvoider 节点、传感器订阅与速度命令逻辑、setup.py/CMake 配置、launch 集成、Linux/Windows/macOS 构建运行、避障效果验证及后续步骤。保留代码资源引用和图片。提交：`ffd0c2054e03bbf222e11f428854b61667350539`。
+- 上述两篇文档已提交 main；待统一 GitHub Actions 构建和部署验收。
