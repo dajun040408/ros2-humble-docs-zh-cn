@@ -188,7 +188,7 @@ rosbag2 不仅提供 ros2 bag 命令行工具，还提供 C++ API，可以在自
 .. code-block:: cpp
 
       publisher_->publish(*ros_msg);
-      std::cout << '(' << ros_msg->x << ", " << ros_msg->y << ")\\n";
+      std::cout << '(' << ros_msg->x << ", " << ros_msg->y << ")\n";
 
       break;
     }
@@ -262,17 +262,27 @@ rosbag2 不仅提供 ros2 bag 命令行工具，还提供 C++ API，可以在自
 
       $ colcon build --merge-install --packages-select bag_reading_cpp
 
-source 设置文件：
+接下来加载工作空间设置文件：
 
-.. code-block:: console
+.. tabs::
 
-   $ source install/setup.bash
+  .. group-tab:: Linux
 
-Windows 使用：
+    .. code-block:: console
 
-.. code-block:: console
+      $ source install/setup.bash
 
-   $ call install/setup.bat
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+      $ source install/setup.bash
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+      $ call install/setup.bat
 
 运行程序时，将 /path/to/subset 替换为 subset bag 的实际路径：
 
