@@ -426,3 +426,9 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Simulators/MVSim/Getting-Started-MVSim.rst` 从 118 行扩充至 142 行，补齐 RViz2 手动可视化说明、仓库演示传感器图像、无头模式启动命令及教程总结/下一篇链接。提交：`0c37b75d7e9c144f9af9cd9970f228d1feefa219`。
 - `Simulators/MVSim/Defining-Worlds-MVSim.rst` 从 125 行扩充至 330 行，按 Humble 上游补齐环境元素（占据栅格、高程图、纹理平面、刚体）、车辆动力学模型和控制器、IMU/LiDAR 噪声参数、多机器人、属性区域、动画角色、关节、XML 高级功能、光照阴影、无头模式、与其他仿真器比较及进一步资源。保留完整 XML 配置示例和链接。提交：`cee2ee7891f1f5ef13eb87c5228bb113b471fd12`。
 - 上述修改已提交 main，待统一 GitHub Actions build/deploy 验收。
+
+## 2026-12-04 Webots 安装文档补译
+
+- `Simulators/Webots/Installation-MacOS.rst` 从 55 行扩充至 222 行，补齐 UTM 虚拟机创建、Ubuntu 镜像选择、9p 共享目录挂载、`WEBOTS_SHARED_FOLDER` 配置、deb/源码两种安装方式、主机 TCP 仿真服务器、universal_robot 示例和预配置镜像下载资源。提交：`5abe01dc6ff303a5d3984f4be06234f9c6486113`。
+- `Simulators/Webots/Installation-Windows.rst` 从 108 行扩充至 191 行，补齐 Webots 多版本查找顺序、WSL2/ROS 2 安装、deb/源码安装方式、Windows 主机与 WSL 的 Webots_HOME 路径配置、universal_robot 示例，以及 RViz2 故障排查和 X11 转发。提交：`da18733bc4423a43b6d7a422c1308dfe8f164883`。
+- 两篇文件均保留 Humble 上游命令、代码块、官方资源链接和平台区分；待统一 Actions 验收。
