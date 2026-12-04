@@ -25,7 +25,7 @@
 前置条件
 --------
 
-需要安装 :doc:`ROS 2 </Installation>` 和 ``colcon`` 。
+需要安装 :doc:`ROS 2 </Installation>` 和 `colcon <https://colcon.readthedocs.io/>`_。
 
 创建一个 :doc:`工作空间 </Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>`，并创建名为 ``action_tutorials_interfaces`` 的功能包。首先要 :doc:`source ROS 2 安装环境 <../Beginner-CLI-Tools/Configuring-ROS2-Environment>`。
 
@@ -160,10 +160,28 @@ Action 的一次执行通常称为一个目标（Goal）。
 
 可以使用命令行工具检查 Action 是否构建成功：
 
-.. code-block:: console
+.. tabs::
 
-   $ . install/setup.bash
-   $ ros2 interface show action_tutorials_interfaces/action/Fibonacci
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ . install/setup.bash
+       $ ros2 interface show action_tutorials_interfaces/action/Fibonacci
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ . install/setup.bash
+       $ ros2 interface show action_tutorials_interfaces/action/Fibonacci
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+       $ ros2 interface show action_tutorials_interfaces/action/Fibonacci
 
 在屏幕上应能看到 Fibonacci Action 的定义。
 
