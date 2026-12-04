@@ -309,6 +309,287 @@ bag 不仅可以记录话题数据，也可以记录任意数据。常见场景�
 
 你会看到生成并保存的数据以每秒一条的速率输出。
 
+4.2 理解代码
+~~~~~~~~~~~~
+
+本示例的大部分代码与第一个示例相同，下面说明主要区别。
+
+首先，修改了 bag 的名称：
+
+.. code-block:: c++
+
+   writer_->open("timed_synthetic_bag");
+
+本例会提前向 bag 注册话题。这在大多数情况下是可选的，但如果传入的是不包含话题信息的序列化消息，则必须先注册话题。
+
+.. code-block:: c++
+
+   writer_->create_topic(
+     {"synthetic",
+      "example_interfaces/msg/Int32",
+      rmw_get_serialization_format(),
+      ""});
+
+与订阅话题不同，该节点使用定时器。定时器的周期为 1 秒，每次触发时都会调用指定的成员函数：
+
+.. code-block:: c++
+
+   timer_ = create_wall_timer(
+     1s, std::bind(&DataGenerator::timer_callback, this));
+
+在定时器回调中，生成（或者从外部获取，例如从连接硬件的串口读取）希望存储到 bag 中的数据。
+
+本示例与前一个示例的重要区别是：这里传递的数据尚未序列化。我们直接将 ROS 消息类型的实例传递给 Writer 对象，本例中是一个 `example_interfaces/msg/Int32` 实例。Writer 会在写入 bag 之前自动完成序列化：
+
+.. code-block:: c++
+
+   writer_->write(data_, "synthetic", now());
+
+4.3 添加可执行程序
+~~~~~~~~~~~~~~~~~~
+
+打开 `CMakeLists.txt`，在此前添加的代码（具体来说是在 `install(TARGETS ...)` 宏调用之后）添加以下内容：
+
+.. code-block:: cmake
+
+   add_executable(data_generator_node src/data_generator_node.cpp)
+   ament_target_dependencies(
+     data_generator_node rclcpp rosbag2_cpp example_interfaces)
+
+   install(TARGETS
+     data_generator_node
+     DESTINATION lib/${PROJECT_NAME}
+   )
+
+4.4 构建并运行
+~~~~~~~~~~~~~~
+
+返回工作空间根目录 `ros2_ws`，构建功能包：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ colcon build --packages-select bag_recorder_nodes
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select bag_recorder_nodes
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select bag_recorder_nodes
+
+打开新终端，进入 `ros2_ws` 并加载设置文件：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+
+（如果 `timed_synthetic_bag` 目录已经存在，必须先删除该目录，再运行节点。）
+
+运行节点：
+
+.. code-block:: console
+
+   $ ros2 run bag_recorder_nodes data_generator_node
+
+等待约 30 秒，然后按 Ctrl+C 终止节点。接下来回放生成的 bag：
+
+.. code-block:: console
+
+   $ ros2 bag play timed_synthetic_bag
+
+打开另一个终端，查看 `/synthetic` 话题：
+
+.. code-block:: console
+
+   $ ros2 topic echo /synthetic
+
+你会看到生成并保存的数据以每秒一条的速率输出到终端。
+
+5. 从可执行程序录制合成数据
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+现在已经能够从话题以外的数据源创建 bag。接下来学习如何通过一个不属于 ROS 节点的可执行程序生成并录制合成数据。
+
+这种方式的优点是代码更简单，而且可以快速生成大量数据。
+
+5.1 编写 C++ 可执行程序
+~~~~~~~~~~~~~~~~~~~~~~~
+
+在 `ros2_ws/src/bag_recorder_nodes/src` 目录中创建文件 `data_generator_executable.cpp`，并写入以下代码：
+
+.. code-block:: c++
+
+   #include <chrono>
+
+   #include <rclcpp/clock.hpp>
+   #include <rclcpp/duration.hpp>
+   #include <rclcpp/time.hpp>
+   #include <example_interfaces/msg/int32.hpp>
+
+   #include <rosbag2_cpp/writer.hpp>
+   #include <rosbag2_cpp/writers/sequential_writer.hpp>
+   #include <rosbag2_storage/serialized_bag_message.hpp>
+
+   using namespace std::chrono_literals;
+
+   int main(int, char **)
+   {
+     example_interfaces::msg::Int32 data;
+     data.data = 0;
+
+     auto writer = std::make_unique<rosbag2_cpp::Writer>();
+     writer->open("big_synthetic_bag");
+
+     writer->create_topic(
+       {"synthetic",
+        "example_interfaces/msg/Int32",
+        rmw_get_serialization_format(),
+        ""});
+
+     rclcpp::Clock clock;
+     rclcpp::Time time_stamp = clock.now();
+
+     for (int32_t ii = 0; ii < 100; ++ii) {
+       writer->write(data, "synthetic", time_stamp);
+       ++data.data;
+       time_stamp += rclcpp::Duration(1s);
+     }
+
+     return 0;
+   }
+
+5.2 理解代码
+~~~~~~~~~~~~
+
+对比本示例和前一个示例，可以发现两者差异并不大。唯一显著的区别是：这里使用 `for` 循环驱动数据生成，而不是使用定时器。
+
+还需要注意，现在由程序为数据生成时间戳，而不是在写入每条样本时都使用当前系统时间。时间戳可以设置为应用所需的任意值。bag 回放时会根据这些时间戳确定数据播放速率，因此可以通过时间戳控制样本的默认回放速度。
+
+虽然这里每条样本之间的时间间隔为 1 秒，但该可执行程序并不需要每隔 1 秒才生成一条数据。这样就可以在远短于实际回放所需的时间内，生成覆盖较长时间跨度的大量数据：
+
+.. code-block:: c++
+
+   rclcpp::Clock clock;
+   rclcpp::Time time_stamp = clock.now();
+   for (int32_t ii = 0; ii < 100; ++ii) {
+     writer->write(data, "synthetic", time_stamp);
+     ++data.data;
+     time_stamp += rclcpp::Duration(1s);
+   }
+
+5.3 添加可执行程序
+~~~~~~~~~~~~~~~~~~
+
+打开 `CMakeLists.txt`，在之前添加的代码之后继续添加：
+
+.. code-block:: cmake
+
+   add_executable(
+     data_generator_executable src/data_generator_executable.cpp)
+   ament_target_dependencies(
+     data_generator_executable rclcpp rosbag2_cpp example_interfaces)
+
+   install(TARGETS
+     data_generator_executable
+     DESTINATION lib/${PROJECT_NAME}
+   )
+
+5.4 构建并运行
+~~~~~~~~~~~~~~
+
+返回工作空间根目录 `ros2_ws`，构建功能包：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ colcon build --packages-select bag_recorder_nodes
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select bag_recorder_nodes
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select bag_recorder_nodes
+
+打开终端，进入 `ros2_ws` 并加载设置文件：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+
+（如果 `big_synthetic_bag` 目录已经存在，必须先删除该目录，再运行可执行程序。）
+
+运行可执行程序：
+
+.. code-block:: console
+
+   $ ros2 run bag_recorder_nodes data_generator_executable
+
+注意，该可执行程序会非常快地运行结束。
+
+现在回放生成的 bag：
+
+.. code-block:: console
+
+   $ ros2 bag play big_synthetic_bag
+
+打开另一个终端，查看 `/synthetic` 话题：
+
+.. code-block:: console
+
+   $ ros2 topic echo /synthetic
+
+你会看到生成并保存的数据以每秒一条的速率输出到终端。虽然 bag 是快速生成的，但仍会按照时间戳指定的速率回放。
+
 总结
 ----
 
