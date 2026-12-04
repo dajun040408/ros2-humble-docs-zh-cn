@@ -464,3 +464,6 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 复核 `Intermediate/Monitoring-For-Parameter-Changes-CPP.rst`：本节点参数、远程节点参数、全局 ParameterEvent 回调、句柄生命周期、跨平台构建运行和原子参数更新说明均已覆盖。
 - 复核 `Intermediate/URDF/Using-a-URDF-in-Gazebo.rst`：Gazebo 插件、网格路径、ros2_control 关节接口、控制器生成、关节控制、mimic 关节和差速驱动等章节均已覆盖。
 - `Intermediate/Creating-an-Action.rst` 补充 colcon 官方文档链接，并将接口构建后的环境加载/验证命令补齐为 Linux、macOS、Windows 三个平台版本。提交：`71c0d93d8f4654d4ac81984f293d9e5cb57844b4`。
+
+- `Intermediate/Writing-an-Action-Server-Client/Cpp.rst` 补齐创建 C++ Action 功能包的独立小节，加入 Linux/macOS/Windows 三平台命令，并说明 `ros2 pkg create` 自动添加的接口、rclcpp、rclcpp_action 和组件依赖；将后续符号可见性小节编号调整为 1.2，与 Humble 上游章节层级对应。提交：`eb9864f7e509eef4603ed3e1ab905300fb738e55`。
+- `Intermediate/Launch/Creating-Launch-Files.rst`、`Using-Event-Handlers.rst`、`Using-Substitutions.rst` 和 `Writing-a-Composable-Node.rst` 的各章节标题均与 Humble 上游对应，暂未发现整节缺失。
