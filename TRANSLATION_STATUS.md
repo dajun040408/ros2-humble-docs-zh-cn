@@ -438,3 +438,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Security/Examine-Traffic.rst` 从 140 行扩充至 211 行，补充官方教程中的代表性 tcpdump 原始数据包示例，包括未加密发现报文、含明文 `Hello World` 的 RTPS 数据报、包含 DDS 身份验证/权限信息的加密发现报文，以及加密后的 RTPS 数据报。保留原有命令、传输说明和安全策略解释。提交：`924b59cdc876ad717ddd970b66d94f84cf621e48`。
 
 - `Security/The-Keystore.rst` 从 73 行扩充至 237 行，补齐 CA 公共证书的 X.509 输出示例、私钥保护和椭圆曲线密钥检查、域治理策略及 S/MIME 签名验证、enclave 六个必需文件的作用，以及修改权限文件导致签名失效的知识测验。提交：`7d0bd3c53357e043b695216b94c12fcbba7b734b`。
+
+- `Simulators/Webots/Simulation-Reset-Handler.rst` 从 103 行扩充至 191 行，补齐单驱动节点的 `respawn` 机制、多节点场景的 `OnProcessExit` 事件处理、ros2_control spawner 重启逻辑，以及 Nav2/RViz 等需要先关闭节点的双启动文件方案和教程总结。提交：`0c7a942304d8946ae361b103b3940147558bfacc`。
