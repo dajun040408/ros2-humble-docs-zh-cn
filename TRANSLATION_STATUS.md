@@ -394,3 +394,9 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Topic-Statistics-Tutorial.rst` 从 88 行扩充至 309 行，补齐完整 C++ 订阅者源码、SubscriptionOptions 统计参数、CMake 配置、构建运行、话题列表、RQt 查看、/statistics 消息示例、五种统计量类型及 message_age/message_period 解释。提交：`ed0b5567aede50782fa9f59404d722911d3b38f4`。
 - `Supplementing-Custom-Rosdep-Keys.rst` 补充 rosdep key 贡献场景、sources list 与本地缓存索引机制、libopencv-dev 规则来源、apt/pip 自定义源扩展背景。提交：`1a84894876638f1c6f793f442e828e4c4bb11b06`。
 - 上述新增提交会触发 GitHub Actions；前序独立运行因后续提交触发新构建而被取消，不能将其视为构建失败。需要以最新 main 提交对应的完整 build/deploy 结果作为最终验收依据。
+
+## 2026-12-04 Advanced Tutorials：Fast DDS 文档补译
+
+- `Discovery-Server/Discovery-Server.rst` 从原中文摘要 65 行扩充至 733 行，按官方 Humble 内容补齐 Discovery Server v2、启动服务器和 talker/listener、服务器冗余、备份服务器、发现分区、大量 Participant 的端口配置、Super Client、ROS 2 Daemon/CLI 内省及 Simple Discovery 对比实验。保留原有 SVG 图、脚本下载入口和外部官方文档链接。提交：`242c659ecf9863c6a274952195073f53affd6403`。
+- `FastDDS-Configuration.rst` 从原中文摘要 51 行扩充至 698 行，补齐同步/异步发布模式、完整 C++ 发布者与订阅者节点、CMake 配置、XML profile、环境变量、profile 选择和优先级、historyMemoryPolicy 注意事项、匹配订阅者数量限制、DDS partition、服务/客户端 profile 及完整运行示例。提交：`84594e622a4b0bc3b3d178debc4b3f0c727d5202`。
+- 本轮修改已提交 main；待最新 GitHub Actions 完成 build/deploy 后再记录部署验收结果。
