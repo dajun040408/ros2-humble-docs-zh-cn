@@ -442,3 +442,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Simulators/Webots/Simulation-Reset-Handler.rst` 从 103 行扩充至 191 行，补齐单驱动节点的 `respawn` 机制、多节点场景的 `OnProcessExit` 事件处理、ros2_control spawner 重启逻辑，以及 Nav2/RViz 等需要先关闭节点的双启动文件方案和教程总结。提交：`0c7a942304d8946ae361b103b3940147558bfacc`。
 
 - `Security/Introducing-ros2-security.rst` 从 210 行扩充至 326 行，重新按 Humble 上游结构补齐从源码构建的 OpenSSL 平台依赖、Fast DDS `SECURITY=ON` 构建参数、RMW 切换说明、Linux/macOS/Windows 三平台的目录创建/密钥库/enclave/环境变量完整步骤，以及 talker/listener 演示前后的安全配置说明。保留 ros2cli、安全发现、三道知识测验和进一步学习内容。提交：`bda2ee58eae1336ee7e06a8aaa9517e1b38be78e`。
+
+- `Simulators/Webots/Simulation-Supervisor.rst` 从 84 行扩充至 144 行，补齐 `Ros2Supervisor` 组成与 launch 启用方式、`/clock` 仿真时钟、通过 `spawn_node_from_string` 服务动态导入 Webots 节点、通过 `remove_node` 话题移除节点，以及 HTML5 动画开始/停止录制服务的接口类型和调用示例。提交：`ba03479f468f71f6b7ad51486e784b6e34e34f17`。
