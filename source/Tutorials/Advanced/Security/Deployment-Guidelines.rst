@@ -158,6 +158,67 @@ Compose 配置文件使用镜像创建容器服务。本教程在配置中定义
 * private/ 目录没有被复制，仍然保留在本地主机（组织内部）。
 * 每个部署设备只包含其应用程序所需的最小 enclave 集合。
 
+容器中的目录结构示例
+^^^^^^^^^^^^^^^^^^^^
+
+在两个容器中执行 `tree` 后，会看到与下面类似的目录结构。
+
+终端 1（listener 容器）：
+
+.. code-block:: text
+
+   keystore
+   ├── enclaves
+   │   ├── governance.p7s
+   │   ├── governance.xml
+   │   └── talker_listener
+   │       └── listener
+   │           ├── cert.pem
+   │           ├── governance.p7s
+   │           ├── identity_ca.cert.pem
+   │           ├── key.pem
+   │           ├── permissions_ca.cert.pem
+   │           ├── permissions.p7s
+   │           └── permissions.xml
+   └── public
+       ├── ca.cert.pem
+       ├── identity_ca.cert.pem
+       └── permissions_ca.cert.pem
+
+终端 2（talker 容器）：
+
+.. code-block:: text
+
+   keystore
+   ├── enclaves
+   │   ├── governance.p7s
+   │   ├── governance.xml
+   │   └── talker_listener
+   │       └── talker
+   │           ├── cert.pem
+   │           ├── governance.p7s
+   │           ├── identity_ca.cert.pem
+   │           ├── key.pem
+   │           ├── permissions_ca.cert.pem
+   │           ├── permissions.p7s
+   │           └── permissions.xml
+   └── public
+       ├── ca.cert.pem
+       ├── identity_ca.cert.pem
+       └── permissions_ca.cert.pem
+
+可以看到：
+
+* `private/` 目录没有复制到远程设备，仍然保留在本地主机（组织内部）。
+* 每个部署设备只包含其应用程序所需的最小 enclave 集合。
+* 两个设备都拥有公开证书和各自 enclave 所需的证书、密钥及权限文件。
+
 .. note::
 
   为了简化示例，同一个 CA 同时用于该 enclave 的身份和权限验证。
+
+总结
+----
+
+本教程介绍了将 ROS 2 安全制品部署到生产设备时的基本原则：在组织内部保护 CA 私钥和敏感材料，只向目标设备分发所需的公开证书和最小 enclave 文件集合。通过 Docker Compose 示例，可以看到密钥库如何在本地主机初始化，以及如何将不同 enclave 部署到模拟的远程设备中。
+
