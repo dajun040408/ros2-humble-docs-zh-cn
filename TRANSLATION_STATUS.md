@@ -444,3 +444,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Security/Introducing-ros2-security.rst` 从 210 行扩充至 326 行，重新按 Humble 上游结构补齐从源码构建的 OpenSSL 平台依赖、Fast DDS `SECURITY=ON` 构建参数、RMW 切换说明、Linux/macOS/Windows 三平台的目录创建/密钥库/enclave/环境变量完整步骤，以及 talker/listener 演示前后的安全配置说明。保留 ros2cli、安全发现、三道知识测验和进一步学习内容。提交：`bda2ee58eae1336ee7e06a8aaa9517e1b38be78e`。
 
 - `Simulators/Webots/Simulation-Supervisor.rst` 从 84 行扩充至 144 行，补齐 `Ros2Supervisor` 组成与 launch 启用方式、`/clock` 仿真时钟、通过 `spawn_node_from_string` 服务动态导入 Webots 节点、通过 `remove_node` 话题移除节点，以及 HTML5 动画开始/停止录制服务的接口类型和调用示例。提交：`ba03479f468f71f6b7ad51486e784b6e34e34f17`。
+
+- `Advanced/Reading-From-A-Bag-File-CPP.rst` 从 209 行扩充至 299 行，补齐官方原文中 Reader 实现的逐段代码讲解：节点和 10 Hz 定时器、ReaderWriterFactory 打开 bag、按话题筛选序列化消息、`SerializedMessage` 反序列化、发布消息和打印坐标、成员变量及 main 函数；同时补齐 Linux/macOS/Windows 三平台工作空间加载步骤。提交：`db172b505d8777d61255713697d58c579cd111da`、`86582a305dae56e0bf7fcd85b1c11271485a9e66`。
