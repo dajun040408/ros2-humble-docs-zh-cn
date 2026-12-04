@@ -420,3 +420,9 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Simulators/Webots/Setting-Up-Simulation-Webots-Basic.rst` 从 100 行扩充至 484 行，补齐 Python/C++ 功能包创建、目录结构、世界文件、Python/C++ 自定义驱动插件、URDF、launch 文件、setup.py/CMakeLists.txt 配置、Linux/Windows/macOS 构建运行、速度命令测试及碰撞现象说明。保留全部 literalinclude、图片和下载资源引用。提交：`9633c63598354799fbf87ee5aee6aaff5059f97e`。
 - `Simulators/Webots/Setting-Up-Simulation-Webots-Advanced.rst` 从 57 行扩充至 223 行，补齐 Python/C++ DistanceSensor URDF 配置、ObstacleAvoider 节点、传感器订阅与速度命令逻辑、setup.py/CMake 配置、launch 集成、Linux/Windows/macOS 构建运行、避障效果验证及后续步骤。保留代码资源引用和图片。提交：`ffd0c2054e03bbf222e11f428854b61667350539`。
 - 上述两篇文档已提交 main；待统一 GitHub Actions 构建和部署验收。
+
+## 2026-12-04 MVSim 仿真教程补译
+
+- `Simulators/MVSim/Getting-Started-MVSim.rst` 从 118 行扩充至 142 行，补齐 RViz2 手动可视化说明、仓库演示传感器图像、无头模式启动命令及教程总结/下一篇链接。提交：`0c37b75d7e9c144f9af9cd9970f228d1feefa219`。
+- `Simulators/MVSim/Defining-Worlds-MVSim.rst` 从 125 行扩充至 330 行，按 Humble 上游补齐环境元素（占据栅格、高程图、纹理平面、刚体）、车辆动力学模型和控制器、IMU/LiDAR 噪声参数、多机器人、属性区域、动画角色、关节、XML 高级功能、光照阴影、无头模式、与其他仿真器比较及进一步资源。保留完整 XML 配置示例和链接。提交：`cee2ee7891f1f5ef13eb87c5228bb113b471fd12`。
+- 上述修改已提交 main，待统一 GitHub Actions build/deploy 验收。
