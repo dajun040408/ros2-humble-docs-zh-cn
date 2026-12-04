@@ -115,3 +115,28 @@ GUI 还提供摄像机视角、仿真速度和可视化选项。可以切换正�
     $ ros2 launch mvsim demo_warehouse.launch.py use_rviz:=True
 
 也可以手动启动 RViz2，并添加相应的显示项。
+RViz2 仓库演示中的传感器数据
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+也可以手动启动 RViz2，并添加需要查看的话题对应的显示项，例如 ``LaserScan``、``PointCloud2``、``Image`` 和 ``Odometry``。
+
+.. image:: Image/mvsim_rviz_warehouse.jpg
+   :alt: 在 RViz2 中可视化 MVSim 仓库演示传感器数据
+
+6. 无头模式
+^^^^^^^^^^^
+
+对于持续集成（CI）流水线或没有显示设备的远程服务器，MVSim 支持无头模式（headless mode）：
+
+.. code-block:: console
+
+    $ ros2 launch mvsim demo_warehouse.launch.py headless:=True
+
+该模式会运行完整仿真，但不会打开 GUI 窗口。
+
+总结
+----
+
+本教程介绍了如何独立运行 MVSim 演示世界，以及如何通过 ROS 2 启动仿真。你学习了如何使用键盘和 ROS 2 话题控制机器人、检查发布的话题，并在 RViz2 中可视化传感器数据。
+
+下一篇教程将介绍如何使用自定义机器人和传感器定义自己的仿真世界。请参阅 :doc:`定义 MVSim 世界、机器人和传感器 <Defining-Worlds-MVSim>`。
