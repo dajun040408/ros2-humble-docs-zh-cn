@@ -406,3 +406,9 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Recording-A-Bag-From-Your-Own-Node-CPP.rst` 从 316 行扩充至 597 行，补齐合成数据节点的代码解析、CMake 可执行程序、跨平台构建运行步骤，并新增完整的非 ROS 节点 C++ 可执行程序录制流程：自定义时间戳、批量生成 100 条样本、注册话题、构建和回放验证。提交：`c9e7eac2dd7f401b141f8a5b2e648b86342ca2d7`。
 - `Recording-A-Bag-From-Your-Own-Node-Py.rst` 从 325 行扩充至 481 行，补齐非 ROS 节点 Python 可执行程序的完整示例，使用 `Clock`、`Duration`、`serialize_message` 和 `SequentialWriter` 生成带自定义时间戳的合成数据，并补齐 setup.py 入口点、跨平台构建运行和 bag 回放验证。提交：`d4499ce2f305698b49a73d9047365fa1034bb88e`。
 - 本轮新修改仍需等待统一 GitHub Actions build/deploy 验收。
+
+## 2026-12-04 Advanced Tutorials：安全与 Gazebo 补译
+
+- `Security/Introducing-ros2-security.rst` 从 110 行扩充至 210 行，补齐使用安全 enclave 的 ros2cli 配置、节点/话题查询示例、Daemon 使用注意事项，以及未启用安全、仅启用但未配置密钥、Enforce 强制执行三种场景的行为测验和进一步学习资源。提交：`72c10cb4b40c5777fbd4809520df717ffde673f1`。
+- `Simulators/Gazebo/Gazebo.rst` 从 89 行扩充至 190 行，补齐通过 `ros2 topic pub` 控制差速机器人、使用 `teleop_twist_keyboard` 键盘遥控、Gazebo 激光雷达到 ROS 2 LaserScan 的桥接、RViz2 固定坐标系与显示配置步骤及完整总结。提交：`946ca13cfbe1ad7636c40bafefd1a7461e712198`。
+- 上述文件已提交 main；本轮统一构建和 Pages 部署验收仍在等待最新 GitHub Actions。
