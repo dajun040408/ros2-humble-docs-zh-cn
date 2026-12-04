@@ -31,21 +31,40 @@ Action 是 ROS 2 中的一种异步通信方式。Action 客户端向 Action 服
 1. 创建 action_tutorials_cpp 功能包
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-进入上一个教程创建的工作空间（记得先 source 工作空间），创建 C++ Action 功能包：
+本教程需要创建一个新功能包，用于保存 C++ Action 服务端、客户端及其支持代码。进入上一个教程创建的工作空间（记得先 source 工作空间），然后进入 ``src`` 目录：
 
-.. code-block:: console
+1.1 创建 action_tutorials_cpp 功能包
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-   $ cd ~/ros2_ws/src
-   $ ros2 pkg create --dependencies action_tutorials_interfaces rclcpp rclcpp_action rclcpp_components -- action_tutorials_cpp
+.. tabs::
 
-Windows 示例：
+  .. group-tab:: Linux
 
-.. code-block:: console
+    .. code-block:: console
 
-   $ cd \dev\ros2_ws\src
-   $ ros2 pkg create --dependencies action_tutorials_interfaces rclcpp rclcpp_action rclcpp_components -- action_tutorials_cpp
+       $ cd ~/ros2_ws/src
+       $ ros2 pkg create --dependencies action_tutorials_interfaces rclcpp rclcpp_action rclcpp_components -- action_tutorials_cpp
 
-1.1 添加符号可见性控制
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ cd ~/ros2_ws/src
+       $ ros2 pkg create --dependencies action_tutorials_interfaces rclcpp rclcpp_action rclcpp_components -- action_tutorials_cpp
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ cd \\dev\\ros2_ws\\src
+       $ ros2 pkg create --dependencies action_tutorials_interfaces rclcpp rclcpp_action rclcpp_components -- action_tutorials_cpp
+
+上述命令会创建 ``action_tutorials_cpp`` 功能包，并自动将 ``action_tutorials_interfaces``、``rclcpp``、``rclcpp_action`` 和 ``rclcpp_components`` 添加为依赖项。
+
+1.2 添加符号可见性控制
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 为了使功能包能够在 Windows 上编译和运行，需要添加符号可见性控制。详细说明请参阅 :ref:`Windows 符号可见性 <Windows_Symbol_Visibility>`。
