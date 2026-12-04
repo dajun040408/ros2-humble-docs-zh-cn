@@ -27,7 +27,9 @@
 1. 启动仿真
 ^^^^^^^^^^^
 
-本演示将在 Gazebo 中模拟一台简单的差速驱动机器人。使用 Gazebo 示例中的 visualize_lidar.sdf 世界文件：https://github.com/gazebosim/gz-sim/blob/main/examples/worlds/visualize_lidar.sdf。
+本演示将在 Gazebo 中模拟一台简单的差速驱动机器人。使用 Gazebo 示例中的 `visualize_lidar.sdf <https://github.com/gazebosim/gz-sim/blob/main/examples/worlds/visualize_lidar.sdf>`_ 世界文件。
+
+`ROS REP-2000 <https://reps.openrobotics.org/rep-2000/>`_ 规定了每个 ROS 发行版默认使用的 Gazebo 版本。请确认当前安装的 Gazebo 版本与 ROS 发行版兼容。
 
 在终端中运行：
 
