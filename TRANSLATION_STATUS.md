@@ -446,3 +446,13 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Simulators/Webots/Simulation-Supervisor.rst` 从 84 行扩充至 144 行，补齐 `Ros2Supervisor` 组成与 launch 启用方式、`/clock` 仿真时钟、通过 `spawn_node_from_string` 服务动态导入 Webots 节点、通过 `remove_node` 话题移除节点，以及 HTML5 动画开始/停止录制服务的接口类型和调用示例。提交：`ba03479f468f71f6b7ad51486e784b6e34e34f17`。
 
 - `Advanced/Reading-From-A-Bag-File-CPP.rst` 从 209 行扩充至 299 行，补齐官方原文中 Reader 实现的逐段代码讲解：节点和 10 Hz 定时器、ReaderWriterFactory 打开 bag、按话题筛选序列化消息、`SerializedMessage` 反序列化、发布消息和打印坐标、成员变量及 main 函数；同时补齐 Linux/macOS/Windows 三平台工作空间加载步骤。提交：`db172b505d8777d61255713697d58c579cd111da`、`86582a305dae56e0bf7fcd85b1c11271485a9e66`。
+
+## 2026-12-04 Advanced 全目录复核与补译
+
+- 复核 `Security/Access-Controls.rst`：权限 XML、DDS 话题映射、S/MIME 重新签名、Enforce 策略验证及模板生成流程均已覆盖；未发现需要追加的缺失段落。
+- 复核 `Security/Security-on-Two.rst`：Linux/macOS/Windows 两机密钥库准备、`scp` 传输、talker/listener 跨机通信及密钥库共享风险说明均已覆盖。
+- 复核 `Security/Security-Main.rst`：目录 toctree 与 Humble 上游一致。
+- 复核 `Advanced/Ament-Lint-For-Clean-Code.rst`：版权、cppcheck、cpplint、flake8、uncrustify 和其他 Ament 工具各节均存在；与上游行数差异主要来自中文排版及段落合并，未发现缺失的章节标题。
+- 复核 `Advanced/Create-An-Rqtbag-Plugin.rst`：测试数据、插件注册、TopicMessageView 两种实现、TimelineRenderer 两种实现及 Timeline Cache 均已覆盖；代码示例采用 `code-block` 指令，与上游 `code` 指令等价。
+- `Simulators/Gazebo/Gazebo.rst` 补充 ROS REP-2000 默认 Gazebo 版本对应关系说明，并将 visualize_lidar.sdf 改为有效的文档链接。提交：`7d4b322b954057424bb453b61afb5060c859a3ad`。
+- `Advanced/Reading-From-A-Bag-File-CPP.rst`、`Security/Introducing-ros2-security.rst`、`Webots/Simulation-Supervisor.rst` 的近期补译已分别记录于前序条目。
