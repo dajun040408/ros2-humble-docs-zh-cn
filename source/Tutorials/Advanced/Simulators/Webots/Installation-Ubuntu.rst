@@ -111,4 +111,15 @@ webots_ros2 软件包提供 ROS 2 与 Webots 之间的接口。它包含多个�
 
         $ export WEBOTS_HOME=/usr/local/webots
 
-如果从源码安装了 webots_ros2，还需要 source ROS 2 工作空间环境。然后按照上游示例启动 webots_ros2_universal_robot。
+如果从源码安装了 ``webots_ros2``，还需要加载 ROS 2 工作空间环境：
+
+.. code-block:: console
+
+        $ cd ~/ros2_ws
+        $ source install/local_setup.bash
+
+使用 ROS 2 launch 命令启动演示软件包，例如 ``webots_ros2_universal_robot``：
+
+.. code-block:: console
+
+        $ ros2 launch webots_ros2_universal_robot multirobot_launch.py
