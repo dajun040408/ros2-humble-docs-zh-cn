@@ -318,6 +318,162 @@ bag 不仅可以记录话题数据，也可以记录任意数据。常见场景�
 
 可执行程序可以使用循环生成数据，并为每条消息指定时间戳。bag 回放时会根据这些时间戳确定播放速率，因此可以控制默认回放速度。即使相邻样本的时间间隔为一秒，程序也不必真的等待一秒再生成下一条消息。
 
+5. 从可执行程序录制合成数据
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+现在已经能够将话题以外的数据写入 bag，接下来学习如何通过一个不使用 ROS 节点的可执行程序生成并录制合成数据。这种方式代码更简单，也能够快速生成大量数据。
+
+5.1 编写 Python 可执行程序
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+在目录 `ros2_ws/src/bag_recorder_nodes_py/bag_recorder_nodes_py` 中创建文件 `data_generator_executable.py`，并写入以下代码：
+
+.. code-block:: python
+
+   from rclpy.clock import Clock
+   from rclpy.duration import Duration
+   from rclpy.serialization import serialize_message
+   from example_interfaces.msg import Int32
+
+   import rosbag2_py
+
+
+   def main(args=None):
+       writer = rosbag2_py.SequentialWriter()
+
+       storage_options = rosbag2_py.StorageOptions(
+           uri='big_synthetic_bag',
+           storage_id='sqlite3')
+       converter_options = rosbag2_py.ConverterOptions('', '')
+       writer.open(storage_options, converter_options)
+
+       topic_info = rosbag2_py.TopicMetadata(
+           name='synthetic',
+           type='example_interfaces/msg/Int32',
+           serialization_format='cdr')
+       writer.create_topic(topic_info)
+
+       time_stamp = Clock().now()
+       for ii in range(0, 100):
+           data = Int32()
+           data.data = ii
+           writer.write(
+               'synthetic',
+               serialize_message(data),
+               time_stamp.nanoseconds)
+           time_stamp += Duration(seconds=1)
+
+
+   if __name__ == '__main__':
+       main()
+
+5.2 理解代码
+~~~~~~~~~~~~
+
+对比本示例和前一个示例，可以发现两者差异并不大。唯一显著的区别是：这里使用 `for` 循环驱动数据生成，而不是使用定时器。
+
+还需要注意，现在由程序为数据生成时间戳，而不是在写入每条样本时都使用当前系统时间。时间戳可以设置为应用所需的任意值。bag 回放时会根据这些时间戳确定数据播放速率，因此可以通过时间戳控制默认回放速度。
+
+虽然这里每条样本之间的时间间隔为一秒，但该可执行程序并不需要每隔一秒才生成一条数据。这样就可以在远短于实际回放所需的时间内，生成覆盖较长时间跨度的大量数据：
+
+.. code-block:: python
+
+   time_stamp = Clock().now()
+   for ii in range(0, 100):
+       data = Int32()
+       data.data = ii
+       writer.write(
+           'synthetic',
+           serialize_message(data),
+           time_stamp.nanoseconds)
+       time_stamp += Duration(seconds=1)
+
+5.3 添加入口点
+~~~~~~~~~~~~~~
+
+打开功能包 `bag_recorder_nodes_py` 中的 `setup.py`，为新可执行程序添加入口点：
+
+.. code-block:: python
+
+   entry_points={
+       'console_scripts': [
+           'simple_bag_recorder = bag_recorder_nodes_py.simple_bag_recorder:main',
+           'data_generator_node = bag_recorder_nodes_py.data_generator_node:main',
+           'data_generator_executable = bag_recorder_nodes_py.data_generator_executable:main',
+       ],
+   },
+
+5.4 构建并运行
+~~~~~~~~~~~~~~
+
+返回工作空间根目录 `ros2_ws`，构建功能包：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ colcon build --packages-select bag_recorder_nodes_py
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select bag_recorder_nodes_py
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select bag_recorder_nodes_py
+
+打开终端，进入 `ros2_ws` 并加载设置文件：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+
+（如果 `big_synthetic_bag` 目录已经存在，必须先删除该目录，再运行可执行程序。）
+
+运行可执行程序：
+
+.. code-block:: console
+
+   $ ros2 run bag_recorder_nodes_py data_generator_executable
+
+注意，该可执行程序会非常快地运行结束。
+
+现在回放生成的 bag：
+
+.. code-block:: console
+
+   $ ros2 bag play big_synthetic_bag
+
+打开另一个终端，查看 `/synthetic` 话题：
+
+.. code-block:: console
+
+   $ ros2 topic echo /synthetic
+
+你会看到生成并保存的数据以每秒一条的速率输出到终端。虽然 bag 是快速生成的，但仍然会按照时间戳指定的速率回放。
+
 总结
 ----
 
