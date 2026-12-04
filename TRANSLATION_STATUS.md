@@ -412,3 +412,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Security/Introducing-ros2-security.rst` 从 110 行扩充至 210 行，补齐使用安全 enclave 的 ros2cli 配置、节点/话题查询示例、Daemon 使用注意事项，以及未启用安全、仅启用但未配置密钥、Enforce 强制执行三种场景的行为测验和进一步学习资源。提交：`72c10cb4b40c5777fbd4809520df717ffde673f1`。
 - `Simulators/Gazebo/Gazebo.rst` 从 89 行扩充至 190 行，补齐通过 `ros2 topic pub` 控制差速机器人、使用 `teleop_twist_keyboard` 键盘遥控、Gazebo 激光雷达到 ROS 2 LaserScan 的桥接、RViz2 固定坐标系与显示配置步骤及完整总结。提交：`946ca13cfbe1ad7636c40bafefd1a7461e712198`。
 - 上述文件已提交 main；本轮统一构建和 Pages 部署验收仍在等待最新 GitHub Actions。
+
+- `Security/Deployment-Guidelines.rst` 从 164 行补充至 225 行，补齐 listener/talker 两个容器中部署后的密钥库目录树示例、各文件用途差异说明和教程总结，明确 `private/` 保留在组织内部、目标设备仅包含公开证书与最小 enclave 文件集合。提交：`ba82bf6d727dc15fc6fab5f68ed23e4c75d8610e`。
