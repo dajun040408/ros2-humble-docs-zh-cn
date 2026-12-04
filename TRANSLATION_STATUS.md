@@ -434,3 +434,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 两篇文件均保留 Humble 上游命令、代码块、官方资源链接和平台区分；待统一 Actions 验收。
 
 - `Simulators/Webots/Installation-Ubuntu.rst` 补齐从源码安装后的工作空间加载步骤，以及启动 `webots_ros2_universal_robot` 的完整 launch 命令。提交：`6c52899634495a9aac699996e9489cd7fee20886`。
+
+- `Security/Examine-Traffic.rst` 从 140 行扩充至 211 行，补充官方教程中的代表性 tcpdump 原始数据包示例，包括未加密发现报文、含明文 `Hello World` 的 RTPS 数据报、包含 DDS 身份验证/权限信息的加密发现报文，以及加密后的 RTPS 数据报。保留原有命令、传输说明和安全策略解释。提交：`924b59cdc876ad717ddd970b66d94f84cf621e48`。
