@@ -456,3 +456,11 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 复核 `Advanced/Create-An-Rqtbag-Plugin.rst`：测试数据、插件注册、TopicMessageView 两种实现、TimelineRenderer 两种实现及 Timeline Cache 均已覆盖；代码示例采用 `code-block` 指令，与上游 `code` 指令等价。
 - `Simulators/Gazebo/Gazebo.rst` 补充 ROS REP-2000 默认 Gazebo 版本对应关系说明，并将 visualize_lidar.sdf 改为有效的文档链接。提交：`7d4b322b954057424bb453b61afb5060c859a3ad`。
 - `Advanced/Reading-From-A-Bag-File-CPP.rst`、`Security/Introducing-ros2-security.rst`、`Webots/Simulation-Supervisor.rst` 的近期补译已分别记录于前序条目。
+
+## 2026-12-04 Intermediate 教程抽查与补齐
+
+- 复核 `Intermediate/Composition.rst`：组件发现、服务运行时组合、编译时组合、dlopen、launch、容器类型、卸载、名称/命名空间重映射、参数传递、共享库导出和非 Node 派生组件等 19 个章节标题均与 Humble 上游对应。
+- 复核 `Intermediate/Launch/Using-ROS2-Launch-For-Large-Projects.rst`：顶层组织、参数/YAML/通配符、命名空间、节点复用、参数覆盖、重映射、配置、环境变量、setup.py 和构建运行等章节均已覆盖。
+- 复核 `Intermediate/Monitoring-For-Parameter-Changes-CPP.rst`：本节点参数、远程节点参数、全局 ParameterEvent 回调、句柄生命周期、跨平台构建运行和原子参数更新说明均已覆盖。
+- 复核 `Intermediate/URDF/Using-a-URDF-in-Gazebo.rst`：Gazebo 插件、网格路径、ros2_control 关节接口、控制器生成、关节控制、mimic 关节和差速驱动等章节均已覆盖。
+- `Intermediate/Creating-an-Action.rst` 补充 colcon 官方文档链接，并将接口构建后的环境加载/验证命令补齐为 Linux、macOS、Windows 三个平台版本。提交：`71c0d93d8f4654d4ac81984f293d9e5cb57844b4`。
