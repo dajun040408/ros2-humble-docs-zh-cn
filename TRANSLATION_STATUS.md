@@ -440,3 +440,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Security/The-Keystore.rst` 从 73 行扩充至 237 行，补齐 CA 公共证书的 X.509 输出示例、私钥保护和椭圆曲线密钥检查、域治理策略及 S/MIME 签名验证、enclave 六个必需文件的作用，以及修改权限文件导致签名失效的知识测验。提交：`7d0bd3c53357e043b695216b94c12fcbba7b734b`。
 
 - `Simulators/Webots/Simulation-Reset-Handler.rst` 从 103 行扩充至 191 行，补齐单驱动节点的 `respawn` 机制、多节点场景的 `OnProcessExit` 事件处理、ros2_control spawner 重启逻辑，以及 Nav2/RViz 等需要先关闭节点的双启动文件方案和教程总结。提交：`0c7a942304d8946ae361b103b3940147558bfacc`。
+
+- `Security/Introducing-ros2-security.rst` 从 210 行扩充至 326 行，重新按 Humble 上游结构补齐从源码构建的 OpenSSL 平台依赖、Fast DDS `SECURITY=ON` 构建参数、RMW 切换说明、Linux/macOS/Windows 三平台的目录创建/密钥库/enclave/环境变量完整步骤，以及 talker/listener 演示前后的安全配置说明。保留 ros2cli、安全发现、三道知识测验和进一步学习内容。提交：`bda2ee58eae1336ee7e06a8aaa9517e1b38be78e`。
