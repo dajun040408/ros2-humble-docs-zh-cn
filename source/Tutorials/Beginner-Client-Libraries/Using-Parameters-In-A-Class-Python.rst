@@ -33,19 +33,17 @@
 1. 创建功能包
 ^^^^^^^^^^^^^
 
-source ROS 2 环境，并在 ros2_ws/src 目录中创建新功能包：
+打开一个新终端并 :doc:`加载 ROS 2 环境 <../Beginner-CLI-Tools/Configuring-ROS2-Environment>`，确保可以使用 ``ros2`` 命令。
+
+按照 :ref:`创建工作空间的说明 <new-directory>` 创建名为 ``ros2_ws`` 的新工作空间。请注意，功能包应创建在工作空间的 ``src`` 目录中，而不是工作空间根目录。
+
+进入 ``ros2_ws/src`` 并创建新功能包：
 
 .. code-block:: console
 
-  $ ros2 pkg create --build-type ament_python --license Apache-2.0 python_parameters --dependencies rclpy
+   $ ros2 pkg create --build-type ament_python --license Apache-2.0 python_parameters --dependencies rclpy
 
-在 package.xml 中填写描述、维护者信息和许可证：
-
-.. code-block:: xml
-
-  <description>Python parameter tutorial</description>
-  <maintainer email="you@email.com">Your Name</maintainer>
-  <license>Apache License 2.0</license>
+终端会输出信息，确认 ``python_parameters`` 功能包及其所需文件和目录已经创建。``--dependencies`` 参数会自动将所需依赖行添加到 ``package.xml``。
 
 1.1 更新 package.xml
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -140,69 +138,136 @@ source ROS 2 环境，并在 ros2_ws/src 目录中创建新功能包：
        rclpy.spin(node)
 
 
-构造函数中的 declare_parameter() 创建名为 my_parameter、默认值为 world 的参数。参数类型根据默认值推断，因此这里是字符串类型。
-
-定时器周期为 1 秒，每次执行 timer_callback()。回调函数通过 get_parameter() 读取参数并输出日志，然后使用 set_parameters() 将参数恢复为默认值 world。
-
 2.1.1（可选）添加 ParameterDescriptor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-可以为参数设置描述符，提供文本说明和约束：
+可以为参数设置描述符（ParameterDescriptor）。描述符允许为参数添加文字说明和约束，例如将参数设为只读或指定取值范围。
+
+在节点的构造函数中导入并创建描述符，然后将其作为第三个参数传递给 ``declare_parameter()``：
 
 .. code-block:: python
 
-    from rcl_interfaces.msg import ParameterDescriptor
+   from rcl_interfaces.msg import ParameterDescriptor
 
-    my_parameter_descriptor = ParameterDescriptor(
-        description='This parameter is mine!')
-    self.declare_parameter(
-        'my_parameter', 'world', my_parameter_descriptor)
+   my_parameter_descriptor = ParameterDescriptor(
+       description='This parameter is mine!')
 
-由于使用了 rcl_interfaces，还需要在 package.xml 中添加依赖：
+   self.declare_parameter(
+       'my_parameter', 'world', my_parameter_descriptor)
+
+由于使用了 ``rcl_interfaces``，还需要在 ``package.xml`` 中添加依赖，避免后续出现依赖问题：
 
 .. code-block:: xml
 
-    <depend>rclpy</depend>
-    <depend>rcl_interfaces</depend>
+   <depend>rclpy</depend>
+   <depend>rcl_interfaces</depend>
 
-运行节点后，可以使用 ros2 param describe /minimal_param_node my_parameter 查看参数类型和描述。
+其余代码保持不变。运行节点后，可以使用以下命令查看参数类型和描述：
+
+.. code-block:: console
+
+   $ ros2 param describe /minimal_param_node my_parameter
 
 2.2 添加入口点
 ~~~~~~~~~~~~~~
 
-打开 setup.py，在 console_scripts 中添加：
+打开 ``setup.py``。首先确保维护者、维护者邮箱、描述和许可证字段与 ``package.xml`` 中的信息一致：
 
 .. code-block:: python
 
-    entry_points={
-        'console_scripts': [
-            'minimal_param_node = python_parameters.python_parameters_node:main',
-        ],
-    },
+   maintainer='YourName',
+   maintainer_email='you@email.com',
+   description='Python parameter tutorial',
+   license='Apache License 2.0',
+
+然后在 ``entry_points`` 字段的 ``console_scripts`` 列表中添加入口点：
+
+.. code-block:: python
+
+   entry_points={
+       'console_scripts': [
+           'minimal_param_node = python_parameters.python_parameters_node:main',
+       ],
+   },
+
+完成后保存文件。
 
 3. 构建并运行
 ^^^^^^^^^^^^^
 
-建议在工作空间根目录运行 rosdep 检查缺少的依赖项：
+建议在工作空间根目录（``ros2_ws``）运行 ``rosdep``，在构建前检查是否缺少依赖。
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
+
+   .. group-tab:: macOS
+
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
+
+   .. group-tab:: Windows
+
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
+
+返回工作空间根目录 ``ros2_ws``，构建新功能包：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ colcon build --packages-select python_parameters
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select python_parameters
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select python_parameters
+
+打开新终端，进入 ``ros2_ws`` 并加载环境设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ source install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ call install/setup.bat
+
+现在运行节点：
 
 .. code-block:: console
 
-    $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
+   $ ros2 run python_parameters minimal_param_node
 
-然后构建：
-
-.. code-block:: console
-
-    $ colcon build --packages-select python_parameters
-
-source 工作空间并运行：
+终端应每秒输出一次 ``Hello world!``：
 
 .. code-block:: console
 
-    $ source install/setup.bash
-    $ ros2 run python_parameters minimal_param_node
-
-终端应该每秒输出一次 Hello world!。
+   [INFO] [minimal_param_node]: Hello world!
 
 3.1 通过命令行修改参数
 ~~~~~~~~~~~~~~~~~~~~~~
