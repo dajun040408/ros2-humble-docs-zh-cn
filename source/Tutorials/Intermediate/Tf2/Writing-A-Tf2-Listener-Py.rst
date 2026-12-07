@@ -88,25 +88,35 @@
        def __init__(self):
            super().__init__('turtle_tf2_frame_listener')
 
+           # 声明并获取 target_frame 参数
            self.target_frame = self.declare_parameter(
                'target_frame', 'turtle1').get_parameter_value().string_value
 
            self.tf_buffer = Buffer()
            self.tf_listener = TransformListener(self.tf_buffer, self)
 
+           # 创建用于生成海龟的服务客户端
            self.spawner = self.create_client(Spawn, 'spawn')
+
+           # 记录生成海龟的服务是否就绪，以及第二只海龟是否已成功生成
            self.turtle_spawning_service_ready = False
            self.turtle_spawned = False
 
+           # 创建 turtle2 的速度发布器
            self.publisher = self.create_publisher(Twist, 'turtle2/cmd_vel', 1)
+
+           # 每秒调用一次 on_timer()
            self.timer = self.create_timer(1.0, self.on_timer)
 
        def on_timer(self):
+           # 保存用于计算变换的源坐标系和目标坐标系名称
            from_frame_rel = self.target_frame
            to_frame_rel = 'turtle2'
 
            if self.turtle_spawning_service_ready:
                if self.turtle_spawned:
+                   # 查询 target_frame 到 turtle2 之间的变换，
+                   # 并据此计算 turtle2 跟随目标坐标系所需的速度
                    try:
                        t = self.tf_buffer.lookup_transform(
                            to_frame_rel,
@@ -138,6 +148,7 @@
                        self.get_logger().info('Spawn is not finished')
            else:
                if self.spawner.service_is_ready():
+                   # 初始化生成海龟的请求及其名称、位置和朝向
                    request = Spawn.Request()
                    request.name = 'turtle2'
                    request.x = float(4)
