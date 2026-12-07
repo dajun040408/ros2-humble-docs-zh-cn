@@ -551,3 +551,6 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 
 - `URDF/Building-a-Movable-Robot-Model-with-URDF.rst`：核对 continuous/revolute/prismatic 关节、限位单位、GUI 位姿发布和后续步骤，补回 `urdf_tutorial`、`joint_state_publisher_gui`、`sensor_msgs/msg/JointState` 与 `robot_state_publisher` 的上游参考链接。提交：`aad066ffec0b7700e1a6f3a49d157891628b3c6b`。
 - `Testing/Integration.rst` 最新修订将 CMake 测试注册名和包目录示例统一为 `test/test_integration.py`；额外重复的构建运行章节已移除，测试运行说明指向专门的 CLI 测试教程。
+
+- `Testing/CLI.rst`、`Testing/Cpp.rst`、`Testing/Python.rst` 结构与主要代码块已对照上游抽查；GTest、Pytest、CTest/colcon 命令和测试结果查看步骤均有对应中文内容。CLI 页面补充 `colcon test` 官方命令文档链接，并修正 RST 链接标记。提交：`b81c8a2eb8478522c7497f019c37e32d8f361b16`、`13f6e0a536d169d33cf5f2a43a92176cdf4443fc`。
+- `Testing/Integration.rst` 已统一示例测试文件名与包目录结构，并补齐集成测试四个核心组成部分的总结；最新相关提交为 `553438707651c2b26e1122495ab2411b0d01f570`。
