@@ -476,3 +476,11 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 本轮新增提交已进入 main，GitHub Actions 构建与 Pages 部署待验收。
 - Intermediate 目录静态路径核对：官方 Humble 上游 52 篇 RST 页面，本仓库对应 52 篇，未发现缺失路径。文件字节数差异只能用于发现风险，不能单独作为翻译完成率。
 - 后续优先复核：`Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp.rst`、`Tf2/Writing-A-Tf2-Static-Broadcaster-Py.rst` 的上下游段落和代码覆盖；此外还需对 Beginner CLI Tools、Beginner Client Libraries 和其余全站候选页面继续做逐页全文质量检查。
+
+## 2026-12-07 Intermediate / TF2 静态广播器教程补译
+
+- 对照 ROS 2 官方 Humble 上游，复核 `Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp.rst` 和 `Tf2/Writing-A-Tf2-Static-Broadcaster-Py.rst`，发现原中文版本缺少上游的多平台源码下载步骤、完整代码讲解、包依赖说明、跨平台构建/环境加载步骤及运行输出等内容。
+- 已重写 C++ 静态广播器教程：补齐功能包创建、Linux/macOS/Windows 下载步骤、完整 C++ 节点、头文件/StaticTransformBroadcaster/TransformStamped/六自由度位姿/四元数逐段说明、package.xml、CMakeLists.txt、跨平台 rosdep/colcon/source、`/tf_static` 输出，以及命令行和 XML/YAML/Python launch 文件中的 `static_transform_publisher` 用法。提交：`4f2c19f1c8fb6f6a37fd22ce2e616b89371bd15a`。
+- 已重写 Python 静态广播器教程：补齐功能包创建、三平台下载步骤、完整 Python 节点与四元数转换函数、静态广播器和 TransformStamped 逐段说明、package.xml 依赖、setup.py 入口点、跨平台构建/环境加载、`/tf_static` 输出，以及 `static_transform_publisher` 命令行和三种 launch 格式。提交：`eadef455858439c543666b8a499899976d03dd92`。
+- 上一轮 C++/Python 动态广播器补译提交分别为 `dc94b84ebc5ac6a0c9bbe283222f623bfd0a4581` 和 `c7fc81009170ad5e077636a209272e63d529e459`。本轮四篇广播器页面的完整构建与部署结果以最新 main 提交对应的 Actions 为准。
+- 2026-12-07 本轮修改仍待 GitHub Actions 构建、RST 诊断及 Pages 部署验收；构建成功也不替代后续浏览器端抽查。
