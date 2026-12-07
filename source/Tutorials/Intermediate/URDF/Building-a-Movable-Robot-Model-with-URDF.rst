@@ -21,7 +21,7 @@
 
 继续之前，请确保已经安装所有前置依赖。所需内容请参阅 :doc:`上一个教程 <./Building-a-Visual-Robot-Model-with-URDF-from-Scratch>`。
 
-本教程中提到的所有机器人模型都可以在 ``urdf_tutorial`` 软件包中找到。
+本教程中提到的所有机器人模型都可以在 `urdf_tutorial 软件包 <https://index.ros.org/p/urdf_tutorial>`_ 中找到。
 
 `新的 URDF 文件 <https://github.com/ros/urdf_tutorial/blob/ros2/urdf/06-flexible.urdf>`_ 定义了可活动关节。你可以与上一个版本进行比较，查看所有变化；本教程重点介绍三个关节示例。
 
@@ -98,7 +98,7 @@
 
 在 GUI 中拖动滑块时，Rviz 中的模型会随之运动。这是如何实现的？
 
-首先，``joint_state_publisher_gui`` 会解析 URDF，找到所有非固定关节及其限位。然后，它使用滑块数值发布 ``sensor_msgs/msg/JointState`` 消息。``robot_state_publisher`` 使用这些消息计算不同部件之间的所有变换。最终得到的变换树用于在 Rviz 中显示所有几何形状。
+首先，`joint_state_publisher_gui <https://index.ros.org/p/joint_state_publisher_gui>`_ 会解析 URDF，找到所有非固定关节及其限位。然后，它使用滑块数值发布 `sensor_msgs/msg/JointState <https://github.com/ros2/common_interfaces/blob/eloquent/sensor_msgs/msg/JointState.msg>`_ 消息。`robot_state_publisher <https://index.ros.org/p/robot_state_publisher>`_ 使用这些消息计算不同部件之间的所有变换。最终得到的变换树用于在 Rviz 中显示所有几何形状。
 
 后续步骤
 --------
