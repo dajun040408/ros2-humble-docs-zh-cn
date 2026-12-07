@@ -276,21 +276,7 @@
        ],
    },
 
-4. 添加入口点
-^^^^^^^^^^^^^
-
-打开 setup.py，在 console_scripts 中添加服务端和客户端入口点：
-
-.. code-block:: python
-
-    entry_points={
-        'console_scripts': [
-            'service = py_srvcli.service_member_function:main',
-            'client = py_srvcli.client_member_function:main',
-        ],
-    },
-
-5. 构建并运行
+4. 构建并运行
 ^^^^^^^^^^^^^
 
 构建之前，建议在工作空间根目录 ``ros2_ws`` 中运行 ``rosdep``，检查是否缺少依赖：
@@ -354,6 +340,29 @@
       .. code-block:: console
 
          $ call install/setup.bat
+
+现在运行服务端节点：
+
+.. code-block:: console
+
+   $ ros2 run py_srvcli service
+
+服务端会输出服务已就绪的信息，然后等待客户端请求。
+
+再打开一个终端，进入 ``ros2_ws`` 并重新加载环境设置文件。运行客户端，并在命令后输入两个整数，例如 ``2`` 和 ``3``：
+
+.. code-block:: console
+
+   $ ros2 run py_srvcli client 2 3
+   [INFO] [minimal_client]: Result of add_two_ints: 5
+
+服务端终端会显示收到的请求：
+
+.. code-block:: console
+
+   [INFO] [minimal_service]: Incoming request: a=2 b=3
+
+在服务端终端按 ``Ctrl+C``，停止节点。
 
 总结
 ----
