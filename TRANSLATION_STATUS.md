@@ -527,3 +527,14 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Custom-ROS2-Interfaces.rst` 进行了上下游结构、代码块数量、msg/srv 定义、CMake/manifest 依赖和 C++/Python pub-sub/service-client 使用流程的抽查；页面章节与主要操作均有中文对应，当前未发现必须整体重写的核心段落。
 - Beginner Client Libraries 目录路径覆盖为 13/13。此前四篇发布订阅/服务客户端页面本轮针对缺失的平台下载、构建/运行命令、重复章节及示例节点命名问题做了修订，详见前一节记录。
 - 本批修改后需以最新 main 提交对应 GitHub Actions 的 build、RST 警告诊断和 deploy 结果为最终验收；不能以中间提交的工作流成功或被取消状态代替最新版本验收。
+
+## 2026-12-07 Beginner Client Libraries / Colcon、插件和工作空间教程复核
+
+- 上一轮发布订阅、服务客户端等修改对应 GitHub Actions #926（提交 `6fb50b49a8f747f7725b3ef6528b94beab97f2ac`）已成功完成自动构建和部署。
+- `Single-Package-Define-And-Use-Interface.rst` 与 Humble 上游逐节核对，章节、消息定义、接口生成、类型支持链接、跨平台构建/运行和扩展用法均已覆盖。修复 `std::cout` 示例中多余的反斜杠，使字符串换行转义与上游代码一致。提交：`863f4406674cd096f73962f0d3a9d0d488529275`。
+- `Colcon-Tutorial.rst` 对照上游核对了安装、underlay/overlay、构建、测试、环境加载、演示、colcon_cd、命令补全、技巧和 mixin 等全部章节；主要操作和参数均有对应中文内容，暂未发现必须整体重写的缺章问题。
+- `Pluginlib.rst` 发现并修复了重复的“使用插件”章节、重复的 `ros2 plugin list` 命令；修正 C++ printf 示例的换行转义，补齐 Linux/macOS/Windows 构建和环境加载步骤，并澄清基类头文件与 CMake 接口库说明。提交：`bddf4b9fd912dd216f151373d3d53358e13ebe13`。
+- `Creating-A-Workspace/Creating-A-Workspace.rst` 核对了创建工作空间、克隆仓库、rosdep、构建、source overlay 和修改 overlay 的各节；修复 Windows 平台进入工作空间根目录时错误套用 Unix 路径的问题。提交：`8e3838a1b844b33a6c8f8d3c7afdb43ff78acdd1`。
+- `Creating-Your-First-ROS2-Package.rst` 核对 CMake/Python 包结构、创建、构建、source、运行及 package.xml/setup.py 配置；修正 Python 功能包生成输出中的 resource 目录名称，删除重复的许可证/依赖说明，并补齐 Windows 返回工作空间根目录的命令。提交：`f67e8e5b08ead5816a37d28f7b4dda3b7b0bb40e`。
+- `Getting-Started-With-Ros2doctor.rst` 的环境检查、运行系统检查、publisher/subscriber 警告、--report 分类和限制说明均与上游章节对应，暂未发现明显遗漏。
+- Beginner Client Libraries 上游与本地 RST 路径覆盖仍为 13/13。以上新增修改及状态记录仍待最新 main 提交对应 GitHub Actions 完成 build、RST 诊断和 Pages deploy 验收。
