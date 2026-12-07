@@ -484,3 +484,13 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 已重写 Python 静态广播器教程：补齐功能包创建、三平台下载步骤、完整 Python 节点与四元数转换函数、静态广播器和 TransformStamped 逐段说明、package.xml 依赖、setup.py 入口点、跨平台构建/环境加载、`/tf_static` 输出，以及 `static_transform_publisher` 命令行和三种 launch 格式。提交：`eadef455858439c543666b8a499899976d03dd92`。
 - 上一轮 C++/Python 动态广播器补译提交分别为 `dc94b84ebc5ac6a0c9bbe283222f623bfd0a4581` 和 `c7fc81009170ad5e077636a209272e63d529e459`。本轮四篇广播器页面的完整构建与部署结果以最新 main 提交对应的 Actions 为准。
 - 2026-12-07 本轮修改仍待 GitHub Actions 构建、RST 诊断及 Pages 部署验收；构建成功也不替代后续浏览器端抽查。
+
+## 2026-12-07 TF2 静态广播器、添加坐标系与时间旅行补充审校
+
+- C++ 静态广播器教程提交 `4f2c19f1c8fb6f6a37fd22ce2e616b89371bd15a`，随后修复示例代码中 usage 字符串的换行转义，提交 `f6440d727a741911444bd18cf05f4f82ea7e1f10`。
+- Python 静态广播器教程提交 `eadef455858439c543666b8a499899976d03dd92`。两篇静态广播器教程均补齐了上游 Humble 的跨平台下载、完整节点代码、代码解释、依赖/构建/运行、静态变换输出和 `static_transform_publisher` 用法。
+- `Intermediate/Tf2/Adding-A-Frame-Cpp.rst` 继续补齐三个启动格式的固定坐标系代码片段、固定/动态广播器的 Linux/macOS/Windows 构建与环境加载步骤、三种启动文件运行命令，以及动态广播器跨平台下载步骤。提交：`361a8a0b165487afeaa45dad8d3f0adaaa634fb8`。
+- `Intermediate/Tf2/Time-Travel-With-Tf2-Cpp.rst` 补充启动后最初 5 秒内缺少历史位姿缓存、因此无法立即执行 5 秒回溯的说明。提交：`9ed318803b0890538549dc435e5bc7334377b32e`。
+- 本轮动态广播器 C++/Python 翻译提交 `dc94b84ebc5ac6a0c9bbe283222f623bfd0a4581`、`c7fc81009170ad5e077636a209272e63d529e459` 已由工作流 #902（提交 `7499890`）成功构建并部署；#902 包含这两篇动态广播器及状态记录。
+- 静态广播器、添加坐标系和时间旅行的最新修改仍待后续统一 Actions 构建与部署验收。连续 push 会取消前序运行，必须以包含全部修改的最新 main 提交对应工作流为准。
+- TF2 目录下一步优先逐段审查 `Writing-A-Tf2-Listener-Cpp.rst`、`Writing-A-Tf2-Listener-Py.rst`、`Learning-About-Tf2-And-Time-Cpp.rst` 和 `Using-Stamped-Datatypes-With-Tf2-Ros-MessageFilter.rst`；目前章节结构基本对应上游，但仍需确认代码、参数、输出和说明无遗漏。
