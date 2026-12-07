@@ -181,24 +181,31 @@ Python：
        输出：
        返回包含最终四元数的 4 元素数组，顺序为 (w, x, y, z)。
        """
+       # 从第一个四元数 q0 中提取各分量
        x0 = q0[0]
        y0 = q0[1]
        z0 = q0[2]
        w0 = q0[3]
 
+       # 从第二个四元数 q1 中提取各分量
        x1 = q1[0]
        y1 = q1[1]
        z1 = q1[2]
        w1 = q1[3]
 
+       # 逐项计算两个四元数的乘积
        q0q1_w = w0 * w1 - x0 * x1 - y0 * y1 - z0 * z1
        q0q1_x = w0 * x1 + x0 * w1 + y0 * z1 - z0 * y1
        q0q1_y = w0 * y1 - x0 * z1 + y0 * w1 + z0 * x1
        q0q1_z = w0 * z1 + x0 * y1 - y0 * x1 + z0 * w1
 
+       # 创建包含最终四元数的 4 元素数组
        final_quaternion = np.array([q0q1_w, q0q1_x, q0q1_y, q0q1_z])
+
+       # 返回最终四元数，分量顺序为 (w, x, y, z)
        return final_quaternion
 
+   # 将上一时刻位姿的四元数 x、y、z 分量取反，得到其逆
    q1_inv[0] = -prev_pose.pose.orientation.x
    q1_inv[1] = -prev_pose.pose.orientation.y
    q1_inv[2] = -prev_pose.pose.orientation.z
