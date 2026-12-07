@@ -262,9 +262,25 @@ source overlay 之前，非常重要的一点是：请打开一个新终端，�
 
 进入工作空间根目录：
 
-.. code-block:: console
+.. tabs::
 
-   $ cd ~/ros2_ws
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ cd ~/ros2_ws
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ cd ~/ros2_ws
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ cd \\ros2_ws
 
 然后 source overlay：
 
