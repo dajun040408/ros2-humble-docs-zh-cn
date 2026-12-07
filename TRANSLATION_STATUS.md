@@ -538,3 +538,13 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Creating-Your-First-ROS2-Package.rst` 核对 CMake/Python 包结构、创建、构建、source、运行及 package.xml/setup.py 配置；修正 Python 功能包生成输出中的 resource 目录名称，删除重复的许可证/依赖说明，并补齐 Windows 返回工作空间根目录的命令。提交：`f67e8e5b08ead5816a37d28f7b4dda3b7b0bb40e`。
 - `Getting-Started-With-Ros2doctor.rst` 的环境检查、运行系统检查、publisher/subscriber 警告、--report 分类和限制说明均与上游章节对应，暂未发现明显遗漏。
 - Beginner Client Libraries 上游与本地 RST 路径覆盖仍为 13/13。以上新增修改及状态记录仍待最新 main 提交对应 GitHub Actions 完成 build、RST 诊断和 Pages deploy 验收。
+
+## 2026-12-07 Intermediate Tutorials / 测试、子节点、参数事件与 rosdep 审校
+
+- ROS 2 Humble `Intermediate` 目录与本地仓库路径清点：上游 52 篇 RST，本地 52 篇，缺失页面 0。文件大小比例仅作为抽查优先级，不作为翻译完成率。
+- `Testing/Testing-Main.rst`：对照原文逐条检查自动化测试的 8 项收益、测试成本和可用教程 toctree；中文内容覆盖全部论点，虽比英文原文精炼，但没有发现整项缺失。
+- `Using-Sub-Nodes.rst`：补齐 C++ 示例中父节点、IMU 子节点和 Camera 子节点的命名空间诊断日志，以及相对话题名称解析注释，使代码演示与正文所述的 effective namespace 对应。提交：`dc9ca201f9d759572b6c7a8add796a7ad1685bc6`。
+- `Monitoring-For-Parameter-Changes-CPP.rst`：补齐 Windows 下 `--merge-install` 构建方式，并在远程参数监控和全局参数事件回调两处扩展步骤中增加重新构建后的新终端环境加载命令。提交：`dc3f08e4546fc79c1aeb30d151fc5c4038ef958d`。
+- `Testing/Integration.rst`：清理上游章节之后额外重复的“构建并运行测试”段落；统一 CMake 测试注册文件名与目录示例；补充集成测试启动文件四个关键组成部分及唯一 `ROS_DOMAIN_ID` 隔离机制的总结。提交：`553438707651c2b26e1122495ab2411b0d01f570`。
+- `Rosdep.rst`：补充独立安装 rosdep 时仍需准备 rosdep keys 的说明，并修复 `<distro>/distribution.yaml` 的 RST 行内代码标记。提交：`b9ada89709be766cf50c2d7e1e1f3b427025d13a`。
+- `Using-Sub-Nodes.rst`、`Monitoring-For-Parameter-Changes-CPP.rst`、`Testing/Integration.rst` 和 `Rosdep.rst` 的上述修改仍待最新 main 提交对应 GitHub Actions 完成构建、RST 诊断和 Pages 部署验收。
