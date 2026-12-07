@@ -69,7 +69,7 @@ ROS 2 Launch 是一个用于执行和管理用户定义进程的系统。它负�
     :language: python
     :lines: 129-139
 
-最后，``OnShutdown`` 事件处理器用于注册一个回调函数，在启动文件被要求关闭时执行。它会记录启动文件关闭的原因，例如 turtlesim 窗口关闭，或用户按下 :kbd:``ctrl-c`` 发出的信号。
+最后，``OnShutdown`` 事件处理器用于注册一个回调函数，在启动文件被要求关闭时执行。它会记录启动文件关闭的原因，例如 turtlesim 窗口关闭，或用户按下 :kbd:`Ctrl+C` 发出的信号。
 
 .. literalinclude:: launch/example_event_handlers_launch.py
     :language: python
