@@ -143,13 +143,13 @@
 
     .. code-block:: console
 
-       $ ros2 run composition dlopen_composition <talker_component.so> <listener_component.so>
+       $ ros2 run composition dlopen_composition `ros2 pkg prefix composition`/lib/libtalker_component.so `ros2 pkg prefix composition`/lib/liblistener_component.so
 
   .. group-tab:: macOS
 
     .. code-block:: console
 
-       $ ros2 run composition dlopen_composition <talker_component.dylib> <listener_component.dylib>
+       $ ros2 run composition dlopen_composition `ros2 pkg prefix composition`/lib/libtalker_component.dylib `ros2 pkg prefix composition`/lib/liblistener_component.dylib
 
   .. group-tab:: Windows
 
