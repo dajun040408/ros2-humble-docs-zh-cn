@@ -467,3 +467,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 
 - `Intermediate/Writing-an-Action-Server-Client/Cpp.rst` 补齐创建 C++ Action 功能包的独立小节，加入 Linux/macOS/Windows 三平台命令，并说明 `ros2 pkg create` 自动添加的接口、rclcpp、rclcpp_action 和组件依赖；将后续符号可见性小节编号调整为 1.2，与 Humble 上游章节层级对应。提交：`eb9864f7e509eef4603ed3e1ab905300fb738e55`。
 - `Intermediate/Launch/Creating-Launch-Files.rst`、`Using-Event-Handlers.rst`、`Using-Substitutions.rst` 和 `Writing-a-Composable-Node.rst` 的各章节标题均与 Humble 上游对应，暂未发现整节缺失。
+
+## 2026-12-07 Intermediate / TF2 广播器教程复核与补译
+
+- 重新对照 ROS 2 官方 Humble 上游，发现 `Tf2/Writing-A-Tf2-Broadcaster-Cpp.rst` 和 `Tf2/Writing-A-Tf2-Broadcaster-Py.rst` 虽然章节标题覆盖完整，但正文明显压缩：C++ 页面约 5.9 KB / 上游 15.5 KB，Python 页面约 6.9 KB / 上游 15.5 KB；缺少平台化下载步骤、完整代码讲解、启动文件结构分段引用、跨平台构建/加载命令和完整运行输出等内容。
+- 已重写并补齐 C++ 广播器教程：恢复 Linux/macOS/Windows 下载方式、完整节点代码、参数/订阅/时间戳/坐标系/平移/四元数/广播的逐段解释、CMake 可执行程序和安装规则、XML/YAML/Python 启动文件及结构说明、package.xml 依赖、三平台 rosdep/colcon/source 步骤、运行输出和 tf2_echo 验证。提交：`dc94b84ebc5ac6a0c9bbe283222f623bfd0a4581`。
+- 已重写并补齐 Python 广播器教程：恢复三平台下载步骤、完整 Python 节点及四元数计算函数、参数/订阅/TransformStamped/广播逐段解释、console_scripts 入口点、三种启动文件和 literalinclude 分段说明、package.xml/setup.py 安装依赖、三平台构建/加载/运行步骤及完整 tf2_echo 输出。提交：`c7fc81009170ad5e077636a209272e63d529e459`。
+- 本轮新增提交已进入 main，GitHub Actions 构建与 Pages 部署待验收。
+- Intermediate 目录静态路径核对：官方 Humble 上游 52 篇 RST 页面，本仓库对应 52 篇，未发现缺失路径。文件字节数差异只能用于发现风险，不能单独作为翻译完成率。
+- 后续优先复核：`Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp.rst`、`Tf2/Writing-A-Tf2-Static-Broadcaster-Py.rst` 的上下游段落和代码覆盖；此外还需对 Beginner CLI Tools、Beginner Client Libraries 和其余全站候选页面继续做逐页全文质量检查。
