@@ -165,45 +165,125 @@ tf2 使用树结构组织坐标系，因此不允许坐标系结构中出现闭�
 
 启动文件会导入所需功能包，并创建 ``demo_nodes`` 变量以保存前面教程启动文件中创建的节点。最后，通过 ``fixed_frame_tf2_broadcaster`` 节点，将固定的 ``carrot1`` 坐标系添加到 turtlesim 世界中。
 
+下面分别展示三个启动文件中负责添加固定坐标系的部分：
+
+.. tabs::
+
+  .. group-tab:: Python
+
+    .. literalinclude:: launch/turtle_tf2_fixed_frame_demo_launch.py
+       :language: python
+       :lines: 14-18
+
+  .. group-tab:: XML
+
+    .. literalinclude:: launch/turtle_tf2_fixed_frame_demo_launch.xml
+       :language: xml
+       :lines: 3-4
+
+  .. group-tab:: YAML
+
+    .. literalinclude:: launch/turtle_tf2_fixed_frame_demo_launch.yaml
+       :language: yaml
+       :lines: 6-9
+
 1.4 构建
 ~~~~~~~~
 
 在工作空间根目录检查缺失依赖：
 
-.. code-block:: console
+.. tabs::
 
-   $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
+   .. group-tab:: Linux
 
-macOS 和 Windows 上 rosdep 不可用，需要自行安装 ``geometry_msgs`` 和 ``turtlesim`` 依赖。
+      .. code-block:: console
 
-构建功能包：
+         $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
 
-.. code-block:: console
+   .. group-tab:: macOS
 
-   $ colcon build --packages-select learning_tf2_cpp
+      rosdep 仅在 Linux 上运行，需要自行安装 ``geometry_msgs`` 和 ``turtlesim`` 依赖。
 
-Windows 使用：
+   .. group-tab:: Windows
 
-.. code-block:: console
+      rosdep 仅在 Linux 上运行，需要自行安装 ``geometry_msgs`` 和 ``turtlesim`` 依赖。
 
-   $ colcon build --merge-install --packages-select learning_tf2_cpp
+仍在工作空间根目录中，构建功能包：
 
-打开新终端，进入工作空间根目录并 source 环境：
+.. tabs::
 
-.. code-block:: console
+   .. group-tab:: Linux
 
-   $ . install/setup.bash
+      .. code-block:: console
 
-Windows 命令提示符使用 ``call install\setup.bat``；PowerShell 使用 ``.\install\setup.ps1``。
+         $ colcon build --packages-select learning_tf2_cpp
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select learning_tf2_cpp
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select learning_tf2_cpp
+
+打开新终端，进入工作空间根目录并加载设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      在 Windows 命令提示符中：
+
+      .. code-block:: console
+
+         $ call install\setup.bat
+
+      或在 PowerShell 中：
+
+      .. code-block:: console
+
+         $ .\install\setup.ps1
 
 1.5 运行
 ~~~~~~~~
 
 启动演示：
 
-.. code-block:: console
+.. tabs::
 
-   $ ros2 launch learning_tf2_cpp turtle_tf2_fixed_frame_demo_launch.xml
+   .. group-tab:: XML
+
+      .. code-block:: console
+
+         $ ros2 launch learning_tf2_cpp turtle_tf2_fixed_frame_demo_launch.xml
+
+   .. group-tab:: Python
+
+      .. code-block:: console
+
+         $ ros2 launch learning_tf2_cpp turtle_tf2_fixed_frame_demo_launch.py
+
+   .. group-tab:: YAML
+
+      .. code-block:: console
+
+         $ ros2 launch learning_tf2_cpp turtle_tf2_fixed_frame_demo_launch.yaml
 
 你应该能看到变换树中出现新的 ``carrot1`` 坐标系。
 
@@ -238,9 +318,33 @@ Windows 命令提示符使用 ``call install\setup.bat``；PowerShell 使用 ``.
 
 进入 ``learning_tf2_cpp`` 的 ``src`` 目录，下载动态坐标系广播器：
 
-.. code-block:: console
+.. tabs::
 
-   $ wget https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_cpp/src/dynamic_frame_tf2_broadcaster.cpp
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ wget https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_cpp/src/dynamic_frame_tf2_broadcaster.cpp
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ wget https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_cpp/src/dynamic_frame_tf2_broadcaster.cpp
+
+   .. group-tab:: Windows
+
+      在 Windows 命令提示符中：
+
+      .. code-block:: console
+
+         $ curl -sk https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_cpp/src/dynamic_frame_tf2_broadcaster.cpp -o dynamic_frame_tf2_broadcaster.cpp
+
+      或在 PowerShell 中：
+
+      .. code-block:: console
+
+         $ curl https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_cpp/src/dynamic_frame_tf2_broadcaster.cpp -o dynamic_frame_tf2_broadcaster.cpp
 
 打开 ``dynamic_frame_tf2_broadcaster.cpp``，写入以下完整代码：
 
@@ -436,9 +540,25 @@ Windows 命令提示符使用 ``call install\setup.bat``；PowerShell 使用 ``.
 
 启动动态坐标系演示：
 
-.. code-block:: console
+.. tabs::
 
-   $ ros2 launch learning_tf2_cpp turtle_tf2_dynamic_frame_demo_launch.xml
+   .. group-tab:: XML
+
+      .. code-block:: console
+
+         $ ros2 launch learning_tf2_cpp turtle_tf2_dynamic_frame_demo_launch.xml
+
+   .. group-tab:: Python
+
+      .. code-block:: console
+
+         $ ros2 launch learning_tf2_cpp turtle_tf2_dynamic_frame_demo_launch.py
+
+   .. group-tab:: YAML
+
+      .. code-block:: console
+
+         $ ros2 launch learning_tf2_cpp turtle_tf2_dynamic_frame_demo_launch.yaml
 
 也可以使用 ``.py`` 或 ``.yaml`` 扩展名。
 
