@@ -92,15 +92,20 @@
        turtle_spawning_service_ready_(false),
        turtle_spawned_(false)
      {
+       // 声明并获取 target_frame 参数
        target_frame_ = this->declare_parameter<std::string>("target_frame", "turtle1");
 
        tf_buffer_ = std::make_unique<tf2_ros::Buffer>(this->get_clock());
        tf_listener_ = std::make_shared<tf2_ros::TransformListener>(*tf_buffer_);
 
+       // 创建用于生成海龟的服务客户端
        spawner_ = this->create_client<turtlesim::srv::Spawn>("spawn");
+
+       // 创建 turtle2 的速度发布器
        publisher_ = this->create_publisher<geometry_msgs::msg::Twist>(
          "turtle2/cmd_vel", 1);
 
+       // 每秒调用一次 on_timer()
        timer_ = this->create_wall_timer(
          1s, std::bind(&FrameListener::on_timer, this));
      }
@@ -108,6 +113,7 @@
    private:
      void on_timer()
      {
+       // 保存用于计算变换的源坐标系和目标坐标系名称
        std::string fromFrameRel = target_frame_.c_str();
        std::string toFrameRel = "turtle2";
 
@@ -115,6 +121,8 @@
          if (turtle_spawned_) {
            geometry_msgs::msg::TransformStamped t;
 
+           // 查询 target_frame 到 turtle2 之间的变换，
+           // 并据此计算 turtle2 跟随目标坐标系所需的速度
            try {
              t = tf_buffer_->lookupTransform(
                toFrameRel, fromFrameRel, tf2::TimePointZero);
@@ -142,12 +150,14 @@
          }
        } else {
          if (spawner_->service_is_ready()) {
+           // 初始化生成海龟的请求及其名称、位置和朝向
            auto request = std::make_shared<turtlesim::srv::Spawn::Request>();
            request->x = 4.0;
            request->y = 2.0;
            request->theta = 0.0;
            request->name = "turtle2";
 
+           // 异步发送请求，并在服务返回后检查生成结果
            using ServiceResponseFuture =
              rclcpp::Client<turtlesim::srv::Spawn>::SharedFuture;
            auto response_received_callback = [this](ServiceResponseFuture future) {
