@@ -234,7 +234,7 @@
 
 返回上一级目录，即 ``src/learning_tf2_cpp``，找到自动创建的 ``CMakeLists.txt`` 和 ``package.xml`` 文件。
 
-使用文本编辑器打开 ``package.xml``。如 :doc:`创建功能包教程 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>` 所述，填写 `<description>``、``<maintainer>`` 和 ``<license>` 标签：
+使用文本编辑器打开 ``package.xml``。如 :doc:`创建功能包教程 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>` 所述，填写 ``<description>``、``<maintainer>`` 和 ``<license>`` 标签：
 
 .. code-block:: xml
 
