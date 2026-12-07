@@ -33,19 +33,17 @@
 1. 创建功能包
 ^^^^^^^^^^^^^
 
-source ROS 2 环境，并在 ros2_ws/src 目录中创建新功能包：
+打开一个新终端并 :doc:`加载 ROS 2 环境 <../Beginner-CLI-Tools/Configuring-ROS2-Environment>`，确保可以使用 ``ros2`` 命令。
+
+按照 :ref:`创建工作空间的说明 <new-directory>` 创建名为 ``ros2_ws`` 的新工作空间。请注意，功能包应创建在工作空间的 ``src`` 目录中，而不是工作空间根目录。
+
+进入 ``ros2_ws/src`` 并创建新功能包：
 
 .. code-block:: console
 
-  $ ros2 pkg create --build-type ament_cmake --license Apache-2.0 cpp_parameters --dependencies rclcpp
+   $ ros2 pkg create --build-type ament_cmake --license Apache-2.0 cpp_parameters --dependencies rclcpp
 
-在 package.xml 中填写描述、维护者信息和许可证：
-
-.. code-block:: xml
-
-  <description>C++ parameter tutorial</description>
-  <maintainer email="you@email.com">Your Name</maintainer>
-  <license>Apache License 2.0</license>
+终端会输出信息，确认 ``cpp_parameters`` 功能包及其所需文件和目录已经创建。``--dependencies`` 参数会自动将所需依赖行添加到 ``package.xml`` 和 ``CMakeLists.txt``。
 
 1.1 更新 package.xml
 ~~~~~~~~~~~~~~~~~~~~~~
@@ -166,28 +164,33 @@ source ROS 2 环境，并在 ros2_ws/src 目录中创建新功能包：
    }
 
 
-构造函数中的 declare_parameter() 创建名为 my_parameter、默认值为 world 的参数。参数类型会根据默认值推断，因此这里是字符串类型。
-
-定时器周期为 1000ms，也就是每秒执行一次 timer_callback()。
-
-回调函数首先通过 get_parameter() 读取参数并输出日志，然后通过 set_parameters() 将参数重新设置为默认字符串 world。如果用户从外部修改了参数，该回调会将它恢复为原始值。
-
 2.1.1（可选）添加 ParameterDescriptor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-可以为参数设置描述符，提供文本说明和约束，例如只读属性或取值范围：
+也可以为参数设置描述符（ParameterDescriptor），以提供文本说明和约束，例如将参数设为只读或指定取值范围。
+
+在使用描述符的节点中，包含相应头文件，并创建描述符对象：
 
 .. code-block:: cpp
 
-    auto param_desc = rcl_interfaces::msg::ParameterDescriptor{};
-    param_desc.description = "This parameter is mine!";
-    this->declare_parameter("my_parameter", "world", param_desc);
+   #include "rcl_interfaces/msg/parameter_descriptor.hpp"
 
-使用后，可以运行以下命令查看参数类型和描述：
+   auto param_desc = rcl_interfaces::msg::ParameterDescriptor{};
+   param_desc.description = "This parameter is mine!";
+   this->declare_parameter("my_parameter", "world", param_desc);
+
+由于使用了 ``rcl_interfaces``，还需要在 ``package.xml`` 中添加依赖：
+
+.. code-block:: xml
+
+   <depend>rclcpp</depend>
+   <depend>rcl_interfaces</depend>
+
+然后重新构建功能包。运行节点后，可以使用以下命令查看参数类型和描述：
 
 .. code-block:: console
 
-    $ ros2 param describe /minimal_param_node my_parameter
+   $ ros2 param describe /minimal_param_node my_parameter
 
 2.2 添加可执行程序
 ~~~~~~~~~~~~~~~~~~
@@ -204,26 +207,79 @@ source ROS 2 环境，并在 ros2_ws/src 目录中创建新功能包：
 3. 构建并运行
 ^^^^^^^^^^^^^
 
-建议在工作空间根目录运行 rosdep，检查缺少的依赖项：
+建议在工作空间根目录（``ros2_ws``）运行 ``rosdep``，在构建前检查是否缺少依赖。
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
+
+   .. group-tab:: macOS
+
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
+
+   .. group-tab:: Windows
+
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
+
+返回工作空间根目录 ``ros2_ws``，构建新功能包：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_parameters
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_parameters
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select cpp_parameters
+
+打开新终端，进入 ``ros2_ws`` 并加载环境设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ source install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ call install/setup.bat
+
+现在运行节点：
 
 .. code-block:: console
 
-    $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
+   $ ros2 run cpp_parameters minimal_param_node
 
-然后构建：
-
-.. code-block:: console
-
-    $ colcon build --packages-select cpp_parameters
-
-source 工作空间并运行：
+终端应每秒输出一次 ``Hello world!``：
 
 .. code-block:: console
 
-    $ source install/setup.bash
-    $ ros2 run cpp_parameters minimal_param_node
-
-终端应该每秒输出一次 Hello world!。
+   [INFO] [minimal_param_node]: Hello world!
 
 3.1 通过命令行修改参数
 ~~~~~~~~~~~~~~~~~~~~~~
