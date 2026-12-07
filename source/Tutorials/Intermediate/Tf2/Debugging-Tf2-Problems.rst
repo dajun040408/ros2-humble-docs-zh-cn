@@ -100,12 +100,20 @@
     .. code-block:: console
 
        $ ros2 launch learning_tf2_cpp start_tf2_debug_demo_launch.xml
+       [turtle_tf2_listener_debug-4] [INFO] [1630223704.617382464] [listener_debug]: Could not
+       transform turtle2 to turtle1: Lookup would require extrapolation into the future. Requested
+       time 1630223704.617054 but the latest data is at time 1630223704.616726, when looking up
+       transform from frame [turtle1] to frame [turtle2]
 
   .. group-tab:: YAML
 
     .. code-block:: console
 
        $ ros2 launch learning_tf2_cpp start_tf2_debug_demo_launch.yaml
+       [turtle_tf2_listener_debug-4] [INFO] [1630223704.617382464] [listener_debug]: Could not
+       transform turtle2 to turtle1: Lookup would require extrapolation into the future. Requested
+       time 1630223704.617054 but the latest data is at time 1630223704.616726, when looking up
+       transform from frame [turtle1] to frame [turtle2]
 
   .. group-tab:: Python
 
@@ -123,8 +131,9 @@
 
 .. code-block:: console
 
-   [turtle_tf2_listener_debug-4] [INFO] [listener_debug]: Could not transform turtle3 to turtle1:
-   "turtle3" passed to lookupTransform argument target_frame does not exist
+   [turtle_tf2_listener_debug-4] [INFO] [1630223454.942322623] [listener_debug]: Could not
+   transform turtle3 to turtle1: "turtle3" passed to lookupTransform argument target_frame
+   does not exist
 
 你还会看到左下角有第二只乌龟。如果演示正常，这只乌龟应该跟随你通过方向键控制的乌龟，但目前它并没有跟随，因为还需要先解决一些问题。
 
@@ -160,8 +169,9 @@
 .. code-block:: console
 
    $ ros2 run tf2_ros tf2_echo turtle3 turtle1
-   [INFO] [tf2_echo]: Waiting for transform turtle3 -> turtle1:
-   Invalid frame ID "turtle3" passed to canTransform argument target_frame - frame does not exist
+   [INFO] [1630223557.477636052] [tf2_echo]: Waiting for transform turtle3 ->  turtle1:
+   Invalid frame ID "turtle3" passed to canTransform argument target_frame - frame does
+   not exist
 
 输出表明 ``turtle3`` 坐标系不存在。
 
@@ -200,6 +210,10 @@
     .. code-block:: console
 
        $ ros2 launch learning_tf2_cpp start_tf2_debug_demo_launch.py
+       [turtle_tf2_listener_debug-4] [INFO] [1630223704.617382464] [listener_debug]: Could not
+       transform turtle2 to turtle1: Lookup would require extrapolation into the future. Requested
+       time 1630223704.617054 but the latest data is at time 1630223704.616726, when looking up
+       transform from frame [turtle1] to frame [turtle2]
 
 此时又会出现下一个问题：
 
