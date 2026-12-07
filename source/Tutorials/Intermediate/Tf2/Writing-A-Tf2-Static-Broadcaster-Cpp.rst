@@ -27,7 +27,7 @@
 前置条件
 --------
 
-此前的教程已经介绍了如何 :doc:`创建工作空间 <../../Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>`` 和 :doc:``创建功能包 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`。
+此前的教程已经介绍了如何 :doc:`创建工作空间 <../../Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>` 和 :doc:`创建功能包 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`。
 
 任务
 ----
@@ -37,7 +37,7 @@
 
 首先创建本教程及后续教程使用的功能包 ``learning_tf2_cpp``。该功能包依赖 ``geometry_msgs``、``rclcpp``、``tf2``、``tf2_ros`` 和 ``turtlesim``。本教程的源代码位于 `static_turtle_tf2_broadcaster.cpp <https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_cpp/src/static_turtle_tf2_broadcaster.cpp>`_。
 
-打开一个新终端并 :doc:`加载 ROS 2 环境 <../../Beginner-CLI-Tools/Configuring-ROS2-Environment>``，确保可以使用 ``ros2`` 命令。进入工作空间的 ``src` 目录并创建功能包：
+打开一个新终端并 :doc:`加载 ROS 2 环境 <../../Beginner-CLI-Tools/Configuring-ROS2-Environment>`，确保可以使用 ``ros2`` 命令。进入工作空间的 ``src`` 目录并创建功能包：
 
 .. code-block:: console
 
@@ -234,7 +234,7 @@
 
 返回上一级目录，即 ``src/learning_tf2_cpp``，找到自动创建的 ``CMakeLists.txt`` 和 ``package.xml`` 文件。
 
-使用文本编辑器打开 ``package.xml``。如 :doc:`创建功能包教程 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`` 所述，填写 ``<description>``、``<maintainer>`` 和 ``<license>` 标签：
+使用文本编辑器打开 ``package.xml``。如 :doc:`创建功能包教程 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>` 所述，填写 `<description>``、``<maintainer>`` 和 ``<license>` 标签：
 
 .. code-block:: xml
 
