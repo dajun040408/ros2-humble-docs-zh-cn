@@ -579,3 +579,7 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 资源引用检查：15 篇教程中共发现 73 处 `literalinclude`/`image` 引用（按本轮静态扫描计数），所有引用的相对路径均可在仓库中找到，缺失引用 0。各页引用检查记录已在本轮审校中完成。
 - 动态广播器、静态广播器、Listener、添加坐标系、时间旅行、MessageFilter 和调试等教程均已对照上游检查章节结构；先前已补译 C++/Python 广播器与静态广播器正文、补充 Listener 代码注释、修正时间旅行历史缓存说明，并修复 TF2 launch 示例的源文件缺失。
 - TF2 专项当前状态：页面覆盖 15/15；资源覆盖 44/44（11 图片 + 33 launch 文件）；RST 引用缺失 0。仍需以最新 main 对应 GitHub Actions 的 Sphinx 构建、警告诊断和 Pages 部署结果作为最终线上验收；浏览器端最终抽查尚未完成。
+
+- 进一步的逐段复核发现 `Introduction-To-Tf2.rst` 中 `tf2_echo` 章节重复出现，且第二段示例少了一组变换输出；已删除重复章节并补齐上游的第二组 Translation/Quaternion/RPY/Matrix 输出。提交：`ff7e3d621a8e8d2df620409af2596efe1f8d4724`。
+- `Debugging-Tf2-Problems.rst` 的调试终端输出此前被过度简化；已恢复不存在坐标系时的完整时间戳日志、`tf2_echo` 错误输出，以及三个启动格式下的 future extrapolation 诊断输出。提交：`c96e4743c5755f1b7a6bb4e2900c8f5c62971754`。
+- `Quaternion-Fundamentals.rst` 的 Python 四元数乘法示例补回中文代码注释，解释分量提取、乘积逐项计算、结果数组和上一时刻四元数求逆。提交：`7d45cab636d5d478cc8c50f3a30c0e5c47ca545d`。
