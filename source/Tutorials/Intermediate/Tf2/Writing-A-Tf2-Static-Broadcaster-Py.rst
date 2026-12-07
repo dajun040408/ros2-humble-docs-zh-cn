@@ -20,14 +20,14 @@
 
 发布静态变换有助于定义机器人底座与传感器或其他固定部件之间的关系。例如，将坐标系建立在激光雷达中心，可以更方便地理解激光扫描测量值。
 
-本教程独立介绍静态变换的基础知识，分为两个部分。第一部分编写代码向 tf2 发布静态变换；第二部分介绍如何使用 `tf2_ros` 中的命令行可执行工具 `static_transform_publisher`。
+本教程独立介绍静态变换的基础知识，分为两个部分。第一部分编写代码向 tf2 发布静态变换；第二部分介绍如何使用 ``tf2_ros`` 中的命令行可执行工具 ``static_transform_publisher``。
 
 接下来的两个教程将编写代码，重现 :doc:`tf2 入门教程 <./Introduction-To-Tf2>` 中的演示。之后的教程将介绍更多高级 tf2 功能。
 
 前置条件
 --------
 
-此前的教程已经介绍了如何 :doc:`创建工作空间 <../../Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>` 和 :doc:`创建功能包 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`。
+此前的教程已经介绍了如何 :doc:`创建工作空间 <../../Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>`` 和 :doc:``创建功能包 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`。
 
 任务
 ----
@@ -35,20 +35,20 @@
 1. 创建功能包
 ^^^^^^^^^^^^^
 
-首先创建本教程及后续教程使用的功能包 `learning_tf2_py`。该功能包依赖 `geometry_msgs`、`python3-numpy`、`rclpy`、`tf2_ros_py` 和 `turtlesim`。本教程的源代码位于 `static_turtle_tf2_broadcaster.py <https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_py/turtle_tf2_py/static_turtle_tf2_broadcaster.py>`_。
+首先创建本教程及后续教程使用的功能包 ``learning_tf2_py``。该功能包依赖 ``geometry_msgs``、``python3-numpy``、``rclpy``、``tf2_ros_py`` 和 ``turtlesim``。本教程的源代码位于 `static_turtle_tf2_broadcaster.py <https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_py/turtle_tf2_py/static_turtle_tf2_broadcaster.py>`_。
 
-打开一个新终端并 :doc:`加载 ROS 2 环境 <../../Beginner-CLI-Tools/Configuring-ROS2-Environment>`，确保可以使用 `ros2` 命令。进入工作空间的 `src` 目录并创建功能包：
+打开一个新终端并 :doc:`加载 ROS 2 环境 <../../Beginner-CLI-Tools/Configuring-ROS2-Environment>``，确保可以使用 ``ros2`` 命令。进入工作空间的 ``src` 目录并创建功能包：
 
 .. code-block:: console
 
    $ ros2 pkg create --build-type ament_python --license Apache-2.0 -- learning_tf2_py
 
-终端会输出信息，确认 `learning_tf2_py` 功能包及其所需文件和目录已经创建。
+终端会输出信息，确认 ``learning_tf2_py`` 功能包及其所需文件和目录已经创建。
 
 2. 编写静态广播器节点
 ^^^^^^^^^^^^^^^^^^^^^
 
-首先创建源文件。在 `src/learning_tf2_py/learning_tf2_py` 目录中下载静态广播器示例代码：
+首先创建源文件。在 ``src/learning_tf2_py/learning_tf2_py`` 目录中下载静态广播器示例代码：
 
 .. tabs::
 
@@ -78,7 +78,7 @@
 
          $ curl https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_py/turtle_tf2_py/static_turtle_tf2_broadcaster.py -o static_turtle_tf2_broadcaster.py
 
-使用你喜欢的文本编辑器打开 `static_turtle_tf2_broadcaster.py`。下面给出完整实现：
+使用你喜欢的文本编辑器打开 ``static_turtle_tf2_broadcaster.py``。下面给出完整实现：
 
 .. code-block:: python
 
