@@ -554,3 +554,6 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 
 - `Testing/CLI.rst`、`Testing/Cpp.rst`、`Testing/Python.rst` 结构与主要代码块已对照上游抽查；GTest、Pytest、CTest/colcon 命令和测试结果查看步骤均有对应中文内容。CLI 页面补充 `colcon test` 官方命令文档链接，并修正 RST 链接标记。提交：`b81c8a2eb8478522c7497f019c37e32d8f361b16`、`13f6e0a536d169d33cf5f2a43a92176cdf4443fc`。
 - `Testing/Integration.rst` 已统一示例测试文件名与包目录结构，并补齐集成测试四个核心组成部分的总结；最新相关提交为 `553438707651c2b26e1122495ab2411b0d01f570`。
+
+- `Intermediate/Launch/Using-Substitutions.rst`、`Using-Event-Handlers.rst`：章节、代码块及 literalinclude 数量与上游对应，完成结构抽查，未发现缺失章节。
+- `Intermediate/Composition.rst`：逐节核对运行时组合、编译时组合、dlopen、launch actions、容器类型、卸载、名称/命名空间重映射、参数和非 Node 派生组件。修复 dlopen Linux/macOS 示例中不可直接执行的占位路径，恢复通过 `ros2 pkg prefix composition` 查找实际共享库的命令。提交：`a00a57b864175567a081959cec83aeddfcba3a70`。
