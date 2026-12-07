@@ -557,3 +557,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 
 - `Intermediate/Launch/Using-Substitutions.rst`、`Using-Event-Handlers.rst`：章节、代码块及 literalinclude 数量与上游对应，完成结构抽查，未发现缺失章节。
 - `Intermediate/Composition.rst`：逐节核对运行时组合、编译时组合、dlopen、launch actions、容器类型、卸载、名称/命名空间重映射、参数和非 Node 派生组件。修复 dlopen Linux/macOS 示例中不可直接执行的占位路径，恢复通过 `ros2 pkg prefix composition` 查找实际共享库的命令。提交：`a00a57b864175567a081959cec83aeddfcba3a70`。
+
+- `URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.rst`：复核发现原中文内容将关节动力学压缩成概述，遗漏 `dynamics` 标签中 `friction`、`damping` 的定义和不同关节类型对应单位；已补回摩擦/阻尼参数、单位及默认值 0，并补回上游物理 URDF 示例链接。提交：`0d77030073706027b7790e4353c9f437a3585f7e`。
