@@ -54,11 +54,33 @@
 
 下载示例 talker 代码：
 
-.. code-block:: console
+.. tabs::
 
-   $ wget https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function.py
+   .. group-tab:: Linux
 
-Windows 命令行可以使用 curl 下载同一文件。
+      .. code-block:: console
+
+         $ wget https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function.py
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ wget https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function.py
+
+   .. group-tab:: Windows
+
+      在 Windows 命令提示符中：
+
+      .. code-block:: console
+
+         $ curl -sk https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function.py -o publisher_member_function.py
+
+      或在 PowerShell 中：
+
+      .. code-block:: console
+
+         $ curl https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function.py -o publisher_member_function.py
 
 打开 publisher_member_function.py。示例会继承 rclpy.node.Node 创建 MinimalPublisher，通过 create_publisher() 创建 std_msgs.msg.String 发布者，并通过定时器周期性发布消息。
 
@@ -218,7 +240,43 @@ Windows 命令行可以使用 curl 下载同一文件。
 3. 编写订阅者节点
 ^^^^^^^^^^^^^^^^^
 
-在同一 Python 包目录中创建 subscriber_member_function.py。订阅者通过 create_subscription() 订阅 topic 话题，并在回调函数中输出收到的字符串消息。
+返回 ``ros2_ws/src/py_pubsub/py_pubsub`` 目录，下载订阅者示例代码：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ wget https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_subscriber/examples_rclpy_minimal_subscriber/subscriber_member_function.py
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ wget https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_subscriber/examples_rclpy_minimal_subscriber/subscriber_member_function.py
+
+   .. group-tab:: Windows
+
+      在 Windows 命令提示符中：
+
+      .. code-block:: console
+
+         $ curl -sk https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_subscriber/examples_rclpy_minimal_subscriber/subscriber_member_function.py -o subscriber_member_function.py
+
+      或在 PowerShell 中：
+
+      .. code-block:: console
+
+         $ curl https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_subscriber/examples_rclpy_minimal_subscriber/subscriber_member_function.py -o subscriber_member_function.py
+
+检查目录中的文件：
+
+.. code-block:: console
+
+   __init__.py  publisher_member_function.py  subscriber_member_function.py
+
+订阅者通过 ``create_subscription()`` 订阅 ``topic`` 话题，并在回调函数中输出收到的字符串消息。
 
 .. code-block:: python
 
@@ -292,21 +350,7 @@ Windows 命令行可以使用 curl 下载同一文件。
 
 保存文件后，发布者/订阅者系统就准备好了。
 
-4. 添加入口点
-^^^^^^^^^^^^^
-
-打开 setup.py，在 console_scripts 中为发布者和订阅者添加入口点：
-
-.. code-block:: python
-
-    entry_points={
-        'console_scripts': [
-            'talker = py_pubsub.publisher_member_function:main',
-            'listener = py_pubsub.subscriber_member_function:main',
-        ],
-    },
-
-5. 构建并运行
+4. 构建并运行
 ^^^^^^^^^^^^^
 
 通常，``rclpy`` 和 ``std_msgs`` 已经随 ROS 2 安装。构建之前，建议在工作空间根目录 ``ros2_ws`` 中运行 ``rosdep``，检查是否缺少依赖：
