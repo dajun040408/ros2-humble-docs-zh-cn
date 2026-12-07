@@ -151,7 +151,7 @@
            message.phone_number = "1234567890";
            message.phone_type = message.PHONE_TYPE_MOBILE;
 
-           std::cout << "Publishing Contact\\nFirst:" << message.first_name <<
+           std::cout << "Publishing Contact\nFirst:" << message.first_name <<
              "  Last:" << message.last_name << std::endl;
 
            this->address_book_publisher_->publish(message);
@@ -223,7 +223,7 @@
 
 .. code-block:: c++
 
-   std::cout << "Publishing Contact\\nFirst:" << message.first_name <<
+   std::cout << "Publishing Contact\nFirst:" << message.first_name <<
      "  Last:" << message.last_name << std::endl;
 
    this->address_book_publisher_->publish(message);
