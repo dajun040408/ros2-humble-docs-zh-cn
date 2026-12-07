@@ -559,3 +559,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Intermediate/Composition.rst`：逐节核对运行时组合、编译时组合、dlopen、launch actions、容器类型、卸载、名称/命名空间重映射、参数和非 Node 派生组件。修复 dlopen Linux/macOS 示例中不可直接执行的占位路径，恢复通过 `ros2 pkg prefix composition` 查找实际共享库的命令。提交：`a00a57b864175567a081959cec83aeddfcba3a70`。
 
 - `URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.rst`：复核发现原中文内容将关节动力学压缩成概述，遗漏 `dynamics` 标签中 `friction`、`damping` 的定义和不同关节类型对应单位；已补回摩擦/阻尼参数、单位及默认值 0，并补回上游物理 URDF 示例链接。提交：`0d77030073706027b7790e4353c9f437a3585f7e`。
+
+## 2026-12-07 Intermediate Launch / 启动教程代码示例资源恢复
+
+- `Creating-Launch-Files.rst`：补回上游对 `launch_ros` 与底层 `launch` 框架关系的说明，并恢复 ROS 2 启动系统设计文档链接。提交：`1a866eb2b54aaac17fae0e5005aeb995e4ea832f`。
+- `Using-Event-Handlers.rst`：修复 `:kbd:` 角色标记，将无效的 `:kbd:``ctrl-c``` 改为有效的 `:kbd:`Ctrl+C`。提交：`4abe5adb790c4738a1eb04b43e2619f2613d6c1b`。
+- 发现此前 Launch 四篇教程的 `literalinclude` 代码示例文件全部未进入中文仓库，导致正文虽有代码引用，构建时无法找到对应源文件。本轮从 ROS 2 Humble 上游恢复了 34 个 XML、YAML、Python 示例文件，覆盖 `Creating-Launch-Files`、`Using-Substitutions`、`Using-Event-Handlers` 和 `Using-ROS2-Launch-For-Large-Projects` 四篇教程。
+- 代码资源恢复提交：`436534881da3aafbb0004cde9bc2af8232087fe8`、`0e60dd702f8e87805551e9914651a879b99d88da`、`b6e3cb2fa884dd586e2e10aeb46b061257347505`、`bd8c04b6d338a7c0a8c25547c1278bed23bbbe5e`、`612669b307fed3ec1e3271bac9eb8dc447fbc901`。
+- 资源完整性复核：四篇教程共 68 处 `literalinclude` 引用，涉及 34 个唯一文件；当前仓库已全部存在，缺失数 0。代码示例沿用 Humble 上游原始实现，避免翻译时改动可执行代码行为。
+- 本轮新增/恢复的启动文件资源仍待最新 main 提交对应 GitHub Actions 完成 Sphinx 构建、RST 警告检查及 GitHub Pages 部署验收。
