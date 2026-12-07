@@ -200,7 +200,7 @@
 .. code-block:: cmake
 
     add_executable(minimal_param_node src/cpp_parameters_node.cpp)
-    ament_target_dependencies(minimal_param_node rclcpp)
+    ament_target_dependencies(minimal_param_node rclcpp rcl_interfaces)
 
     install(TARGETS minimal_param_node DESTINATION lib/cpp_parameters)
 
@@ -317,20 +317,55 @@
      DESTINATION share/${PROJECT_NAME}
    )
 
+重新构建功能包：
 
+.. tabs::
 
-.. code-block:: cmake
+   .. group-tab:: Linux
 
-    install(
-      DIRECTORY launch
-      DESTINATION share/cpp_parameters
-    )
+      .. code-block:: console
 
-重新构建并 source 工作空间后运行：
+         $ colcon build --packages-select cpp_parameters
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_parameters
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select cpp_parameters
+
+打开新终端并加载环境设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ source install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ call install/setup.bat
+
+运行启动文件：
 
 .. code-block:: console
 
-    $ ros2 launch cpp_parameters cpp_parameters_launch.py
+   $ ros2 launch cpp_parameters cpp_parameters_launch.py
 
 第一次输出应为 Hello earth!，之后由于节点将参数恢复为默认值，会继续输出 Hello world!。
 
