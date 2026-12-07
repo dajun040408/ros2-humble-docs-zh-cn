@@ -239,9 +239,25 @@ Python 功能包的输出类似：
 
 返回工作空间根目录：
 
-.. code-block:: console
+.. tabs::
 
-   $ cd ~/ros2_ws
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ cd ~/ros2_ws
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ cd ~/ros2_ws
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ cd \\ros2_ws
 
 然后构建功能包：
 
@@ -406,10 +422,6 @@ Python 功能包中的相关配置示例：
 开源许可证列表请参阅 `OSI 许可证列表 <https://opensource.org/licenses/alphabetical>`_。本教程仅用于练习，可以选择任意许可证，这里使用 ``Apache License 2.0``。
 
 license 标签下方以 ``_depend`` 结尾的标签用于声明功能包依赖，供 colcon 查找。``my_package`` 很简单，没有依赖项，但后续教程会使用这些标签。
-
-开源许可证列表请参阅`OSI 许可证列表 <https://opensource.org/licenses/alphabetical>`_。本教程仅用于练习，可以选择任意许可证，这里使用 Apache License 2.0。
-
-license 标签下方以 _depend 结尾的标签用于声明功能包依赖，供 colcon 查找。my_package 很简单，没有依赖项，但后续教程会使用这些标签。
 
 .. tabs::
 
