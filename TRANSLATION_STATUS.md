@@ -568,3 +568,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 代码资源恢复提交：`436534881da3aafbb0004cde9bc2af8232087fe8`、`0e60dd702f8e87805551e9914651a879b99d88da`、`b6e3cb2fa884dd586e2e10aeb46b061257347505`、`bd8c04b6d338a7c0a8c25547c1278bed23bbbe5e`、`612669b307fed3ec1e3271bac9eb8dc447fbc901`。
 - 资源完整性复核：四篇教程共 68 处 `literalinclude` 引用，涉及 34 个唯一文件；当前仓库已全部存在，缺失数 0。代码示例沿用 Humble 上游原始实现，避免翻译时改动可执行代码行为。
 - 本轮新增/恢复的启动文件资源仍待最新 main 提交对应 GitHub Actions 完成 Sphinx 构建、RST 警告检查及 GitHub Pages 部署验收。
+
+- 追加核对 `Launch-system.rst` 后，又发现该页引用的 3 个 `my_script_launch` 示例文件缺失；已从 Humble 上游补回 XML、YAML、Python 三种格式。Intermediate Launch 目前共恢复 37 个 `literalinclude` 源文件。提交：`4c3662c5ad5af02b745def305b7ae87eea334374`。
