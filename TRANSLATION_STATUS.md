@@ -519,3 +519,11 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - C++ 服务/客户端教程 `Writing-A-Simple-Cpp-Service-And-Client.rst`：统一服务端/客户端节点名称与示例，使用 chrono literals 等待服务；删除重复的构建/运行章节，补齐 Linux/macOS/Windows rosdep、colcon、环境加载、服务端/客户端运行命令及请求响应输出。提交：`236b657037ef999924a1fa1280ede9b7a98ffdc5`、`4f9018071e9554fc2e2824def84f0cd950a8a93c`。
 - Python 服务/客户端教程 `Writing-A-Simple-Py-Service-And-Client.rst`：删除重复入口点章节，补齐服务端和客户端入口点后的实际构建、跨平台环境加载、运行命令及请求/响应输出。提交：`4ff5258486992272f950aced823b4fe00b6401d8`。
 - 上述四篇教程原有章节路径均存在，但本轮发现若干平台下载命令、完整构建步骤、实际运行示例或重复章节问题；现已针对性补齐/清理。所有本轮修改仍待最新 GitHub Actions 统一构建、RST 诊断和 Pages 部署验收。
+
+## 2026-12-07 Beginner Client Libraries / 服务接口与自定义接口抽查
+
+- C++ 服务/客户端教程 `Writing-A-Simple-Cpp-Service-And-Client.rst`：统一服务端/客户端节点名称为教程示例名称，补齐 `std::chrono_literals`，删除重复的构建/运行章节，恢复完整的跨平台 rosdep/colcon/source 流程和服务请求/响应日志。提交：`236b657037ef999924a1fa1280ede9b7a98ffdc5`、`4f9018071e9554fc2e2824def84f0cd950a8a93c`。
+- Python 服务/客户端教程 `Writing-A-Simple-Py-Service-And-Client.rst`：删除重复入口点章节，保留唯一的服务端/客户端 console_scripts 配置，并补齐实际运行命令和请求/响应结果示例。提交：`4ff5258486992272f950aced823b4fe00b6401d8`。
+- `Custom-ROS2-Interfaces.rst` 进行了上下游结构、代码块数量、msg/srv 定义、CMake/manifest 依赖和 C++/Python pub-sub/service-client 使用流程的抽查；页面章节与主要操作均有中文对应，当前未发现必须整体重写的核心段落。
+- Beginner Client Libraries 目录路径覆盖为 13/13。此前四篇发布订阅/服务客户端页面本轮针对缺失的平台下载、构建/运行命令、重复章节及示例节点命名问题做了修订，详见前一节记录。
+- 本批修改后需以最新 main 提交对应 GitHub Actions 的 build、RST 警告诊断和 deploy 结果为最终验收；不能以中间提交的工作流成功或被取消状态代替最新版本验收。
