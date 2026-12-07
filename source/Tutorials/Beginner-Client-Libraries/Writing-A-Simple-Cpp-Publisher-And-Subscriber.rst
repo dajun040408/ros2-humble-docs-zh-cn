@@ -52,11 +52,35 @@ C++ 发布者和订阅者有多种实现方式。可以查看 `ros2/examples 仓
 
 下载示例 talker 代码：
 
-.. code-block:: console
+.. tabs::
 
-   $ wget -O publisher_member_function.cpp https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_publisher/member_function.cpp
+   .. group-tab:: Linux
 
-Windows 命令行可以使用 curl：
+      .. code-block:: console
+
+         $ wget -O publisher_member_function.cpp https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_publisher/member_function.cpp
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ wget -O publisher_member_function.cpp https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_publisher/member_function.cpp
+
+   .. group-tab:: Windows
+
+      在 Windows 命令提示符中：
+
+      .. code-block:: console
+
+         $ curl -sk https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_publisher/member_function.cpp -o publisher_member_function.cpp
+
+      或在 PowerShell 中：
+
+      .. code-block:: console
+
+         $ curl https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_publisher/member_function.cpp -o publisher_member_function.cpp
+
+Windows 命令行也可以使用 curl：
 
 .. code-block:: console
 
@@ -76,8 +100,8 @@ Windows 命令行可以使用 curl：
 
    using namespace std::chrono_literals;
 
-   /* This example creates a subclass of Node and uses std::bind() to register a
-   * member function as a callback from the timer. */
+   /* 本示例通过继承 Node 创建子类，并使用 std::bind() 将成员函数
+    * 注册为定时器的回调函数。 */
 
    class MinimalPublisher : public rclcpp::Node
    {
@@ -229,12 +253,77 @@ Windows 命令行可以使用 curl：
      talker
      DESTINATION lib/${PROJECT_NAME})
 
-可以删除 ``CMakeLists.txt`` 中不必要的部分和注释，使其结构更简洁。订阅者节点创建完成后，还需要将它对应的可执行程序一并加入该文件。
+可以删除 ``CMakeLists.txt`` 中不必要的部分和注释，使其结构更简洁。此时文件可以整理为：
+
+.. code-block:: cmake
+
+   cmake_minimum_required(VERSION 3.5)
+   project(cpp_pubsub)
+
+   # 默认使用 C++14
+   if(NOT CMAKE_CXX_STANDARD)
+     set(CMAKE_CXX_STANDARD 14)
+   endif()
+
+   if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
+     add_compile_options(-Wall -Wextra -Wpedantic)
+   endif()
+
+   find_package(ament_cmake REQUIRED)
+   find_package(rclcpp REQUIRED)
+   find_package(std_msgs REQUIRED)
+
+   add_executable(talker src/publisher_member_function.cpp)
+   ament_target_dependencies(talker rclcpp std_msgs)
+
+   install(TARGETS
+     talker
+     DESTINATION lib/${PROJECT_NAME})
+
+   ament_package()
+
+订阅者节点创建完成后，还需要将它对应的可执行程序一并加入该文件。
 
 3. 编写订阅者节点
 ^^^^^^^^^^^^^^^^^
 
-在同一 src 目录中创建 subscriber_member_function.cpp。订阅者节点同样继承 rclcpp::Node，并通过 create_subscription() 订阅 topic 话题。每次收到消息时，回调函数会输出消息内容。
+返回 ``ros2_ws/src/cpp_pubsub/src`` 目录，下载订阅者示例代码：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ wget -O subscriber_member_function.cpp https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_subscriber/member_function.cpp
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ wget -O subscriber_member_function.cpp https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_subscriber/member_function.cpp
+
+   .. group-tab:: Windows
+
+      在 Windows 命令提示符中：
+
+      .. code-block:: console
+
+         $ curl -sk https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_subscriber/member_function.cpp -o subscriber_member_function.cpp
+
+      或在 PowerShell 中：
+
+      .. code-block:: console
+
+         $ curl https://raw.githubusercontent.com/ros2/examples/{REPOS_FILE_BRANCH}/rclcpp/topics/minimal_subscriber/member_function.cpp -o subscriber_member_function.cpp
+
+检查以下两个文件是否均已存在：
+
+.. code-block:: console
+
+   publisher_member_function.cpp  subscriber_member_function.cpp
+
+使用文本编辑器打开 ``subscriber_member_function.cpp``。订阅者节点同样继承 ``rclcpp::Node``，并通过 ``create_subscription()`` 订阅 ``topic`` 话题。每次收到消息时，回调函数都会输出消息内容。
 
 .. code-block:: cpp
 
@@ -326,23 +415,91 @@ Windows 命令行可以使用 curl：
 4. 构建并运行
 ^^^^^^^^^^^^^
 
-在工作空间根目录构建：
+在构建前，建议在工作空间根目录（``ros2_ws``）运行 ``rosdep``，检查是否缺少依赖。通常 ROS 2 安装环境已经包含 ``rclcpp`` 和 ``std_msgs``。
 
-.. code-block:: console
+.. tabs::
 
-   $ colcon build --packages-select cpp_pubsub
+   .. group-tab:: Linux
 
-打开两个终端，分别 source 工作空间并运行发布者和订阅者：
+      .. code-block:: console
+
+         $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
+
+   .. group-tab:: macOS
+
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
+
+   .. group-tab:: Windows
+
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
+
+仍在工作空间根目录中构建新功能包：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_pubsub
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_pubsub
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select cpp_pubsub
+
+打开新终端，进入 ``ros2_ws`` 并加载环境设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ call install/setup.bat
+
+现在运行 talker 节点。终端应每 0.5 秒输出一条发布日志：
 
 .. code-block:: console
 
    $ ros2 run cpp_pubsub talker
+   [INFO] [minimal_publisher]: Publishing: "Hello World: 0"
+   [INFO] [minimal_publisher]: Publishing: "Hello World: 1"
+   [INFO] [minimal_publisher]: Publishing: "Hello World: 2"
+   [INFO] [minimal_publisher]: Publishing: "Hello World: 3"
+   [INFO] [minimal_publisher]: Publishing: "Hello World: 4"
+
+再打开一个终端，在 ``ros2_ws`` 中重新加载环境设置文件，然后启动 listener 节点。它会从发布者当前的计数值开始输出收到的消息：
 
 .. code-block:: console
 
    $ ros2 run cpp_pubsub listener
+   [INFO] [minimal_subscriber]: I heard: "Hello World: 10"
+   [INFO] [minimal_subscriber]: I heard: "Hello World: 11"
+   [INFO] [minimal_subscriber]: I heard: "Hello World: 12"
+   [INFO] [minimal_subscriber]: I heard: "Hello World: 13"
+   [INFO] [minimal_subscriber]: I heard: "Hello World: 14"
 
-发布者会周期性发布 Hello, world!，订阅者会输出收到的消息。
+分别在两个终端中按 ``Ctrl+C``，停止节点。
 
 总结
 ----
