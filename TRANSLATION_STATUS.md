@@ -583,3 +583,10 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 进一步的逐段复核发现 `Introduction-To-Tf2.rst` 中 `tf2_echo` 章节重复出现，且第二段示例少了一组变换输出；已删除重复章节并补齐上游的第二组 Translation/Quaternion/RPY/Matrix 输出。提交：`ff7e3d621a8e8d2df620409af2596efe1f8d4724`。
 - `Debugging-Tf2-Problems.rst` 的调试终端输出此前被过度简化；已恢复不存在坐标系时的完整时间戳日志、`tf2_echo` 错误输出，以及三个启动格式下的 future extrapolation 诊断输出。提交：`c96e4743c5755f1b7a6bb4e2900c8f5c62971754`。
 - `Quaternion-Fundamentals.rst` 的 Python 四元数乘法示例补回中文代码注释，解释分量提取、乘积逐项计算、结果数组和上一时刻四元数求逆。提交：`7d45cab636d5d478cc8c50f3a30c0e5c47ca545d`。
+
+## 2026-12-07 TF2 全站范围扩展核对
+
+- 按用户提出的“全部 TF2 相关内容”进一步扩大范围，不仅检查 `Tutorials/Intermediate/Tf2/`，还检查了上游所有路径名包含 `tf2` 的文件。发现 `Concepts/Intermediate/About-Tf2.rst` 已有完整中文正文，但正文引用的 `source/Concepts/images/ros2_tf2_frames.png` 原先缺失；现已从 ROS 2 Humble 上游恢复该图。提交：`8c2b1fc9dda0bd7ae686042178a6dd859bb1996a`。
+- 全站路径核对结果：上游共 61 个路径名包含 `tf2` 的文件，本地现有 61 个，缺失 0、额外文件 0。其中 16 篇 RST（15 篇 Intermediate TF2 教程 + 1 篇 Concepts/About-Tf2）、12 张 PNG 图片和 33 个 launch 源文件。
+- TF2 教程 15 篇 RST 的 `literalinclude`/`image` 引用静态检查为 73 处，均可在仓库中解析；另有 Concepts 页面引用的 TF2 框架图 1 处，现已补齐。所有 61 个 TF2 路径均存在。
+- TF2 专项最终自动构建与 Pages 部署仍以包含上述所有修改的最新 main 提交对应 GitHub Actions 为准。
