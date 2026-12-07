@@ -201,7 +201,7 @@ ROS 2 集成测试的一个关键要求是：不同测试中的节点不应相�
        add_launch_test("${path}" RUNNER "${RUNNER}" ${ARGN})
      endfunction()
 
-     add_ros_isolated_launch_test(test/test_turtlesim.py)
+     add_ros_isolated_launch_test(test/test_integration.py)
    endif()
 
 特殊测试运行器 ``run_test_isolated.py`` 会为每个测试分配唯一的 ROS Domain ID，避免不同测试之间意外通信。使用 ``add_ros_isolated_launch_test`` 封装后，后续每增加一个集成测试，只需要添加一行调用。
@@ -229,7 +229,7 @@ ROS 2 集成测试的一个关键要求是：不同测试中的节点不应相�
      CMakeLists.txt
      package.xml
      test/
-       test_turtlesim.py
+       test_integration.py
 
 集成测试可以放在任何 ROS 功能包中。可以创建一个或多个专门用于集成测试的功能包，也可以将测试添加到被测功能所在的功能包中。本教程选择第一种方式，因为我们测试的是已经存在的 turtlesim 节点。
 
@@ -237,27 +237,6 @@ ROS 2 集成测试的一个关键要求是：不同测试中的节点不应相�
 ^^^^^^^^^^^^^^^^^^^^^^
 
 有关如何运行集成测试以及查看测试结果，请参阅 :doc:`通过命令行运行 ROS 2 测试 <./CLI>` 教程。
-
-3. 构建并运行测试
-^^^^^^^^^^^^^^^^^
-
-从工作空间根目录构建功能包：
-
-.. code-block:: console
-
-   $ colcon build
-
-随后运行测试：
-
-.. code-block:: console
-
-   $ colcon test
-
-可以使用以下命令查看测试结果：
-
-.. code-block:: console
-
-   $ colcon test-result --verbose
 
 相关内容
 --------
@@ -269,4 +248,13 @@ ROS 2 集成测试的一个关键要求是：不同测试中的节点不应相�
 总结
 ----
 
-本教程介绍了如何使用 ``launch_testing`` 为 ROS 2 节点编写集成测试，包括活动测试、关闭后测试，以及如何将测试注册到 CMake/colcon 测试流程中。
+本教程介绍了如何为 ROS 2 turtlesim 节点创建并运行集成测试。你了解了集成测试启动文件的结构，以及如何编写活动测试和关闭后测试。
+
+回顾一下，集成测试启动文件包含四个关键部分：
+
+* ``generate_test_description`` 函数：启动被测节点和测试本身。
+* ``launch_testing.actions.ReadyToTest()``：通知测试框架可以开始执行测试，并确保活动测试与被测节点同时运行。
+* 未添加装饰器、继承自 ``unittest.TestCase`` 的类：包含活动测试、setUp 和 tearDown，并可通过 ``proc_output`` 访问 ROS 节点进程输出。
+* 另一个继承自 ``unittest.TestCase`` 且使用 ``@launch_testing.post_shutdown_test()`` 装饰的类：用于在所有节点关闭后执行测试，通常会检查节点是否正常退出。
+
+最后，通过自定义 CMake 宏 ``add_ros_isolated_launch_test`` 在 ``CMakeLists.txt`` 中注册启动测试。该宏会为每个测试分配唯一的 ``ROS_DOMAIN_ID``，避免不同测试之间意外通信。
