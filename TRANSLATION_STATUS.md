@@ -494,3 +494,11 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 本轮动态广播器 C++/Python 翻译提交 `dc94b84ebc5ac6a0c9bbe283222f623bfd0a4581`、`c7fc81009170ad5e077636a209272e63d529e459` 已由工作流 #902（提交 `7499890`）成功构建并部署；#902 包含这两篇动态广播器及状态记录。
 - 静态广播器、添加坐标系和时间旅行的最新修改仍待后续统一 Actions 构建与部署验收。连续 push 会取消前序运行，必须以包含全部修改的最新 main 提交对应工作流为准。
 - TF2 目录下一步优先逐段审查 `Writing-A-Tf2-Listener-Cpp.rst`、`Writing-A-Tf2-Listener-Py.rst`、`Learning-About-Tf2-And-Time-Cpp.rst` 和 `Using-Stamped-Datatypes-With-Tf2-Ros-MessageFilter.rst`；目前章节结构基本对应上游，但仍需确认代码、参数、输出和说明无遗漏。
+
+## 2026-12-07 Beginner Client Libraries / 类参数教程补译
+
+- 对照 ROS 2 Humble 上游，复核 `Using-Parameters-In-A-Class-Python.rst` 与 `Using-Parameters-In-A-Class-CPP.rst`。发现两篇原中文页面存在重复说明、部分功能包创建背景和 setup/CMake 配置细节缺失，以及构建/环境加载步骤未按 Linux、macOS、Windows 分开呈现的问题。
+- Python 类参数教程补齐工作空间与功能包创建步骤、`--dependencies` 自动写入依赖的说明、`ParameterDescriptor` 描述/约束用途、`rcl_interfaces` 依赖、setup.py 元数据和 console_scripts 入口点，以及三平台 rosdep/colcon/source/launch 操作；清理重复的参数回调说明和重复的 setup.py 代码段。提交：`21ea0786332642f1fd2a0460263bdaf8a24a079a`、`8592f40e08f85d26c21b182427f1da1ac679de29`。
+- C++ 类参数教程补齐工作空间与功能包创建步骤、`ParameterDescriptor` 的头文件/依赖说明、`rcl_interfaces` 构建依赖，以及 Linux/macOS/Windows 的 rosdep、colcon、环境加载和 launch 运行步骤；清理重复的参数回调说明和重复的 CMake 安装代码。提交：`41ea1d97d393da8e675fe11f66a73bc9dc8226ea`、`f1f910c2027f374a51b866dbb5045a1472826d4e`。
+- Beginner Client Libraries 目录静态路径核对为 13/13，未发现缺失的 RST 页面。文件大小比例仅用于风险筛查；仍需继续对照完整段落、代码块、依赖、构建平台和运行验证内容。
+- 本轮 Beginner 类参数教程修改尚待统一 GitHub Actions 构建、RST 诊断和 Pages 部署验收。
