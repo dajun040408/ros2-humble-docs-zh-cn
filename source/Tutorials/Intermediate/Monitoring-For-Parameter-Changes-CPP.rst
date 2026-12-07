@@ -194,9 +194,25 @@
 
 返回工作空间根目录并构建新功能包：
 
-.. code-block:: console
+.. tabs::
 
-   $ colcon build --packages-select cpp_parameter_event_handler
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ colcon build --packages-select cpp_parameter_event_handler
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select cpp_parameter_event_handler
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select cpp_parameter_event_handler
 
 打开新终端，进入 ``ros2_ws`` 并加载设置文件：
 
@@ -280,11 +296,49 @@
 
 回到工作空间根目录，重新构建功能包：
 
-.. code-block:: console
+.. tabs::
 
-   $ colcon build --packages-select cpp_parameter_event_handler
+  .. group-tab:: Linux
 
-然后重新 source 工作空间环境，并运行 ``parameter_event_handler``：
+    .. code-block:: console
+
+       $ colcon build --packages-select cpp_parameter_event_handler
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select cpp_parameter_event_handler
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select cpp_parameter_event_handler
+
+打开新终端，重新加载工作空间环境：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ . install/setup.bash
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+
+然后运行 ``parameter_event_handler``：
 
 .. code-block:: console
 
@@ -351,11 +405,49 @@
 
 回到工作空间根目录，重新构建功能包：
 
-.. code-block:: console
+.. tabs::
 
-   $ colcon build --packages-select cpp_parameter_event_handler
+  .. group-tab:: Linux
 
-重新 source 工作空间环境，然后运行节点：
+    .. code-block:: console
+
+       $ colcon build --packages-select cpp_parameter_event_handler
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select cpp_parameter_event_handler
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select cpp_parameter_event_handler
+
+打开新终端，重新加载工作空间环境：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ . install/setup.bash
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+
+然后运行节点：
 
 .. code-block:: console
 
