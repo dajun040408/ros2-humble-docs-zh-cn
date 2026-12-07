@@ -110,9 +110,31 @@ C++ 示例
      RobotSystemNode()
      : Node("robot_system", "robot")
      {
+       // 为不同子系统创建独立的子节点
        imu_subnode_ = this->create_sub_node("imu");
        camera_subnode_ = this->create_sub_node("camera");
 
+       // 输出父节点和子节点的命名空间，便于检查命名空间层级
+       RCLCPP_INFO(
+         this->get_logger(),
+         "Parent node namespace: %s, effective: %s",
+         this->get_namespace(),
+         this->get_effective_namespace().c_str());
+
+       RCLCPP_INFO(
+         this->get_logger(),
+         "IMU sub-node sub_ns: %s, effective: %s",
+         imu_subnode_->get_sub_namespace().c_str(),
+         imu_subnode_->get_effective_namespace().c_str());
+
+       RCLCPP_INFO(
+         this->get_logger(),
+         "Camera sub-node sub_ns: %s, effective: %s",
+         camera_subnode_->get_sub_namespace().c_str(),
+         camera_subnode_->get_effective_namespace().c_str());
+
+       // 通过子节点创建发布者，并使用相对话题名称
+       // 解析后的话题分别为 /robot/imu/data 和 /robot/camera/status
        imu_pub_ = imu_subnode_->create_publisher<std_msgs::msg::String>("data", 10);
        camera_pub_ = camera_subnode_->create_publisher<std_msgs::msg::String>("status", 10);
 
