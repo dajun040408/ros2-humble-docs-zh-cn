@@ -13,7 +13,7 @@
 构建并运行测试
 --------------
 
-要编译并运行测试，只需在工作空间根目录使用 `colcon` 的 [`test` 动词 <https://colcon.readthedocs.io/en/released/reference/verb/test.html>`_：
+要编译并运行测试，只需在工作空间根目录使用 `colcon` 的 `test` 动词（参阅 `colcon test 文档 <https://colcon.readthedocs.io/en/released/reference/verb/test.html>`_）：
 
 .. code-block:: console
 
