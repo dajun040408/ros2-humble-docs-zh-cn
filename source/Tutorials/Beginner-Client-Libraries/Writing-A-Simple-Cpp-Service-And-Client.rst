@@ -37,13 +37,13 @@
 
 打开新终端并 :doc:`source ROS 2 安装环境 <../Beginner-CLI-Tools/Configuring-ROS2-Environment>`。
 
-进入 ros2_ws/src 并创建功能包：
+进入之前创建的 ``ros2_ws`` 工作空间。请记住，功能包应创建在 ``src`` 目录中，而不是工作空间根目录。进入 ``ros2_ws/src`` 并创建功能包：
 
 .. code-block:: console
 
   $ ros2 pkg create --build-type ament_cmake --license Apache-2.0 cpp_srvcli --dependencies rclcpp example_interfaces
 
---dependencies 参数会自动在 package.xml 和 CMakeLists.txt 中添加必要依赖。example_interfaces 软件包包含本教程使用的 AddTwoInts.srv：
+``--dependencies`` 参数会自动在 ``package.xml`` 和 ``CMakeLists.txt`` 中添加必要依赖。``example_interfaces`` 软件包包含本教程使用的 ``AddTwoInts.srv`` 文件：
 
 .. code-block:: text
 
@@ -100,7 +100,7 @@
     int main(int argc, char ** argv)
     {
       rclcpp::init(argc, argv);
-      auto node = rclcpp::Node::make_shared("minimal_service");
+      auto node = rclcpp::Node::make_shared("add_two_ints_server");
       auto service = node->create_service<example_interfaces::srv::AddTwoInts>(
         "add_two_ints", &add);
       RCLCPP_INFO(rclcpp::get_logger("rclcpp"), "Ready to add two ints.");
@@ -185,7 +185,7 @@
 3. 编写客户端节点
 ^^^^^^^^^^^^^^^^^
 
-在同一目录中创建 add_two_ints_client.cpp。客户端通过 create_client() 创建服务客户端，构造请求并调用 async_send_request() 发送请求。
+在 ``ros2_ws/src/cpp_srvcli/src`` 目录中创建 ``add_two_ints_client.cpp``。客户端通过 ``create_client()`` 创建服务客户端，构造请求并调用 ``async_send_request()`` 发送请求。
 
 .. code-block:: cpp
 
@@ -204,15 +204,15 @@
         return 1;
       }
 
-      auto node = rclcpp::Node::make_shared("minimal_client");
+      auto node = rclcpp::Node::make_shared("add_two_ints_client");
       auto client = node->create_client<example_interfaces::srv::AddTwoInts>(
         "add_two_ints");
 
       auto request = std::make_shared<example_interfaces::srv::AddTwoInts::Request>();
-      request->a = std::atoll(argv[1]);
-      request->b = std::atoll(argv[2]);
+      request->a = atoll(argv[1]);
+      request->b = atoll(argv[2]);
 
-      while (!client->wait_for_service(std::chrono::seconds(1))) {
+      while (!client->wait_for_service(1s)) {
         if (!rclcpp::ok()) {
           RCLCPP_ERROR(rclcpp::get_logger("rclcpp"),
             "Interrupted while waiting for the service. Exiting.");
@@ -299,46 +299,99 @@
 
    ament_package()
 
-4. 配置并构建
+4. 构建并运行
 ^^^^^^^^^^^^^
 
-在 CMakeLists.txt 中查找依赖并添加两个可执行程序：
+在构建前，建议在工作空间根目录（``ros2_ws``）运行 ``rosdep``，检查是否缺少依赖。通常 ROS 2 安装环境已经包含 ``rclcpp`` 和 ``example_interfaces``。
 
-.. code-block:: cmake
+.. tabs::
 
-   find_package(rclcpp REQUIRED)
-   find_package(example_interfaces REQUIRED)
+   .. group-tab:: Linux
 
-   add_executable(server src/add_two_ints_server.cpp)
-   ament_target_dependencies(server rclcpp example_interfaces)
+      .. code-block:: console
 
-   add_executable(client src/add_two_ints_client.cpp)
-   ament_target_dependencies(client rclcpp example_interfaces)
+         $ rosdep install -i --from-path src --rosdistro {DISTRO} -y
 
-   install(TARGETS server client DESTINATION lib/cpp_srvcli)
+   .. group-tab:: macOS
 
-在工作空间根目录构建：
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
 
-.. code-block:: console
+   .. group-tab:: Windows
 
-   $ colcon build --packages-select cpp_srvcli
+      ``rosdep`` 仅在 Linux 上运行，可以跳过此步骤。
 
-5. 运行服务和客户端
-^^^^^^^^^^^^^^^^^^^
+返回工作空间根目录 ``ros2_ws``，构建新功能包：
 
-打开一个终端，source 工作空间并启动服务端：
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_srvcli
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select cpp_srvcli
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select cpp_srvcli
+
+打开新终端，进入 ``ros2_ws`` 并加载环境设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ source install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ call install/setup.bat
+
+现在运行服务端节点：
 
 .. code-block:: console
 
    $ ros2 run cpp_srvcli server
 
-打开另一个终端并运行客户端，传入两个整数：
+终端应显示服务已准备就绪，然后等待客户端请求：
+
+.. code-block:: console
+
+   [INFO] [rclcpp]: Ready to add two ints.
+
+再打开一个终端，在 ``ros2_ws`` 中重新加载环境设置文件，然后运行客户端，并在命令后输入两个整数。比如输入 ``2`` 和 ``3``：
 
 .. code-block:: console
 
    $ ros2 run cpp_srvcli client 2 3
+   [INFO] [rclcpp]: Sum: 5
 
-客户端会收到并输出两个整数的和。
+返回服务端终端，可以看到服务端收到请求时输出了请求数据，并记录了返回的响应：
+
+.. code-block:: console
+
+   [INFO] [rclcpp]: Incoming request
+   a: 2 b: 3
+   [INFO] [rclcpp]: sending back response: [5]
+
+在服务端终端按 ``Ctrl+C``，停止节点。
 
 总结
 ----
