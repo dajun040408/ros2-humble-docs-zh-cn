@@ -502,3 +502,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - C++ 类参数教程补齐工作空间与功能包创建步骤、`ParameterDescriptor` 的头文件/依赖说明、`rcl_interfaces` 构建依赖，以及 Linux/macOS/Windows 的 rosdep、colcon、环境加载和 launch 运行步骤；清理重复的参数回调说明和重复的 CMake 安装代码。提交：`41ea1d97d393da8e675fe11f66a73bc9dc8226ea`、`f1f910c2027f374a51b866dbb5045a1472826d4e`。
 - Beginner Client Libraries 目录静态路径核对为 13/13，未发现缺失的 RST 页面。文件大小比例仅用于风险筛查；仍需继续对照完整段落、代码块、依赖、构建平台和运行验证内容。
 - 本轮 Beginner 类参数教程修改尚待统一 GitHub Actions 构建、RST 诊断和 Pages 部署验收。
+
+## 2026-12-07 TF2 Listener 与 Beginner CLI Tools 复核
+
+- 已重新核对上一轮提交 `dd6c55ef7a73cf3da01731c68818ad9ea243587e` 对应的 GitHub Actions #914，build 与 deploy 均成功。
+- 复核 `Intermediate/Tf2/Writing-A-Tf2-Listener-Cpp.rst` 和 `Writing-A-Tf2-Listener-Py.rst`：章节、核心节点代码、lookupTransform/lookup_transform 参数、服务端生成第二只海龟的逻辑、入口点、三种 launch 文件、构建和运行步骤均已覆盖。进一步将示例代码中的关键英文注释翻译为中文，并为 launch literalinclude 恢复源教程使用的名称元数据。提交：`0eebbb98cb61628f4f4054e3edb20a1aec0f075d`、`1beedfc4629de531928d86f4e3ebabc2d851b502`，以及此前的 launch 元数据提交 `0a7be2342d3356e29713820d27e45f4bbb46ae0c`、`38d8ab1414a307ae6d972cdc7e4d83560276ff40`。
+- 复核 `Intermediate/Tf2/Learning-About-Tf2-And-Time-Cpp.rst` 与 `Time-Travel-With-Tf2-Cpp.rst`：时间类型、TimePointZero、缓冲区缓存、当前时间查询、50ms 超时、跨时间查询高级 API 及初始 5 秒历史数据不足说明均已呈现；未发现需要整体重写的缺章情况。
+- 复核 `Intermediate/Tf2/Using-Stamped-Datatypes-With-Tf2-Ros-MessageFilter.rst`：上下游章节、代码块、literalinclude 数量均对应，未发现明显缺失段落，暂不改写。
+- Beginner CLI Tools 上游与本地路径核对为 10/10，无缺失页面。抽查 `Using-Rqt-Console.rst`、`Recording-And-Playing-Back-Data.rst`、`Understanding-ROS2-Actions.rst`，操作命令、关键概念、日志/动作结果和总结均有中文对应，未发现必须重写的核心段落。
+- 本轮 Listener 注释和 literalinclude 元数据改动已提交 main，等待最新 GitHub Actions 对合并后的 main 统一构建、诊断与 Pages 部署验收。
