@@ -32,7 +32,9 @@ ROS 2 启动系统用于帮助用户描述系统配置，并按照配置启动�
 
 启动系统还负责监控已启动进程的状态，并报告或响应进程状态变化。
 
-使用 XML、YAML 或 Python 编写的启动文件可以启动和停止不同节点，也可以触发并响应各种事件。有关不同格式的说明，请参阅 :doc:`不同格式的启动文件 <../../../How-To-Guides/Launch-file-different-formats>`。
+使用 XML、YAML 或 Python 编写的启动文件可以启动和停止不同节点，也可以触发并响应各种事件。提供 ROS 专用启动功能的功能包是 ``launch_ros``，它基于与 ROS 无关的 ``launch`` 框架构建。有关不同格式的说明，请参阅 :doc:`不同格式的启动文件 <../../../How-To-Guides/Launch-file-different-formats>`。
+
+有关 ROS 2 启动系统的设计目标，请参阅 `启动系统设计文档 <https://design.ros2.org/articles/roslaunch.html>`_。需要注意，设计文档中描述的部分功能目前可能尚未实现。
 
 任务
 ----
