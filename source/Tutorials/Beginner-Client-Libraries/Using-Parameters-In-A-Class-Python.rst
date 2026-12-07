@@ -313,23 +313,55 @@
      ]
    )
 
+重新构建功能包：
 
+.. tabs::
 
-.. code-block:: python
+   .. group-tab:: Linux
 
-    import os
-    from glob import glob
+      .. code-block:: console
 
-    data_files=[
-        # ...
-        (os.path.join('share', package_name, 'launch'), glob('launch/*')),
-    ]
+         $ colcon build --packages-select python_parameters
 
-重新构建并 source 工作空间后运行：
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ colcon build --packages-select python_parameters
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ colcon build --merge-install --packages-select python_parameters
+
+打开新终端并加载环境设置文件：
+
+.. tabs::
+
+   .. group-tab:: Linux
+
+      .. code-block:: console
+
+         $ source install/setup.bash
+
+   .. group-tab:: macOS
+
+      .. code-block:: console
+
+         $ . install/setup.bash
+
+   .. group-tab:: Windows
+
+      .. code-block:: console
+
+         $ call install/setup.bat
+
+运行启动文件：
 
 .. code-block:: console
 
-    $ ros2 launch python_parameters python_parameters_launch.py
+   $ ros2 launch python_parameters python_parameters_launch.py
 
 第一次输出应为 Hello earth!，之后由于节点将参数恢复为默认值，会继续输出 Hello world!。
 
