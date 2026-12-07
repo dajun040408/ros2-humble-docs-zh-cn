@@ -548,3 +548,6 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `Testing/Integration.rst`：清理上游章节之后额外重复的“构建并运行测试”段落；统一 CMake 测试注册文件名与目录示例；补充集成测试启动文件四个关键组成部分及唯一 `ROS_DOMAIN_ID` 隔离机制的总结。提交：`553438707651c2b26e1122495ab2411b0d01f570`。
 - `Rosdep.rst`：补充独立安装 rosdep 时仍需准备 rosdep keys 的说明，并修复 `<distro>/distribution.yaml` 的 RST 行内代码标记。提交：`b9ada89709be766cf50c2d7e1e1f3b427025d13a`。
 - `Using-Sub-Nodes.rst`、`Monitoring-For-Parameter-Changes-CPP.rst`、`Testing/Integration.rst` 和 `Rosdep.rst` 的上述修改仍待最新 main 提交对应 GitHub Actions 完成构建、RST 诊断和 Pages 部署验收。
+
+- `URDF/Building-a-Movable-Robot-Model-with-URDF.rst`：核对 continuous/revolute/prismatic 关节、限位单位、GUI 位姿发布和后续步骤，补回 `urdf_tutorial`、`joint_state_publisher_gui`、`sensor_msgs/msg/JointState` 与 `robot_state_publisher` 的上游参考链接。提交：`aad066ffec0b7700e1a6f3a49d157891628b3c6b`。
+- `Testing/Integration.rst` 最新修订将 CMake 测试注册名和包目录示例统一为 `test/test_integration.py`；额外重复的构建运行章节已移除，测试运行说明指向专门的 CLI 测试教程。
