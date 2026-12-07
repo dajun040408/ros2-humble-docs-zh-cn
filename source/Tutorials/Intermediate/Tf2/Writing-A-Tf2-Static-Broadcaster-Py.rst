@@ -27,7 +27,7 @@
 前置条件
 --------
 
-此前的教程已经介绍了如何 :doc:`创建工作空间 <../../Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>`` 和 :doc:``创建功能包 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`。
+此前的教程已经介绍了如何 :doc:`创建工作空间 <../../Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>` 和 :doc:`创建功能包 <../../Beginner-Client-Libraries/Creating-Your-First-ROS2-Package>`。
 
 任务
 ----
@@ -37,7 +37,7 @@
 
 首先创建本教程及后续教程使用的功能包 ``learning_tf2_py``。该功能包依赖 ``geometry_msgs``、``python3-numpy``、``rclpy``、``tf2_ros_py`` 和 ``turtlesim``。本教程的源代码位于 `static_turtle_tf2_broadcaster.py <https://raw.githubusercontent.com/ros/geometry_tutorials/{DISTRO}/turtle_tf2_py/turtle_tf2_py/static_turtle_tf2_broadcaster.py>`_。
 
-打开一个新终端并 :doc:`加载 ROS 2 环境 <../../Beginner-CLI-Tools/Configuring-ROS2-Environment>``，确保可以使用 ``ros2`` 命令。进入工作空间的 ``src` 目录并创建功能包：
+打开一个新终端并 :doc:`加载 ROS 2 环境 <../../Beginner-CLI-Tools/Configuring-ROS2-Environment>`，确保可以使用 ``ros2`` 命令。进入工作空间的 ``src`` 目录并创建功能包：
 
 .. code-block:: console
 
