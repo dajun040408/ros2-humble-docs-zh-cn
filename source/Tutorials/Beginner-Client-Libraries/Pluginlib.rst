@@ -62,7 +62,7 @@
 
 ``initialize`` 用于传递初始化参数，因为 pluginlib 要求插件类提供无参数构造函数。
 
-在 ``CMakeLists.txt`` 中上面的代码创建了名为 ``RegularPolygon`` 的抽象类。需要注意 ``initialize`` 方法：``pluginlib`` 要求插件类具有无参数构造函数，因此如果初始化时需要传入参数，就通过该方法将参数传递给对象。
+上面的头文件定义了名为 ``RegularPolygon`` 的抽象类。需要注意 ``initialize`` 方法：``pluginlib`` 要求插件类具有无参数构造函数，因此如果初始化时需要传入参数，就通过该方法将参数传递给对象。
 
 将基类头文件导出为接口库，并安装头文件及导出 target：
 
@@ -220,12 +220,12 @@ ROS 2 与 ROS 1 不同，插件导出在 ``CMakeLists.txt`` 中完成，而不�
          poly_loader.createSharedInstance("polygon_plugins::Square");
        square->initialize(10.0);
 
-       printf("Triangle area: %.2f\\n", triangle->area());
-       printf("Square area: %.2f\\n", square->area());
+       printf("Triangle area: %.2f\n", triangle->area());
+       printf("Square area: %.2f\n", square->area());
      }
      catch (pluginlib::PluginlibException & ex)
      {
-       printf("The plugin failed to load for some reason. Error: %s\\n", ex.what());
+       printf("The plugin failed to load for some reason. Error: %s\n", ex.what());
      }
 
      return 0;
@@ -241,45 +241,68 @@ ROS 2 与 ROS 1 不同，插件导出在 ``CMakeLists.txt`` 中完成，而不�
 
 注意：定义该节点的 ``polygon_base`` 功能包并不依赖 ``polygon_plugins``。插件会在运行时动态加载，因此无需声明对插件功能包的直接依赖。本例将插件名称写死在代码中，实际应用中也可以通过参数等方式动态选择插件。
 
-3. 使用插件
-^^^^^^^^^^^
-
-在基类功能包的 ``src/area_node.cpp`` 中使用 ``pluginlib::ClassLoader``：
-
-.. code-block:: cpp
-
-   pluginlib::ClassLoader<polygon_base::RegularPolygon> poly_loader(
-     "polygon_base", "polygon_base::RegularPolygon");
-
-   auto triangle = poly_loader.createSharedInstance("awesome_triangle");
-   triangle->initialize(10.0);
-
-   auto square = poly_loader.createSharedInstance("polygon_plugins::Square");
-   square->initialize(10.0);
-
-   printf("Triangle area: %.2f\n", triangle->area());
-   printf("Square area: %.2f\n", square->area());
-
-``ClassLoader`` 的模板参数是基类类型。第一个构造参数是基类所属功能包名称，第二个参数是基类完整类型。``createSharedInstance()`` 可以使用插件完整类型，也可以使用 XML 中配置的可选查找名称。
-
-注意，定义该节点的 ``polygon_base`` 功能包不依赖 ``polygon_plugins``。插件会在运行时动态加载，无需声明直接依赖。
-
 4. 构建和运行
 ^^^^^^^^^^^^^
 
-在工作空间根目录构建两个功能包：
+返回工作空间根目录 ``ros2_ws``，构建两个功能包：
 
-.. code-block:: console
+.. tabs::
 
-   $ colcon build --packages-select polygon_base polygon_plugins
+  .. group-tab:: Linux
 
-source 工作空间环境。若未安装 ``ros2 plugin`` 命令，可安装：
+    .. code-block:: console
+
+       $ colcon build --packages-select polygon_base polygon_plugins
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ colcon build --packages-select polygon_base polygon_plugins
+
+  .. group-tab:: Windows
+
+    .. code-block:: console
+
+       $ colcon build --merge-install --packages-select polygon_base polygon_plugins
+
+打开新终端，进入工作空间并加载环境设置文件：
+
+.. tabs::
+
+  .. group-tab:: Linux
+
+    .. code-block:: console
+
+       $ source install/setup.bash
+
+  .. group-tab:: macOS
+
+    .. code-block:: console
+
+       $ . install/setup.bash
+
+  .. group-tab:: Windows
+
+    在 Windows 命令提示符中：
+
+    .. code-block:: console
+
+       $ call install/setup.bat
+
+    或在 PowerShell 中：
+
+    .. code-block:: console
+
+       $ install/setup.ps1
+
+``ros2 plugin`` 命令由 ``ros2plugin`` 软件包提供。如果通过 Debian 软件包安装 ROS 2 后无法使用该命令，可以安装：
 
 .. code-block:: console
 
    $ sudo apt install ros-{DISTRO}-ros2plugin
 
-列出已注册插件：
+使用以下命令确认插件已经成功注册：
 
 .. code-block:: console
 
@@ -288,11 +311,7 @@ source 工作空间环境。若未安装 ``ros2 plugin`` 命令，可安装：
       Plugin(name='polygon_plugins::Square', type='polygon_plugins::Square', base='polygon_base::RegularPolygon')
       Plugin(name='polygon_plugins::Triangle', type='polygon_plugins::Triangle', base='polygon_base::RegularPolygon')
 
-.. code-block:: console
-
-   $ ros2 plugin list
-
-运行节点：
+现在运行节点：
 
 .. code-block:: console
 
