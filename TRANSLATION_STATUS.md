@@ -592,3 +592,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - TF2 专项最终自动构建与 Pages 部署仍以包含上述所有修改的最新 main 提交对应 GitHub Actions 为准。
 
 - 首次完整构建 #973 已成功构建并部署 15 篇 TF2 教程及资源，但日志显示新重写的 C++/Python 静态广播器页面存在单反引号行内代码标记，触发了 72 条 Sphinx `ref.any` 警告。已将两篇页面中的行内代码统一改为双反引号字面量，避免把 API/命令误解析为交叉引用。修复提交：`d25a506be254469c519206afd67bed376ace0824`、`9b27241d06be84044aa846b513f7d5d257521bb0`。最新构建需确认这部分警告已消失。
+
+## 2026-12-08 未覆盖页面补齐与剩余内容审校
+
+- 对照 ROS 2 Humble 上游 311 篇 RST 页面重新清点，本轮开始前有 300 篇对应文件，缺少 11 篇。本轮新增并翻译 11 篇：6 篇 Releasing 流程 include 片段、4 篇 Installation/Windows 与 RHEL/Linux Mint include 片段、1 篇 rclcpp 便利头文件说明。相关提交：`22b3c8970a3539d4013b9810d0c4e290e70a132d`、`43dbb91750c8d6f574ba684ba1957684ca8b5f76`。
+- `Concepts/Intermediate/About-Domain-ID.rst` 从简略说明扩展为完整翻译，补齐域 ID 范围推导、Linux/macOS/Windows 临时端口限制、DDS participant 端口重叠示例和交互式 UDP 端口计算器。提交：`061523628dce0bfb821df1c10c146cf842aa120b`。
+- `Tutorials/Demos/Quality-of-Service.rst` 补齐有损网络 QoS 演示的完整流程，包括 Linux/macOS/Windows 环境加载、摄像头发布与订阅、macOS UDP 缓冲区设置、命令行帮助、RTI Connext 限制、tc 丢包模拟、Best Effort 对比和清理命令。提交：`c57bbcd52a4d2041f8ca68ba68fa94accc3065b1`。
+- 重新清点结果：官方 RST 311 篇，本地对应文件 311 篇，路径缺失 0。路径覆盖不等同于全文汉化完成；后续仍需重点审校已存在但内容明显短于上游的页面。
+- 本轮发现的高优先级待补译页面包括：`How-To-Guides/Ament-CMake-Documentation.rst`、`The-ROS2-Project/Contributing/Developer-Guide.rst`、`The-ROS2-Project/ROSCon-Content.rst`、`Releases/Release-Humble-Hawksbill.rst`，以及其他发行说明与教程。它们的本地文件已存在，但与 Humble 上游相比内容明显精简，尚不能视为完整汉化。
+- 本轮新增/扩展页面仍待最新 main 对应 GitHub Actions 完成 Sphinx 构建、RST 警告检查和 GitHub Pages 部署验收。
