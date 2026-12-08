@@ -410,3 +410,318 @@ Debian 和 Ubuntu 上游仓库中的功能包
 
 * 功能包集合并不完整。
 * 功能包可能使用不同名称，并采用不同的拆分方式。
+开发者工作流
+------------
+
+我们使用 `GitHub 项目板 <https://github.com/orgs/ros2/projects>`_ 跟踪与即将发布的版本和大型项目相关的未解决任务及活动 Pull Request。
+
+通常的工作流如下：
+
+* 讨论设计（在相应仓库中创建 GitHub Issue；如有需要，还应向 https://github.com/ros2/design 提交设计 PR）。
+* 在 fork 仓库的功能分支上编写实现。
+
+  * 有关指南和最佳实践，请参阅 `开发者指南 <Developer-Guide>`_。
+
+* 编写测试。
+* 启用并运行代码检查器。
+* 在本地使用 ``colcon test`` 运行测试（参阅 :doc:`colcon 教程 <../../Tutorials/Beginner-Client-Libraries/Colcon-Tutorial>`）。
+* 当本地构建没有警告且所有测试均通过后，在功能分支上运行 CI：
+
+  * 打开 ci.ros2.org。
+  * 登录（页面右上角）。
+  * 点击 ``ci_launcher`` 作业。
+  * 点击左侧的“Build with Parameters”。
+  * 在第一个输入框 ``CI_BRANCH_TO_TEST`` 中填写功能分支名称。
+  * 点击 ``build`` 按钮。
+
+  如果你不是 ROS 2 提交者，则没有访问 CI 构建集群的权限。这种情况下，请联系 Pull Request 的审查者，请其代为运行 CI。
+
+* 如果你的使用场景需要运行代码覆盖率分析：
+
+  * 打开 ci.ros2.org。
+  * 登录。
+  * 点击 ``ci_linux_coverage`` 作业。
+  * 点击左侧的“Build with Parameters”。
+  * 确保 ``CI_BUILD_ARGS`` 和 ``CI_TEST_ARGS`` 保持默认值。
+  * 点击 ``build`` 按钮。
+  * 页面末尾提供了如何 :ref:`解读报告结果 <read-coverage-report>` 和 :ref:`计算覆盖率 <calculate-coverage-rate>` 的说明。
+
+* 如果 CI 作业构建时没有警告、错误或测试失败，请将作业链接发布到你的 PR，或发布到汇总所有 PR 的高级 Issue 中（参见 `示例 <https://github.com/ros2/rcl/pull/106#issuecomment-271119200>`__）。
+
+  * 注意：这些徽章对应的 Markdown 位于 ``ci_launcher`` 作业的控制台输出中。
+
+* PR 获得批准后：
+
+  * 提交 PR 的人员应使用“Squash and Merge”选项合并，以保持提交历史整洁。
+
+    * 如果某些提交值得保留为独立提交，则应将所有细节修正、代码检查和拼写修正提交压缩合并在一起，再合并其余提交。
+
+      * 注意：每个 PR 都应针对一个特定功能，因此在 99% 的情况下，使用 Squash and Merge 都是合理的。
+
+* 合并后删除该分支。
+
+Git 配置优化
+^^^^^^^^^^^^
+
+要向仓库推送代码，需要在系统上配置 SSH 密钥。不过，仓库默认使用 HTTPS URL，因为 HTTPS 可以匿名访问。你可以在系统的 ``gitconfig`` 中使用 ``insteadOf`` 选项，让 ``git`` 即使在远程地址声明为 HTTPS 时，也自动使用 SSH 密钥。
+
+将以下内容添加到 ``~/.gitconfig``：
+
+.. code-block:: ini
+
+    [url "ssh://git@github.com/"]
+      insteadOf = https://github.com/
+
+如果你使用 GitLab 或 Bitbucket 上的仓库，也可以采用相同配置。
+
+架构开发实践
+------------
+
+本节介绍对 ROS 2 进行大型架构变更时理想情况下应遵循的生命周期。
+
+软件开发生命周期
+^^^^^^^^^^^^^^^^
+
+本节逐步介绍如何规划、设计和实现一项新功能：
+
+#. 创建任务。
+#. 编写设计文档。
+#. 设计评审。
+#. 实现。
+#. 代码审查。
+
+任务创建
+~~~~~~~~
+
+如果任务需要修改 ROS 2 的关键部分，应在发行周期的早期阶段进行设计评审。如果设计评审安排在发行周期的后期，则相关变更将纳入未来的发行版。
+
+* 应在适当的 `ros2 仓库 <https://github.com/ros2/>`__ 中创建 Issue，清楚描述要完成的任务。
+
+  * Issue 应具有明确的成功标准，并突出预期实现的具体改进。
+  * 如果该功能面向某个 ROS 发行版，请确保在 ROS 发行版跟踪 Issue 中记录该任务（参见 `示例 <https://github.com/ros2/ros2/issues/607>`__）。
+
+编写设计文档
+~~~~~~~~~~~~
+
+设计文档绝不能包含机密信息。是否需要设计文档，取决于变更的规模。
+
+#. 如果只是进行小规模修改或修复缺陷：
+
+   * 不需要设计文档，但应在相应仓库中创建 Issue，以跟踪工作并避免重复劳动。
+
+#. 如果正在实现新功能，或希望为 OSRF 所有的基础设施（例如 Jenkins CI）做贡献：
+
+   * 必须编写设计文档，并将其贡献到 `ros2/design <https://github.com/ros2/design/>`__，使其能够通过 https://design.ros2.org/ 访问。
+   * 应 fork 该仓库，并提交详细说明设计的 Pull Request。
+
+   在 Pull Request 或提交消息中注明相关 ROS 2 Issue，例如 ``Design doc for task ros2/ros2#<issue id>``。详细说明请参阅 `ROS 2 贡献指南 <https://design.ros2.org/contribute.html>`_。设计评论会直接发布在 Pull Request 中。
+
+如果任务计划随某个特定 ROS 版本发布，则应在 Pull Request 中注明该信息。
+
+设计文档评审
+~~~~~~~~~~~~
+
+设计文档准备好接受评审后，应创建 Pull Request，并指定适当的审查者。建议将项目负责人以及所有受影响功能包的维护者列为审查者。维护者信息可通过 ``package.xml`` 中的 maintainer 字段确定，参见 `REP-140 <https://reps.openrobotics.org/rep-0140/#required-tags>`__。
+
+* 如果设计文档较复杂，或审查者的日程难以协调，可以选择召开设计评审会议。此时：
+
+  **会议之前**
+
+  * 至少提前一周发送会议邀请。
+  * 建议会议时长为一小时。
+  * 会议邀请应列出评审期间需要作出的所有决定，尤其是需要功能包维护者批准的决定。
+  * 必须参会人员：设计 PR 的审查者。可选参会人员：适用情况下的所有 OSRF 工程师。
+
+  **会议期间**
+
+  * 任务负责人主持会议、介绍自己的想法并管理讨论，确保及时达成一致意见。
+
+  **会议之后**
+
+  * 任务负责人应将会议纪要发送给所有参会者。
+  * 如果设计只收到一些次要问题：
+
+    * 任务负责人应根据反馈更新设计文档 PR。
+    * 不需要再次评审。
+
+  * 如果设计收到重大问题：
+
+    * 可以删除尚未达成明确共识的章节。
+    * 有争议的设计部分可以在未来作为独立任务重新提交。
+    * 如果无法删除有争议的部分，应直接与功能包负责人合作以达成一致。
+
+* 达成共识后：
+
+  * 如果适用，确保 `ros2/design <https://github.com/ros2/design/>`__ 中的 Pull Request 已合并。
+  * 更新并关闭与该设计任务关联的 GitHub Issue。
+
+实现
+~~~~
+
+开始之前，请先阅读 :doc:`Contributing-to-code/Making-a-PR`，了解 Pull Request 的最佳实践。
+
+* 对于每个需要修改的仓库：
+
+  * 修改代码。完成后进入下一步；如果尚未完成，则应定期备份工作。
+  * 使用 ``git add -i`` 对变更进行 `自我审查 <https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging>`__。
+  * 使用 ``git commit -s`` 创建新的签名提交。
+
+    * Pull Request 应包含数量尽可能少、语义明确的提交（例如，不应包含大量只有一行改动的提交）。根据反馈迭代时，应创建新的 fixup 提交；如果不希望每次都创建新提交，也可以使用 ``git commit --amend`` 修改已有提交。
+    * 每个提交都必须具有格式正确且有意义的提交消息。更多说明参见 `此处 <https://chris.beams.io/posts/git-commit/>`__。
+    * 文件移动必须放在单独的提交中，否则 Git 可能无法准确跟踪文件历史。
+    * Pull Request 描述或提交消息中必须包含相关 ROS 2 Issue 的引用，以便 PR 合并后自动关闭该 Issue。更多详情参阅 `此文档 <https://help.github.com/articles/closing-issues-using-keywords/>`__。
+    * 推送新提交。
+
+构建集群简介
+------------
+
+构建集群位于 `ci.ros2.org <https://ci.ros2.org/>`__。
+
+我们每晚都会运行夜间作业，在不同平台和不同场景下构建代码并运行所有测试。此外，在合并之前，还会针对这些平台测试所有 Pull Request。
+
+请查看 :ref:`当前目标平台和架构列表 <binary-package-platforms>`，注意该列表会随时间变化。
+
+构建集群中的作业分为以下几类：
+
+* **手动作业**（由开发者手动触发）：
+
+  * ``ci_linux``：在 Ubuntu 上构建并测试代码。
+  * ``ci_linux-aarch64``：在 ARM 64 位（aarch64）Ubuntu 计算机上构建并测试代码。
+  * ``ci_linux_coverage``：构建、测试代码并生成测试覆盖率。
+  * ``ci_linux-rhel``：在 Red Hat Enterprise Linux 上构建并测试代码。
+  * ``ci_windows``：在 Windows 上构建并测试代码。
+  * ``ci_launcher``：触发上述所有作业。
+
+* **夜间作业**（每晚运行）：
+
+  * **Debug：** 使用 ``CMAKE_BUILD_TYPE=Debug`` 构建并测试代码。
+
+    * ``nightly_linux_debug``
+    * ``nightly_linux-aarch64_debug``
+    * ``nightly_linux-rhel_debug``
+    * ``nightly_win_deb``
+
+  * **Release：** 使用 ``CMAKE_BUILD_TYPE=Release`` 构建并测试代码。
+
+    * ``nightly_linux_release``
+    * ``nightly_linux-aarch64_release``
+    * ``nightly_linux-rhel_release``
+    * ``nightly_win_rel``
+
+  * **重复测试：** 构建后，每项测试最多运行 20 次，或直到测试失败（也称为不稳定测试检测器）。
+
+    * ``nightly_linux_repeated``
+    * ``nightly_linux-aarch64_repeated``
+    * ``nightly_linux-rhel_repeated``
+    * ``nightly_win_rep``
+
+  * **覆盖率：**
+
+    * ``nightly_linux_coverage``：构建并测试代码，同时分析 C/C++ 和 Python 代码覆盖率。
+
+      * 结果会导出为 Cobertura 报告。
+
+* **打包作业**（每晚运行，结果会打包为归档文件）：
+
+  * ``packaging_linux``
+  * ``packaging_linux-rhel``
+  * ``packaging_windows``
+
+另外还有两个构建集群为 ROS / ROS 2 生态系统提供支持，包括源码包和二进制包构建、持续集成、测试及分析。
+
+有关详情、常见问题和故障排查，请参阅 :doc:`构建集群 <Build-Farms>`。
+
+覆盖率运行说明
+^^^^^^^^^^^^^^
+
+ROS 2 功能包的组织方式决定了：某个功能包的测试代码不一定全部位于该功能包内部，也可能位于其他功能包中。换句话说，在测试阶段，一个功能包可能会执行属于其他功能包的代码。
+
+为了达到 ROS 2 核心功能包全部可用代码的覆盖率，建议使用一组固定的推荐仓库进行构建。该仓库集合定义在 Jenkins 覆盖率作业的默认参数中。
+
+.. _read-coverage-report:
+
+如何读取构建集群报告中的覆盖率
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+查看某个功能包的覆盖率报告：
+
+* ``ci_linux_coverage`` 构建完成后，点击 ``Coverage Report``。
+* 向下滚动到 ``Coverage Breakdown by Package`` 表格。
+* 查看表格第一列 ``Name``。
+
+构建集群中的覆盖率报告包含 ROS 工作空间中使用的所有功能包。同一个功能包可能对应不同路径：
+
+* 名称格式为 ``src.*.<repository_name>.<package_name>.*`` 的条目，对应功能包针对自身源代码运行的单元测试。
+* 名称格式为 ``build.<repository_name>.<package_name>.*`` 的条目，对应功能包针对构建或配置期间生成文件运行的单元测试。
+* 名称格式为 ``install.<package_name>.*`` 的条目，对应其他功能包测试运行产生的系统测试/集成测试。
+
+.. _calculate-coverage-rate:
+
+如何根据构建集群报告计算覆盖率
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+使用自动脚本获取合并后的单元测试覆盖率：
+
+* 从 ``ci_linux_coverage`` Jenkins 构建中复制构建 URL。
+* 下载 `get_coverage_ros2_pkg <https://raw.githubusercontent.com/ros2/ci/master/tools/get_coverage_ros2_pkg.py>`__ 脚本。
+* 执行脚本：``./get_coverage_ros2_pkg.py <jenkins_build_url> <ros2_package_name>``（参阅 `README <https://github.com/ros2/ci/blob/master/tools/README.md>`__）。
+* 从脚本输出的最后一行 ``Combined unit testing`` 中获取结果。
+
+另一种方法是从覆盖率报告中手动计算合并后的单元测试覆盖率：
+
+* ``ci_linux_coverage`` 构建完成后，点击 ``Cobertura Coverage Report``。
+* 向下滚动到 ``Coverage Breakdown by Package`` 表格。
+* 在第一列 ``Name`` 中，查找以下条目（其中 ``<package_name>`` 是正在测试的功能包名称）：
+
+  * 对于所有符合 ``src.*.<repository_name>.<package_name>.*`` 模式的目录，记录 ``Lines`` 列中的两个绝对数值。
+  * 对于所有符合 ``build/.<repository_name>.*`` 模式的目录，记录 ``Lines`` 列中的两个绝对数值。
+
+* 对于选中的每一行，第一个数值表示已测试的代码行数，第二个数值表示代码总行数。汇总所有行，分别计算已测试代码行数总和和待测试代码行数总和，再用前者除以后者即可得到覆盖率。
+
+.. _measure-coverage-locally:
+
+如何在本地使用 lcov 测量覆盖率（Ubuntu）
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+要在自己的计算机上测量覆盖率，请安装 ``lcov``：
+
+.. code-block:: console
+
+     $ sudo apt install -y lcov
+
+本节其余内容假设你正在 colcon 工作空间中操作。使用覆盖率标志以 Debug 模式编译。可以使用 colcon 参数将构建范围限定到特定功能包：
+
+.. code-block:: console
+
+     $ colcon build --cmake-args -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS="${CMAKE_CXX_FLAGS} --coverage" -DCMAKE_C_FLAGS="${CMAKE_C_FLAGS} --coverage"
+
+``lcov`` 需要一个初始基线，可以通过以下命令生成。请根据需要修改输出文件位置：
+
+.. code-block:: console
+
+     $ lcov --no-external --capture --initial --directory . --output-file ~/ros2_base.info
+
+运行与你的覆盖率测量相关的功能包测试。例如，同时测量 ``rclcpp`` 和 ``test_rclcpp``：
+
+.. code-block:: console
+
+     $ colcon test --packages-select rclcpp test_rclcpp
+
+使用类似命令捕获 lcov 结果，但这次去掉 ``--initial`` 标志：
+
+.. code-block:: console
+
+     $ lcov --no-external --capture --directory . --output-file ~/ros2.info
+
+合并跟踪文件 ``.info``：
+
+.. code-block:: console
+
+     $ lcov --add-tracefile ~/ros2_base.info --add-tracefile ~/ros2.info --output-file ~/ros2_coverage.info
+
+生成 HTML 报告，以便直观查看并标注已覆盖的代码行：
+
+.. code-block:: console
+
+    $ mkdir -p coverage
+    $ genhtml ~/ros2_coverage.info --output-directory coverage
