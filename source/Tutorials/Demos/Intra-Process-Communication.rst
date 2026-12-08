@@ -306,17 +306,15 @@ https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/intra_process_demo/src/cy
 
 .. note::
 
-   On some systems (we've seen it happen on Linux), the address printed to the screen might not change.
-   This is because the same unique pointer is being reused.
-   In this situation, the pipeline is still running.
+   在某些系统上（例如我们观察到的部分 Linux 系统），屏幕上打印的地址可能不会变化。这是因为同一个 unique pointer 正在被重复使用。在这种情况下，流水线仍在正常运行。
 
-Let's run the demo by executing the following executable:
+执行以下命令运行演示：
 
 .. code-block:: console
 
    $ ros2 run intra_process_demo image_pipeline_all_in_one
 
-You should see something like this:
+你应该会看到类似以下的输出：
 
 
 .. image:: images/intra-process-demo-pipeline-single-window.png
@@ -339,8 +337,7 @@ You should see something like this:
 .. image:: images/intra-process-demo-pipeline-two-windows-copy.png
 
 
-Just like the last example, you can pause the rendering with the spacebar and continue by pressing the spacebar a second time.
-You can stop the updating to inspect the pointers written to the screen.
+与上一个示例一样，可以按空格键暂停渲染，再次按空格键继续。暂停更新后，可以检查屏幕上写入的指针地址。
 
 如上方示例图所示，其中一个图像上的所有指针都相同；另一个图像的前两个指针与第一个图像相同，但第二个图像中的最后一个指针不同。要理解这一现象，需要查看节点图的拓扑结构：
 
@@ -349,11 +346,7 @@ You can stop the updating to inspect the pointers written to the screen.
    camera_node -> watermark_node -> image_view_node
                                  -> image_view_node2
 
-The link between the ``camera_node`` and the ``watermark_node`` can use the same pointer without copying because there is only one intra-process subscription to which the message should be delivered.
-But for the link between the ``watermark_node`` and the two image view nodes the relationship is one to many, so if the image view nodes were using ``unique_ptr`` callbacks then it would be impossible to deliver the ownership of the same pointer to both.
-It can be, however, delivered to one of them.
-Which one would get the original pointer is not defined, but instead is simply the last to be delivered.
-And so one of the images being viewed is the original, with all the pointers the same, and the other is a copy of the original image, made between the ``watermark_node`` and one of the ``image_view_node`` instances, which will have a different pointer for the third line of text.
+``camera_node`` 与 ``watermark_node`` 之间可以使用同一个指针而无需复制，因为消息只需要传递给一个进程内订阅者。但 ``watermark_node`` 与两个图像查看节点之间是一对多关系。如果图像查看节点都使用 ``unique_ptr`` 回调，就无法将同一个指针的所有权同时交给两个订阅者。不过，原始消息可以交给其中一个订阅者。具体哪个订阅者获得原始指针并没有固定保证，而是由最后接收到消息的订阅者获得。因此，两个显示图像中，一个是原始图像，所有指针都相同；另一个是原始图像的副本。该副本是在 ``watermark_node`` 与其中一个 ``image_view_node`` 实例之间创建的，所以图像第三行文字对应的指针会不同。
 
 包含进程间查看器的流水线
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
