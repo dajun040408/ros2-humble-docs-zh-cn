@@ -611,3 +611,11 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 提交：`a1e6fab8efe79f8a95aadc6a3469993821db27ff`（前半部分）、`116810fdf20772ed5231e1be7f0824c18d094855`（通用实践及软件包规范）、`ef5058d34ee559e5281a2ade469bde973c140534`（开发工作流、架构流程及构建集群）。
 - 上一批缺失 RST 文件补齐后，官方 311 篇 RST 与本地 311 篇路径覆盖一致，缺失路径 0。路径覆盖不代表所有页面正文均已完整翻译；后续仍继续审校短内容页面。
 - 最新 Developer Guide 提交对应 GitHub Actions #992 正在排队；#991 对应前一提交，仍在运行。最终以最新 main 对应构建、RST 警告及 Pages 部署结果为验收依据。
+
+## 2026-12-08 Intra-Process Communication 教程全文补译
+
+- `Tutorials/Demos/Intra-Process-Communication.rst` 原中文版本约 1.5 KB，仅保留双节点演示的简化说明，缺少循环流水线、OpenCV 图像流水线、双图像查看器和进程间查看器等大段官方内容。本轮以 ROS 2 Humble 上游原文为基准重建页面，保留全部 8 个代码块、3 个演示命令输出区域、3 张图片引用和 10 个章节标题。
+- 已补译：背景与安装说明、双节点生产者/消费者源码说明、消息地址验证与首条消息丢失原因、unique_ptr 所有权转移、循环流水线同一消息实例复用、OpenCV 三节点图像流水线、双查看器一对多订阅时的消息复制行为，以及进程间查看器不会破坏进程内零拷贝的验证。
+- 发现原文引用的 3 张图片在本地仓库缺失，已从 ROS 2 Humble 上游恢复：`intra-process-demo-pipeline-single-window.png`、`intra-process-demo-pipeline-two-windows-copy.png`、`intra-process-demo-pipeline-inter-process.png`。图片恢复提交：`e9604cde54c5908796f3814fa26acf7d2d10f773`。
+- 正文翻译提交：`1a08382cff3c22971f736028102051b3471adbc8`、`1c5ffda7d22c297efe816e7f1b73c8d130ad2c21`。图片资源现已补齐，页面中剩余英文仅为历史 redirect 标识符及代码/命令/API 名称。
+- 本页引用的 3 张图片均已补入 `source/Tutorials/Demos/images/`。需由最新 GitHub Actions 确认 Sphinx 构建、图片解析和 GitHub Pages 部署成功后，才算线上验收完成。
