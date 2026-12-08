@@ -601,3 +601,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 重新清点结果：官方 RST 311 篇，本地对应文件 311 篇，路径缺失 0。路径覆盖不等同于全文汉化完成；后续仍需重点审校已存在但内容明显短于上游的页面。
 - 本轮发现的高优先级待补译页面包括：`How-To-Guides/Ament-CMake-Documentation.rst`、`The-ROS2-Project/Contributing/Developer-Guide.rst`、`The-ROS2-Project/ROSCon-Content.rst`、`Releases/Release-Humble-Hawksbill.rst`，以及其他发行说明与教程。它们的本地文件已存在，但与 Humble 上游相比内容明显精简，尚不能视为完整汉化。
 - 本轮新增/扩展页面仍待最新 main 对应 GitHub Actions 完成 Sphinx 构建、RST 警告检查和 GitHub Pages 部署验收。
+
+- `How-To-Guides/Ament-CMake-Documentation.rst`：此前中文文件仅覆盖基础结构、少量编译选项和简化的安装/测试摘要；本轮扩展为完整主题结构，补齐库与可执行程序 target、依赖链接、Windows 符号可见性、安装导出、GTest/GMock、lint、ament 扩展点、资源索引查询与注册、环境钩子、API 版本头文件和版本宏最佳实践。提交：`74458596e0d9777ac4701f569ee90b86edc44e12`。
