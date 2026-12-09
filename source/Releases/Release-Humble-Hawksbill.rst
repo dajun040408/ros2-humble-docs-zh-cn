@@ -663,13 +663,13 @@ See `ros2/rcl#932 <https://github.com/ros2/rcl/pull/932>`__ for more details.
 rclcpp
 ^^^^^^
 
-Support Type Adaption for Publishers and Subscriptions
+发布者和订阅者支持类型适配
 """"""""""""""""""""""""""""""""""""""""""""""""""""""
 
-After defining a type adapter, custom data structures can be used directly by publishers and subscribers, which helps to avoid additional work for the programmer and potential sources of errors.
-This is especially useful when working with complex data types, such as when converting OpenCV's ``cv::Mat`` to ROS's ``sensor_msgs/msg/Image`` type.
+定义类型适配器后，发布者和订阅者可以直接使用自定义数据结构，从而减少开发者的额外工作以及潜在错误来源。
+这在处理复杂数据类型时尤其有用，例如将 OpenCV 的 ``cv::Mat`` 转换为 ROS 的 ``sensor_msgs/msg/Image`` 类型。
 
-Here is an example of a type adapter that converts ``std_msgs::msg::String`` to ``std::string``:
+以下示例展示了如何定义一个将 ``std_msgs::msg::String`` 转换为 ``std::string`` 的类型适配器：
 
 .. code-block:: cpp
 
@@ -702,7 +702,7 @@ Here is an example of a type adapter that converts ``std_msgs::msg::String`` to 
      }
    };
 
-And an example of how the type adapter can be used:
+以下示例展示如何使用该类型适配器：
 
 .. code-block:: cpp
 
@@ -719,17 +719,16 @@ And an example of how the type adapter can be used:
      10,
      [](const std::string & msg) {...});
 
-To learn more, see the `publisher <https://github.com/ros2/examples/blob/b83b18598b198b4a5ba44f9266c1bb39a393fa17/rclcpp/topics/minimal_publisher/member_function_with_type_adapter.cpp>`_ and `subscription <https://github.com/ros2/examples/blob/b83b18598b198b4a5ba44f9266c1bb39a393fa17/rclcpp/topics/minimal_subscriber/member_function_with_type_adapter.cpp>`_ examples, as well as a more complex `demo <https://github.com/ros2/demos/pull/482>`_.
-For more details, see `REP 2007 <https://reps.openrobotics.org/rep-2007/>`_.
+更多信息请参阅 `发布者示例 <https://github.com/ros2/examples/blob/b83b18598b198b4a5ba44f9266c1bb39a393fa17/rclcpp/topics/minimal_publisher/member_function_with_type_adapter.cpp>`_、`订阅者示例 <https://github.com/ros2/examples/blob/b83b18598b198b4a5ba44f9266c1bb39a393fa17/rclcpp/topics/minimal_subscriber/member_function_with_type_adapter.cpp>`_，以及更复杂的 `演示 <https://github.com/ros2/demos/pull/482>`_。
+详情请参阅 `REP 2007 <https://reps.openrobotics.org/rep-2007/>`_。
 
-``Client::asnyc_send_request(request)`` returns a ``std::future`` instead of a ``std::shared_future``
+``Client::asnyc_send_request(request)`` 返回 ``std::future``，而不是 ``std::shared_future``
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-This change was implemented in `rclcpp#1734 <https://github.com/ros2/rclcpp/pull/1734>`_.
-This breaks API, as ``std::future::get()`` methods extracts the value from the future.
-That means, if that method is called for a second time it will throw an exception.
-That doesn't happen with a ``std::shared_future``, as its ``get()`` method returns a ``const &``.
-Example:
+该变更由 `rclcpp#1734 <https://github.com/ros2/rclcpp/pull/1734>`_ 实现。
+这是一项 API 破坏性变更，因为 ``std::future::get()`` 会从 future 中取出值。这意味着，如果第二次调用该方法，就会抛出异常。
+``std::shared_future`` 不会出现这种情况，因为它的 ``get()`` 方法返回 ``const &``。
+例如：
 
 .. code-block:: cpp
 
@@ -739,7 +738,7 @@ Example:
     ...
     do_something_else_with_response(future.get());  // this will throw an exception now!!
 
-should be updated to:
+应更新为：
 
 .. code-block:: cpp
 
@@ -750,14 +749,14 @@ should be updated to:
     ...
     do_something_else_with_response(response);
 
-If a shared future is needed, the ``std::future::share()`` method can be used.
+如果需要共享 future，可以使用 ``std::future::share()`` 方法。
 
-``wait_for_all_acked`` method added to ``Publisher``
+``Publisher`` 新增 ``wait_for_all_acked`` 方法
 """"""""""""""""""""""""""""""""""""""""""""""""""""
 
-This new method will block until all messages in the publisher queue are acked by the matching subscriptions or the specified timeout expires.
-It is only useful for reliable publishers, as in the case of best effort QoS there's no acking.
-Examples:
+该新方法会阻塞，直到发布者队列中的所有消息都被匹配的订阅者确认，或者指定的超时时间到期。
+该方法仅适用于 RELIABLE 发布者，因为在 Best Effort QoS 模式下不存在确认机制。
+示例：
 
 .. code-block:: cpp
 
@@ -767,75 +766,73 @@ Examples:
     ...
     pub->wait_for_all_acked(); // or pub->wait_for_all_acked(timeout)
 
-For a more complete example, see `here <https://github.com/ros2/examples/blob/humble/rclcpp/topics/minimal_publisher/member_function_with_wait_for_all_acked.cpp>`__.
+更完整的示例请参阅 `此处 <https://github.com/ros2/examples/blob/humble/rclcpp/topics/minimal_publisher/member_function_with_wait_for_all_acked.cpp>`__。
 
-``get_callback_groups`` method removed from ``NodeBase`` and ``Node`` classes
+从 ``NodeBase`` 和 ``Node`` 类中移除 ``get_callback_groups`` 方法
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-``for_each_callback_group()`` method has replaced ``get_callback_groups()`` by providing a thread-safe way to access ``callback_groups_`` vector.
-``for_each_callback_group()`` accepts a function as an argument, iterates over the stored callback groups, and calls the passed function to ones that are valid.
+现在使用 ``for_each_callback_group()`` 方法替代 ``get_callback_groups()``，以线程安全的方式访问 ``callback_groups_`` 向量。
+``for_each_callback_group()`` 接收一个函数作为参数，遍历已存储的回调组，并对有效的回调组调用传入的函数。
 
-For more details, please refer to this `pull request <https://github.com/ros2/rclcpp/pull/1723>`_.
+详情请参阅此 `Pull Request <https://github.com/ros2/rclcpp/pull/1723>`_。
 
-``add_to_wait_set`` method from ``Waitable`` class changes its return type from ``bool`` to ``void``
+``Waitable`` 类的 ``add_to_wait_set`` 方法返回类型从 ``bool`` 改为 ``void``
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Before, classes derived from ``Waitable`` overriding ``add_to_wait_set`` were returning false when failing to add elements to the wait set, so the caller had to check this return value and throw or handle the error.
-This error handling should now be done directly on ``add_to_wait_set`` method, throwing if necessary.
-It is not required to return anything if no errors happened.
-Thus, this is a breaking change for downstream uses of ``Waitable``.
+此前，派生自 ``Waitable`` 并重写 ``add_to_wait_set`` 的类，在无法向 wait set 添加元素时会返回 false，因此调用方必须检查返回值并抛出或处理错误。
+现在应直接在 ``add_to_wait_set`` 方法中处理错误，必要时抛出异常。如果没有发生错误，则无需返回任何内容。
+因此，这一变更会影响下游对 ``Waitable`` 的使用，属于破坏性变更。
 
-See `ros2/rclcpp#1612 <https://github.com/ros2/rclcpp/pull/1612>`__ for more details.
+更多详情请参阅 `ros2/rclcpp#1612 <https://github.com/ros2/rclcpp/pull/1612>`__。
 
-``get_notify_guard_condition`` method return type from ``NodeBaseInterface`` class changed
+``NodeBaseInterface`` 类的 ``get_notify_guard_condition`` 方法返回类型发生变化
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Now ``rclcpp`` uses the ``GuardCondition`` class wrapper around ``rcl_guard_condition_t``, so ``get_notify_guard_condition`` returns a reference to the node's ``rclcpp::GuardCondition``.
-Thus, this is a breaking change for downstream uses of ``NodeBaseInterface`` and ``NodeBase``.
+现在，``rclcpp`` 使用 ``GuardCondition`` 类封装 ``rcl_guard_condition_t``，因此 ``get_notify_guard_condition`` 返回对节点 ``rclcpp::GuardCondition`` 的引用。
+因此，这一变更会影响下游对 ``NodeBaseInterface`` 和 ``NodeBase`` 的使用，属于破坏性变更。
 
 See `ros2/rclcpp#1612 <https://github.com/ros2/rclcpp/pull/1612>`__ for more details.
 
-``sleep_until`` and ``sleep_for`` methods added to ``Clock``
+``Clock`` 新增 ``sleep_until`` 和 ``sleep_for`` 方法
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Two new methods were added to allow sleeping on a particular clock in `ros2/rclcpp#1814 <https://github.com/ros2/rclcpp/pull/1814>`__ and `ros2/rclcpp#1828 <https://github.com/ros2/rclcpp/pull/1828>`__.
-``Clock::sleep_until`` will suspend the current thread until the clock reaches a particular time.
-``Clock::sleep_for`` will suspend the current thread until the clock advances a certain amount of time from when the method was called.
-Both methods will wake early if the ``Context`` is shutdown.
+`ros2/rclcpp#1814 <https://github.com/ros2/rclcpp/pull/1814>`__ 和 `ros2/rclcpp#1828 <https://github.com/ros2/rclcpp/pull/1828>`__ 新增了两个方法，允许线程基于指定时钟休眠。
+``Clock::sleep_until`` 会暂停当前线程，直到时钟达到指定时间。
+``Clock::sleep_for`` 会暂停当前线程，直到时钟从调用该方法时起推进指定时长。
+如果 ``Context`` 被关闭，这两个方法都会提前唤醒。
 
 rclcpp_lifecycle
 ^^^^^^^^^^^^^^^^
 
-Active and deactivate transitions of publishers will be triggered automatically
+发布者的激活和停用转换将自动触发
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-Before, users needed to override ``LifecylceNode::on_activate()`` and ``LifecylceNode::on_deactivate()`` and call the similarly named methods on ``LifecyclePublisher`` to make the transition actually happen.
-Now, ``LifecylceNode`` provides a default interface of these methods that already do this.
-See the implementation of the ``lifecycle_talker`` node `here <https://github.com/ros2/demos/tree/humble/lifecycle>`__.
+此前，用户需要重写 ``LifecycleNode::on_activate()`` 和 ``LifecycleNode::on_deactivate()``，并调用 ``LifecyclePublisher`` 中同名方法，才能真正触发状态转换。
+现在，``LifecycleNode`` 为这些方法提供了默认实现，会自动完成上述操作。
+请参阅 `此处 <https://github.com/ros2/demos/tree/humble/lifecycle>`__ 的 ``lifecycle_talker`` 节点实现。
 
 rclpy
 ^^^^^
 
-Managed nodes
+托管节点
 """""""""""""
 
-Lifecycle nodes support was added to rclpy.
-A complete demo can be found `here <https://github.com/ros2/demos/tree/humble/lifecycle_py>`__.
+rclpy 新增了对生命周期节点的支持。完整演示请参阅 `此处 <https://github.com/ros2/demos/tree/humble/lifecycle_py>`__。
 
 ``wait_for_all_acked`` method added to ``Publisher``
 """"""""""""""""""""""""""""""""""""""""""""""""""""
 
-Similar to the feature added to rclcpp.
+与 rclcpp 中新增的同名功能类似。
 
 ``sleep_until`` and ``sleep_for`` methods added to ``Clock``
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""
-Two new methods were added to allow sleeping on a particular clock in `ros2/rclpy#858 <https://github.com/ros2/rclpy/pull/858>`__ and `ros2/rclpy#864 <https://github.com/ros2/rclpy/pull/864>`__.
-``sleep_until`` will suspend the current thread until the clock reaches a particular time.
-``sleep_for`` will suspend the current thread until the clock advances a certain amount of time from when the method was called.
-Both methods will wake early if the ``Context`` is shutdown.
+`ros2/rclpy#858 <https://github.com/ros2/rclpy/pull/858>`__ 和 `ros2/rclpy#864 <https://github.com/ros2/rclpy/pull/864>`__ 新增了两个方法，允许线程基于指定时钟休眠。
+``sleep_until`` 会暂停当前线程，直到时钟达到指定时间。
+``sleep_for`` 会暂停当前线程，直到时钟从调用该方法时起推进指定时长。
+如果 ``Context`` 被关闭，这两个方法都会提前唤醒。
 
 ros1_bridge
 ^^^^^^^^^^^
 
-Since there is no official ROS 1 distribution on Ubuntu Jammy and forward, ``ros1_bridge`` is now compatible with the Ubuntu-packaged versions of ROS 1.
-More details about using ``ros1_bridge`` with Jammy packages are available in :doc:`the how-to guides <../How-To-Guides/Using-ros1_bridge-Jammy-upstream>`.
+由于 Ubuntu Jammy 及之后的版本没有官方 ROS 1 发行版，``ros1_bridge`` 现在兼容通过 Ubuntu 软件包安装的 ROS 1 版本。
+有关在 Jammy 软件包环境中使用 ``ros1_bridge`` 的更多详情，请参阅 :doc:`操作指南 <../How-To-Guides/Using-ros1_bridge-Jammy-upstream>`。
 
 ros2cli
 ^^^^^^^
