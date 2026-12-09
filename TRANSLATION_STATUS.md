@@ -632,3 +632,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `The-ROS2-Project/Contributing/Quality-Guide.rst`：原中文页面省略了多项上游实现步骤。本轮补齐 ament 静态分析的 CMake/package.xml 配置、rclcpp/rclcpp_lifecycle 示例链接；Clang 线程安全分析的实现背景、三种标准库差异、步骤 1—4（数据成员注解、修复警告、私有互斥锁模式、负能力分析）、本地/CI 运行命令；以及 ThreadSanitizer 的前置条件、插桩、条件编译、忽略列表和结果限制。提交：`e45ebae2218e23dc86fdc259c853da908b27019b`。
 
 - `The-ROS2-Project/Governance.rst`：将原先仅含概述的中文页面扩展为完整治理页面，补齐 OSRA、TGC、ROS PMC 职责、会议安排、当前 PMC 成员表、Committer 名单、历任成员、PMC 管理仓库清单、工作组章程/会议/加入方式，以及官方和非官方 ROS 活动日历。成员姓名、组织、GitHub 账号、时区和外部链接保留原样，表格字段及说明文字已翻译。提交：`ce47f3795c0a389de8cdc9f903afcb3a01ecaa48`。
+
+## 2026-12-09 Humble Hawksbill 发行说明扩充
+
+- `Releases/Release-Humble-Hawksbill.rst` 原中文页约 1.9 KB，主要只有平台概要、安装链接和一条 ros2topic 更新。本轮补齐平台交付方式说明、RMW 实现支持表、C++/Python 最低版本要求、各平台 CMake/EmPY/Gazebo/NumPy/OpenCV/OpenSSL/Python/Qt/PCL 依赖版本矩阵。
+- 补齐 Humble 补丁版本 1（2022-11-23）中 ros2topic 的 `now`/`auto` 关键字变化，以及 ament_cmake_gen_version_h、launch、launch_ros、SROS2、Content Filtered Topics、ros2cli、RViz 等新功能说明。
+- 补齐自 Galactic 以来的重要变化：common_interfaces、rmw、rcl、rclcpp、rclcpp_lifecycle、rclpy、ros1_bridge、ros2cli、robot_state_publisher、rosidl_cmake、rviz2、geometry2 和 rosbag2。保留 API 名称、命令行参数、PR 链接及弃用行为说明。
+- 补齐已知问题和 Humble 发行时间线，包括 Ubuntu 22.04 安装风险、ROS 1/ROS 2 apt 仓库冲突、Python setuptools 安装路径问题、分割 bag 播放问题，以及 Alpha、Freeze、Beta、Release Candidate、Distro Freeze 和 GA 日期。
+- 页面当前采用中文正文，技术标识符和表格版本号保持原样。已删除旧页面中简略的重复补丁版本/新功能段落，避免重复标题。需继续通过 Sphinx 检查确认表格、RST 角色和内部链接无警告。
+- 本轮提交：Humble 发行说明主体扩充及去重（以 GitHub main 最新提交记录为准）。构建和 Pages 部署待最新 Actions 验收。
