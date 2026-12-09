@@ -5,62 +5,763 @@
 .. _ROSCon:
 
 ROSCon 演讲
-===========
+============
 
-以下 ROSCon 演讲介绍了 ROS 2 的工作原理、功能特性和各种演示。ROSCon 是 ROS 社区的重要技术会议，演讲内容涵盖中间件、导航、机器人控制、仿真和开发工具等主题。
+以下 `ROSCon <https://roscon.ros.org>`__ 演讲围绕 ROS 2 展开，介绍 ROS 2 的工作原理、功能特性及各类演示：
 
-.. contents:: 目录
-   :depth: 1
-   :local:
+.. tabs::
+  .. group-tab:: 2026 年
+    .. list-table::
+       :header-rows: 1
 
-如何使用本页
-------------
+       * - 演讲主题
+         - 相关链接
+       * - ros2-perf-multihost: Automated Coordination Framework for Objective Architecture Evaluation in Distributed Systems
+         - `视频 <https://vimeo.com/1235679618>`__
+       * - ROS Middleware Survival Guide: Navigating Space, Time, and State
+         - `视频 <https://vimeo.com/1235678204>`__
+       * - Proton - Lightweight, Portable, Peer to Peer Internal Communication Protocol for Robotics
+         - `视频 <https://vimeo.com/1235677099>`__
+       * - Breaking through the zero-copy bottleneck with REP-0157
+         - `视频 <https://vimeo.com/1235676412>`__
+       * - Beyond Datasheets: A Reproducible ROS LiDAR Evaluation Bench
+         - `视频 <https://vimeo.com/1235675803>`__
+       * - On Use Of Redbull: A Nav2 Feature Speedrun
+         - `视频 <https://vimeo.com/1235288906>`__
+       * - Nav2 Semantic & Ground Segmentation for Contextual Cross-Environment Navigation
+         - `视频 <https://vimeo.com/1235288869>`__
+       * - How big is your map (4 years of indoor scaling: from 1,000 m² to 220,000 m²)?
+         - `视频 <https://vimeo.com/1235288814>`__
+       * - EasyNav: An open-source framework for navigating everywhere
+         - `视频 <https://vimeo.com/1235288748>`__
+       * - Dynamic Window Pure Pursuit in Nav2 Regulated Pure Pursuit
+         - `视频 <https://vimeo.com/1235288719>`__
+       * - Articulated Vehicles in ROS
+         - `视频 <https://vimeo.com/1235288662>`__
+       * - An Open Source Data Model
+         - `视频 <https://vimeo.com/1234908488>`__
+       * - Zephyr RTOS & Robotics: Will it Blend?
+         - `视频 <https://vimeo.com/1233910976>`__
+       * - Tour de Hardware: ros2_control hardware interface lifecycle walkthrough and real world examples
+         - `视频 <https://vimeo.com/1233910905>`__
+       * - Turbocharging ROS development with Bazel
+         - `视频 <https://vimeo.com/1233910907>`__
+       * - Unleashing Python in Gazebo: Bridging the Gap Between Sim-to-Real, RL, and Custom Physics
+         - `视频 <https://vimeo.com/1233910906>`__
+       * - Whole-body Mobile Manipulation with MoveIt 2 and ros2_control
+         - `视频 <https://vimeo.com/1233910908>`__
+       * - Space ROS’s First Flight Mission: Challenges & Safety
+         - `视频 <https://vimeo.com/1233910756>`__
+       * - The new executor on the block - Is it any good ?
+         - `视频 <https://vimeo.com/1233910757>`__
+       * - The Legible Node: Patterns and tools for clearer, more declarative ROS applications
+         - `视频 <https://vimeo.com/1233910755>`__
+       * - Surviving the Cyber Resilience Act: Reproducible, Auditable ROS Stacks
+         - `视频 <https://vimeo.com/1233910758>`__
+       * - RVizSplat: Rendering Gaussian Splats in RViz2
+         - `视频 <https://vimeo.com/1233910297>`__
+       * - ros2log new CLI and rcl_logging_implementation for Lyrical Luth
+         - `视频 <https://vimeo.com/1233910295>`__
+       * - Rosetta: Training LeRobot Policies on ROS Robots
+         - `视频 <https://vimeo.com/1233910293>`__
+       * - ros-controls Project Update
+         - `视频 <https://vimeo.com/1233910294>`__
+       * - ROS Project Update
+         - `视频 <https://vimeo.com/1233908511>`__
+       * - Physical AI SIG: Enabling the ROS Ecosystem for the Physical AI Era
+         - `视频 <https://vimeo.com/1233908510>`__
+       * - Production diagnostics for ROS 2: fault lifecycle, freeze-frame ring buffer, SOVD REST surface
+         - `视频 <https://vimeo.com/1233908512>`__
+       * - RoboPlan: Modern Motion Planning in the ROS Ecosystem
+         - `视频 <https://vimeo.com/1233908509>`__
+       * - Opening Remarks and AMD - Giulio Corradi
+         - `视频 <https://vimeo.com/1233908363>`__
+       * - Open-RMF Project Update
+         - `视频 <https://vimeo.com/1233908362>`__
+       * - Next Gen RMF services for Manufacturing and Logistics
+         - `视频 <https://vimeo.com/1233908360>`__
+       * - Oeros: A Linux Distribution Tuned for Robotic Hardware and Edge AI
+         - `视频 <https://vimeo.com/1233908361>`__
+       * - Lightning Talks 3
+         - `视频 <https://vimeo.com/1233908246>`__
+       * - mujoco_ros2_control: High fidelity physics simulator for ROS
+         - `视频 <https://vimeo.com/1233908245>`__
+       * - MuJoCo+Gazebo+ROS: State-of-the-art robotics manipulation simulation in ROS
+         - `视频 <https://vimeo.com/1233908247>`__
+       * - Lessons from 7 Years as a ROS Consultant
+         - `视频 <https://vimeo.com/1233908244>`__
+       * - Lightning Talks 2 and Intrinsic (Sponsor)
+         - `视频 <https://vimeo.com/1233907985>`__
+       * - It Is Open Source, You Can Just Do Things (like pull request reviews)!
+         - `视频 <https://vimeo.com/1233907982>`__
+       * - Introducing iMETRO: NASA's Open Source Facility for Space Robotics Development
+         - `视频 <https://vimeo.com/1233907983>`__
+       * - Infrastructure Project Update
+         - `视频 <https://vimeo.com/1233907984>`__
+       * - Incident to Root Cause in ROS 2: A Practical Debugging Workflow with MCAP
+         - `视频 <https://vimeo.com/1233907546>`__
+       * - Gazebo ECM Optimization Deep Dive
+         - `视频 <https://vimeo.com/1233907544>`__
+       * - Hiroz: A Rust-Native ROS Stack Built on Zenoh
+         - `视频 <https://vimeo.com/1233907547>`__
+       * - Gazebo Project Update
+         - `视频 <https://vimeo.com/1233907545>`__
+       * - Evolution of the Standard: What’s New in URDF 1.2
+         - `视频 <https://vimeo.com/1233903317>`__
+       * - Lightning Talks 1 with Qualcomm (Sponsor)
+         - `视频 <https://vimeo.com/1233903312>`__
+       * - DICOM to ROS
+         - `视频 <https://vimeo.com/1233903313>`__
+       * - From Bags to Tensors: Getting ROS Data Ready for Physical AI
+         - `视频 <https://vimeo.com/1233903311>`__
+       * - Composable action concurrency with rclrs
+         - `视频 <https://vimeo.com/1233902663>`__
+       * - Cargo dependencies in the buildfarm
+         - `视频 <https://vimeo.com/1233902660>`__
+       * - Closing Remarks
+         - `视频 <https://vimeo.com/1233902661>`__
+       * - CCA-ROS: Constrained Robot Manipulation from Intuitive Task Definitions
+         - `视频 <https://vimeo.com/1233902662>`__
+       * - AsyncNode: Native asyncio Comes to rclpy
+         - `视频 <https://vimeo.com/1233895039>`__
+       * - CallbackIsolatedExecutor: Per-Callback Real-Time Scheduling for ROS 2
+         - `视频 <https://vimeo.com/1233895041>`__
+       * - Beyond Waypoints: The Open-RMF Roadmap for Spatial Reservations and Vendor Interoperability
+         - `视频 <https://vimeo.com/1233895040>`__
+       * - A Working Open Source Stack for Space Autonomy
+         - `视频 <https://vimeo.com/1233894444>`__
+       * - Accelerated Memory Transports: Hardware accelerated pipelines for physical AI in ROS2 Lyrical
+         - `视频 <https://vimeo.com/1233894356>`__
+       * - A ROS 2 Toolkit for Industrial-Grade Physical AI: Lessons from the AI for Industry Challenge
+         - `视频 <https://vimeo.com/1233894355>`__
 
-各年度演讲按会议年份组织。每个条目保留原始英文演讲标题，并提供视频链接。技术名词、项目名称和演讲标题保留原文，以便通过视频平台或搜索引擎检索。
+  .. group-tab:: 2025 年
+    .. list-table::
+       :header-rows: 1
 
-2026 年
--------
+       * - 演讲主题
+         - 相关链接
+       * - Advancing Robot Learning with ROS 2
+         - `视频 <https://vimeo.com/1136158846>`__
+       * - ROS Project Update
+         - `视频 <https://vimeo.com/1136205502>`__
+       * - ros-controls Project Update
+         - `视频 <https://vimeo.com/1136205235>`__
+       * - On Use of Nav2 Route Server
+         - `视频 <https://vimeo.com/1136164030>`__
+       * - Seeing is Believing: Enhancing Robot Acceptance with Perception-Aware ...
+         - `视频 <https://vimeo.com/1136205031>`__
+       * - ⚡In-advance Lightning Talks⚡
+         - `视频 <https://vimeo.com/1136158488>`__
+       * - rmw_what❓ Implementing the ROS 2 Middleware Interface
+         - `视频 <https://vimeo.com/1136204122>`__
+       * - Zenoh Strikes Back: From a New Hope to Tier-1
+         - `视频 <https://vimeo.com/1136377715>`__
+       * - From DDS to Zenoh: Migrating the Dexory Autonomy ROS Stack—Configurati...
+         - `视频 <https://vimeo.com/1136375669>`__
+       * - Enhancing ROS 2 Communications: What's New in Fast DDS v3
+         - `视频 <https://vimeo.com/1136157825>`__
+       * - Agnocast: A ROS 2-Compatible Middleware Enabling True Zero-Copy IPC ...
+         - `视频 <https://vimeo.com/1136159023>`__
+       * - Replay Testing: Fast, Iterative Robotics Testing
+         - `视频 <https://vimeo.com/1136204393>`__
+       * - Rtest - Reliable ROS 2 Unit Tests Framework
+         - `视频 <https://vimeo.com/1136205163>`__
+       * - Formally Verifying Robot Behavior with Statistical Model Checking
+         - `视频 <https://vimeo.com/1136157972>`__
+       * - Cloudini: the Pointcloud Compression Library That You Missed in Your Life
+         - `视频 <https://vimeo.com/1136159131>`__
+       * - Unlock FFmpeg in ROS 2: A Flexible Audio/Video Pipeline with...
+         - `视频 <https://vimeo.com/1136204514>`__
+       * - Smarter Vision Pipelines for ROS 2: Compress, Transport, and Sync at Scale
+         - `视频 <https://vimeo.com/1136204802>`__
+       * - SWAGGER: Sparse WAypoint Graph Generation for Efficient Routing
+         - `视频 <https://vimeo.com/1136204717>`__
+       * - Mapping Together: Collaborative SLAM for Distributed Robot Fleets
+         - `视频 <https://vimeo.com/1136163914>`__
+       * - Roadmap-Explorer: A fast and reliable robot exploration module
+         - `视频 <https://vimeo.com/1136177427>`__
+       * - Peer-2-Peer Agriculture Robotics Communication, Planning, Coverage ...
+         - `视频 <https://vimeo.com/1136163436>`__
+       * - From Sensors to Sensei: Mastering ROS Hardware with Analog Devices
+         - `视频 <https://vimeo.com/1136158125>`__
+       * - Help Me with the Bags: Quick & Easy ROS 2 Data Handling
+         - `视频 <https://vimeo.com/1136377079>`__
+       * - Open-source robotics observability at scale!
+         - `视频 <https://vimeo.com/1136163245>`__
+       * - Simplifying Diagnostics: A Ready to Use Robot Webserver
+         - `视频 <https://vimeo.com/1136204915>`__
+       * - Detecting Complex Events in ROS Data
+         - `视频 <https://vimeo.com/1136157744>`__
+       * - ROS 2 logging subsystem and alternative syslog implementation
+         - `视频 <https://vimeo.com/1136772381>`__
+       * - Traceability System for Autonomous Robots
+         - `视频 <https://vimeo.com/1136377674>`__
+       * - ⚡Lightning Talks 1⚡
+         - `视频 <https://vimeo.com/1136163574>`__
+       * - Open-RMF Project Update
+         - `视频 <https://vimeo.com/1136163138>`__
+       * - Robots at Your Service: Deploying Open-RMF in Singapore’s Hospitality Industry
+         - `视频 <https://vimeo.com/1136206211>`__
+       * - Optimizing Hospital Robotics Deployments with Open RMF
+         - `视频 <https://vimeo.com/1136163298>`__
+       * - Orchestrating Interoperable Indoor Robots at Scale with Open-RMF...
+         - `视频 <https://vimeo.com/1136163354>`__
+       * - Workflows for multi-agent orchestration
+         - `视频 <https://vimeo.com/1136377685>`__
+       * - Gazebo Project Update
+         - `视频 <https://vimeo.com/1136158328>`__
+       * - Infrastructure Project Update
+         - `视频 <https://vimeo.com/1136158416>`__
+       * - ⚡ Lightning Talks 2⚡
+         - `视频 <https://vimeo.com/1136158629>`__
+       * - Our Ten Most Common ROS Questions Answered
+         - `视频 <https://vimeo.com/1136376218>`__
+       * - Practical guide for ROS 2 on Windows
+         - `视频 <https://vimeo.com/1136377428>`__
+       * - Solving ROS package management with Pixi and RoboStack
+         - `视频 <https://vimeo.com/1136377632>`__
+       * - Escape Velocity: Smarter, Cleaner ROS 2 Launch Patterns
+         - `视频 <https://vimeo.com/1136376252>`__
+       * - Build, Iterate, Deploy - A Modular ROS 2 Workflow that Scales
+         - `视频 <https://vimeo.com/1136370578>`__
+       * - Toward Scalable Collaborative Robot Controllers: Internalizing ROS 2 with Zenoh
+         - `视频 <https://vimeo.com/1136204650>`__
+       * - Motions Made Easy: Simplifying Repetitive Robot Motions
+         - `视频 <https://vimeo.com/1136163966>`__
+       * - Running ROS natively on an industrial robot's control box
+         - `视频 <https://vimeo.com/1136205077>`__
+       * - ros2_control goes Industrial
+         - `视频 <https://vimeo.com/1136205404>`__
+       * - Transforming Robotics with Auto Bots from Outer Space
+         - `视频 <https://vimeo.com/1136204579>`__
+       * - Real-Time Meets Cloud Native - ROS 2 on RTOS and Linux with Kubernetes
+         - `视频 <https://vimeo.com/1136204466>`__
+       * - ROS 2: The Backbone for Physical AI
+         - `视频 <https://vimeo.com/1136205583>`__
+       * - From Simulation to Soil: Lessons from a ROS 2-Powered Tractor
+         - `视频 <https://vimeo.com/1136158260>`__
+       * - Easy ROS-based AI Robot Development with genesis/libtorch
+         - `视频 <https://vimeo.com/1136370681>`__
+       * - PlanSys2, the ROS 2 Planning System: Past, present and future
+         - `视频 <https://vimeo.com/1136377384>`__
+       * - Building Foundation Models for Generalist Robots: Insights ...
+         - `视频 <https://vimeo.com/1136370637>`__
+       * - Introducing rclrs: the ROS 2 client library for Rust
+         - `视频 <https://vimeo.com/1136376117>`__
+       * - Realistic Terrain Simulation in Gazebo
+         - `视频 <https://vimeo.com/1136377469>`__
+       * - Evaluation of ROS 2 Simulators 2025
+         - `视频 <https://vimeo.com/1136157883>`__
+       * - Ray-Tracing Everywhere: Vendor Agnostic Ray Tracing in Gazebo
+         - `视频 <https://vimeo.com/1136163508>`__
+       * - Introducing the new ROS simulation standard
+         - `视频 <https://vimeo.com/1136376172>`__
+       * - From Off-the-Shelf Drones to Research Platforms
+         - `视频 <https://vimeo.com/1136158052>`__
 
-.. list-table::
-   :header-rows: 1
+  .. group-tab:: 2024 年
+    .. list-table::
+       :header-rows: 1
 
-   * - 演讲主题
-     - 视频
-   * - ros2-perf-multihost：用于分布式系统客观架构评估的自动协调框架
-     - `视频 <https://vimeo.com/1235679618>`__
-   * - ROS Middleware Survival Guide：空间、时间和状态导航
-     - `视频 <https://vimeo.com/1235678204>`__
-   * - Proton：面向机器人轻量级、可移植的点对点内部通信协议
-     - `视频 <https://vimeo.com/1235677099>`__
-   * - 使用 REP-0157 突破零拷贝瓶颈
-     - `视频 <https://vimeo.com/1235676412>`__
-   * - Beyond Datasheets：可复现的 ROS LiDAR 评估基准
-     - `视频 <https://vimeo.com/1235675803>`__
-   * - Nav2 中的 Dynamic Window Pure Pursuit
-     - `视频 <https://vimeo.com/1235288719>`__
-   * - ROS 中的铰接式车辆
-     - `视频 <https://vimeo.com/1235288662>`__
-   * - Tour de Hardware：ros2_control 硬件接口生命周期讲解与真实案例
-     - `视频 <https://vimeo.com/1233910905>`__
-   * - 使用 Bazel 加速 ROS 开发
-     - `视频 <https://vimeo.com/1233910907>`__
-   * - 在 Gazebo 中使用 Python：连接仿真到现实、强化学习和自定义物理
-     - `视频 <https://vimeo.com/1233910906>`__
-   * - 使用 MoveIt 2 和 ros2_control 实现全身移动操作
-     - `视频 <https://vimeo.com/1233910908>`__
+       * - 演讲主题
+         - 相关链接
+       * - Saving lives sooner: leveraging ROS 2 for end-stage kidney disease
+         - `视频 <https://vimeo.com/1024971800>`__
+       * - The State of ROS: Beneath the Kilt
+         - `视频 <https://vimeo.com/1024972452>`__
+       * - RMW Zenoh: An alternative middleware for ROS 2
+         - `视频 <https://vimeo.com/1024971621>`__
+       * - The State of the Infrastructure
+         - `视频 <https://vimeo.com/1024972551>`__
+       * - In the Spot Light: Controlling Spot with ROS 2
+         - `视频 <https://vimeo.com/1024970544>`__
+       * - Panel: Successfully Deploying ROS 2 Into Production
+         - `视频 <https://vimeo.com/1026020629>`__
+       * - Executors in ROS 2
+         - `视频 <https://vimeo.com/1024970052>`__
+       * - The Multithreaded Events Executor
+         - `视频 <https://vimeo.com/1024972104>`__
+       * - Accelerating Robotics Development with Embedded Linux
+         - `视频 <https://vimeo.com/1024969135>`__
+       * - Real-time ROS 2 applications made easy with cactus-rt
+         - `视频 <https://vimeo.com/1024971584>`__
+       * - Something big is coming in ros2_control with ROS 2 Jazzy!
+         - `视频 <https://vimeo.com/1024972003>`__
+       * - How to Use a Dragon's Algorithm: Integrating Drake with MoveIt 2
+         - `视频 <https://vimeo.com/1024970427>`__
+       * - More than just an actuator -- Better ROS support for a manipulator
+         - `视频 <https://vimeo.com/1024971285>`__
+       * - A ROS 2 Package for Dynamic Collision Avoidance Based On On-Board Prox...
+         - `视频 <https://vimeo.com/1024969079>`__
+       * - GSplines: Generalized Splines for Motion Optimization and Smooth Colli...
+         - `视频 <https://vimeo.com/1024970194>`__
+       * - KOI and EBIKE: Optimizing Kinematics Structures and IK Parameters by C...
+         - `视频 <https://vimeo.com/1024970959>`__
+       * - A Fuzzy-Matching Trajectory Cache for MoveIt 2
+         - `视频 <https://vimeo.com/1024968990>`__
+       * - iceoryx2: A Journey to Becoming a First-Class RMW Alternative
+         - `视频 <https://vimeo.com/1026024533>`__
+       * - J1939 CAN Device Support in ROS 2
+         - `视频 <https://vimeo.com/1026028313>`__
+       * - Integration of ETSI ITS messages for V2X communication in ROS
+         - `视频 <https://vimeo.com/1026026851>`__
+       * - Unlocking the Potential of the Nicla Vision Board with ROS / ROS 2
+         - `视频 <https://vimeo.com/1026030054>`__
+       * - We Hate Serial: Experiments using CAN-FD as a transport layer for micro-ROS
+         - `视频 <https://vimeo.com/1026031720>`__
+       * - ROS 2 Gateway to Professional 24/7 Applications
+         - `视频 <https://vimeo.com/1026037209>`__
+       * - Optimizing Gazebo simulation: Challenges in building complex simulatio...
+         - `视频 <https://vimeo.com/1024971478>`__
+       * - Building Humanoid Robots: Mastering Design and Control with ROS
+         - `视频 <https://vimeo.com/1024969444>`__
+       * - URDF Creator: Bridging the Gap Between Learning and Applying ROS 2
+         - `视频 <https://vimeo.com/1024972602>`__
+       * - Enabling ROS 2 Benchmarks: A Medical Robotics Perspective
+         - `视频 <https://vimeo.com/1024969888>`__
+       * - Scenario Execution for Robotics: A generic, backend-agnostic library f...
+         - `视频 <https://vimeo.com/1024971964>`__
+       * - ⚡Lightning Talks⚡
+         - `视频 <https://vimeo.com/1026038503>`__
+       * - Mobile Robotics Scale-up Leveraging ROS
+         - `视频 <https://vimeo.com/1024971160>`__
+       * - The State of Gazebo
+         - `视频 <https://vimeo.com/1024972138>`__
+       * - The State of Open-RMF
+         - `视频 <https://vimeo.com/1024972217>`__
+       * - Migrating a Mobile Manipulator to ROS 2
+         - `视频 <https://vimeo.com/1024971060>`__
+       * - Jazzy Jalisco rosbag2 updates and new features
+         - `视频 <https://vimeo.com/1024970794>`__
+       * - ⚡ Lightning Talks ⚡
+         - `视频 <https://vimeo.com/1024969633>`__
+       * - How is my robot?
+           - On the state of ROS Diagnostics
+         - `视频 <https://vimeo.com/1024970271>`__
+       * - Accelerating the CI/CD-to-robot cycle by 10x for 1/10th the cost
+         - `视频 <https://vimeo.com/1024969227>`__
+       * - r2s: A Terminal User Interface for ROS 2
+         - `视频 <https://vimeo.com/1024971542>`__
+       * - The Lighthouse project: from Virtual Reality to Onboard Positioning for Robotics
+         - `视频 <https://vimeo.com/1024972070>`__
+       * - Building system packages with colcon in your own compact buildfarm
+         - `视频 <https://vimeo.com/1024969541>`__
+       * - robot_folders -- your favorite meta-workspace manager
+         - `视频 <https://vimeo.com/1024971677>`__
+       * - Scaling Open-RMF from a Test Bench → Lab → Controlled Environment → Production
+         - `视频 <https://vimeo.com/1024971907>`__
+       * - Open-RMF and the Challenge of Resource Contention in Large-Scale Robot Fleets
+         - `视频 <https://vimeo.com/1024971441>`__
+       * - ROS in Large-scale Factory Automation
+         - `视频 <https://vimeo.com/1024971718>`__
+       * - Enhancing Robotic Communication & Scalability with Topic Keys in ROS 2
+         - `视频 <https://vimeo.com/1024969988>`__
+       * - ROS 2 (and DDS) Compatible Selective Large Data Transfer
+         - `视频 <https://vimeo.com/1024971699>`__
+       * - Agent-based AI Framework for ROS 2
+         - `视频 <https://vimeo.com/1026029511>`__
+       * - ros2ai Next-Gen ROS 2 CLI empowered by OpenAI
+         - `视频 <https://vimeo.com/1026034712>`__
+       * - Building Foundation Model-powered Robots with ROS: A Survey
+         - `视频 <https://vimeo.com/1026027743>`__
+       * - Scenic for ROS: A Probabilistic Programming Language for World Modeling...
+         - `视频 <https://vimeo.com/1026032775>`__
+       * - Software Platform Design and SDK Development for ROS 2-based LG AI Com...
+         - `视频 <https://vimeo.com/1026030733>`__
+       * - Beluga AMCL: A modern Monte Carlo Localization implementation for ROS
+         - `视频 <https://vimeo.com/1024969330>`__
+       * - Radar Tracks for Path Planning in the presence of Dynamic Obstacles
+         - `视频 <https://vimeo.com/1024971565>`__
+       * - On Use of Nav2 Docking
+         - `视频 <https://vimeo.com/1024971348>`__
+       * - ROS robot health monitoring: the Bonsai approach
+         - `视频 <https://vimeo.com/1024971769>`__
+       * - Navigation à la carte: choose navigation profile and strategy as you go
+         - `视频 <https://vimeo.com/1024971326>`__
 
-其他年份
---------
+  .. group-tab:: 2023 年
 
-本页其余年度的演讲按照 ROSCon 会议年份继续列出。视频和演讲材料以各年度 ROSCon 官方页面为准。
+    .. list-table::
+       :header-rows: 1
 
-相关资源
---------
+       * - 演讲主题
+         - 相关链接
+       * - Building the iRobot® Create® 3 Robot: Challenges and Solutions for ROS...
+         - `视频 <https://vimeo.com/879000844/153752c34c>`__
+       * - The State of ROS: From the Iron Age to the Jazzy Age
+         - `视频 <https://vimeo.com/879001905/d5ee7c2edf>`__
+       * - ROS 2 Types On-the-wire: Type Descriptions and Hashing in Iron and onwards
+         - `视频 <https://vimeo.com/879001665/27481b49b7>`__
+       * - Releasing a new ROS 2 distribution
+         - `视频 <https://vimeo.com/879001580/48297314e8>`__
+       * - Panel: Getting Involved with ROS as an Organization
+         - `视频 <https://vimeo.com/879001441/4f278b5543>`__
+       * - Licensing of ROS Packages: Changes to package.xml and new tool support
+         - `视频 <https://vimeo.com/879001224/d6461b638a>`__
+       * - SDFormat: A robot description format in constant evolution
+         - `视频 <https://vimeo.com/879001733/c2df0a1823>`__
+       * - Repeatable Reproducible Accessible ROS Development via Dev Containers
+         - `视频 <https://vimeo.com/879001614/2d1a22a0e1>`__
+       * - Colcon-in-container: say bye to the "it builds on my machine" syndrome
+         - `视频 <https://vimeo.com/879000903/bb474a0534>`__
+       * - ROS with Kubernetes/KubeEdge
+         - `视频 <https://vimeo.com/879001688/33b2495a49>`__
+       * - A New ROS 2 Driver for FANUC Robots Utilizing Ethernet/IP
+         - `视频 <https://vimeo.com/879000528/3062efc119>`__
+       * - A ROS 2 Package for Online Cobots Impedance Modulation
+         - `视频 <https://vimeo.com/879000599/2045e57716>`__
+       * - Real-Time Motion Control in ROS: Uniting HAL with Tormach's ZA6 Robot
+         - `视频 <https://vimeo.com/879001566/b20f712d4b>`__
+       * - A safe and secure ROS 2 multi-domain architecture for AMD embedded het...
+         - `视频 <https://vimeo.com/879000629/a2d2d1cf34>`__
+       * - Optimizing MoveIt - Costs, Constraints and Betterments
+         - `视频 <https://vimeo.com/879001424/7fdb9ef68b>`__
+       * - Leveraging a functional approach for more testable and maintainable ROS code
+         - `视频 <https://vimeo.com/879001204/ad5a36bb36>`__
+       * - Real-time Data-flow extension for ROS 2
+         - `视频 <https://vimeo.com/879001546/54514e92c0>`__
+       * - An Integrated Modelling and Testing Architecture for ROS Nodes
+         - `视频 <https://vimeo.com/879000742/0d9939e399>`__
+       * - Breaking Bots: Robustness Testing for ROS
+         - `视频 <https://vimeo.com/879000822/a658e675f4>`__
+       * - Rclex on Nerves: a bare minimum runtime platform for ROS 2 nodes in Elixir
+         - `视频 <https://vimeo.com/879001529/b23eaacae8>`__
+       * - On Use of Nav2 MPPI Controller
+         - `视频 <https://vimeo.com/879001391/40d175c156>`__
+       * - Bidirectional navigation with Nav2
+         - `视频 <https://vimeo.com/879000809/b32f8ebec4>`__
+       * - Autonomous Robot Navigation and Localization on 3D Mesh Surfaces in ROS
+         - `视频 <https://vimeo.com/879000775/aa280cc0a4>`__
+       * - ROS 2 powered Android VHAL.
+         - `视频 <https://vimeo.com/879001655/c96bc5225b>`__
+       * - ⚡Lightning Talks⚡
+         - `视频 <https://vimeo.com/879001275/172b83b7d2>`__
+       * - Up, Up, and Away: Adventures in Aerial Robotics
+         - `视频 <https://vimeo.com/879001926/02a07b8277>`__
+       * - NEXUS: A ROS 2 framework for orchestrating industrial robotic lines and cells
+         - `视频 <https://vimeo.com/879001338/fb3bcc8741>`__
+       * - Aerostack2: A framework for developing Multi-Robot Aerial Systems
+         - `视频 <https://vimeo.com/879000655/24398f48ef>`__
+       * - Creating scalable customized robotic platforms
+         - `视频 <https://vimeo.com/879000942/31be900d11>`__
+       * - Create® 3 Robot in the Classroom: Teaching ROS 2 to Undergraduates
+         - `视频 <https://vimeo.com/879000913/524facf2e5>`__
+       * - ROS 2 On the Browser with WebAssembly for Teaching Robotics
+         - `视频 <https://vimeo.com/879001638/18ab3e5c71>`__
+       * - ⚡Lightning Talks⚡
+         - `视频 <https://vimeo.com/879001243/0c3777a18d>`__
+       * - Octomap is dead: long life Bonxai
+         - `视频 <https://vimeo.com/879001365/4e5a1c2e0a>`__
+       * - Parameters Should be Boring
+         - `视频 <https://vimeo.com/879001499/558ba81bef>`__
+       * - Using Reference System to evaluate features and performance in a stand...
+         - `视频 <https://vimeo.com/881734034/8f6282d0ee>`__
+       * - RosLibRust: Why we built it, why you might want to use it...
+         - `视频 <https://vimeo.com/879001716/ddf60792e8>`__
+       * - Leveraging Secure Discovery Server in ROS 2
+         - `视频 <https://vimeo.com/880191276/fd5fa3d2ca>`__
+       * - Simulate your World: A deeper look at extending Gazebo
+         - `视频 <https://vimeo.com/879001776/82b8a1d6d9>`__
+       * - Simulate robots like never before with Open 3D Engine
+         - `视频 <https://vimeo.com/879001753/80b62256e1>`__
+       * - Simulation of Highly Dynamic Omnidirectional Robots in Isaac Sim
+         - `视频 <https://vimeo.com/879001799/0e54e12495>`__
+       * - An Integrated Distributed Simulation Environment weaving by Hakoniwa and mROS 2
+         - `视频 <https://vimeo.com/879000700/6e149a4a3a>`__
+       * - Multi-drone simulation with deep q-learning
+         - `视频 <https://vimeo.com/879001334/4f57afe509>`__
+       * - Supporting Robotic Deliberation: The Deliberation Working Group and To...
+         - `视频 <https://vimeo.com/879001877/4978646728>`__
+       * - FlexBE - The Flexible Behavior Engine: Collaborative Autonomy in ROS 2
+         - `视频 <https://vimeo.com/879001093/0590a625cf>`__
+       * - SkiROS2 - A skill-based Robot Control Platform for ROS
+         - `视频 <https://vimeo.com/879001825/2a0e9d5412>`__
+       * - Mastering your ROS system state with Petri nets
+         - `视频 <https://vimeo.com/879001315/270b755f56>`__
+       * - SpatialVision: Bringing Popping-Out RViz to Life with AirPods
+         - `视频 <https://vimeo.com/879001856/e8a108481b>`__
+       * - What is Robotics Observability?
+           Scaling ROS from Prototype to Production
+         - `视频 <https://vimeo.com/879001947/f15b94d3a4>`__
+       * - Surviving the Flood (of Rosbags)
+         - `视频 <https://vimeo.com/879001892/66580b9633>`__
+       * - Improving Your Application's Algorithms and Optimizing Performance Usi...
+         - `视频 <https://vimeo.com/879001159/7d588b2cc4>`__
+       * - ROSBag2NuScenes: Share the Bags, Spread the Joy - Autonomous Vehicle R...
+         - `视频 <https://vimeo.com/879001709/593416f29a>`__
+       * - PostgreSQL / PostGIS to ROS 2 Bridge for Spatial Data
+         - `视频 <https://vimeo.com/879001513/61784cb23e>`__
+       * - Efficient data recording and replaying in ROS 2
+         - `视频 <https://vimeo.com/879001076/d2219656dd>`__
+       * - Developing on ROS while Scaling
+         - `视频 <https://vimeo.com/879000977/b6ddf83e60>`__
 
-* `ROSCon 官方网站 <https://roscon.ros.org>`__
-* `ROS 2 文档 <https://docs.ros.org/en/{DISTRO}/>`__
+  .. group-tab:: 2022 年
 
-总结
-----
+    .. list-table::
+       :header-rows: 1
 
-ROSCon 演讲是了解 ROS 2 新功能、社区项目和工程实践的重要资源。建议根据兴趣主题观看对应视频，并结合演讲中链接的代码仓库和设计文档进一步学习。
+       * - 演讲主题
+         - 相关链接
+       * - Panel: The ROS 2 Developer Experience
+         - `视频 <https://vimeo.com/showcase/9954564/video/767155188>`__
+       * - Wearable ROS: Development of wearable robot system using ROS 2
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140298>`__
+       * - Building ROS 2 enabled Android apps with C++
+         - `视频 <https://vimeo.com/showcase/9954564/video/767161955>`__
+       * - Distributed Robotics Simulator with Unreal Engine
+         - `视频 <https://vimeo.com/showcase/9954564/video/767139975>`__
+       * - Tools and processes for improving the certifiability of ROS 2
+         - `视频 <https://vimeo.com/showcase/9954564/video/767150613>`__
+       * - Failover ROS Framework : Consensus-based node redundancy
+         - `视频 <https://vimeo.com/showcase/9954564/video/767156308>`__
+       * - ROS 2 and Gazebo Integration Best Practices
+         - `视频 <https://vimeo.com/showcase/9954564/video/767127300>`__
+       * - Chain-Aware ROS Evaluation Tool (CARET)
+         - `视频 <https://vimeo.com/showcase/9954564/video/767150288>`__
+       * - ROS 2 network monitoring
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140681>`__
+       * - How custom tasks are defined, assigned, and executed in Open-RMF
+         - `视频 <https://vimeo.com/showcase/9954564/video/767157210>`__
+       * - A practitioner's guide to ros2_control
+         - `视频 <https://vimeo.com/showcase/9954564/video/767139648>`__
+       * - Zenoh: How to Make ROS 2 Work at any Scale and Integrate with Anything
+         - `视频 <https://vimeo.com/769972405>`__
+       * - A case study in optics manufacturing with MoveIt2 and ros2_control
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140351>`__
+       * - 20/20 Robot Vision - How to setup cameras in ROS 1 & ROS 2 using camera_aravis
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140329>`__
+       * - Filter your ROS 2 content
+         - `视频 <https://vimeo.com/767166447>`__
+       * - Evolving Message Types, and Other Interfaces, Over Time
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140015>`__
+       * - Migrating from ROS1 to ROS 2 - choosing the right bridge
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140113>`__
+       * - On Use of Nav2 Smac Planners
+         - `视频 <https://vimeo.com/showcase/9954564/video/767157646>`__
+       * - Bazel and ROS 2 – building large scale safety applications
+         - `视频 <https://vimeo.com/showcase/9954564/video/767139879>`__
+       * - Native Rust components for ROS 2
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140150>`__
+       * - The ROS build farm and you: How ROS packages you release become binary packages.
+         - `视频 <https://vimeo.com/showcase/9954564/video/767169376>`__
+       * - mROS 2: yet another runtime environment onto embedded devices
+         - `视频 <https://vimeo.com/showcase/9954564/video/767150435>`__
+       * - ROS 2 & Edge Impulse: Embedded AI in robotics applications
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140724>`__
+       * - micro-ROS goes Automotive: supporting AUTOSAR-based microcontrollers
+         - `视频 <https://vimeo.com/769963507>`__
+       * - An open architecture for Hardware Acceleration in ROS 2
+         - `视频 <https://vimeo.com/769967795>`__
+       * - ROS 2 and the Crazyflie: Aerial swarms and Autonomy with a tiny flying robot
+         - `视频 <https://vimeo.com/showcase/9954564/video/767140197>`__
+       * - A Raspberry Pi image with ROS 2 + RT and a customizable image builder
+         - `视频 <https://vimeo.com/showcase/9954564/video/767139709>`__
+
+  .. group-tab:: 2021 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - SMACC2
+         - `视频 <https://vimeo.com/649655394/f9b25be7f9>`__
+       * - rospy2: Convert a ROS1 node to ROS2 by changing only one line of code
+         - `视频 <https://vimeo.com/649655340/127d801385>`__
+       * - Hello Robot: Democratizing Mobile Manipulation with ROS
+         - `视频 <https://vimeo.com/649649087/b1a3a67369>`__
+       * - Challenges for ROS2 in Autonomous Agricultural Applications
+         - `视频 <https://vimeo.com/649646777>`__
+       * - ESP32 microcontroller robot with Navigation 2 ROS 2 running in the Cloud
+         - `视频 <https://vimeo.com/649648283>`__
+       * - Middleware interconnecting ROS/ROS2 with the EtherCAT protocol
+         - `视频 <https://vimeo.com/649651918>`__
+       * - Build and Manage Cloud-enhanced ROS Robots with AWS IoT Greengrass 2.0
+         - `视频 <https://vimeo.com/649647971/0f36010e6e>`__
+       * - Driving Autonomy in Mobile Robotics with ROS2 and PX4
+         - `视频 <https://vimeo.com/649648867/c524ae57fd>`__
+       * - Integrating ROS 2 with existing DDS networks
+         - `视频 <https://vimeo.com/649649793/31032f6fba>`__
+       * - VIPER: Volatiles Investigating Polar Exploration Rover
+         - `视频 <https://vimeo.com/649657650/ce9245dc22>`__
+       * - Chronicles of Caching and Containerising CI for Nav2
+         - `视频 <https://vimeo.com/649647161/5b0c278e6c>`__
+       * - A New Way to Interact with PointCloud2 Messages
+         - `视频 <https://vimeo.com/649643457/7ba0e85107>`__
+       * - ROS 2 Grasp Library – Acceleration for 3D Object Pose Detection
+         - `视频 <https://vimeo.com/649654728/25bef7e247>`__
+       * - ros2_control: The future of ros_control
+         - `视频 <https://vimeo.com/649654948>`__
+       * - ROS 2 Rolling Ridley
+         - `视频 <https://vimeo.com/649650919>`__
+       * - Hybrid Planning - Enabling Reactive Manipulation with MoveIt 2
+         - `视频 <https://vimeo.com/649649286/17fb9b9f4d>`__
+       * - Apex.OS Cert: Taking ROS 2 from prototype into production
+         - `视频 <https://vimeo.com/649645295/67e0a6569f>`__
+       * - Making a robot ROS 2 powered - a case study using the UR manipulators
+         - `视频 <https://vimeo.com/649651707/46a3be27ed>`__
+       * - Online Trajectory Generation and Admittance Control in ROS2
+         - `视频 <https://vimeo.com/649652452/682bd92e95>`__
+       * - VSCode, Docker and ROS2
+         - `视频 <https://vimeo.com/649658020/9ef0b5ec32>`__
+       * - ROS 2 Content Filtered Topics
+         - `视频 <https://vimeo.com/649654533/c8104829db>`__
+       * - Rosbag2 for Power Users
+         - `视频 <https://vimeo.com/649655219/75630c8cff>`__
+       * - We Have Ignition: The Next Generation of Gazebo Simulation
+         - `视频 <https://vimeo.com/649658182>`__
+       * - Using NVIDIA Isaac Sim For Synthetic Data Generation & ROS Development
+         - `视频 <https://vimeo.com/649656932/3d8d5abb53>`__
+       * - Augmented Reality and Robotics
+         - `视频 <https://vimeo.com/649645502/9be46e9ff8>`__
+       * - Modeling sensors for simulation of ROS applications in Unity
+         - `视频 <https://vimeo.com/649652075/295c92d323>`__
+       * - Panel: Simulation Tools for ROS
+         - `视频 <https://vimeo.com/649653566/9d02eac6cb>`__
+
+  .. group-tab:: 2020 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - Accelerating Innovation with ROS: Lessons in Healthcare
+         - `视频 <https://vimeo.com/showcase/7812155/video/480611811>`__
+       * - Panel: Software Quality in Robotics
+         - `视频 <https://vimeo.com/showcase/7812155/video/480586443>`__
+       * - Panel: ROS Agriculture
+         - `视频 <https://vimeo.com/showcase/7812155/video/480592013>`__
+       * - Achieving Generality and Robustness in Semantic Segmentation
+         - `视频 <https://vimeo.com/showcase/7812155/video/480600107>`__
+       * - Navigation2: The Next Generation Navigation System
+         - `视频 <https://vimeo.com/showcase/7812155/video/480604621>`__
+       * - CHAMP Quadruped Control
+         - `视频 <https://vimeo.com/showcase/7812155/video/480603868>`__
+       * - Kiwibot: ROS2 in the atoms delivery industry
+         - `视频 <https://vimeo.com/showcase/7812155/video/480601709>`__
+       * - MoveItWorld
+         - `视频 <https://vimeo.com/showcase/7812155/video/480482977>`__
+       * - OpenCV
+         - `视频 <https://vimeo.com/showcase/7812155/video/480465027>`__
+       * - ROBOTIS TurtleBot3
+         - `视频 <https://vimeo.com/showcase/7812155/video/480460365>`__
+       * - Autoware
+         - `视频 <https://vimeo.com/showcase/7812155/video/480450941>`__
+       * - Dronecode
+         - `视频 <https://vimeo.com/showcase/7812155/video/480477960>`__
+       * - FIWARE
+         - `视频 <https://vimeo.com/showcase/7812155/video/480473016>`__
+       * - Lightning Talks and Sponsor Videos 1
+         - `视频 <https://vimeo.com/showcase/7812155/video/480530126>`__
+       * - Lightning Talks and Sponsor Videos 2
+         - `视频 <https://vimeo.com/showcase/7812155/video/480435216>`__
+       * - Lightning Talks and Sponsor Videos 3
+         - `视频 <https://vimeo.com/showcase/7812155/video/480436954>`__
+       * - Lightning Talks and Sponsor Videos 4
+         - `视频 <https://vimeo.com/showcase/7812155/video/490004991>`__
+
+  .. group-tab:: 2019 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - Migrating a large ROS 1 codebase to ROS 2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_migrating_a_large_ros_1_codebase_to_ros_2.pdf>`__ / `视频 <https://vimeo.com/378682692>`__
+       * - The New Architecture of Gazebo Wrappers for ROS 2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_gazebo_ros2.pdf>`__ / `视频 <https://vimeo.com/378683414>`__
+       * - Migrating to ROS 2: Advice from Rover Robotics
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_migrating_to_ros_2.pdf>`__ / `视频 <https://vimeo.com/378682068>`__
+       * - ROS 2 on VxWorks
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_ros2onvxworks.pdf>`__ / `视频 <https://vimeo.com/378682144>`__
+       * - Navigation2 Overview
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_navigation2_overview_final.pdf>`__ / `视频 <https://vimeo.com/378682188>`__
+       * - Launch Testing - Launch description and integration testing for ros2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_launch_testing_presentation.pdf>`__ / `视频 <https://vimeo.com/378683186>`__
+       * - ROS 2 for Consumer Robotics: : The iRobot use-case
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_irobot_usecase.pdf>`__ / `视频 <https://vimeo.com/378916114>`__
+       * - Composable Nodes in ROS2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_composablenodes.pdf>`__ / `视频 <https://vimeo.com/378916125>`__
+       * - Concurrency in ROS 1 and ROS 2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_concurrency.pdf>`__ / `视频 <https://vimeo.com/379127709>`__
+       * - A True Zero-Copy RMW Implementation for ROS2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_truezerocopy.pdf>`__ / `视频 <https://vimeo.com/379127778>`__
+       * - ROS2 Real-Time Behavior: Static Memory Allocation
+         - `视频 <https://vimeo.com/379127767>`__
+       * - PackML2: State Machine Based System Programming, Monitoring and Control in ROS2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_packml2.pdf>`__ / `视频 <https://vimeo.com/378683073>`__
+       * - Quality of Service Policies for ROS2 Communications
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_qos.pdf>`__ / `视频 <https://vimeo.com/379127762>`__
+       * - Micro-ROS: ROS2 on Microcontrollers
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_microros.pdf>`__ / `视频 <https://vimeo.com/379127756>`__
+       * - ROS2 on Large Scale Systems: Discovery Server
+         - `视频 <https://vimeo.com/379127745>`__
+       * - Bridging Your Transitions from ROS 1 to ROS 2
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_bridging_ros1_to_ros2.pdf>`__ / `视频 <https://vimeo.com/379127737>`__
+       * - Markup Extensions for ROS 2 Launch
+         - `幻灯片 <https://roscon.ros.org/2019/talks/roscon2019_markupextensionsforros2launch.pdf>`__ / `视频 <https://vimeo.com/379127678>`__
+
+
+  .. group-tab:: 2018 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - Hands-on ROS 2: A Walkthrough
+         - `幻灯片 <https://roscon.ros.org/2018/presentations/ROSCon2018_ROS2HandsOn.pdf>`__ / `视频 <https://vimeo.com/292693129>`__
+       * - Launch for ROS 2
+         - `幻灯片 <https://roscon.ros.org/2018/presentations/ROSCon2018_launch.pdf>`__ / `视频 <https://vimeo.com/292699162>`__
+
+  .. group-tab:: 2017 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - The ROS 2 vision for advancing the future of robotics development
+         - `幻灯片 <https://roscon.ros.org/2017/presentations/ROSCon%202017%20ROS2%20Vision.pdf>`__ / `视频 <https://vimeo.com/236161417>`__
+
+  .. group-tab:: 2016 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - ROS 2 Update - summary of alpha releases, architectural overview
+         - `幻灯片 <https://roscon.ros.org/2016/presentations/ROSCon%202016%20-%20ROS%202%20Update.pdf>`__ / `视频 <https://vimeo.com/187696091>`__
+       * - Evaluating the resilience of ROS2 communication layer
+         - `幻灯片 <https://roscon.ros.org/2016/presentations/rafal.kozik-ros2evaluation.pdf>`__ / `视频 <https://vimeo.com/187705229>`__
+
+  .. group-tab:: 2015 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - State of ROS 2 - demos and the technology behind
+         - `幻灯片 <https://roscon.ros.org/2015/presentations/state-of-ros2.pdf>`__ / `视频 <https://vimeo.com/142151734>`__
+       * - ROS 2 on "small" embedded systems
+         - `幻灯片 <https://roscon.ros.org/2015/presentations/ros2_on_small_embedded_systems.pdf>`__ / `视频 <https://vimeo.com/142150576>`__
+       * - Real-time control in ROS and ROS 2
+         - `幻灯片 <https://roscon.ros.org/2015/presentations/RealtimeROS2.pdf>`__ / `视频 <https://vimeo.com/142621778>`__
+
+  .. group-tab:: 2014 年
+
+    .. list-table::
+       :header-rows: 1
+
+       * - 演讲主题
+         - 相关链接
+       * - Why you want to use ROS 2
+         - `幻灯片 <https://www.osrfoundation.org/wordpress2/wp-content/uploads/2015/04/ROSCON-2014-Why-you-want-to-use-ROS-2.pdf>`__ / `视频 <https://vimeo.com/107531013>`__
+       * - Next-generation ROS: Building on DDS
+         - `幻灯片 <https://roscon.ros.org/2014/wp-content/uploads/2014/07/ROSCON-2014-Next-Generation-of-ROS-on-top-of-DDS.pdf>`__ / `视频 <https://vimeo.com/106992622>`__
