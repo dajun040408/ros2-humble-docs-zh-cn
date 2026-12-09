@@ -619,3 +619,10 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 发现原文引用的 3 张图片在本地仓库缺失，已从 ROS 2 Humble 上游恢复：`intra-process-demo-pipeline-single-window.png`、`intra-process-demo-pipeline-two-windows-copy.png`、`intra-process-demo-pipeline-inter-process.png`。图片恢复提交：`e9604cde54c5908796f3814fa26acf7d2d10f773`。
 - 正文翻译提交：`1a08382cff3c22971f736028102051b3471adbc8`、`1c5ffda7d22c297efe816e7f1b73c8d130ad2c21`。图片资源现已补齐，页面中剩余英文仅为历史 redirect 标识符及代码/命令/API 名称。
 - 本页引用的 3 张图片均已补入 `source/Tutorials/Demos/images/`。需由最新 GitHub Actions 确认 Sphinx 构建、图片解析和 GitHub Pages 部署成功后，才算线上验收完成。
+
+## 2026-12-09 Humble Hawksbill 发行说明与完整变更日志审校
+
+- `Releases/Release-Humble-Hawksbill.rst`：继续补齐平台支持说明、Tier 1/2/3 平台名称、RMW 支持表中的平台/架构字段、依赖项表格标签、包管理器名称、rcl 结构体后缀变更说明、rclcpp/rclpy 方法标题、launch_ros 新增 action 标题及 REP 2001 脚注。发行说明对照上游检查为 113 个标题层级、27 个代码块和 3 组 tabs，均与上游数量一致。相关提交：`d26a9db3b77fdf9450c9d4db5f57737dad084a31`、`bb6aa101b2af9bb1562d7da3102f45ab02ee8088`、`bb349c5b2a3450a8506417ea39590714df1fe01c`。
+- `Releases/Humble-Hawksbill-Complete-Changelog.rst` 与 `Humble-Changelog-Parts/part-001.rst` 至 `part-033.rst`：复核完整变更日志的 33 个分片文件均已存在，并被主页面 include；内容覆盖按功能包组织的版本变更、缺陷修复、新功能、依赖更新和贡献者。对全部 33 个分片按英文长句进行抽查，未发现未翻译的英文说明句；功能包名称、API、PR/Issue 编号、链接及贡献者姓名保留原样。
+- 官方完整变更日志包含 284 个标题层级；本地已采用 33 个 RST 分片承载逐包变更记录，避免将 316 KB 内容全部塞入单一 RST 文件。主页面导航和 include 结构均已保留。
+- 本轮属于内容补译和结构审校；最新 release 文档提交仍需通过 GitHub Actions 的 Sphinx 构建、链接诊断和 Pages 部署验收。
