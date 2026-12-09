@@ -199,12 +199,12 @@ ament_cmake_gen_version_h
 launch
 ^^^^^^
 
-Scoping environment variables in group actions
+在 group action 中限定环境变量作用域
 """"""""""""""""""""""""""""""""""""""""""""""
 
-Similar to launch configurations, now by default, the state of environment variables are scoped to group actions.
+与 launch 配置类似，现在环境变量的状态默认也限定在 group action 的作用域内。
 
-For example, in the following launch files the executed processe will echo the value ``1`` (before Humble it would echo ``2``):
+例如，在以下启动文件中，执行的进程将输出 ``1``（在 Humble 之前会输出 ``2``）：
 
 .. tabs::
 
@@ -236,32 +236,33 @@ For example, in the following launch files the executed processe will echo the v
                 launch.actions.ExecuteProcess(cmd=['echo', '$FOO'], output='screen', shell=True),
             ])
 
-If you would like disable scoping for launch configurations and and environment variables you can set the ``scoped`` argument (or attribute) to false.
+如果希望关闭 launch 配置和环境变量的作用域限制，可以将 ``scoped`` 参数（或属性）设置为 ``false``。
 
-Related PR: `ros2/launch#601 <https://github.com/ros2/launch/pull/601>`_
+相关 PR：`ros2/launch#601 <https://github.com/ros2/launch/pull/601>`_
 
 launch_pytest
 """""""""""""
 
-We've added a new package, ``launch_pytest``, that acts as an alternative to ``launch_testing``.
-``launch_pytest`` is a simple pytest plugin that provides pytest fixtures to manage the lifetime of a launch service.
+新增了一个软件包 ``launch_pytest``，作为 ``launch_testing`` 的替代方案。
 
-Check out the `package README for details and examples. <https://github.com/ros2/launch/tree/humble/launch_pytest>`_
+``launch_pytest`` 是一个简单的 pytest 插件，提供 pytest fixtures，用于管理 launch service 的生命周期。
 
-Related PR: `ros2/launch#528 <https://github.com/ros2/launch/pull/528>`_
+详情和示例请参阅`该软件包的 README <https://github.com/ros2/launch/tree/humble/launch_pytest>`_。
 
-Allow matching target actions with a callable
+相关 PR：`ros2/launch#528 <https://github.com/ros2/launch/pull/528>`_
+
+允许使用可调用对象匹配目标 action
 """""""""""""""""""""""""""""""""""""""""""""
 
-Event handlers that take a target action object to match can now also take a callable instead to do the matching.
+以前，事件处理器需要接收目标 action 对象进行匹配；现在也可以接收可调用对象来执行匹配。
 
-Related PR: `ros2/launch#540 <https://github.com/ros2/launch/pull/540>`_
+相关 PR：`ros2/launch#540 <https://github.com/ros2/launch/pull/540>`_
 
-Access to math module when evaluating Python expressions
+计算 Python 表达式时可以访问 math 模块
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-Inside ``PythonExpression`` substitutions (``eval``) we can now use symbols from Python's math module.
-For example,
+现在，在 ``PythonExpression`` 替换（``eval``）中可以使用 Python ``math`` 模块中的符号。
+例如：
 
 .. code-block:: xml
 
@@ -269,12 +270,12 @@ For example,
      <log message="$(eval 'ceil(pi)')" />
    </launch>
 
-Related PR: `ros2/launch#557 <https://github.com/ros2/launch/pull/557>`_
+相关 PR：`ros2/launch#557 <https://github.com/ros2/launch/pull/557>`_
 
-Boolean substitutions
+布尔替换
 """""""""""""""""""""
 
-New substitutions ``NotSubstitution``, ``AndSubstitution``, and ``OrSubstitution`` provide a convenient way to perform logical operations, for example
+新增的替换项 ``NotSubstitution``、``AndSubstitution`` 和 ``OrSubstitution`` 提供了执行逻辑运算的便捷方式，例如：
 
 .. code-block:: xml
 
@@ -292,26 +293,26 @@ New substitutions ``NotSubstitution``, ``AndSubstitution``, and ``OrSubstitution
      </group>
    </launch>
 
-Related PR: `ros2/launch#598 <https://github.com/ros2/launch/pull/598>`_
+相关 PR：`ros2/launch#598 <https://github.com/ros2/launch/pull/598>`_
 
-New actions
+新增的 action
 """""""""""
 
-* ``AppendEnvironmentVariable`` appends a value to an existing environment variable.
+* ``AppendEnvironmentVariable`` 将一个值追加到现有环境变量中。
 
-  * Related PR: `ros2/launch#543 <https://github.com/ros2/launch/pull/543>`_
+  * 相关 PR：`ros2/launch#543 <https://github.com/ros2/launch/pull/543>`_
 
-* ``ResetLaunchConfigurations`` resets any configuration applied to the launch configuration.
+* ``ResetLaunchConfigurations`` 重置应用于 launch 配置的所有配置项。
 
-  * Related PR: `ros2/launch#515 <https://github.com/ros2/launch/pull/515>`_
+  * 相关 PR：`ros2/launch#515 <https://github.com/ros2/launch/pull/515>`_
 
 launch_ros
 ^^^^^^^^^^
 
-Passing ROS arguments to node actions
+向节点 action 传递 ROS 参数
 """""""""""""""""""""""""""""""""""""
 
-It is now possible to provide `ROS-specific node arguments <../../How-To-Guides/Node-arguments>` directly, without needing to use ``args`` with a leading ``--ros-args`` flag:
+现在可以直接提供 `ROS 专用节点参数 <../../How-To-Guides/Node-arguments>`，无需再通过带有 ``--ros-args`` 前缀的 ``args`` 参数传递：
 
 .. tabs::
 
@@ -333,7 +334,7 @@ It is now possible to provide `ROS-specific node arguments <../../How-To-Guides/
             exec: talker
             ros_args: '--log-level debug'
 
-The corresponding parameter for the ``Node`` action in Python launch files is ``ros_arguments``:
+在 Python 启动文件中，``Node`` action 对应的参数为 ``ros_arguments``：
 
 .. code-block:: python
 
@@ -349,12 +350,12 @@ The corresponding parameter for the ``Node`` action in Python launch files is ``
           ),
       ])
 
-Related PRs: `ros2/launch_ros#249 <https://github.com/ros2/launch_ros/pull/249>`_ and `ros2/launch_ros#253 <https://github.com/ros2/launch_ros/pull/253>`_.
+相关 PR：`ros2/launch_ros#249 <https://github.com/ros2/launch_ros/pull/249>`_ 和 `ros2/launch_ros#253 <https://github.com/ros2/launch_ros/pull/253>`_。
 
-Frontend support for composable nodes
+前端支持可组合节点
 """""""""""""""""""""""""""""""""""""
 
-We can now start node containers and load components into them from frontend launch files, for example:
+现在可以从前端启动文件启动节点容器，并向容器中加载组件，例如：
 
 .. tabs::
 
@@ -392,13 +393,13 @@ We can now start node containers and load components into them from frontend lau
                    plugin: composition::Listener
                    name: listener
 
-Related PR: `ros2/launch_ros#235 <https://github.com/ros2/launch_ros/pull/235>`_
+相关 PR：`ros2/launch_ros#235 <https://github.com/ros2/launch_ros/pull/235>`_
 
-Parameter substitution
+参数替换
 """"""""""""""""""""""
 
-The new ``ParameterSubstitution`` lets you substitute the value of a parameter set previously in launch with the ``SetParameter`` action.
-For example,
+新增的 ``ParameterSubstitution`` 可以替换此前在 launch 中通过 ``SetParameter`` action 设置的参数值。
+例如：
 
 .. code-block:: xml
 
@@ -407,57 +408,52 @@ For example,
      <log message="Parameter foo has value $(param foo)" />
    </launch>
 
-Related PR: `ros2/launch_ros#297 <https://github.com/ros2/launch_ros/pull/297>`_
+相关 PR：`ros2/launch_ros#297 <https://github.com/ros2/launch_ros/pull/297>`_
 
 New actions
 """""""""""
 
-* ``RosTimer`` acts like the launch ``TimerAction``, but uses a ROS clock (so it can use simulation time, for example).
+* ``RosTimer`` 的作用类似 launch 中的 ``TimerAction``，但它使用 ROS 时钟（因此可以使用仿真时间）。
 
-  * Related PRs: `ros2/launch_ros#244 <https://github.com/ros2/launch_ros/pull/244>`_ and `ros2/launch_ros#264 <https://github.com/ros2/launch_ros/pull/264>`_
+  * 相关 PR：`ros2/launch_ros#244 <https://github.com/ros2/launch_ros/pull/244>`_ 和 `ros2/launch_ros#264 <https://github.com/ros2/launch_ros/pull/264>`_
 
-* ``SetParametersFromFile`` passes a ROS parameters file to all nodes in a launch file (including node components).
+* ``SetParametersFromFile`` 将 ROS 参数文件传递给启动文件中的所有节点（包括节点组件）。
 
-  * Related PRs: `ros2/launch_ros#260 <https://github.com/ros2/launch_ros/pull/260>`_ and `ros2/launch_ros#281 <https://github.com/ros2/launch_ros/pull/281>`_
+  * 相关 PR：`ros2/launch_ros#260 <https://github.com/ros2/launch_ros/pull/260>`_ 和 `ros2/launch_ros#281 <https://github.com/ros2/launch_ros/pull/281>`_
 
-SROS2 Security enclaves support Certificate Revocation Lists
+SROS2 安全隔离区支持证书吊销列表
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Certificate Revocation Lists (CRLs) are a concept where particular certificates can be revoked before their expiration.
-As of Humble, it is now possible to put a CRL in an SROS2 security enclave and have it be honored.
-See `the SROS2 tutorials <https://github.com/ros2/sros2/blob/humble/SROS2_Linux.md#certificate-revocation-lists>`__ for an example of how to use it.
+证书吊销列表（Certificate Revocation Lists，CRL）允许在证书到期之前吊销指定证书。从 Humble 开始，可以将 CRL 放入 SROS2 安全隔离区，并使其生效。使用示例请参阅 `SROS2 教程 <https://github.com/ros2/sros2/blob/humble/SROS2_Linux.md#certificate-revocation-lists>`__。
 
-Content Filtered Topics
+内容过滤话题
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-Content Filtered Topics supports a more sophisticated subscription that indicates the subscriber does not want to necessarily see all values of each instance published under the Topic.
-Content Filtered Topics can be used to request content-based subscriptions when underlying RMW implementation supports this feature.
+内容过滤话题支持更精细的订阅方式，订阅者可以声明自己不需要接收该话题下每个实例发布的所有数据值。当底层 RMW 实现支持此功能时，可以使用内容过滤话题请求基于内容的订阅。
 
-.. list-table:: RMW Content Filtered Topics support
+.. list-table:: RMW 内容过滤话题支持情况
    :widths: 25 25
 
    * - rmw_fastrtps
-     - supported
+     - 支持
    * - rmw_connextdds
      - supported
    * - rmw_cyclonedds
-     - not supported
+     - 不支持
 
-To learn more, see the `content_filtering <https://github.com/ros2/examples/blob/humble/rclcpp/topics/minimal_subscriber/content_filtering.cpp>`_ examples.
+更多信息请参阅 `content_filtering 示例 <https://github.com/ros2/examples/blob/humble/rclcpp/topics/minimal_subscriber/content_filtering.cpp>`_。
 
-Related design PR: `ros2/design#282 <https://github.com/ros2/design/pull/282>`_.
+相关设计 PR：`ros2/design#282 <https://github.com/ros2/design/pull/282>`_。
 
 ros2cli
 ^^^^^^^
 
-``ros2 launch`` has a ``--launch-prefix`` argument
+``ros2 launch`` 新增 ``--launch-prefix`` 参数
 """"""""""""""""""""""""""""""""""""""""""""""""""
 
-This allows passing a prefix to all executables in a launch file, which is useful in many debugging situations.
-See the associated `pull request <https://github.com/ros2/launch_ros/pull/254>`__, as well as the :ref:`tutorial <launch-prefix-example>` for more information.
+该参数允许为启动文件中的所有可执行程序添加前缀，在许多调试场景中都很有用。更多信息请参阅相关 `Pull Request <https://github.com/ros2/launch_ros/pull/254>`__ 和 :ref:`教程 <launch-prefix-example>`。
 
-Relatedly, the ``--launch-prefix-filter`` command-line option was added to selectively add the prefix from ``--launch-prefix`` to executables.
-See the `pull request <https://github.com/ros2/launch_ros/pull/261>`__ for more information.
+此外，还新增了命令行选项 ``--launch-prefix-filter``，可以选择性地将 ``--launch-prefix`` 指定的前缀添加到可执行程序。更多信息请参阅该 `Pull Request <https://github.com/ros2/launch_ros/pull/261>`__。
 
 ``ros2 topic echo`` has a ``--flow-style`` argument
 """""""""""""""""""""""""""""""""""""""""""""""""""
