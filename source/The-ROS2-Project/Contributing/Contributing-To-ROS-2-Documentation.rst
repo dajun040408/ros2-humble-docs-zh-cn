@@ -126,6 +126,12 @@
 
    $ make test-tools
 
+可以使用以下命令在本地运行 Python 文档工具测试（使用 `pytest <https://docs.pytest.org/en/stable/>`_）：
+
+.. code-block:: console
+
+   make test-tools
+
 可以使用以下命令在本地运行文档检查工具（使用 `sphinx-lint <https://github.com/sphinx-contrib/sphinx-lint>`_）：
 
 .. code-block:: console
@@ -303,7 +309,7 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
 
 随后，浏览器会跳转到 Codespaces 页面，在那里可以查看 Codespaces 的创建进度。
 创建完成后，浏览器中会打开一个 Visual Studio Code 标签页。
-可以点击顶部面板中的“Terminal”标签打开终端，也可以按 :kbd:\`Ctrl-J\`。
+可以点击顶部面板中的“Terminal”标签打开终端，也可以按 :kbd:`Ctrl-J`。
 
 在该终端中可以运行任意命令，例如，运行以下命令即可构建当前分支的网站：
 
