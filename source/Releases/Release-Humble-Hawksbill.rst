@@ -837,151 +837,146 @@ ros1_bridge
 ros2cli
 ^^^^^^^
 
-``ros2`` commands disable output buffering by default
+``ros2`` 命令默认禁用输出缓冲
 """""""""""""""""""""""""""""""""""""""""""""""""""""
 
-Prior to this release, running a command like
+在此发行版之前，运行如下命令时：
 
 .. code-block::
 
   ros2 echo /chatter | grep "Hello"
 
-would not print any data until the output buffer was full.
-Users could work around this by setting ``PYTHONUNBUFFERED=1``, but that was not very user friendly.
+在输出缓冲区填满之前，不会打印任何数据。用户可以通过设置 ``PYTHONUNBUFFERED=1`` 绕过这一问题，但这种方式不够友好。
 
-Instead, all ``ros2`` commands now do line-buffering by default, so commands like the above work as soon as a newline is printed.
-To disable this behavior and use default python buffering rules, use the option ``--use-python-default-buffering``.
-See the `original issue <https://github.com/ros2/ros2cli/issues/595>`__ and the `pull request <https://github.com/ros2/ros2cli/pull/659>`__ for more information.
+现在，所有 ``ros2`` 命令默认采用行缓冲，因此上述命令会在输出换行符后立即生效。如需禁用此行为并使用 Python 默认的缓冲规则，可以使用选项 ``--use-python-default-buffering``。
+详情请参阅`原始 Issue <https://github.com/ros2/ros2cli/issues/595>`__ 和 `Pull Request <https://github.com/ros2/ros2cli/pull/659>`__。
 
-``ros2 topic pub`` will wait for one matching subscription when using ``--times/--once/-1``
+使用 ``--times/--once/-1`` 时，``ros2 topic pub`` 会等待一个匹配的订阅者
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-When using ``--times/--once/-1`` flags, ``ros2 topic pub`` will wait for one matching subscription to be found before starting to publish.
-This avoids the issue of the ros2cli node starting to publish before discovering a matching subscription, which results in some of the first messages being lost.
-This is particularly unexpected when using a reliable qos profile.
+使用 ``--times/--once/-1`` 标志时，``ros2 topic pub`` 会先等待找到一个匹配的订阅者，然后才开始发布。
+这样可以避免 ros2cli 节点在发现匹配订阅者之前就开始发布，导致最初的部分消息丢失。使用 RELIABLE QoS 配置时，这种消息丢失尤其令人意外。
 
-The number of matching subscriptions to wait before starting publishing can be configured with the ``-w/--wait-matching-subscriptions`` flags, e.g.:
+可以通过 ``-w/--wait-matching-subscriptions`` 标志配置开始发布前需要等待的匹配订阅者数量，例如：
 
 .. code-block:: console
 
    $ ros2 topic pub -1 -w 3 /chatter std_msgs/msg/String "{data: 'foo'}"
 
-to wait for three matching subscriptions before starting to publish.
+该命令会等待三个匹配的订阅者出现后再开始发布。
 
-``-w`` can also be used independently of ``--times/--once/-1`` but it only defaults to one when combined with them, otherwise the ``-w`` default is zero.
+``-w`` 也可以独立于 ``--times/--once/-1`` 使用；只有与这些选项组合时，其默认值才为 1，否则 ``-w`` 的默认值为 0。
 
-See https://github.com/ros2/ros2cli/pull/642 for more details.
+更多详情请参阅 https://github.com/ros2/ros2cli/pull/642。
 
-``ros2 param dump`` default output changed
+``ros2 param dump`` 的默认输出方式发生变化
 """"""""""""""""""""""""""""""""""""""""""
 
-  * ``--print`` option for dump command was `deprecated <https://github.com/ros2/ros2cli/pull/638>`_.
+  * dump 命令的 ``--print`` 选项已被`弃用 <https://github.com/ros2/ros2cli/pull/638>`_。
 
-    It prints to stdout by default:
+    现在默认会将输出打印到 stdout：
 
     .. code-block:: console
 
       $ ros2 param dump /my_node_name
 
-  * ``--output-dir`` option for dump command was `deprecated <https://github.com/ros2/ros2cli/pull/638>`_.
+  * dump 命令的 ``--output-dir`` 选项已被`弃用 <https://github.com/ros2/ros2cli/pull/638>`_。
 
-    To dump parameters to a file, run:
+    如需将参数转储到文件，请运行：
 
     .. code-block:: console
 
       $ ros2 param dump /my_node_name > my_node_name.yaml
 
-``ros2 param set`` now accepts more YAML syntax
+``ros2 param set`` 现在支持更多 YAML 语法
 """""""""""""""""""""""""""""""""""""""""""""""
 
-Previously, attempting to set a string like "off" to a parameter that was of string type did not work.
-That's because ``ros2 param set`` interprets the command-line arguments as YAML, and YAML considers "off" to be a boolean type.
-As of https://github.com/ros2/ros2cli/pull/684 , ``ros2 param set`` now accepts the YAML escape sequence of "!!str off" to ensure that the value is considered a string.
+此前，尝试将类似 ``off`` 的字符串设置给字符串类型参数时会失败。
+这是因为 ``ros2 param set`` 会将命令行参数解析为 YAML，而 YAML 会将 ``off`` 识别为布尔类型。
+从 https://github.com/ros2/ros2cli/pull/684 开始，``ros2 param set`` 现在接受 YAML 转义标记 ``!!str off``，以确保该值被识别为字符串。
 
-``ros2 pkg create`` can automatically generate a LICENSE file
+``ros2 pkg create`` 可以自动生成 LICENSE 文件
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-If the ``--license`` flag is passed to ``ros2 pkg create``, and the license is one of the known licenses, ``ros2 pkg create`` will now automatically generate a LICENSE file in the root of the package.
-For a list of known licenses, run ``ros2 pkg create --license ? <package_name>``.
-See the associated `pull request <https://github.com/ros2/ros2cli/pull/650>`__ for more information.
+如果向 ``ros2 pkg create`` 传入 ``--license`` 标志，且指定的许可证属于已知许可证之一，那么该命令现在会自动在功能包根目录中生成 LICENSE 文件。
+如需查看已知许可证列表，请运行 ``ros2 pkg create --license ? <package_name>``。
+更多信息请参阅相关 `Pull Request <https://github.com/ros2/ros2cli/pull/650>`__。
 
 robot_state_publisher
 ^^^^^^^^^^^^^^^^^^^^^
 
-Added ``frame_prefix`` parameter
+新增 ``frame_prefix`` 参数
 """"""""""""""""""""""""""""""""
-A new parameter ``frame_prefix`` was added in `ros/robot_state_publisher#159 <https://github.com/ros/robot_state_publisher/pull/159>`__.
-This parameter is a string which is prepended to all frame names published by ``robot_state_publisher``.
-Similar to ``tf_prefix`` in the original ``tf`` library in ROS 1, this parameter can be used to publish the same robot description multiple times with different frame names.
+`ros/robot_state_publisher#159 <https://github.com/ros/robot_state_publisher/pull/159>`__ 新增了 ``frame_prefix`` 参数。
+该参数是一个字符串，会添加到 ``robot_state_publisher`` 发布的所有 frame 名称之前。
+与 ROS 1 原始 ``tf`` 库中的 ``tf_prefix`` 类似，该参数可用于多次发布同一机器人描述，并为每次发布指定不同的 frame 名称。
 
-Removal of deprecated ``use_tf_static`` parameter
+移除已弃用的 ``use_tf_static`` 参数
 """""""""""""""""""""""""""""""""""""""""""""""""
 
-The deprecated ``use_tf_static`` parameter has been removed from ``robot_state_publisher``.
-This means that static transforms are unconditionally published to the ``/tf_static`` topic, and that the static transforms are published in a ``transient_local`` Quality of Service.
-This was the default behavior, and the behavior which the ``tf2_ros::TransformListener`` class expected before, so most code will not have to be changed.
-Any code that was relying on ``robot_state_publisher`` to periodically publish static transforms to ``/tf`` will have to be updated to subscribe to ``/tf_static`` as a ``transient_local`` subscription instead.
+``robot_state_publisher`` 已移除弃用的 ``use_tf_static`` 参数。
+这意味着静态变换将始终发布到 ``/tf_static`` 话题，并使用 ``transient_local`` QoS 发布。
+这本来就是默认行为，也是 ``tf2_ros::TransformListener`` 类此前所期望的行为，因此大多数代码无需修改。
+如果某些代码依赖 ``robot_state_publisher`` 定期向 ``/tf`` 发布静态变换，则必须更新为以 ``transient_local`` 订阅方式订阅 ``/tf_static``。
 
 
 rosidl_cmake
 ^^^^^^^^^^^^
 
-Deprecation of ``rosidl_target_interfaces()``
+弃用 ``rosidl_target_interfaces()``
 """""""""""""""""""""""""""""""""""""""""""""
 
-The CMake function ``rosidl_target_interfaces()`` has been deprecated, and now issues a CMake warning when called.
-Users wanting to use messages/services/actions in the same ROS package that generated them should instead call ``rosidl_get_typesupport_target()`` and then ``target_link_libraries()`` to make their targets depend on the returned typesupport target.
-See https://github.com/ros2/rosidl/pull/606 for more details, and https://github.com/ros2/demos/pull/529 for an example of using the new function.
+CMake 函数 ``rosidl_target_interfaces()`` 已被弃用，调用时现在会产生 CMake 警告。
+如果用户希望在生成消息/服务/动作的同一个 ROS 功能包中使用这些接口，应改为调用 ``rosidl_get_typesupport_target()``，然后使用 ``target_link_libraries()`` 让 target 依赖该函数返回的 typesupport target。
+更多详情请参阅 https://github.com/ros2/rosidl/pull/606；新函数的使用示例请参阅 https://github.com/ros2/demos/pull/529。
 
 
 rviz2
 ^^^^^
 
-* `improved the efficiency of 3-bytes pixel formats <https://github.com/ros2/rviz/pull/743>`__
-* `changed the way inertias are computed to use ignition math rather than Ogre's math libraries <https://github.com/ros2/rviz/pull/751>`__.
+* `提高了 3 字节像素格式的处理效率 <https://github.com/ros2/rviz/pull/743>`__
+* `改变惯量计算方式，改用 ignition math 而不是 Ogre 数学库 <https://github.com/ros2/rviz/pull/751>`__。
 
 
 geometry2
 ^^^^^^^^^
 
-Deprecation of TF2Error::NO_ERROR, etc
+弃用 TF2Error::NO_ERROR 等枚举值
 """"""""""""""""""""""""""""""""""""""
 
-The ``tf2`` library uses an enumeration called ``TF2Error`` to return errors.
-Unfortunately, one of the enumerators in there is called ``NO_ERROR``, which conflicts with a macro on Windows.
-To remedy this, a new set of enumerators in ``TF2Error`` were created, each with a ``TF2`` prefix.
-The previous enumerators are still available, but are now deprecated and will print a deprecation warning if used.
-All code that uses the ``TF2Error`` enumerator should be updated to use the new ``TF2`` prefixed errors.
-See https://github.com/ros2/geometry2/pull/349 for more details.
+``tf2`` 库使用名为 ``TF2Error`` 的枚举返回错误。
+其中一个枚举值名为 ``NO_ERROR``，但它与 Windows 上的一个宏冲突。
+为解决此问题，``TF2Error`` 中新增了一组枚举值，名称均以 ``TF2`` 为前缀。
+原有枚举值仍然可用，但现已弃用，使用时会打印弃用警告。
+所有使用 ``TF2Error`` 枚举值的代码都应更新为使用新的 ``TF2`` 前缀错误值。
+更多详情请参阅 https://github.com/ros2/geometry2/pull/349。
 
-More intuitive command-line arguments for static_transform_publisher
+static_transform_publisher 使用更直观的命令行参数
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-The ``static_transform_publisher`` program used to take arguments like: ``ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 1 foo bar``.
-The first three numbers are the translation x, y, and z, the next 4 are the quaternion x, y, z, and w, and the last two arguments are the parent and child frame IDs.
-While this worked, it had a couple of problems:
+以前，``static_transform_publisher`` 程序接收类似以下参数：``ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 1 foo bar``。
+前三个数字表示平移量 x、y、z，接下来的四个数字表示四元数 x、y、z、w，最后两个参数表示父 frame ID 和子 frame ID。
+虽然这种方式可用，但存在一些问题：
 
-* The user had to specify *all* of the arguments, even if only setting one number
-* Reading the command-line to figure out what it was publishing was tricky
+* 即使只想设置一个数值，用户也必须指定*所有*参数。
+* 很难仅通过命令行判断它实际发布的内容。
 
-To fix both of these issues, the command-line handling has been changed to use flags instead, and all flags except for ``--frame-id`` and ``--child-frame-id`` are optional.
-Thus, the above command-line can be simplified to: ``ros2 run tf2_ros static_transform_publisher --frame-id foo --child-frame-id bar``
-To change just the translation x, the command-line would be: ``ros2 run tf2_ros static_transform_publisher --x 1.5 --frame-id foo --child-frame-id bar``.
+为解决这两个问题，命令行处理方式改为使用标志参数；除了 ``--frame-id`` 和 ``--child-frame-id`` 之外，所有标志均为可选。
+因此，上述命令可以简化为：``ros2 run tf2_ros static_transform_publisher --frame-id foo --child-frame-id bar``。
+如果只想修改 x 方向的平移量，可以使用：``ros2 run tf2_ros static_transform_publisher --x 1.5 --frame-id foo --child-frame-id bar``。
 
-The old-style arguments are still allowed in this release, but are deprecated and will print a warning.
-They will be removed in future releases.
-See https://github.com/ros2/geometry2/pull/392 for more details.
+本发行版仍允许使用旧式参数，但它们已被弃用，使用时会打印警告，并将在未来发行版中移除。
+更多详情请参阅 https://github.com/ros2/geometry2/pull/392。
 
-Transform listener spin thread no longer executes node callbacks
+TransformListener 的 spin 线程不再执行节点回调
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-``tf2_ros::TransformListener`` no longer spins on the provided node object.
-Instead, it creates a callback group to execute callbacks on the entities it creates internally.
-This means if you have set the parameter ``spin_thread=true`` when creating a transform listener, you
-can no longer depend on your own callbacks to be executed.
-You must call a ``spin`` function on your node (e.g. ``rclcpp::spin``), or add your node to your own executor.
+``tf2_ros::TransformListener`` 不再对传入的节点对象执行 spin。
+相反，它会创建一个回调组，用于执行其内部创建实体的回调。
+这意味着，如果创建 transform listener 时将参数 ``spin_thread=true``，就不能再依赖它执行你自己的回调。
+必须在自己的节点上调用 ``spin`` 函数（例如 ``rclcpp::spin``），或将节点添加到自己的 executor 中。
 
-Related pull request: `geometry2#442 <https://github.com/ros2/geometry2/pull/442>`_
+相关 Pull Request：`geometry2#442 <https://github.com/ros2/geometry2/pull/442>`_
 
 rosbag2
 ^^^^^^^
