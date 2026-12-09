@@ -641,3 +641,299 @@ YAML 前端支持 `sigterm_timeout` 和 `sigkill_timeout`
 
 更多信息请参阅 https://github.com/ros2/rcl/pull/999。
 
+`rclcpp`
+^^^^^^^^^^
+
+多线程执行器的默认线程数发生变化
+""""""""""""""""""""""""""""""""
+
+如果用户没有另行指定，多线程执行器的默认线程数现在会设置为计算机上的 CPU 数量。
+如果底层操作系统不支持获取该信息，则默认线程数设置为 2。
+
+更多信息请参阅 https://github.com/ros2/rclcpp/pull/2032。
+
+当 KEEP_LAST QoS 的深度设置为 0 时，现在会打印警告
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+将 KEEP_LAST QoS 的深度设置为 0 是不合理的，因为这样实体将无法发送或接收任何数据。
+现在，如果指定了这种组合，`rclcpp` 会打印警告，但仍会继续执行，并让底层中间件选择合理的值（通常为深度 1）。
+
+更多信息请参阅 https://github.com/ros2/rclcpp/pull/2048。
+
+移除已弃用的 `RCLCPP_SCOPE_EXIT` 宏
+"""""""""""""""""""""""""""""""""""""
+
+在 Humble 中，`RCLCPP_SCOPE_EXIT` 宏已被弃用，建议改用 `RCPPUTILS_SCOPE_EXIT`。
+在 Iron 中，`RCLCPP_SCOPE_EXIT` 宏已被完全移除。
+
+`rclpy`
+^^^^^^^
+
+多线程执行器的默认线程数发生变化
+""""""""""""""""""""""""""""""""
+
+如果用户没有另行指定，多线程执行器的默认线程数现在会设置为计算机上的 CPU 数量。
+如果底层操作系统不支持获取该信息，则默认线程数设置为 2。
+
+更多信息请参阅 https://github.com/ros2/rclpy/pull/1031。
+
+当 KEEP_LAST QoS 的深度设置为 0 时，现在会打印警告
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+将 KEEP_LAST QoS 的深度设置为 0 是不合理的，因为这样实体将无法发送或接收任何数据。
+现在，如果指定了这种组合，`rclpy` 会打印警告，但仍会继续执行，并让底层中间件选择合理的值（通常为深度 1）。
+
+更多信息请参阅 https://github.com/ros2/rclpy/pull/1048。
+
+Time 和 Duration 与其他类型比较时不再抛出异常
+""""""""""""""""""""""""""""""""""""""""""""""""
+
+现在，可以将 `rclpy.time.Time` 和 `rclpy.duration.Duration` 与其他类型进行比较，而不会引发异常。
+如果这些类型不可比较，比较结果将返回 `False`。
+请注意，这是相较于之前发行版的行为变化。
+
+.. code-block:: Python
+
+   print(None in [rclpy.time.Time(), rclpy.duration.Duration()])  # 现在打印 "False"，而不是抛出 TypeError
+
+更多信息请参阅 https://github.com/ros2/rclpy/pull/1007。
+
+`rcutils`
+^^^^^^^^^
+
+提升消息日志记录性能
+""""""""""""""""""""
+
+用于输出日志消息的代码（`RCUTILS_LOG_*` 或 `RCLCPP_*`）已经过优化，以减少开销。
+现在，这些日志消息的输出效率更高，但仍不应以很高的频率调用。
+
+更多信息请参阅 https://github.com/ros2/rcutils/pull/381、https://github.com/ros2/rcutils/pull/372、https://github.com/ros2/rcutils/pull/369 和 https://github.com/ros2/rcutils/pull/367。
+
+移除已弃用的 `rcutils/get_env.h` 头文件
+""""""""""""""""""""""""""""""""""""""""
+
+在 Humble 中，`rcutils/get_env.h` 头文件已被弃用，建议改用 `rcutils/env.h`。
+在 Iron 中，`rcutils/get_env.h` 头文件已被完全移除。
+
+`rmw`
+^^^^^
+
+将 GID 存储长度改为 16 字节
+"""""""""""""""""""""""""""
+
+RMW 层中的 GID 用作 ROS 图中各写入者的全局唯一标识符。
+此前，由于旧版 RMW 实现中的一个错误，该值被错误地设置为 24 字节。
+但该定义应由 `rmw` 功能包统一规定，并由所有实现遵循。
+因此，本次发行将其定义为 16 字节（符合 DDS 标准），并修改所有实现以使用该定义。
+
+更多信息请参阅 https://github.com/ros2/rmw/pull/345，以及已关闭但仍相关的 https://github.com/ros2/rmw/pull/328。
+
+`rmw_dds_common`
+^^^^^^^^^^^^^^^^
+
+将 GID 存储长度改为 16 字节
+"""""""""""""""""""""""""""
+
+配合 `rmw` 层的变更，将发送 GID 信息的消息也改为 16 字节。
+
+更多信息请参阅 https://github.com/ros2/rmw_dds_common/pull/68。
+
+`ros2topic`
+^^^^^^^^^^^
+
+`ros2 topic hz/bw/pub` 现在遵循 `use_sim_time`
+"""""""""""""""""""""""""""""""""""""""""""""""
+
+在仿真环境中，ROS 2 生态系统通常使用仿真器发布的 `/clock` 话题获取时间，而不是使用系统时钟。
+ROS 2 节点通常通过设置节点的 `use_sim_time` 参数获知这一变化。
+现在，`ros2 topic` 命令中的 `hz`、`bw` 和 `pub` 所创建的节点也会遵循该参数，并在适当情况下使用仿真时间。
+
+更多信息请参阅 https://github.com/ros2/ros2cli/pull/754。
+
+`rosbag2`
+^^^^^^^^^
+
+默认 bag 文件类型改为 `mcap`
+"""""""""""""""""""""""""""""
+
+在此发行版之前，rosbag2 默认会将数据录制到 SQLite3 数据库中。
+测试发现，在许多情况下，这种格式的性能不足，并且缺少一些离线处理所需的功能。
+
+为满足这些需求，开发了一种名为 `mcap` 的新 bag 格式（其设计受到原始 ROS 1 bag 文件格式的启发）。
+这种 bag 文件格式具备 SQLite3 格式所缺少的多项功能，性能也应当更好。
+
+本次发行将新录制 bag 时的默认文件格式切换为 `mcap`。
+旧的 `sqlite3` 文件格式仍然可用，用户仍可以根据需要选择使用它进行录制。
+本次发行也支持播放 `sqlite3` 和 `mcap` 两种格式的数据。
+
+更多信息请参阅 https://github.com/ros2/rosbag2/pull/1160。
+
+SQLite3 插件现在会在 bag 文件中保存消息定义
+"""""""""""""""""""""""""""""""""""""""""""""
+
+现在，`sqlite3` 数据库文件也支持以与 `mcap` 文件相同的格式保存消息定义。
+这使第三方工具能够反序列化由 `sqlite3` 插件录制的 rosbag2 文件，而无需在解码机器上安装录制该 bag 时所使用的全部原始 `.msg` 文件的对应版本。
+
+更多信息请参阅 https://github.com/ros2/rosbag2/issues/782 和 https://github.com/ros2/rosbag2/pull/1293。
+
+新增播放和录制控制功能
+""""""""""""""""""""""
+
+本次增加了多个 Pull Request，以增强用户对 bag 播放过程的控制。
+Pull Request `960 <https://github.com/ros2/rosbag2/pull/960>`_ 增加了按指定秒数播放 bag 的能力。
+Pull Request `1005 <https://github.com/ros2/rosbag2/pull/1005>`_ 增加了播放 bag 直到指定时间戳的能力。
+另一个 Pull Request `1007 <https://github.com/ros2/rosbag2/pull/1007>`_ 增加了通过服务调用远程停止播放的能力。
+停止操作会在播放器处于暂停状态时先取消暂停，然后停止播放；如果 `play()` 方法正在执行，也会强制使其退出。
+
+通过服务调用管理录制过程
+""""""""""""""""""""""""
+
+现在新增了从远程节点控制录制过程的选项。
+Pull Request `1131 <https://github.com/ros2/rosbag2/pull/1131>`_ 增加了通过服务调用暂停和恢复录制的能力。
+另一个 Pull Request `1115 <https://github.com/ros2/rosbag2/pull/1115>`_ 增加了通过发送服务调用，在录制过程中拆分 bag 的能力。
+
+播放期间通过正则表达式过滤话题
+"""""""""""""""""""""""""""""""
+
+用户有时只需要重放录制 bag 中的一部分话题，以下两个 Pull Request 增加了这种能力。
+Pull Request `1034 <https://github.com/ros2/rosbag2/pull/1034>`_ 新增 `--topics-regex` 选项，允许通过正则表达式过滤话题。
+`--topics-regex` 选项接受多个以空格分隔的正则表达式。
+Pull Request `1046 <https://github.com/ros2/rosbag2/pull/1046>`_ 则新增 `--exclude`（以及 `-x`）选项，允许通过正则表达式排除不希望重放的话题。
+
+允许插件注册自己的 CLI 动词参数
+"""""""""""""""""""""""""""""""
+
+Pull Request `1209 <https://github.com/ros2/rosbag2/pull/1209>`_ 增加了 `rosbag2` 插件注册可选 Python 入口点的能力，以提供插件专用的 CLI 参数值。
+因此，`ros2 bag record` 命令的 `--storage-preset-profile` 选项，其有效选项会根据底层存储插件的不同而变化。
+
+其他变更
+""""""""
+
+Pull Request `1038 <https://github.com/ros2/rosbag2/pull/1038>`_ 增加了在 `metadata.yaml` 文件的 `custom` 字段中记录任意键值对的能力。
+当用户需要保存某些硬件专用 ID，或录制数据时所在位置的坐标时，这项功能会很有用。
+Pull Request `1180 <https://github.com/ros2/rosbag2/pull/1180>`_ 新增了 `--node-name` 命令行选项，允许更改录制器底层节点的名称。
+该选项可用于创建包含多个 rosbag2 recorder 实例的远程分布式录制系统。
+这样就可以向指定的 rosbag2 recorder 实例发送服务调用，以管理录制过程。
+
+`rosidl_python`
+^^^^^^^^^^^^^^^
+
+修改 `__slots__` 属性的内容
+"""""""""""""""""""""""""""
+
+此前，Python 消息类的 `__slots__` 属性用于存储消息字段名称。
+在 Iron 中，该属性不再只包含消息结构中的字段名称，还会包含所有类成员的名称。
+因此，用户不应再依赖该属性获取字段名称信息，而应改用 `get_field_and_field_types()` 方法。
+
+更多信息请参阅 https://github.com/ros2/rosidl_python/pull/194。
+
+`rviz`
+^^^^^^
+
+地图显示现在可以采用二值方式显示
+"""""""""""""""""""""""""""""""""
+
+RViz 的地图显示现在可以将地图显示为二值形式，并允许设置阈值。
+这在检查地图或配合具有可配置阈值的规划器使用时会很有帮助。
+
+更多信息请参阅 https://github.com/ros2/rviz/pull/846。
+
+相机显示插件遵循 CameraInfo 消息中的 ROI
+"""""""""""""""""""""""""""""""""""""""""
+
+如果 CameraInfo 消息提供了感兴趣区域（ROI）设置，CameraDisplay 插件现在会遵循这些设置。
+这考虑到了相机驱动程序可能已经裁剪图像以减少带宽占用的情况。
+
+更多信息请参阅 https://github.com/ros2/rviz/pull/864。
+
+SOLIDWORKS 生成的二进制 STL 文件现在可以正常加载
+""""""""""""""""""""""""""""""""""""""""""""""""
+
+STL 加载器已作出修改，现在可以接受包含单词 `solid` 的 SOLIDWORKS 二进制 STL 文件。
+从技术上讲，这违反了 STL 规范，但这种情况较为常见，因此增加了专门的处理逻辑来兼容这些文件。
+
+更多信息请参阅 https://github.com/ros2/rviz/pull/917。
+
+`tracetools`
+^^^^^^^^^^^^
+
+Linux 上默认包含跟踪插桩
+""""""""""""""""""""""""
+
+ROS 2 核心此前已经包含跟踪插桩功能，但默认情况下这些插桩代码不会被编译进去。
+如果要使用插桩，必须先手动安装 LTTng 跟踪器，然后从源码重新构建 ROS 2。
+在 Iron 中，跟踪插桩和 tracepoint 默认包含在构建中，因此 LTTng 跟踪器现在成为 ROS 2 的依赖项。
+
+请注意，这项变更仅适用于 Linux。
+
+更多信息请参阅 https://github.com/ros2/ros2_tracing/pull/31 和 https://github.com/ros2/ros2/issues/1177。
+有关移除插桩（或在 Humble 及更早版本中添加插桩）的方法，请参阅 :doc:`../How-To-Guides/Building-ROS-2-with-Tracing-Instrumentation`。
+
+新增 `rclcpp` 进程内通信 tracepoint
+"""""""""""""""""""""""""""""""""""
+
+新增了用于支持 `rclcpp` 进程内通信的 tracepoint。
+这使用户能够评估进程内通信中消息发布与回调开始执行之间的时间间隔。
+
+更多信息请参阅 https://github.com/ros2/ros2_tracing/pull/30 和 https://github.com/ros2/rclcpp/pull/2091。
+
+已知问题
+--------
+
+* `rmw_connextdds` 无法与 Windows 二进制发行软件包配合使用。
+  RTI 不再分发用于 Windows 二进制软件包构建任务的 `RTI ConnextDDS 6.0.1`。
+  目前 RTI 分发的是 `RTI ConnextDDS 6.1.0`，该版本与已生成的二进制文件 ABI 不兼容。
+  解决方法是在 Windows 上从源码构建 ROS 2 和 `rmw_connextdds`。
+
+* Windows 上的 `sros2` 要求用户将 Python `cryptography` 模块降级为 `cryptography==38.0.4`，详见 `相关问题 <https://github.com/ros2/sros2/issues/285>`_。
+
+* `ros1_bridge` 无法与来自 `Ubuntu 上游软件仓库 <https://packages.ubuntu.com/jammy/ros-core-dev>`_ 的 ROS Noetic 软件包配合使用。
+  建议的解决方法是从源码构建 ROS Noetic，然后使用该版本构建 `ros1_bridge`。
+
+发行时间线
+----------
+
+    2022 年 11 月 - 平台决策
+        更新 REP 2000，确定目标平台和主要依赖项版本。
+
+    2023 年 1 月之前 - Rolling 平台切换
+        更新构建集群，以使用 Iron Irwini 的新平台版本和依赖项版本（如有必要）。
+
+    2023 年 4 月 10 日，星期一 - Alpha 阶段及 RMW 冻结
+        对 ROS Base [1]_ 软件包进行初步测试和稳定化，并冻结 RMW 提供方软件包的 API 和功能。
+
+    2023 年 4 月 17 日，星期一 - 冻结
+        冻结 Rolling Ridley 中 ROS Base [1]_ 软件包的 API 和功能。
+        此后只应发布缺陷修复版本。
+        新软件包仍可独立发布。
+
+    2023 年 4 月 24 日，星期一 - 分支
+        从 Rolling Ridley 创建分支。
+        重新开放 `rosdistro`，接受面向 Rolling 的 ROS Base [1]_ 软件包 PR。
+        Iron 开发从 `ros-rolling-*` 软件包切换到 `ros-iron-*` 软件包。
+
+    2023 年 5 月 1 日，星期一 - Beta 阶段
+        提供更新后的 ROS Desktop [2]_ 软件包。
+        开始邀请社区进行全面测试。
+
+    2023 年 5 月 15 日，星期一 - 发布候选版本
+        构建发布候选软件包。
+        提供更新后的 ROS Desktop [2]_ 软件包。
+
+    2023 年 5 月 18 日，星期四 - 发行版冻结
+        冻结 rosdistro。
+        `rosdistro` 仓库中面向 Iron 的 PR 将不再合并（发行公告发布后重新开放）。
+
+    2023 年 5 月 23 日，星期二 - 正式发布
+        发布发行公告。
+        重新开放 `rosdistro` 中面向 Iron 的 PR。
+
+.. [1] `ros_base` 变体的说明参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
+.. [2] `desktop` 变体的说明参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
+
+开发进度
+--------
+
+有关 Iron Irwini 的开发和发行进度，请参阅 `跟踪 GitHub Issue <https://github.com/ros2/ros2/issues/1298>`__。
+
+有关 Iron Irwini 所遵循的整体流程，请参阅 :doc:`发行流程说明页面 <Release-Process>`。
