@@ -455,11 +455,11 @@ ros2cli
 
 此外，还新增了命令行选项 ``--launch-prefix-filter``，可以选择性地将 ``--launch-prefix`` 指定的前缀添加到可执行程序。更多信息请参阅该 `Pull Request <https://github.com/ros2/launch_ros/pull/261>`__。
 
-``ros2 topic echo`` has a ``--flow-style`` argument
+``ros2 topic echo`` 新增 ``--flow-style`` 参数
 """""""""""""""""""""""""""""""""""""""""""""""""""
 
-This allows the user to force ``flow style`` for the YAML representation of data on a topic.
-Without this option, the output from ``ros2 topic echo /tf_static`` could look something like:
+该参数允许用户强制以 YAML 的“流式（flow style）”格式输出话题数据。
+不使用此选项时，``ros2 topic echo /tf_static`` 的输出可能如下所示：
 
 .. code-block::
 
@@ -481,76 +481,71 @@ Without this option, the output from ``ros2 topic echo /tf_static`` could look s
         z: 0.0
         w: 1.0
 
-With this option, the output would look something like:
+使用该选项后，输出将类似如下：
 
 .. code-block::
 
   transforms: [{header: {stamp: {sec: 1651172841, nanosec: 433705575}, frame_id: single_rrbot_link3}, child_frame_id: single_rrbot_camera_link, transform: {translation: {x: 0.05, y: 0.0, z: 0.9}, rotation: {x: 0.0, y: 0.0, z: 0.0, w: 1.0}}}]
 
-See the `PyYAML documentation <https://pyyaml.docsforge.com/master/documentation/#dictionaries-without-nested-collections-are-not-dumped-correctly>`__ for more information.
+更多信息请参阅 `PyYAML 文档 <https://pyyaml.docsforge.com/master/documentation/#dictionaries-without-nested-collections-are-not-dumped-correctly>`__。
 
-``ros2 topic echo`` can filter data based on message contents
+``ros2 topic echo`` 可以根据消息内容过滤数据
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-This allows the user to only print out data on a topic that matches a certain Python expression.
-For instance, using the following argument will only print out string messages that start with 'foo':
+该功能允许用户只输出符合指定 Python 表达式的话题数据。例如，使用以下参数时，只会输出以 ``foo`` 开头的字符串消息：
 
 .. code-block::
 
    ros2 topic echo --filter 'm.data.startswith("foo")` /chatter
 
-See the `pull request <https://github.com/ros2/ros2cli/pull/654>`__ for more information.
+更多信息请参阅 `Pull Request <https://github.com/ros2/ros2cli/pull/654>`__。
 
 
 rviz2
 ^^^^^
 
-Apply textures to arbitrary triangle lists
+为任意三角形列表应用纹理
 """"""""""""""""""""""""""""""""""""""""""
 
-We've added `the ability to apply textures defined via URI to arbitrary triangle lists using UV Coordinates <https://github.com/ros2/rviz/pull/719>`__.
-Now we can create a gradient pull from a texture map instead of the default grayscale.
-This will enable complex coloring of markers.
-To use this, you should use the ``visualization_msgs/Marker.msg`` and fill the ``texture_resource``, ``texture``, ``uv_coordinates`` and ``mesh_file`` fields.
-You can find more information `here <https://github.com/ros2/common_interfaces/pull/153>`__.
+现在新增了`通过 UV 坐标为任意三角形列表应用 URI 指定纹理的能力 <https://github.com/ros2/rviz/pull/719>`__。
+这样就可以从纹理贴图生成渐变效果，而不再局限于默认灰度显示，从而实现更复杂的 Marker 着色。
+使用时，需要采用 ``visualization_msgs/Marker.msg``，并填写 ``texture_resource``、``texture``、``uv_coordinates`` 和 ``mesh_file`` 字段。更多信息请参阅 `此处 <https://github.com/ros2/common_interfaces/pull/153>`__。
 
 .. image:: images/triangle_marker_with_gradient.png
 
-Visualization of mass properties (including inertia)
+可视化质量属性（包括惯性）
 """"""""""""""""""""""""""""""""""""""""""""""""""""
 
-We also added the ability to visualize inertias. To do this, you select enable 'Inertia' in the 'Mass Properties' under the robot model:
+此外，还新增了惯性可视化功能。要启用该功能，请在机器人模型下的“Mass Properties（质量属性）”中勾选“Inertia（惯性）”：
 
 .. image:: images/rviz_mass_inertia.png
 
-You can see an image of an inertia below.
+下面是惯性可视化的示例图。
 
 .. image:: images/tb4_inertia.png
 
-Visualize YUV images in RViz
+在 RViz 中可视化 YUV 图像
 """"""""""""""""""""""""""""
 
-It is now possible to directly visualize YUV images inside of RViz, rather than having to convert to RGB first.
-See `ros2/rviz#701 <https://github.com/ros2/rviz/pull/701>`__ for details.
+现在可以直接在 RViz 中可视化 YUV 图像，无需先将其转换为 RGB。详情请参阅 `ros2/rviz#701 <https://github.com/ros2/rviz/pull/701>`__。
 
-Allow rendering of objects > 100 meters
+允许渲染距离超过 100 米的对象
 """""""""""""""""""""""""""""""""""""""
 
-By default, RViz only renders objects that are within 100 meters of a camera.
-A new configuration property called "Far Plane Distance" in the rviz camera plugin allows that rendering distance to be configured.
+默认情况下，RViz 只渲染距离相机 100 米以内的对象。现在可以通过 RViz 相机插件中的新配置属性“Far Plane Distance（远裁剪面距离）”调整渲染距离。
 
 .. image:: images/rviz2-far-plane-distance.png
 
-See `ros2/rviz#849 <https://github.com/ros2/rviz/pull/849>`__ for more information.
+更多信息请参阅 `ros2/rviz#849 <https://github.com/ros2/rviz/pull/849>`__。
 
-Changes since the Galactic release
+相较 Galactic 发行版的变更
 ----------------------------------
 
-C++ headers are installed in a subdirectory
+C++ 头文件现在安装在子目录中
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-In ROS 2 releases prior to Humble, C++ headers for all packages were installed into a single include directory.
-For instance, in Galactic, the directory structure looks like this (reduced for brevity):
+在 Humble 之前的 ROS 2 发行版中，所有功能包的 C++ 头文件都安装在同一个 include 目录中。
+例如，在 Galactic 中，目录结构如下（为简洁起见已省略部分内容）：
 
 .. code::
 
@@ -561,11 +556,9 @@ For instance, in Galactic, the directory structure looks like this (reduced for 
     │   ├── node.hpp
 
 
-This structure can cause serious problems when trying to use overlays.
-That is, it is very possible to get the wrong set of header files due to include directory order.
-See https://colcon.readthedocs.io/en/released/user/overriding-packages.html for a detailed explanation of the problems.
+这种结构在使用 overlay 工作空间时可能导致严重问题：由于 include 目录的搜索顺序，程序很可能使用错误版本的头文件。问题详情请参阅 https://colcon.readthedocs.io/en/released/user/overriding-packages.html。
 
-To help combat this, in Humble (and in all ROS 2 releases going forward), the directory structure has changed:
+为解决这一问题，从 Humble 开始（以及后续所有 ROS 2 发行版），目录结构已调整为：
 
 .. code::
 
@@ -577,20 +570,20 @@ To help combat this, in Humble (and in all ROS 2 releases going forward), the di
     │   └── rclcpp
     │       ├── node.hpp
 
-Note that downstream packages that use these headers do *not* have to change; using ``#include <rclcpp/node.hpp>`` works as it always did before.
-However, when using IDEs that are looking for include directories, it may be necessary to add the individual include directories to the search path.
+请注意，使用这些头文件的下游功能包*无需修改*；``#include <rclcpp/node.hpp>`` 的用法与以前完全相同。
+不过，如果使用 IDE 自动查找 include 目录，可能需要将各个功能包独立的 include 目录添加到搜索路径中。
 
-See https://github.com/ros2/ros2/issues/1150 for more information, including the reasoning behind this change.
+有关此变更及其原因的更多信息，请参阅 https://github.com/ros2/ros2/issues/1150。
 
 common_interfaces
 ^^^^^^^^^^^^^^^^^
 
-Support Textures and Embedded Meshes for Marker Messages
+Marker 消息支持纹理和嵌入式网格
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-These two additions will improve the ability to both visualize data in new ways with standard messages and, simultaneously, enable the ability to track this data in rosbag.
+这两项新增功能既能利用标准消息以新的方式可视化数据，也能将这些数据记录到 rosbag 中。
 
-**Textures** bring the addition of three new fields to markers:
+**纹理（Textures）** 为 Marker 消息新增了三个字段：
 
 .. code-block:: bash
 
@@ -605,13 +598,11 @@ These two additions will improve the ability to both visualize data in new ways 
    # Location of each vertex within the texture; in the range: [0.0-1.0]
    UVCoordinate[] uv_coordinates
 
-RViz will fully support texture rendering through the embedded format.
+RViz 将通过嵌入式格式全面支持纹理渲染。
 
-To those familiar with ``mesh_resource``, ``resource_retriever`` should be familiar.
-This will allow the programmer to choose where they want to load data from, either a local file or a networked file.
-In the interest of being able to record all data in a rosbag, the ability to embed the texture image is included.
+熟悉 ``mesh_resource`` 的用户应该也了解 ``resource_retriever``。它允许程序开发者选择从本地文件或网络文件加载数据。为了能够将所有数据记录到 rosbag 中，此次还加入了嵌入纹理图像的能力。
 
-**Meshes** were modified in a similar way to add the ability to embed a raw Mesh file for the purpose of recording and are modified in a similar way. The Meshfile message has two fields:
+**网格（Meshes）** 也进行了类似修改，新增了嵌入原始 Mesh 文件的能力，以便记录数据。Meshfile 消息包含两个字段：
 
 .. code-block:: bash
 
@@ -622,36 +613,35 @@ In the interest of being able to record all data in a rosbag, the ability to emb
    # This stores the raw text of the mesh file.
    uint8[] data
 
-The embedded ``Meshfile`` message is not yet supported in implementation.
+目前，嵌入式 ``Meshfile`` 消息尚未在实现中得到支持。
 
-Related PRs: `ros2/common_interfaces#153 <https://github.com/ros2/common_interfaces/pull/153>`_ `ros2/rviz#719 <https://github.com/ros2/rviz/pull/719>`_
+相关 PR：`ros2/common_interfaces#153 <https://github.com/ros2/common_interfaces/pull/153>`_、`ros2/rviz#719 <https://github.com/ros2/rviz/pull/719>`_。
 
-Added ``PRISM`` type to SolidPrimitive
+SolidPrimitive 新增 ``PRISM`` 类型
 """"""""""""""""""""""""""""""""""""""
 
-The ``SolidPrimitive`` message had a new ``PRISM`` type added, along with the appropriate metadata.
-See `ros2/common_interfaces#167 <https://github.com/ros2/common_interfaces/pull/167>`_ for more information.
+``SolidPrimitive`` 消息新增了 ``PRISM`` 类型及相应元数据。更多信息请参阅 `ros2/common_interfaces#167 <https://github.com/ros2/common_interfaces/pull/167>`_。
 
 rmw
 ^^^
 
-``struct`` type name suffix changed from ``_t`` to ``_s``
+``struct`` 类型名称后缀从 ``_t`` 改为 ``_s``
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-To avoid type name duplication errors between ``struct`` type names and their ``typedef``-ed aliases when generating code documentation, the suffix for all ``struct`` type names has been changed from ``_t`` to ``_s``.
-Aliases with ``_t`` suffixes remain in place.
-Thus, this change is a breaking change only for code that uses full ``struct`` type specifiers i.e. ``struct type_name_t``.
+为了避免生成代码文档时，``struct`` 类型名称与其 ``typedef`` 别名之间发生名称重复错误，所有 ``struct`` 类型名称的后缀已从 ``_t`` 改为 ``_s``。
+后缀为 ``_t`` 的别名仍然保留。
+因此，只有使用完整 ``struct`` 类型说明符（例如 ``struct type_name_t``）的代码会受到这一破坏性变更影响。
 
-See `ros2/rmw#313 <https://github.com/ros2/rmw/pull/313>`__ for more details.
+更多详情请参阅 `ros2/rmw#313 <https://github.com/ros2/rmw/pull/313>`__。
 
 rmw_connextdds
 ^^^^^^^^^^^^^^
 
-Use Connext 6 by default
+默认使用 Connext 6
 """"""""""""""""""""""""
 
-By default, Humble Hawksbill uses Connext 6.0.1 as the DDS implementation for ``rmw_connextdds``.
-It is still possible to use Connext 5.3.1 with ``rmw_connextdds``, but it must be rebuilt from source.
+Humble Hawksbill 默认使用 Connext 6.0.1 作为 ``rmw_connextdds`` 的 DDS 实现。
+仍然可以让 ``rmw_connextdds`` 使用 Connext 5.3.1，但必须从源码重新构建。
 
 rcl
 ^^^
@@ -665,11 +655,10 @@ Thus, this change is a breaking change only for code that uses full ``struct`` t
 
 See `ros2/rcl#932 <https://github.com/ros2/rcl/pull/932>`__ for more details.
 
-ROS_DISABLE_LOANED_MESSAGES environment variable added
+新增 ROS_DISABLE_LOANED_MESSAGES 环境变量
 """"""""""""""""""""""""""""""""""""""""""""""""""""""
 
-This environment variable can be used to disable loaned messages support, independently if the rmw supports them or not.
-For more details, see the guide :doc:`Configure Zero Copy Loaned Messages <../How-To-Guides/Configure-ZeroCopy-loaned-messages>`.
+该环境变量可用于禁用 loaned message（借用消息）支持，无论底层 RMW 是否支持该功能均可生效。详情请参阅 :doc:`配置零拷贝借用消息 <../How-To-Guides/Configure-ZeroCopy-loaned-messages>` 指南。
 
 rclcpp
 ^^^^^^
