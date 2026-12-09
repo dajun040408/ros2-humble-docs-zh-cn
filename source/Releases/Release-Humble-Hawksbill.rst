@@ -410,7 +410,7 @@ launch_ros
 
 相关 PR：`ros2/launch_ros#297 <https://github.com/ros2/launch_ros/pull/297>`_
 
-New actions
+新增的 action
 """""""""""
 
 * ``RosTimer`` 的作用类似 launch 中的 ``TimerAction``，但它使用 ROS 时钟（因此可以使用仿真时间）。
