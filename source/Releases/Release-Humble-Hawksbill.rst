@@ -19,7 +19,7 @@ Humble Hawksbill（``humble``）
 支持的平台
 -------------------
 
-Humble Hawksbill supports the following platforms according to `the platform support tiers <../The-ROS2-Project/Platform-Support-Tiers>`:
+Humble Hawksbill 根据 `平台支持等级 <../The-ROS2-Project/Platform-Support-Tiers>`_ 支持以下平台：
 
 Tier 1 平台：
 
