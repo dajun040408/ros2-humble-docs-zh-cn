@@ -513,3 +513,259 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rcutils/pull/441。
 
+相较 Iron 发行版的变更
+------------------------
+
+`common_interfaces`
+^^^^^^^^^^^^^^^^^^^^
+
+为 geometry_msgs/Polygon 和 PolygonStamped 新增 ID
+"""""""""""""""""""""""""""""""""""""""""""""""""
+
+多边形经常用于表示特定对象，但目前如果没有专门的标识，就很难区分它们。
+此功能为多边形新增 ID 字段，以便区分不同多边形。
+
+更多详情请参阅 https://github.com/ros2/common_interfaces/pull/232。
+
+`geometry2`
+^^^^^^^^^^^
+
+移除已弃用的头文件
+"""""""""""""""""
+
+在 Humble 中，以下头文件已被弃用：`tf2_bullet/tf2_bullet.h`、`tf2_eigen/tf2_eigen.h`、`tf2_geometry_msgs/tf2_geometry_msgs.h`、`tf2_kdl/tf2_kdl.h` 和 `tf2_sensor_msgs/tf2_sensor_msgs.h`。
+建议改用对应的 `.hpp` 头文件。
+在 Jazzy 中，上述 `.h` 头文件已被完全移除。
+
+`wait_for_transform_async` 和 `wait_for_transform_full_async` 的返回类型发生变化
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+此前，`Buffer` 类的这两个方法会返回一个 future，其中包含 true 或 false。
+在 Jazzy 中，future 将包含正在等待的变换信息。
+
+启用 Twist 插值器
+""""""""""""""""
+
+新增 API，用于查询运动坐标系在参考坐标系中的速度。
+
+更多信息请参阅 https://github.com/ros2/geometry2/pull/646。
+
+`rcl`
+^^^^^
+
+定时器调用时记录实际调用时间和预期调用时间
+"""""""""""""""""""""""""""""""""""""""""""
+
+新增定时器 API `rcl_timer_call_with_info`，用于在定时器被调用时收集实际调用时间和预期调用时间。
+
+更多详情请参阅 https://github.com/ros2/rcl/pull/1113。
+
+改进 rcl_wait 的超时计算和虚假唤醒处理
+"""""""""""""""""""""""""""""""""""""
+
+新增了针对启用时间覆盖的时钟所使用定时器的特殊处理。
+对于这些定时器，不应计算超时时间，因为 waitset 会由关联的 guard condition 唤醒。
+
+更多详情请参阅 https://github.com/ros2/rcl/issues/1146。
+
+`rclcpp`
+^^^^^^^^
+
+修复数据竞争问题
+""""""""""""""""
+
+修复了执行器中的数据竞争问题。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/issues/2500。
+
+在执行器中使用 `rclcpp::WaitSet`
+""""""""""""""""""""""""""""""""
+
+通过让默认的单线程/多线程执行器在实体集合重建方面采用与静态单线程执行器相同的方式，减少 `rcl_wait_set` 的创建和销毁次数。
+由于这项变更，执行器中的回调不再保证按照一致的顺序执行，即使它们属于同一个实体也是如此。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2142 和 https://github.com/ros2/rclcpp/issues/2532。
+
+`rclcpp::get_typesupport_handle` 已弃用
+"""""""""""""""""""""""""""""""""""""""
+
+用于提取消息类型支持句柄的 `rclcpp::get_typesupport_handle` 已被弃用，并将在未来版本中移除。
+应改用 `rclcpp::get_message_typesupport_handle`。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2209。
+
+移除已弃用的 `rclcpp/qos_event.hpp` 头文件
+"""""""""""""""""""""""""""""""""""""""""
+
+在 Iron 中，`rclcpp/qos_event.hpp` 头文件已被弃用，建议改用 `rclcpp/event_handler.hpp`。
+在 Jazzy 中，`rclcpp/qos_event.hpp` 头文件已被完全移除。
+
+移除已弃用的订阅回调签名
+"""""""""""""""""""""""
+
+在 Humble 中，以下形式的订阅回调签名已被弃用：
+
+* `void callback(std::shared_ptr<MessageT>)`
+* `void callback(std::shared_ptr<MessageT>, const rclcpp::MessageInfo &)`
+
+在 Jazzy 中，这些订阅回调签名已被移除。
+用户应改用 `void callback(std::shared_ptr<const MessageT>)` 或 `void callback(std::shared_ptr<const MessageT>, const rclcpp::MessageInfo &)`。
+
+定时器调用时记录实际调用时间和预期调用时间
+"""""""""""""""""""""""""""""""""""""""""""
+
+定时器回调新增 `rclcpp::TimerInfo` 参数，用于收集定时器被调用时的实际调用时间和预期调用时间。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2343。
+
+`rclcpp_action`
+^^^^^^^^^^^^^^^
+
+取消后执行回调
+"""""""""""""
+
+新增一个函数，用于在 goal handle 超出作用域后停止其回调。
+该函数允许在锁定上下文中释放该句柄。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2281。
+
+`rclcpp_lifecycle`
+^^^^^^^^^^^^^^^^^^
+
+新增节点接口 TypeDescriptionsInterface
+"""""""""""""""""""""""""""""""""""""""
+
+新增节点接口 `TypeDescriptionsInterface`，用于提供 `GetTypeDescription` 服务。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2224。
+
+`rclpy`
+^^^^^^^
+
+`rclpy.node.Node.declare_parameter`
+"""""""""""""""""""""""""""""""""""
+
+`rclpy.node.Node.declare_parameter` 不允许用户在没有默认值的情况下对参数进行静态类型声明。
+
+更多详情请参阅 https://github.com/ros2/rclpy/pull/1216。
+
+为方法参数添加类型信息
+"""""""""""""""""""""
+
+新增类型检查，以改善使用静态类型检查工具的开发者体验。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2224、https://github.com/ros2/rclpy/issues/1240、https://github.com/ros2/rclpy/issues/1237、https://github.com/ros2/rclpy/issues/1231、https://github.com/ros2/rclpy/issues/1241 和 https://github.com/ros2/rclpy/issues/1233。
+
+`rosbag2`
+^^^^^^^^^
+
+重命名 `--exclude` CLI 选项
+""""""""""""""""""""""""""
+
+`--exclude` CLI 选项已重命名为 `--exclude-regex`，以便更准确地反映其功能。
+
+更多信息请参阅 https://github.com/ros2/rosbag2/pull/1480。
+
+`offered_qos_profiles` 的表示方式发生变化
+"""""""""""""""""""""""""""""""""""""""""
+
+现在，代码中使用枚举值表示 `offered_qos_profiles`；元数据中使用人类可读的 QoS 设置字符串值；覆盖 QoS 配置文件的 YAML 文件中也采用相应的字符串表示。
+
+示例请参阅 https://github.com/ros2/rosbag2/tree/jazzy?tab=readme-ov-file#overriding-qos-profiles。
+
+在 bag 拆分读写事件消息中添加节点名称
+"""""""""""""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1609。
+
+关闭 bag 时新增 `BagSplitInfo` 服务调用
+""""""""""""""""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1422。
+
+解决 rosbag2 处理 SIGINT 和 SIGTERM 信号时的多个问题
+""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1557、https://github.com/ros2/rosbag2/pull/1301 和 https://github.com/ros2/rosbag2/pull/1464。
+
+将存储层返回的 `topic_id` 添加到 `TopicMetadata`
+""""""""""""""""""""""""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1538。
+
+为 CompressionOptions 和 CompressionMode 结构体添加 Python 绑定
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1425。
+
+提升 `SqliteStorage::get_bagfile_size()` 的性能
+"""""""""""""""""""""""""""""""""""""""""""""
+
+这项优化降低了使用 SQLite3 存储插件录制时，在 bag 拆分操作期间丢失消息的概率。
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1516。
+
+`rqt_bag`
+^^^^^^^^^
+
+改进性能并更新 rosbag API
+""""""""""""""""""""""""
+
+rosbag2 API 和 Ubuntu Noble 库版本存在一些破坏性变更，因此 `rqt_bag` 需要进行相应修改。
+
+更多详情请参阅 https://github.com/ros-visualization/rqt_bag/pull/156。
+
+开发进度
+--------
+
+有关 Jazzy Jalisco 的开发进度，请参阅 `项目看板 <https://github.com/orgs/ros2/projects/52>`__。
+有关 Jazzy Jalisco 所遵循的整体流程，请参阅 `发行流程说明页面 <Release-Process>`_。
+
+已知问题
+--------
+
+待补充。
+
+发行时间线
+----------
+
+    2023 年 11 月 - 平台决策
+        更新 REP 2000，确定目标平台和主要依赖项版本。
+
+    2024 年 1 月之前 - Rolling 平台切换
+        更新构建集群，以使用 Jazzy Jalisco 的新平台版本和依赖项版本。
+
+    2024 年 4 月 8 日，星期一 - Alpha 阶段及 RMW 冻结
+        对 ROS Base [1]_ 软件包进行初步测试和稳定化，并冻结 RMW 提供方软件包的 API 和功能。
+
+    2024 年 4 月 15 日，星期一 - 冻结
+        冻结 Rolling Ridley 中 ROS Base [1]_ 软件包的 API 和功能。
+        此后只应发布缺陷修复版本。
+        新软件包仍可独立发布。
+
+    2024 年 4 月 22 日，星期一 - 分支
+        从 Rolling Ridley 创建分支。
+        重新开放 `rosdistro`，接受面向 Rolling 的 ROS Base [1]_ 软件包 PR。
+        Jazzy 开发从 `ros-rolling-*` 软件包切换到 `ros-jazzy-*` 软件包。
+
+    2024 年 4 月 29 日，星期一 - Beta 阶段
+        提供更新后的 ROS Desktop [2]_ 软件包。
+        开始邀请社区进行全面测试。
+
+    2024 年 5 月 1 日，星期三 - 教程测试活动开始
+        托管在 https://github.com/osrf/ros2_test_cases 的教程开放给社区进行测试。
+
+    2024 年 5 月 13 日，星期一 - 发布候选版本
+        构建发布候选软件包。
+        提供更新后的 ROS Desktop [2]_ 软件包。
+
+    2024 年 5 月 20 日，星期一 - 发行版冻结
+        冻结所有 Jazzy 分支中的 ROS 2 桌面软件包以及 `rosdistro`。
+        不再合并任何面向 `jazzy` 分支，或针对 `rosdistro` 仓库中 `jazzy/distribution.yaml` 的 Pull Request。
+
+    2024 年 5 月 23 日，星期四 - 正式发布
+        发布发行公告。
+        解除 ROS 2 桌面软件包的源码冻结，并重新开放 `rosdistro` 中面向 Jazzy 的 Pull Request。
+
+.. [1] `ros_base` 变体的说明参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
+.. [2] `desktop` 变体的说明参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
