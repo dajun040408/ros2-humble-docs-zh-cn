@@ -641,3 +641,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 补齐已知问题和 Humble 发行时间线，包括 Ubuntu 22.04 安装风险、ROS 1/ROS 2 apt 仓库冲突、Python setuptools 安装路径问题、分割 bag 播放问题，以及 Alpha、Freeze、Beta、Release Candidate、Distro Freeze 和 GA 日期。
 - 页面当前采用中文正文，技术标识符和表格版本号保持原样。已删除旧页面中简略的重复补丁版本/新功能段落，避免重复标题。需继续通过 Sphinx 检查确认表格、RST 角色和内部链接无警告。
 - 本轮提交：Humble 发行说明主体扩充及去重（以 GitHub main 最新提交记录为准）。构建和 Pages 部署待最新 Actions 验收。
+
+- `The-ROS2-Project/Contributing/Contributing-To-ROS-2-Documentation.rst`：按 Humble 上游结构补齐完整贡献指南，包括本地构建、sphinx-autobuild 实时预览、doc8/pytest/sphinx-lint/codespell 检查、GitHub Actions 构建产物查看、multiversion 构建、链接检查、拼写词典维护、ROS Wiki 页面迁移步骤、Codespaces、Devcontainer，以及 reStructuredText 的目录/标题/列表/代码块/bash 与 console/图片/Mermaid/链接/宏规范。保留命令、参数、链接和代码示例。结构核对：32 个标题项（含代码示例中的标题语法示例）、44 个代码块、2 组 tabs、4 张上游图片资源；图片均从 ROS 2 Humble 上游恢复。提交：`722b273a10ef8c9309d4e9dac6c16b7b5fa294a1`、`35ddeedcf17fd4bbda977f2e12a6beb30c776c9c`、`17f39ecc4bce3af15d3069bd891a95bf70788942`、`f98d26ff29a214363d3da96290b0b086ea9b669e`。
