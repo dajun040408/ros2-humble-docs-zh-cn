@@ -403,3 +403,241 @@ Iron 中的 Fast DDS 和 `rcl` 已支持此功能，并新增 `rmw` 接口，以
 
 更多信息请参阅 `rclpy PR 945 <https://github.com/ros2/rclpy/pull/945>`_。
 
+消息信息结构包含多项内容，例如消息序列号、消息源时间戳、接收时间戳以及发布者的 GID。
+
+更多信息请参阅 `rclpy PR 922 <https://github.com/ros2/rclpy/pull/922>`_。
+
+消息类新增可选参数，用于隐藏字段断言
+"""""""""""""""""""""""""""""""""""""""
+
+现在，所有消息类都新增了一个可选参数，用于控制是否隐藏消息各字段类型的断言。
+默认情况下，这些断言会被隐藏，从而提升运行时性能。
+如果在开发或调试时需要启用断言，可以通过以下两种方式进行配置：
+
+1. 将环境变量 `ROS_PYTHON_CHECK_FIELDS` 定义为 `'1'`（这会影响项目中的所有消息）：
+
+.. code-block:: Python
+
+   import os
+   from std_msgs.msg import String
+
+   os.environ['ROS_PYTHON_CHECK_FIELDS'] = '1'
+   new_message=String()
+
+2. 在构造单条消息时显式设置新增参数，以便只为该消息启用断言：
+
+.. code-block:: Python
+
+   from std_msgs.msg import String
+
+   new_message=String(check_fields=True)
+
+更多信息请参阅 `rosidl_python PR 194 <https://github.com/ros2/rosidl_python/pull/194>`_。
+
+`ros2param`
+^^^^^^^^^^^
+
+`ros2 param` 等待节点时支持超时选项
+"""""""""""""""""""""""""""""""""""
+
+现在可以向 `ros2 param` 命令传递 `--timeout` 参数，为等待节点的过程设置超时时间。
+
+更多信息请参阅 `ros2cli PR 802 <https://github.com/ros2/ros2cli/pull/802>`_。
+
+移除已弃用的选项
+""""""""""""""""
+
+`dump` 命令的 `--output-dir` 和 `--print` 选项已被移除。
+
+更多信息请参阅 `ros2cli PR 824 <https://github.com/ros2/ros2cli/pull/824>`_。
+
+`ros2topic`
+^^^^^^^^^^^
+
+`builtin_interfaces.msg.Time` 的 `now` 关键字和 `std_msgs.msg.Header` 的 `auto` 关键字
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+现在，`ros2 topic pub` 可以通过 `now` 关键字将 `builtin_interfaces.msg.Time` 消息设置为当前时间。
+类似地，传入 `auto` 关键字时，会自动生成 `std_msg.msg.Header` 消息。
+该行为与 ROS 1 的 `rostopic` 一致（http://wiki.ros.org/ROS/YAMLCommandLine#Headers.2Ftimestamps）。
+
+相关 PR：`ros2/ros2cli#749 <https://github.com/ros2/ros2cli/pull/749>`_。
+
+`ros2 topic pub` 可以配置最大等待时间
+""""""""""""""""""""""""""""""""""""
+
+命令 `ros2 topic pub -w 1` 会在发布消息之前，至少等待指定数量的订阅者出现。
+本次发行新增 `--max-wait-time` 选项，使命令在没有发现订阅者时，最多等待指定时间，然后退出。
+
+更多信息请参阅 `ros2cli PR 800 <https://github.com/ros2/ros2cli/pull/800>`_。
+
+`ros2 topic echo` 可以配置最大等待时间
+"""""""""""""""""""""""""""""""""""""""
+
+现在，`ros2 topic echo` 接受 `--timeout` 选项，用于控制命令等待消息发布的最长时间。
+
+更多信息请参阅 `ros2cli PR 792 <https://github.com/ros2/ros2cli/pull/792>`_。
+
+移除已弃用的选项
+""""""""""""""""
+
+`echo` 命令的 `--lost-messages` 选项已被移除。
+
+更多信息请参阅 `ros2cli PR 824 <https://github.com/ros2/ros2cli/pull/824>`_。
+
+相较 Humble 发行版的变更
+------------------------
+
+默认控制台日志文件刷新行为发生变化
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+此项变更专门适用于 ROS 2 默认的、基于 `spdlog` 的日志后端，该后端由 `rcl_logging_spdlog` 实现。
+现在，每次使用“error”级别日志消息时都会刷新日志文件（例如每次调用 `RCLCPP_ERROR()`），此外还会每隔五秒定期刷新一次。
+
+此前，`spdlog` 除创建用于写入文件的 sink 外，没有进行其他配置。
+
+我们对该变更进行了测试，即使在磁盘速度较慢的设备（例如 SD 卡）上，也没有发现明显的 CPU 开销。
+但是，如果该变更导致问题，可以将环境变量 `RCL_LOGGING_SPDLOG_EXPERIMENTAL_OLD_FLUSHING_BEHAVIOR=1` 设置为旧行为。
+
+后续希望支持完整的配置文件（参见 https://github.com/ros2/rcl_logging/issues/92），以便用户更灵活地配置日志记录方式，但目前这项工作仍处于计划阶段。
+
+因此，**该环境变量应视为实验性选项；当 `rcl_logging_spdlog` 日志后端加入配置文件支持后，该变量可能在不经过弃用流程的情况下被移除。**
+
+有关此项变更的更多详情，请参阅 Pull Request：https://github.com/ros2/rcl_logging/pull/95。
+
+`ament_cmake_auto`
+^^^^^^^^^^^^^^^^^^^
+
+自动添加的 include 依赖现在标记为 SYSTEM
+"""""""""""""""""""""""""""""""""""""""""""
+
+使用 `ament_auto_add_executable` 或 `ament_auto_add_library` 时，现在会自动将依赖项标记为 `SYSTEM`。
+这意味着依赖项头文件中的警告不会被报告。
+
+更多详情请参阅 https://github.com/ament/ament_cmake/pull/385。
+
+`ament_cmake_nose`
+^^^^^^^^^^^^^^^^^^
+
+该功能包已弃用并移除
+""""""""""""""""""
+
+Python `nose` 软件包早已弃用。
+由于目前发布到 Humble 或 Rolling 的开源功能包均不再依赖该软件包，因此本次发行弃用并移除了围绕它的 ament 封装。
+
+更多信息请参阅 https://github.com/ament/ament_cmake/pull/415。
+
+`ament_lint`
+^^^^^^^^^^^^
+
+可以从代码检查中排除文件
+"""""""""""""""""""""""
+
+现在可以通过设置 CMake 变量 `AMENT_LINT_AUTO_FILE_EXCLUDE`，从代码检查中排除指定文件。
+该变量需要在调用 `ament_lint_auto_find_test_dependencies` 之前设置。
+
+更多信息请参阅 https://github.com/ament/ament_lint/pull/386。
+
+`camera_info_manager`
+^^^^^^^^^^^^^^^^^^^^^
+
+支持生命周期节点
+""""""""""""""""
+
+`camera_info_manager` 现在除了支持普通 ROS 2 节点外，还支持生命周期节点。
+
+更多信息请参阅 https://github.com/ros-perception/image_common/pull/190。
+
+`launch`
+^^^^^^^^
+
+`LaunchConfigurationEquals` 和 `LaunchConfigurationNotEquals` 已弃用
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+`LaunchConfigurationEquals` 和 `LaunchConfigurationNotEquals` 条件已被弃用，并将在未来版本中移除。
+应改用通用性更强的 `Equals` 和 `NotEquals` 替换项。
+
+更多详情请参阅 https://github.com/ros2/launch/pull/649。
+
+`launch_ros`
+^^^^^^^^^^^^
+
+将名称中使用 `Ros` 的类重命名为 `ROS`，以符合 PEP8
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+以下类已更名：
+
+* `launch_ros.actions.RosTimer` -> `launch_ros.actions.ROSTimer`
+* `launch_ros.actions.PushRosNamespace` -> `launch.actions.PushROSNamespace`
+
+旧类名仍然保留，但将被弃用。
+
+更多信息请参阅 https://github.com/ros2/launch_ros/pull/326。
+
+`launch_xml`
+^^^^^^^^^^^^
+
+XML 前端支持 `emulate_tty`
+"""""""""""""""""""""""""""
+
+此前多个发行版已经支持在 `launch` Python 代码中使用伪终端模拟 TTY（例如实现彩色输出）。
+现在，XML 前端也支持此功能，可以在 executable 命令中传递 `emulate_tty` 参数。
+
+更多信息请参阅 https://github.com/ros2/launch/pull/669。
+
+XML 前端支持 `sigterm_timeout` 和 `sigkill_timeout`
+"""""""""""""""""""""""""""""""""""""""""""""""""""
+
+此前多个发行版已经支持在 `launch` Python 代码中配置 SIGTERM 和 SIGKILL 信号的最大超时时间。
+现在，XML 前端也支持此功能，可以在 executable 命令中传递 `sigterm_timeout` 或 `sigkill_timeout` 参数。
+
+更多信息请参阅 https://github.com/ros2/launch/pull/667。
+
+`launch_yaml`
+^^^^^^^^^^^^^
+
+YAML 前端支持 `emulate_tty`
+""""""""""""""""""""""""""""
+
+此前多个发行版已经支持在 `launch` Python 代码中使用伪终端模拟 TTY（例如实现彩色输出）。
+现在，YAML 前端也支持此功能，可以在 executable 命令中传递 `emulate_tty` 参数。
+
+更多信息请参阅 https://github.com/ros2/launch/pull/669。
+
+YAML 前端支持 `sigterm_timeout` 和 `sigkill_timeout`
+""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+此前多个发行版已经支持在 `launch` Python 代码中配置 SIGTERM 和 SIGKILL 信号的最大超时时间。
+现在，YAML 前端也支持此功能，可以在 executable 命令中传递 `sigterm_timeout` 或 `sigkill_timeout` 参数。
+
+更多信息请参阅 https://github.com/ros2/launch/pull/667。
+
+`message_filters`
+^^^^^^^^^^^^^^^^^
+
+新增近似时间同步策略
+""""""""""""""""""
+
+新增更简单的近似时间同步策略 `ApproximateEpsilonTime`。
+该策略与 `ExactTime` 类似，但允许时间戳在 epsilon 容差范围内存在差异。
+
+更多信息请参阅 https://github.com/ros2/message_filters/pull/84。
+
+新增上采样时间策略
+""""""""""""""""
+
+新增名为 `LatestTime` 的时间策略。
+该策略可以通过零阶保持上采样，根据消息频率同步最多 9 条消息。
+
+更多信息请参阅 https://github.com/ros2/message_filters/pull/73。
+
+`rcl_yaml_param_parser`
+^^^^^^^^^^^^^^^^^^^^^^^
+
+参数文件支持 YAML `!!str` 语法
+"""""""""""""""""""""""""""""
+
+现在可以使用 YAML `!!str` 语法，强制 ROS 参数文件解析器将某个字段解释为字符串。
+
+更多信息请参阅 https://github.com/ros2/rcl/pull/999。
+
