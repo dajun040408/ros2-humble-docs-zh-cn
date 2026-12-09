@@ -630,3 +630,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `The-ROS2-Project/ROSCon-Content.rst`：原中文页面仅包含少量 2026 年演讲摘要，缺少 2025 至 2014 年官方索引及大量 2026 演讲条目。本轮恢复 Humble 上游完整 ROSCon 列表，覆盖 2014—2026 共 13 个年份标签、339 个演讲条目、326 个视频链接和 25 个幻灯片链接；年份分组、表头和资源类型标签均已中文化。为确保可按官方标题在视频平台检索，演讲标题保留官方英文原文，并在页面说明中明确这一点。提交：`ba2eb98e105f4e477c00920fdf5dca5cd662507d`。
 
 - `The-ROS2-Project/Contributing/Quality-Guide.rst`：原中文页面省略了多项上游实现步骤。本轮补齐 ament 静态分析的 CMake/package.xml 配置、rclcpp/rclcpp_lifecycle 示例链接；Clang 线程安全分析的实现背景、三种标准库差异、步骤 1—4（数据成员注解、修复警告、私有互斥锁模式、负能力分析）、本地/CI 运行命令；以及 ThreadSanitizer 的前置条件、插桩、条件编译、忽略列表和结果限制。提交：`e45ebae2218e23dc86fdc259c853da908b27019b`。
+
+- `The-ROS2-Project/Governance.rst`：将原先仅含概述的中文页面扩展为完整治理页面，补齐 OSRA、TGC、ROS PMC 职责、会议安排、当前 PMC 成员表、Committer 名单、历任成员、PMC 管理仓库清单、工作组章程/会议/加入方式，以及官方和非官方 ROS 活动日历。成员姓名、组织、GitHub 账号、时区和外部链接保留原样，表格字段及说明文字已翻译。提交：`ce47f3795c0a389de8cdc9f903afcb3a01ecaa48`。
