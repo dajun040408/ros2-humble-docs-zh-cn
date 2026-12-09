@@ -1075,3 +1075,352 @@ Bag 编辑
 
 .. [1] ``ros_base`` 变体的说明参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
 .. [2] ``desktop`` 变体的说明参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
+
+平台交付方式
+^^^^^^^^^^^^
+
+平台支持表中的标记含义如下：
+
+* ``[d]``：为提交到 rosdistro 的功能包提供发行版专用软件包，例如 Debian 或 RPM 软件包。
+* ``[a]``：为该平台提供单个二进制归档包，其中包含 Humble ROS 2 仓库文件中列出的全部软件包。
+* ``[s]``：支持从源码编译。
+
+中间件实现支持
+^^^^^^^^^^^^^^
+
+下表列出 Humble 支持的 DDS/RMW 实现。实际支持等级还受目标平台支持等级约束。例如，某个中间件实现在 Tier 1 平台上属于 Tier 1，但在 Tier 2 平台上最多只能获得 Tier 2 支持。
+
+.. list-table::
+   :header-rows: 1
+
+   * - RMW 库
+     - 提供方
+     - 支持等级
+     - 平台
+     - 架构
+   * - ``rmw_fastrtps_cpp``（默认实现）
+     - eProsima Fast-DDS
+     - Tier 1
+     - 所有平台
+     - 所有架构
+   * - ``rmw_cyclonedds_cpp``
+     - Eclipse Cyclone DDS
+     - Tier 1
+     - 所有平台
+     - 所有架构
+   * - ``rmw_connextdds``
+     - RTI Connext
+     - Tier 1
+     - Ubuntu、Windows、macOS
+     - 除 arm64 外的所有架构
+   * - ``rmw_fastrtps_dynamic_cpp``
+     - eProsima Fast-DDS
+     - Tier 2
+     - 所有平台
+     - 所有架构
+   * - ``rmw_gurumdds_cpp``
+     - GurumNetworks GurumDDS
+     - Tier 3
+     - Ubuntu、Windows
+     - 除 arm32 外的所有架构
+
+最低语言标准
+^^^^^^^^^^^^
+
+* C++17
+* Python 3.6
+
+依赖项版本要求
+^^^^^^^^^^^^^^
+
+以下版本信息来自 Humble 发布时的目标平台依赖基线。带星号的版本表示存在平台或发行版特定说明；OpenEmbedded/Yocto 一列中以斜杠分隔的版本分别对应不同配置。
+
+.. list-table::
+   :header-rows: 1
+
+   * - 依赖项
+     - Ubuntu 22.04
+     - Windows 10
+     - RHEL 8
+     - Ubuntu 20.04
+     - macOS
+     - Debian 11
+     - OpenEmbedded / Yocto
+   * - CMake
+     - 3.22.1
+     - 3.22.0
+     - 3.20.2
+     - 3.16.3
+     - 3.14.4
+     - 3.18.4
+     - 3.22.3 / 3.16.5
+   * - EmPY
+     - 3.3.4
+     - 3.3.2
+     -
+     -
+     -
+     -
+     -
+   * - Gazebo Classic
+     - 11.x.x*
+     - N/A
+     - N/A
+     - 11.0.0*
+     - 11.x.x
+     - 11.x.x*
+     - N/A
+   * - Gazebo（Ignition）
+     - Fortress*
+     - N/A
+     - N/A
+     - Fortress*
+     - Fortress*
+     - Fortress*
+     - N/A
+   * - NumPy
+     - 1.21.5
+     - 1.18.4
+     - 1.14.3
+     - 1.17.4
+     - 1.18.4
+     - 1.19.5
+     - N/A
+   * - Ogre
+     - 1.12.1*
+     -
+     -
+     -
+     -
+     -
+     - N/A
+   * - OpenCV
+     - 4.5.4
+     - 3.4.6*
+     - 3.4.6
+     - 4.2.0
+     - 4.2.0
+     - 4.5.1
+     - 4.1.0 / 3.2.0
+   * - OpenSSL
+     - 1.1.1l
+     - 1.1.1l
+     - 1.1.1k
+     - 1.1.1d
+     - 1.1.1f
+     - 1.1.1i
+     - 1.1.1d / 1.1.1b
+   * - Python
+     - 3.10.4
+     - 3.8.3
+     - 3.6.8
+     - 3.8.0
+     - 3.8.2
+     - 3.9.1
+     - 3.8.2 / 3.7.5
+   * - Qt
+     - 5.15.3
+     - 5.12.12
+     - 5.15.2
+     - 5.12.5
+     - 5.12.3
+     - 5.15.2
+     - 5.14.1 / 5.12.5
+   * - PCL（仅 Linux）
+     - 1.12.1
+     - N/A
+     - 1.11.1
+     - 1.10.0
+     - N/A
+     - 1.11.1
+     - 1.10.0
+
+补丁版本 1（2022-11-23）
+------------------------
+
+ros2topic
+^^^^^^^^^
+
+``ros2 topic pub`` 新增 ``now`` 关键字，可将 ``builtin_interfaces.msg.Time`` 字段设置为当前时间；同时支持使用 ``auto`` 关键字自动生成 ``std_msgs.msg.Header``。该行为与 ROS 1 的 ``rostopic`` 保持一致。
+
+相关变更：`ros2/ros2cli#751 <https://github.com/ros2/ros2cli/pull/751>`_。
+
+本次发行版的新功能
+------------------
+
+ament_cmake_gen_version_h
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+新增 CMake 函数，用于生成包含功能包版本信息的 C/C++ 头文件。详情参阅 `ament/ament_cmake#377 <https://github.com/ament/ament_cmake/pull/377>`_。
+
+launch
+^^^^^^
+
+* **组动作中的环境变量作用域：** 支持在 GroupAction 中限定环境变量的作用域，避免环境设置意外影响组外的节点。
+* **launch_pytest：** 增强对目标动作的匹配能力，允许使用可调用对象匹配目标动作。
+* **Python 表达式：** 在求值 Python 表达式时可以访问 ``math`` 模块。
+* **布尔替换：** 新增布尔值替换能力。
+* **新动作：** launch 框架增加了新的启动动作。
+
+launch_ros
+^^^^^^^^^^
+
+* **向节点动作传递 ROS 参数：** 改进向 Node 启动动作传递 ROS 参数的方式。
+* **可组合节点前端支持：** 启动文件前端增加对可组合节点的支持。
+* **参数替换：** 支持参数值替换。
+* **新动作：** 增加新的 ROS 启动动作。
+
+SROS2
+^^^^^
+
+安全 enclave 增加对证书吊销列表（Certificate Revocation Lists，CRL）的支持。
+
+Content Filtered Topics
+^^^^^^^^^^^^^^^^^^^^^^^
+
+新增内容过滤话题支持，可依据过滤表达式限制订阅者接收的数据。
+
+ros2cli
+^^^^^^^
+
+* ``ros2 launch`` 新增 ``--launch-prefix`` 参数。
+* ``ros2 topic echo`` 新增 ``--flow-style`` 参数。
+* ``ros2 topic echo`` 支持根据消息内容过滤数据。
+
+rviz2
+^^^^^
+
+* 支持为任意三角形列表应用纹理。
+* 支持可视化质量属性，包括惯性信息。
+* 支持在 RViz 中可视化 YUV 图像。
+* 支持渲染尺寸大于 100 米的对象。
+
+自 Galactic 以来的变更
+----------------------
+
+common_interfaces
+^^^^^^^^^^^^^^^^^
+
+* Marker 消息支持纹理和嵌入式网格。
+* ``SolidPrimitive`` 新增 ``PRISM`` 类型。
+
+rmw
+^^^
+
+``struct`` 类型名称后缀由 ``_t`` 改为 ``_s``。
+
+rmw_connextdds
+^^^^^^^^^^^^^^
+
+默认使用 Connext 6。
+
+rcl
+^^^
+
+* ``struct`` 类型名称后缀由 ``_t`` 改为 ``_s``。
+* 新增 ``ROS_DISABLE_LOANED_MESSAGES`` 环境变量。
+
+rclcpp
+^^^^^^
+
+* **发布者和订阅者支持类型适配（Type Adaptation）：** 允许发布者和订阅者在 ROS 消息类型与用户自定义类型之间进行适配。
+* **异步客户端请求返回类型调整：** ``Client::async_send_request(request)`` 的返回类型由 ``std::shared_future`` 改为 ``std::future``。
+* **发布者新增 ``wait_for_all_acked``：** 可等待所有订阅者确认已接收发布的消息。
+* **移除节点接口中的 ``get_callback_groups``：** ``NodeBase`` 和 ``Node`` 类移除了该方法。
+* **Waitable 接口调整：** ``Waitable::add_to_wait_set`` 的返回类型由 ``bool`` 改为 ``void``。派生类应在无法添加等待集元素时直接处理错误，必要时抛出异常。
+* **GuardCondition 接口调整：** ``NodeBaseInterface`` 的 ``get_notify_guard_condition`` 现在返回 ``rclcpp::GuardCondition`` 引用。
+* **Clock 新增休眠方法：** 新增 ``sleep_until`` 和 ``sleep_for``，允许线程依据指定时钟休眠；当 ``Context`` 关闭时，两者都会提前唤醒。
+
+rclcpp_lifecycle
+^^^^^^^^^^^^^^^^
+
+生命周期发布者的激活（activate）和停用（deactivate）转换现在会自动触发。此前，用户需要重写 ``LifecycleNode::on_activate()`` 和 ``LifecycleNode::on_deactivate()``，并手动调用 ``LifecyclePublisher`` 中对应的方法。现在 ``LifecycleNode`` 提供了默认实现，会自动完成这些操作。可参考 `lifecycle_talker 示例 <https://github.com/ros2/demos/tree/humble/lifecycle>`_。
+
+rclpy
+^^^^^
+
+* **托管节点：** rclpy 增加生命周期节点支持。完整示例参见 `lifecycle_py <https://github.com/ros2/demos/tree/humble/lifecycle_py>`_。
+* **发布者新增 ``wait_for_all_acked``：** 与 rclcpp 中的对应功能类似。
+* **Clock 新增 ``sleep_until`` 和 ``sleep_for``：** 允许线程依据指定时钟休眠；当 ``Context`` 关闭时会提前唤醒。相关变更：`ros2/rclpy#858 <https://github.com/ros2/rclpy/pull/858>`_、`ros2/rclpy#864 <https://github.com/ros2/rclpy/pull/864>`_。
+
+ros1_bridge
+^^^^^^^^^^^
+
+由于 Ubuntu Jammy 及后续版本没有官方 ROS 1 发行版，``ros1_bridge`` 现在兼容 Ubuntu 软件仓库提供的 ROS 1 软件包。详情参阅 :doc:`在 Ubuntu Jammy 上使用 ros1_bridge <../How-To-Guides/Using-ros1_bridge-Jammy-upstream>`。
+
+ros2cli
+^^^^^^^
+
+* **默认关闭输出缓冲：** 所有 ``ros2`` 命令现在默认采用行缓冲。此前，类似 ``ros2 topic echo /chatter | grep "Hello"`` 的命令可能要等到输出缓冲区填满后才显示数据。现在只要输出换行，数据就会立即显示。如需恢复 Python 默认缓冲行为，可使用 ``--use-python-default-buffering``。详情参阅 `ros2cli#595 <https://github.com/ros2/ros2cli/issues/595>`_ 和 `ros2cli#659 <https://github.com/ros2/ros2cli/pull/659>`_。
+* **一次性发布等待匹配订阅者：** 使用 ``--times``、``--once`` 或 ``-1`` 时，``ros2 topic pub`` 会在发现一个匹配订阅者后才开始发布，避免订阅者尚未发现时丢失最初消息。可通过 ``-w/--wait-matching-subscriptions`` 指定等待的订阅者数量。例如：
+
+.. code-block:: console
+
+   $ ros2 topic pub -1 -w 3 /chatter std_msgs/msg/String "{data: 'foo'}"
+
+  上述命令会等待三个匹配订阅者后再开始发布。单独使用 ``-w`` 也有效，但与 ``--times/--once/-1`` 组合时默认等待一个订阅者，否则默认值为零。
+* **``ros2 param dump`` 默认输出变化：** ``--print`` 和 ``--output-dir`` 选项已弃用。默认情况下，参数会输出到标准输出；如需保存到文件，可使用重定向：
+
+.. code-block:: console
+
+   $ ros2 param dump /my_node_name > my_node_name.yaml
+
+* **``ros2 param set`` 支持更多 YAML 语法：** 现在可以使用 YAML 转义形式 ``!!str off``，确保 ``off`` 等值按字符串处理，而不是被 YAML 解释为布尔值。详情参阅 `ros2cli#684 <https://github.com/ros2/ros2cli/pull/684>`_。
+* **``ros2 pkg create`` 自动生成 LICENSE：** 如果使用 ``--license`` 指定已知许可证，命令会在功能包根目录自动生成 LICENSE 文件。可运行 ``ros2 pkg create --license ? <package_name>`` 查看已知许可证列表。详情参阅 `ros2cli#650 <https://github.com/ros2/ros2cli/pull/650>`_。
+
+robot_state_publisher
+^^^^^^^^^^^^^^^^^^^^^
+
+* **新增 ``frame_prefix`` 参数：** 该字符串会添加到 ``robot_state_publisher`` 发布的所有坐标系名称前面。类似 ROS 1 ``tf`` 库中的 ``tf_prefix``，可用于以不同坐标系名称多次发布同一机器人描述。相关变更：`robot_state_publisher#159 <https://github.com/ros/robot_state_publisher/pull/159>`_。
+* **移除已弃用的 ``use_tf_static`` 参数：** 静态变换现在始终发布到 ``/tf_static`` 话题，并使用 ``transient_local`` QoS。这是原有默认行为，也是 ``tf2_ros::TransformListener`` 预期的行为。若代码依赖 ``robot_state_publisher`` 周期性向 ``/tf`` 发布静态变换，则需要改为使用 ``transient_local`` 订阅 ``/tf_static``。
+
+rosidl_cmake
+^^^^^^^^^^^^
+
+``rosidl_target_interfaces()`` CMake 函数已弃用，调用时会产生 CMake 警告。如果需要在生成消息、服务或动作的同一 ROS 功能包中使用这些接口，应改用 ``rosidl_get_typesupport_target()`` 获取 typesupport target，再通过 ``target_link_libraries()`` 建立依赖。详情参阅 `rosidl#606 <https://github.com/ros2/rosidl/pull/606>`_ 和 `demos#529 <https://github.com/ros2/demos/pull/529>`_。
+
+rviz2
+^^^^^
+
+* 提高了 3 字节像素格式的处理效率：`rviz#743 <https://github.com/ros2/rviz/pull/743>`_。
+* 惯性计算改用 Ignition Math，而不再使用 Ogre 数学库：`rviz#751 <https://github.com/ros2/rviz/pull/751>`_。
+
+geometry2
+^^^^^^^^^
+
+* **弃用 ``TF2Error::NO_ERROR`` 等枚举值：** ``NO_ERROR`` 与 Windows 宏发生名称冲突，因此新增带 ``TF2`` 前缀的枚举值。旧枚举仍可使用，但已弃用，使用时会产生弃用警告。应将代码更新为带 ``TF2`` 前缀的新枚举值。详情参阅 `geometry2#349 <https://github.com/ros2/geometry2/pull/349>`_。
+* **静态变换发布器命令行参数更直观：** ``static_transform_publisher`` 改用命名参数。除 ``--frame-id`` 和 ``--child-frame-id`` 外，其他参数均为可选。例如，原先需要提供完整位置和四元数参数的命令，现在可以简化为 ``ros2 run tf2_ros static_transform_publisher --frame-id foo --child-frame-id bar``；只修改 x 平移量时可使用 ``--x 1.5``。旧式位置参数在 Humble 中仍可使用，但已弃用，后续发行版将移除。详情参阅 `geometry2#392 <https://github.com/ros2/geometry2/pull/392>`_。
+* **TransformListener 的 spin 线程不再执行节点回调：** ``tf2_ros::TransformListener`` 不再对传入节点对象执行 spin，而是创建回调组来执行其内部实体的回调。如果创建监听器时设置 ``spin_thread=true``，不能再依赖该线程执行用户自己的回调；必须对节点调用 ``spin``（例如 ``rclcpp::spin``），或将节点添加到自己的执行器。相关变更：`geometry2#442 <https://github.com/ros2/geometry2/pull/442>`_。
+
+rosbag2
+^^^^^^^
+
+* **播放和录制控制增强：** 支持指定播放起始时间（`rosbag2#931 <https://github.com/ros2/rosbag2/pull/931>`_）、延迟开始播放（`rosbag2#789 <https://github.com/ros2/rosbag2/pull/789>`_）、在终端中暂停/恢复/播放下一条消息（`rosbag2#847 <https://github.com/ros2/rosbag2/pull/847>`_），以及以暂停状态启动播放（`rosbag2#905 <https://github.com/ros2/rosbag2/pull/905>`_、`rosbag2#904 <https://github.com/ros2/rosbag2/pull/904>`_）。此外还增加了在播放过程中定位 bag 文件位置的接口（`rosbag2#836 <https://github.com/ros2/rosbag2/pull/836>`_）。
+* **快照录制模式：** 新增适用于事件记录的 snapshot 模式。录制开始后先填充缓冲区，只有在调用服务后才真正写入磁盘。详情参阅 `rosbag2#851 <https://github.com/ros2/rosbag2/pull/851>`_。
+* **突发模式播放：** 除实时播放外，现在可以尽可能快地播放 bag 中的数据，适用于机器学习等需要快速处理数据的场景。详情参阅 `rosbag2#977 <https://github.com/ros2/rosbag2/pull/977>`_。
+* **零拷贝播放：** 默认情况下，如果可以使用 loaned message，播放时会以 loaned message 形式发布，以减少大消息传输时的数据复制。新增 ``--disable-loan-message`` 选项用于禁用该行为。详情参阅 `rosbag2#981 <https://github.com/ros2/rosbag2/pull/981>`_。
+* **等待确认：** 新增 ``--wait-for-all-acked`` 选项，在播放结束前等待所有订阅者确认已接收消息，或等待超时。该选项仅在发布者 QoS 为 RELIABLE 时有效，特别适用于短时间发送大量大尺寸消息的场景。详情参阅 `rosbag2#951 <https://github.com/ros2/rosbag2/pull/951>`_。
+* **Bag 编辑：** 新增 bag 重写能力和 ``ros2 bag convert`` 命令，为删除指定话题消息、合并多个 bag 等编辑操作奠定基础。详情参阅 `rosbag2#921 <https://github.com/ros2/rosbag2/pull/921>`_。
+* **其他变化：** 录制时忽略没有发布者的叶子话题，不再自动将这些话题加入 bag。详情参阅 `rosbag2#925 <https://github.com/ros2/rosbag2/pull/925>`_。
+
+已知问题
+--------
+
+* **Ubuntu 22.04 安装注意事项：** 在 Ubuntu 22.04 Jammy 主机上安装 ROS 2 前，应先更新系统，尤其要确保 ``systemd`` 和 ``udev`` 已更新到可用的最新版本。否则，安装依赖 ``libudev1`` 的 ``ros-humble-desktop`` 时，可能导致系统关键软件包被移除。详情参阅 `ros2#1272 <https://github.com/ros2/ros2/issues/1272>`_ 和 `Launchpad #1974196 <https://bugs.launchpad.net/ubuntu/+source/systemd/+bug/1974196>`_。
+* **ROS 1 软件包安装限制：** 当 ROS 2 apt 仓库可用时，Ubuntu 中的 ROS 1 软件包可能无法安装。详情参阅 :doc:`Ubuntu Jammy 上的 ros1_bridge 指南 <../How-To-Guides/Using-ros1_bridge-Jammy-upstream>`。
+* **Python 软件包安装路径问题：** 部分 Linux 发行版开始修改 Python，使软件包安装到 ``/usr/local``，这会破坏 ``ament_package`` 的部分功能以及 ``colcon`` 构建。特别是在 Ubuntu Jammy 上通过 pip 安装 ``setuptools`` 时可能出现该问题，因此不建议这样做。当前已有 `拟议解决方案 <https://github.com/colcon/colcon-core/pull/512>`_，但在广泛发布前仍需进一步测试。
+* **分割 bag 播放问题：** 按大小或持续时间分割的 ROS 2 bag 不能正确播放，当前只会播放最后录制的 bag。建议避免按大小或持续时间拆分 bag。详情参阅 `rosbag2#966 <https://github.com/ros2/rosbag2/issues/966>`_。
+
+发行时间线
+----------
+
+* **2022 年 3 月 21 日，星期一：Alpha + RMW 冻结。** 对 ROS Base 软件包进行初步测试和稳定化，并冻结 RMW 提供方软件包的 API 和功能。
+* **2022 年 4 月 4 日，星期一：冻结。** 冻结 Rolling Ridley 中 ROS Base 软件包的 API 和功能。此后只应发布缺陷修复；新功能包仍可独立发布。
+* **2022 年 4 月 18 日，星期一：分支。** 从 Rolling Ridley 创建 Humble 分支；重新开放 rosdistro 中 ROS Base 软件包面向 Rolling 的 PR。Humble 开发从 ``ros-rolling-*`` 软件包切换到 ``ros-humble-*`` 软件包。
+* **2022 年 4 月 25 日，星期一：Beta。** 提供更新后的 ROS Desktop 软件包，并开始征集广泛测试。
+* **2022 年 5 月 16 日，星期一：Release Candidate。** 构建候选发布软件包，并提供更新后的 ROS Desktop 软件包。
+* **2022 年 5 月 19 日，星期四：发行版冻结。** 冻结 rosdistro；在 ROS 2 正式发布公告之前，不再合并面向 Humble 的 rosdistro PR。
+* **2022 年 5 月 23 日，星期一：正式发布（General Availability）。** 发布公告，并重新开放 rosdistro 中面向 Humble 的 PR。
+
+.. [1] ``ros_base`` 变体参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
+.. [2] ``desktop`` 变体参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
