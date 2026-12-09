@@ -981,105 +981,97 @@ TransformListener 的 spin 线程不再执行节点回调
 rosbag2
 ^^^^^^^
 
-New playback and recording controls
+新增播放和录制控制功能
 """""""""""""""""""""""""""""""""""
 
-Several pull requests have been added to enhance the user's control over playback of bags.
-Pull request `931 <https://github.com/ros2/rosbag2/pull/931>`_ adds the ability to specify a time stamp to begin playing from.
-Due to pull request `789 <https://github.com/ros2/rosbag2/pull/789>`_ it is now possible to delay the start of playback by a specified interval.
+新增了多个 Pull Request，以增强用户对 bag 播放过程的控制。
+`Pull Request 931 <https://github.com/ros2/rosbag2/pull/931>`_ 增加了指定播放起始时间戳的能力。通过 `Pull Request 789 <https://github.com/ros2/rosbag2/pull/789>`_，现在还可以按指定时间间隔延迟开始播放。
 
-Relatedly, ``rosbag2`` has gained new ways for users to control playback as it is happening.
-Pull request `847 <https://github.com/ros2/rosbag2/pull/847>`_ adds keyboard controls for pausing, resuming, and playing the next message during playback from a terminal.
-It is also possible to start playback paused thanks to pull requests `905 <https://github.com/ros2/rosbag2/pull/905>`_ and `904 <https://github.com/ros2/rosbag2/pull/904>`_, which makes it easy for the user to initiate playback and then step through messages, such as when debugging a pipeline.
-Pull request `836 <https://github.com/ros2/rosbag2/pull/836>`_ adds an interface for seeking within bags, allowing the user to move around within a bag during playback.
+此外，``rosbag2`` 还新增了播放过程中的控制方式。
+`Pull Request 847 <https://github.com/ros2/rosbag2/pull/847>`_ 为终端播放增加了键盘控制功能，可以暂停、恢复播放以及播放下一条消息。通过 `Pull Request 905 <https://github.com/ros2/rosbag2/pull/905>`_ 和 `904 <https://github.com/ros2/rosbag2/pull/904>`_，还可以从暂停状态开始播放，方便用户启动播放后逐条检查消息，例如调试流水线时。
+`Pull Request 836 <https://github.com/ros2/rosbag2/pull/836>`_ 增加了在 bag 中定位的接口，允许用户在播放期间移动到 bag 中的不同位置。
 
-Finally, a new snapshot mode has been added to recording in pull request `851 <https://github.com/ros2/rosbag2/pull/851>`_.
-This mode, useful for incident recording, allows recording to begin filling up buffers, but not begin writing data to disc until a service is called.
+最后，`Pull Request 851 <https://github.com/ros2/rosbag2/pull/851>`_ 为录制功能增加了快照模式。该模式适用于事件记录：录制开始后先将数据填充到缓冲区，但只有在调用服务后才开始将数据写入磁盘。
 
-Burst-mode playback
+突发模式播放
 """""""""""""""""""
 
-While the playback of data from a bag in real-time is the most well-known use case for bag files, there are situations where you want the data in the bag as fast as possible.
-With pull request `977 <https://github.com/ros2/rosbag2/pull/977>`_, ``rosbag2`` has gained the ability to "burst" data from the bag.
-In burst mode, the data is played back as fast as possible.
-This is useful in applications such as machine learning.
+实时播放 bag 数据是 bag 文件最常见的用途，但有时也需要尽可能快地读取 bag 中的数据。
+通过 `Pull Request 977 <https://github.com/ros2/rosbag2/pull/977>`_，``rosbag2`` 新增了从 bag 中“突发”读取数据的能力。
+在突发模式下，数据会以尽可能快的速度播放。这对于机器学习等应用很有用。
 
-Zero-Copy playback
+零拷贝播放
 """"""""""""""""""
 
-By default, if loaned message can be used, playback messages are published as loaned message.
-This can help to reduce the number of data copies, so there is a greater benefit for sending big data.
-Pull request `981 <https://github.com/ros2/rosbag2/pull/981>`_ adds ``--disable-loan-message`` option for playback.
+默认情况下，如果可以使用 loaned message，播放时就会以借用消息的方式发布消息。这有助于减少数据复制，因此在传输大数据时收益更明显。
+`Pull Request 981 <https://github.com/ros2/rosbag2/pull/981>`_ 为播放功能新增了 ``--disable-loan-message`` 选项。
 
-Wait for an acknowledgment
+等待确认
 """"""""""""""""""""""""""
 
-This new option will wait until all published messages are acknowledged by all subscribers or until the timeout elapses in millisecond before play is terminated.
-Especially for the case of sending message with big size in a short time.
-This option is valid only if the publisher's QOS profile is RELIABLE.
-Pull request `951 <https://github.com/ros2/rosbag2/pull/951>`_ adds ``--wait-for-all-acked`` option for playback.
+该新选项会等待所有订阅者确认已发布的全部消息，或者等待指定的超时时间（单位为毫秒）到期后再终止播放。对于短时间内发送大尺寸消息的场景尤其有用。
+此选项仅在发布者的 QoS 配置为 RELIABLE 时有效。
+`Pull Request 951 <https://github.com/ros2/rosbag2/pull/951>`_ 为播放功能新增了 ``--wait-for-all-acked`` 选项。
 
-Bag editing
+Bag 编辑
 """""""""""
 
-``rosbag2`` is taking steps towards enabling the editing of bags, such as removing all messages for one topic or merging multiple bags into a single bag.
-Pull request `921 <https://github.com/ros2/rosbag2/pull/921>`_ adds bag rewriting and the ``ros2 bag convert`` verb.
+``rosbag2`` 正在逐步支持 bag 编辑，例如删除某个话题的所有消息，或将多个 bag 合并为一个 bag。
+`Pull Request 921 <https://github.com/ros2/rosbag2/pull/921>`_ 新增了 bag 重写功能和 ``ros2 bag convert`` 子命令。
 
-Other changes
+其他变更
 """""""""""""
 
-Pull request `925 <https://github.com/ros2/rosbag2/pull/925>`_ makes ``rosbag2`` ignore "leaf topics" (topics without a publisher) when recording.
-These topics will no longer be automatically added to the bag.
+`Pull Request 925 <https://github.com/ros2/rosbag2/pull/925>`_ 使 ``rosbag2`` 在录制时忽略“叶子话题”（没有发布者的话题）。这些话题将不再自动添加到 bag 中。
 
-Known Issues
+已知问题
 ------------
 
-* When `installing ROS 2 on an Ubuntu 22.04 Jammy host <../../humble/Installation/Ubuntu-Install-Debians.html>`__ it is important to update your system before installing ROS 2 packages.
-  It is *particularly* important to make sure that ``systemd`` and ``udev`` are updated to the latest available version otherwise installing ``ros-humble-desktop``, which depends on ``libudev1``, could cause the removal of system critical packages.
-  Details can be found in `ros2/ros2#1272 <https://github.com/ros2/ros2/issues/1272>`_ and `Launchpad #1974196 <https://bugs.launchpad.net/ubuntu/+source/systemd/+bug/1974196>`_
+* 在 `Ubuntu 22.04 Jammy 主机上安装 ROS 2 <../../humble/Installation/Ubuntu-Install-Debians.html>`__ 时，安装 ROS 2 软件包之前必须先更新系统。
+  尤其需要确保 ``systemd`` 和 ``udev`` 已更新到可用的最新版本，否则安装依赖 ``libudev1`` 的 ``ros-humble-desktop`` 时，可能导致系统关键软件包被卸载。
+  详情请参阅 `ros2/ros2#1272 <https://github.com/ros2/ros2/issues/1272>`_ 和 `Launchpad #1974196 <https://bugs.launchpad.net/ubuntu/+source/systemd/+bug/1974196>`_。
 
-* When ROS 2 apt repositories are available, ROS 1 packages in Ubuntu are not installable.  See the :doc:`ros1_bridge on Ubuntu Jammy <../How-To-Guides/Using-ros1_bridge-Jammy-upstream>` document for more information.
+* 当 ROS 2 apt 软件仓库可用时，Ubuntu 中的 ROS 1 软件包将无法安装。更多信息请参阅 :doc:`Ubuntu Jammy 上的 ros1_bridge <../How-To-Guides/Using-ros1_bridge-Jammy-upstream>` 文档。
 
-* Some major Linux distributions have started patching Python to install packages to ``/usr/local``, which is breaking some parts of ``ament_package`` and builds with ``colcon``.
-  In particular, using Ubuntu Jammy with ``setuptools`` installed from pip will manifest this misbehavior, and is therefore not recommended.
-  There is currently a `proposed solution <https://github.com/colcon/colcon-core/pull/512>`_ which requires further testing before widespread release.
+* 一些主流 Linux 发行版开始修改 Python，使其将软件包安装到 ``/usr/local``，这会破坏 ``ament_package`` 的部分功能以及使用 ``colcon`` 的构建过程。
+  尤其是在 Ubuntu Jammy 上通过 pip 安装 ``setuptools`` 时，会出现这一问题，因此不建议这样做。
+  目前已有一个`建议解决方案 <https://github.com/colcon/colcon-core/pull/512>`_，但在广泛发布之前仍需进一步测试。
 
-* ROS 2 bags that are split by size or duration are not played correctly.
-  Only the last bag recorded is played.
-  It is recommended to avoid splitting bags by size or duration.
-  Details can be found in `ros2/rosbag2#966 <https://github.com/ros2/rosbag2/issues/966>`__.
+* 按大小或持续时间拆分的 ROS 2 bag 无法正确播放，目前只会播放最后录制的 bag。
+  建议避免按大小或持续时间拆分 bag。
+  详情请参阅 `ros2/rosbag2#966 <https://github.com/ros2/rosbag2/issues/966>`__。
 
-Release Timeline
+发行时间线
 ----------------
 
-    Mon. March 21, 2022 - Alpha + RMW freeze
-        Preliminary testing and stabilization of ROS Base [1]_ packages, and API and feature freeze for RMW provider packages.
+    2022 年 3 月 21 日，星期一 - Alpha 阶段 + RMW 冻结
+        对 ROS Base [1]_ 软件包进行初步测试和稳定化，并冻结 RMW 提供方软件包的 API 和功能。
 
-    Mon. April 4, 2022 - Freeze
-        API and feature freeze for ROS Base [1]_ packages in Rolling Ridley.
-        Only bug fix releases should be made after this point.
-        New packages can be released independently.
+    2022 年 4 月 4 日，星期一 - 冻结
+        冻结 Rolling Ridley 中 ROS Base [1]_ 软件包的 API 和功能。
+        此后只应发布缺陷修复版本。
+        新软件包仍可独立发布。
 
-    Mon. April 18, 2022 - Branch
-        Branch from Rolling Ridley.
-        ``rosdistro`` is reopened for Rolling PRs for ROS Base [1]_ packages.
-        Humble development shifts from ``ros-rolling-*`` packages to ``ros-humble-*`` packages.
+    2022 年 4 月 18 日，星期一 - 分支
+        从 Rolling Ridley 创建分支。
+        重新开放 ``rosdistro``，接受面向 Rolling 的 ROS Base [1]_ 软件包 PR。
+        Humble 开发从 ``ros-rolling-*`` 软件包切换到 ``ros-humble-*`` 软件包。
 
-    Mon. April 25, 2022 - Beta
-        Updated releases of ROS Desktop [2]_ packages available.
-        Call for general testing.
+    2022 年 4 月 25 日，星期一 - Beta 阶段
+        提供更新后的 ROS Desktop [2]_ 软件包。
+        开始邀请社区进行全面测试。
 
-    Mon. May 16, 2022 - Release Candidate
-        Release Candidate packages are built.
-        Updated releases of ROS Desktop [2]_ packages available.
+    2022 年 5 月 16 日，星期一 - 发布候选版本（Release Candidate）
+        构建发布候选软件包。
+        提供更新后的 ROS Desktop [2]_ 软件包。
 
-    Thu. May 19, 2022 - Distro Freeze
-        Freeze rosdistro.
-        No PRs for Humble on the ``rosdistro`` repo will be merged (reopens after the release announcement).
+    2022 年 5 月 19 日，星期四 - 发行版冻结
+        冻结 rosdistro。
+        ``rosdistro`` 仓库中面向 Humble 的 PR 将不再合并（发行公告发布后重新开放）。
 
-    Mon. May 23, 2022 - General Availability
-        Release announcement.
-        ``rosdistro`` is reopened for Humble PRs.
+    2022 年 5 月 23 日，星期一 - 正式发布
+        发布发行公告。
+        重新开放 ``rosdistro`` 中面向 Humble 的 PR。
 
 .. [1] The ``ros_base`` variant is described in `REP 2001 (ros-base) <https://reps.openrobotics.org/rep-2001/#ros-base>`_.
 .. [2] The ``desktop`` variant is described in `REP 2001 (desktop-variants) <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_.
