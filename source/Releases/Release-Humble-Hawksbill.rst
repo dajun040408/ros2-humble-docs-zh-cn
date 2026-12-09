@@ -23,8 +23,8 @@ Humble Hawksbill supports the following platforms according to `the platform sup
 
 Tier 1 平台：
 
-* Ubuntu 22.04 (Jammy): ``amd64`` and ``arm64``
-* Windows 10 (Visual Studio 2019): ``amd64``
+* Ubuntu 22.04（Jammy）：``amd64`` 和 ``arm64``
+* Windows 10（Visual Studio 2019）：``amd64``
 
 Tier 2 平台：
 
@@ -32,14 +32,14 @@ Tier 2 平台：
 
 Tier 3 平台：
 
-* Ubuntu 20.04 (Focal): ``amd64``
-* macOS: ``amd64``
-* Debian Bullseye: ``amd64``
+* Ubuntu 20.04（Focal）：``amd64``
+* macOS：``amd64``
+* Debian Bullseye：``amd64``
 
 目标平台：
 
 +--------------+----------------------+---------------------+------------------+----------------------+------------+----------------------+------------------------------+
-| 架构 | Ubuntu Jammy (22.04) | Windows 10 (VS2019) | RHEL 8 | Ubuntu Focal (20.04) | macOS | Debian Bullseye (11) | OpenEmbedded / Yocto Project |
+| 架构 | Ubuntu Jammy（22.04） | Windows 10（VS2019） | RHEL 8 | Ubuntu Focal（20.04） | macOS | Debian Bullseye（11） | OpenEmbedded / Yocto Project |
 +==============+======================+=====================+==================+======================+============+======================+==============================+
 | amd64        | Tier 1 [d][a][s]     | Tier 1 [a][s]       | Tier 2 [d][a][s] | Tier 3 [s]           | Tier 3 [s] | Tier 3 [s]           | Tier 3 [s]                   |
 +--------------+----------------------+---------------------+------------------+----------------------+------------+----------------------+------------------------------+
@@ -61,15 +61,15 @@ Tier 3 平台：
 +--------------------------+-------------------------+---------------+----------------------------+-------------------------------+
 | 中间件库 | 中间件提供方 | 支持等级 | 平台 | 架构 |
 +==========================+=========================+===============+============================+===============================+
-| rmw_fastrtps_cpp*        | eProsima Fast-DDS       | Tier 1        | All Platforms              | All Architectures             |
+| rmw_fastrtps_cpp*        | eProsima Fast-DDS       | Tier 1        | 所有平台                   | 所有架构                       |
 +--------------------------+-------------------------+---------------+----------------------------+-------------------------------+
-| rmw_cyclonedds_cpp       | Eclipse Cyclone DDS     | Tier 1        | All Platforms              | All Architectures             |
+| rmw_cyclonedds_cpp       | Eclipse Cyclone DDS     | Tier 1        | 所有平台                   | 所有架构                       |
 +--------------------------+-------------------------+---------------+----------------------------+-------------------------------+
-| rmw_connextdds           | RTI Connext             | Tier 1        | Ubuntu, Windows, and macOS | All Architectures except arm64|
+| rmw_connextdds           | RTI Connext             | Tier 1        | Ubuntu、Windows 和 macOS    | 除 arm64 外的所有架构           |
 +--------------------------+-------------------------+---------------+----------------------------+-------------------------------+
-| rmw_fastrtps_dynamic_cpp | eProsima Fast-DDS       | Tier 2        | All Platforms              | All Architectures             |
+| rmw_fastrtps_dynamic_cpp | eProsima Fast-DDS       | Tier 2        | 所有平台                   | 所有架构                       |
 +--------------------------+-------------------------+---------------+----------------------------+-------------------------------+
-| rmw_gurumdds_cpp         | GurumNetworks GurumDDS  | Tier 3        | Ubuntu and Windows         | All Architectures except arm32|
+| rmw_gurumdds_cpp         | GurumNetworks GurumDDS  | Tier 3        | Ubuntu 和 Windows           | 除 arm32 外的所有架构           |
 +--------------------------+-------------------------+---------------+----------------------------+-------------------------------+
 
 
@@ -110,7 +110,7 @@ Tier 3 平台：
 +------------------+----------+--------+--------+--------------+----------+------------------+-----------------------------------------------------+
 | Qt               | 5.15.3   | 5.12.12| 5.15.2 | 5.12.5       | 5.12.3   | 5.15.2           | 5.14.1 / 5.12.5***                                  |
 +------------------+----------+--------+--------+--------------+----------+------------------+-----------------------------------------------------+
-|                             | **Linux only**                                                                                                     |
+|                             | **仅限 Linux**                                                                                                     |
 +------------------+----------+--------+--------+--------------+----------+------------------+-----------------------------------------------------+
 | PCL              | 1.12.1   | N/A    | 1.11.1 | 1.10.0       | N/A      | 1.11.1           | 1.10.0                                              |
 +------------------+----------+--------+--------+--------------+----------+------------------+-----------------------------------------------------+
@@ -135,11 +135,11 @@ Tier 3 平台：
 
 依赖项使用的软件包管理器：
 
-- Ubuntu, Debian: apt
-- Windows: Chocolatey, pip
-- macOS: Homebrew, pip
-- RHEL: dnf
-- OpenEmbedded: opkg
+- Ubuntu、Debian：apt
+- Windows：Chocolatey、pip
+- macOS：Homebrew、pip
+- RHEL：dnf
+- OpenEmbedded：opkg
 
 构建系统支持：
 
@@ -646,14 +646,14 @@ Humble Hawksbill 默认使用 Connext 6.0.1 作为 ``rmw_connextdds`` 的 DDS �
 rcl
 ^^^
 
-``struct`` type name suffix changed from ``_t`` to ``_s``
+``struct`` 类型名称后缀从 ``_t`` 改为 ``_s``
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-To avoid type name duplication errors between ``struct`` type names and their ``typedef``-ed aliases when generating code documentation, the suffix for all ``struct`` type names has been changed from ``_t`` to ``_s``.
-Aliases with ``_t`` suffixes remain in place.
-Thus, this change is a breaking change only for code that uses full ``struct`` type specifiers i.e. ``struct type_name_t``.
+为了避免生成代码文档时 ``struct`` 类型名称与其 ``typedef`` 别名之间发生名称重复错误，所有 ``struct`` 类型名称的后缀已从 ``_t`` 改为 ``_s``。
+后缀为 ``_t`` 的别名仍然保留。
+因此，只有使用完整 ``struct`` 类型说明符（例如 ``struct type_name_t``）的代码会受到这一破坏性变更影响。
 
-See `ros2/rcl#932 <https://github.com/ros2/rcl/pull/932>`__ for more details.
+更多详情请参阅 `ros2/rcl#932 <https://github.com/ros2/rcl/pull/932>`__。
 
 新增 ROS_DISABLE_LOANED_MESSAGES 环境变量
 """"""""""""""""""""""""""""""""""""""""""""""""""""""
@@ -789,7 +789,7 @@ rclcpp
 现在，``rclcpp`` 使用 ``GuardCondition`` 类封装 ``rcl_guard_condition_t``，因此 ``get_notify_guard_condition`` 返回对节点 ``rclcpp::GuardCondition`` 的引用。
 因此，这一变更会影响下游对 ``NodeBaseInterface`` 和 ``NodeBase`` 的使用，属于破坏性变更。
 
-See `ros2/rclcpp#1612 <https://github.com/ros2/rclcpp/pull/1612>`__ for more details.
+更多详情请参阅 `ros2/rclcpp#1612 <https://github.com/ros2/rclcpp/pull/1612>`__。
 
 ``Clock`` 新增 ``sleep_until`` 和 ``sleep_for`` 方法
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""
@@ -816,12 +816,12 @@ rclpy
 
 rclpy 新增了对生命周期节点的支持。完整演示请参阅 `此处 <https://github.com/ros2/demos/tree/humble/lifecycle_py>`__。
 
-``wait_for_all_acked`` method added to ``Publisher``
+``Publisher`` 新增 ``wait_for_all_acked`` 方法
 """"""""""""""""""""""""""""""""""""""""""""""""""""
 
 与 rclcpp 中新增的同名功能类似。
 
-``sleep_until`` and ``sleep_for`` methods added to ``Clock``
+``Clock`` 新增 ``sleep_until`` 和 ``sleep_for`` 方法
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 `ros2/rclpy#858 <https://github.com/ros2/rclpy/pull/858>`__ 和 `ros2/rclpy#864 <https://github.com/ros2/rclpy/pull/864>`__ 新增了两个方法，允许线程基于指定时钟休眠。
 ``sleep_until`` 会暂停当前线程，直到时钟达到指定时间。
@@ -1073,5 +1073,5 @@ Bag 编辑
         发布发行公告。
         重新开放 ``rosdistro`` 中面向 Humble 的 PR。
 
-.. [1] The ``ros_base`` variant is described in `REP 2001 (ros-base) <https://reps.openrobotics.org/rep-2001/#ros-base>`_.
-.. [2] The ``desktop`` variant is described in `REP 2001 (desktop-variants) <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_.
+.. [1] ``ros_base`` 变体的说明参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
+.. [2] ``desktop`` 变体的说明参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
