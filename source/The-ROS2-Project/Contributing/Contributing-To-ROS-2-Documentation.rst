@@ -350,3 +350,289 @@ VS Code 会自动为你构建开发用 Docker 容器。
    :width: 100%
    :alt: VS Code Devcontainer 开发环境
 
+编写文档页面
+------------
+
+ROS 2 文档网站使用 `reStructuredText` 格式，这是 Sphinx 默认使用的纯文本标记语言。
+本节简要介绍 `reStructuredText` 的概念、语法和最佳实践。
+**格式化 `reStructuredText` 文件时，请确保每行只写一个句子**，这样更便于审查和修改文件。
+同时，请注意文件中的空白字符！
+ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
+如果编辑器支持，建议启用自动空白字符高亮和清理功能。
+
+有关详细的技术规范，请参阅 `reStructuredText 用户文档 <https://docutils.sourceforge.io/rst.html>`_。
+
+目录
+^^^^
+
+用于生成目录的指令有两种：`.. toctree::` 和 `.. contents::`。
+`.. toctree::` 用于 `Tutorials.rst` 等顶层页面，以设置子页面的顺序和可见性。
+该指令会为所列子页面同时生成左侧导航栏和页面内导航链接。
+它有助于读者理解不同文档章节的结构，并在页面之间导航。
+
+.. code-block:: rst
+
+   .. toctree::
+      :maxdepth: 1
+
+`.. contents::` 指令用于为当前页面生成目录。
+它会解析页面中所有现有标题，并生成页面内嵌套目录。
+这有助于读者了解页面内容概览，并在页面内部导航。
+
+`.. contents::` 指令支持设置嵌套目录的最大深度。
+使用 `:depth: 2` 时，目录只显示章节和小节。
+
+.. code-block:: rst
+
+   .. contents:: 目录
+      :depth: 2
+      :local:
+
+标题
+^^^^
+
+文档中主要使用四种标题类型。
+请注意，标题下方的符号数量必须与标题文本长度相匹配。
+
+.. code-block:: rst
+
+   页面标题
+   ========
+
+   章节标题
+   --------
+
+   2 二级小节标题
+   ^^^^^^^^^^^^^^^
+
+   2.4 三级小节标题
+   ~~~~~~~~~~~~~~~~
+
+在 Tutorials 和 How-To-Guides 中，通常使用一位数字为小节编号，使用以点分隔的两位数字为子小节编号。
+
+列表
+^^^^
+
+无序列表使用星号 `*` 作为项目符号，有序列表使用数字标记 `#.`。
+两种列表都支持嵌套定义，并会按相应层级进行渲染。
+
+.. code-block:: rst
+
+   * 无序列表项目
+
+     * 嵌套列表项目
+     * 嵌套列表项目
+
+   * 无序列表项目
+
+.. code-block:: rst
+
+  #. 第一个有序列表项目
+  #. 第二个有序列表项目
+
+代码格式
+^^^^^^^^
+
+可以使用反引号 `backticks` 为行内代码添加高亮格式。
+
+.. code-block:: rst
+
+   可以使用 ``backticks`` 为行内代码添加 ``highlighted`` 高亮格式。
+
+页面中的代码块需要使用 `.. code-block::` `指令 <https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block>`_。
+`.. code-block::` 支持 `C++`、`YAML`、`console`、`bash` 等多种语法的代码高亮。
+指令中的代码内容需要正确缩进。
+
+.. code-block:: rst
+
+   .. code-block:: C++
+
+      int main(int argc, char** argv)
+      {
+         rclcpp::init(argc, argv);
+         rclcpp::spin(std::make_shared<ParametersClass>());
+         rclcpp::shutdown();
+         return 0;
+      }
+
+代码块：`bash` 与 `console` 的区别
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+`bash` 和 `console` 看起来相似，但用途不同。
+选择正确的类型很重要，这会影响内容的格式，以及复制按钮复制的内容。
+下面分别介绍二者；本节末尾还列出了不同使用场景及对应示例。
+
+`bash` 用于脚本，例如 Bash 脚本文件中的命令。
+示例：
+
+.. code-block:: bash
+
+   export ROS_DOMAIN_ID=42
+   ros2 run turtlesim turtlesim_node
+
+`console` 用于在终端中执行的命令，也可以包含命令输出。
+这种格式可以明确告诉读者，所列命令需要在终端中运行。
+它还允许使用 `$` 或 `#` 等提示符区分命令行和输出行。
+命令行会按照 Bash 命令格式显示，而输出行会按照普通文本格式显示。
+提示符不可选中，点击右上角的复制按钮时，只会复制*命令*，不会复制输出内容或提示符。
+这意味着，如果 `console` 代码块中没有任何 `$` 提示符，复制按钮将不会复制任何行。
+示例：
+
+.. code-block:: console
+
+   $ export ROS_DOMAIN_ID=42
+   $ ros2 run turtlesim turtlesim_node --ros-args --remap "__node:=my_turtle"
+   [INFO] [1742150439.022947971] [my_turtle]: Starting turtlesim with node name /my_turtle
+   [INFO] [1742150439.026043867] [my_turtle]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
+
+将上面的内容与 `bash` 代码块进行比较：
+
+.. code-block:: bash
+
+   $ export ROS_DOMAIN_ID=42
+   $ ros2 run turtlesim turtlesim_node --ros-args --remap "__node:=my_turtle"
+   [INFO] [1742150439.022947971] [my_turtle]: Starting turtlesim with node name /my_turtle
+   [INFO] [1742150439.026043867] [my_turtle]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
+
+为了简化代码块，如果终端命令对应的代码块不包含任何输出行，也可以使用不带 `$` 的 `bash` 类型。
+为了帮助选择 `bash` 或 `console`，下面列出了不同使用场景及对应示例：
+
+#. 需要复制到脚本文件中的命令
+
+   * 使用不带 `$` 的 `.. code-block:: bash`：
+
+      .. code-block:: bash
+
+         export ROS_DOMAIN_ID=42
+         ros2 run turtlesim turtlesim_node
+
+#. 需要在终端中运行的命令
+
+   * 强烈建议使用 `.. code-block:: console`，并在所有命令行前添加 `$`，以保持一致性和清晰度。
+     如果需要展示输出内容，请将输出包含在同一个代码块中：
+
+      .. code-block:: console
+
+         $ source /opt/ros/{DISTRO}/setup.bash
+         $ ros2 run turtlesim turtlesim_node
+         [INFO] [1743878028.269334696] [turtlesim]: Starting turtlesim with node name /turtlesim
+         [INFO] [1743878028.275096618] [turtlesim]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
+
+      .. note::
+
+         如果某些输出行以 `#` 开头，必须将命令与输出分开，因为 `#` 符号用于表示命令。
+         因此，应将输出放在单独的 `.. code-block:: text` 代码块中。
+
+图片
+^^^^
+
+可以使用 `.. image::` 指令插入图片。
+
+.. code-block:: rst
+
+   .. image:: images/turtlesim_follow1.png
+
+在此示例中，图片文件（`turtlesim_follow1.png`）位于使用该图片的 `.rst` 文件所在目录下的 `images/` 目录中。
+
+不过，所有图片文件最终都会放在文档根目录下的 `_images/` 目录中。
+因此，如果使用 `:target:` 为图片添加超链接，应使用相对路径，先返回文档根目录，再进入 `_images/` 目录。
+
+.. code-block:: rst
+
+   .. image:: images/turtlesim_follow1.png
+      :target: ../../_images/turtlesim_follow1.png
+
+图表、曲线图和示意图
+^^^^^^^^^^^^^^^^^^^^
+
+ROS 2 文档现在支持使用 `Mermaid Charts <https://mermaid.js.org/intro/>`__ 编写图表、曲线图和示意图。
+我们更倾向于使用 Mermaid，而不是静态图片文件，因为随着项目发展，这些资源可以通过程序化方式更新和编辑。
+有关 `Mermaid 图表语言语法的完整文档 <https://mermaid.js.org/intro/syntax-reference.html>`__，请参阅其官方网站。
+
+引用和链接
+^^^^^^^^^^
+
+外部链接
+~~~~~~~~
+
+创建外部网页链接的语法如下：
+
+.. code-block:: rst
+
+   `ROS Docs <https://docs.ros.org>`_
+
+上述链接将显示为 `ROS Docs <https://docs.ros.org>`_。
+请注意，最后一个单引号后面需要添加下划线。
+
+内部链接
+~~~~~~~~
+
+`:doc:` 指令用于创建指向其他文档页面的行内链接。
+
+.. code-block:: rst
+
+   :doc:`服务质量 <../Tutorials/Quality-of-Service>`
+
+请注意，这里使用的是目标文件的相对路径。
+
+`ref` 指令用于创建指向页面特定位置的链接。
+这些位置可以是当前页面或其他页面中的标题、图片或代码段。
+
+必须在目标对象之前定义显式 target。
+在下面的示例中，target 定义为 `_talker-listener`，位于标题 `尝试一些示例` 的前一行。
+
+.. code-block:: rst
+
+   .. _talker-listener:
+
+   尝试一些示例
+   -------------
+
+现在，可以从文档中的任意页面创建指向该标题的链接。
+
+.. code-block:: rst
+
+   :ref:`talker-listener 演示 <talker-listener>`
+
+该链接会导航到目标页面，并带有 HTML 锚点 `#talker-listener`。
+
+宏
+~~
+
+宏可用于简化面向多个 ROS 发行版的文档编写。
+
+使用宏时，将宏名称放在花括号中。
+例如，在 `rolling` 分支上生成 Rolling 版本的文档时：
+
+.. list-table::
+   :header-rows: 1
+
+   * - 宏
+     - 示例
+     - 展开结果（以 {DISTRO_TITLE} 为例）
+   * - \{DISTRO\}
+     - ros-\{DISTRO\}-pkg
+     - ros-{DISTRO}-pkg
+   * - \{DISTRO_TITLE\}
+     - ROS 2 \{DISTRO_TITLE\}
+     - ROS 2 {DISTRO_TITLE}
+   * - \{DISTRO_TITLE_FULL\}
+     - ROS 2 \{DISTRO_TITLE_FULL\}
+     - ROS 2 {DISTRO_TITLE_FULL}
+   * - \{REPOS_FILE_BRANCH\}
+     - git checkout \{REPOS_FILE_BRANCH\}
+     - git checkout {REPOS_FILE_BRANCH}
+   * - \{interface_link(std_msgs/msg/String)\}
+     - 参见：\{interface_link(std_msgs/msg/String)\}。
+     - 参见：{interface_link(std_msgs/msg/String)}。
+   * - \{interface(std_msgs/msg/String)\}
+     - 发布一个 \{interface(std_msgs/msg/String)\}。
+     - 发布一个 {interface(std_msgs/msg/String)}。
+   * - \{package_link(rclcpp)\}
+     - 参见：\{package_link(rclcpp)\}。
+     - 参见：{package_link(rclcpp)}。
+   * - \{package(rclcpp)\}
+     - 使用 \{package(rclcpp)\}。
+     - 使用 {package(rclcpp)}。
+
+同一个文件可以用于多个分支（即多个发行版），生成的内容会根据发行版而有所不同。
