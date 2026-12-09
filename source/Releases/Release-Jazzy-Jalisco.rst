@@ -190,13 +190,326 @@ ROS 2 功能包可以通过在 `package.xml` 中添加依赖来使用这些功�
    但这些版本不会像推荐版本那样经过充分测试，也不会与 ROS 2 进行同等程度的集成。
    更多信息请参阅 https://gazebosim.org/docs/harmonic/ros_installation。
 
-本次发行版的重要变化
---------------------
+本次 ROS 2 发行版的新功能
+--------------------------
 
-* Ubuntu 24.04 Noble 成为 Tier 1 平台。
-* 默认 Python 版本和编译器版本随 Ubuntu 24.04 更新。
-* ROS 2 核心软件包持续改进服务、参数、启动系统和执行器。
-* rosbag2 增加功能并改进存储插件。
-* Nav2、MoveIt 2、RViz 和 Gazebo 等生态软件包继续更新。
+`common_interfaces`
+^^^^^^^^^^^^^^^^^^^^
 
-更多功能和兼容性细节请参阅完整变更日志及`REP 2000 <https://reps.openrobotics.org/rep-2000/>`_。
+新增 VelocityStamped 消息
+"""""""""""""""""""""""""
+
+新增一种消息，包含定义速度及其变换所需的全部字段。
+
+更多详情请参阅 https://github.com/ros2/common_interfaces/pull/240。
+
+Marker.msg 新增 ARROW_STRIP 类型
+""""""""""""""""""""""""""""""""
+
+在 Marker.msg 中新增 Marker 类型 `ARROW_STRIP`。
+
+更多详情请参阅 https://github.com/ros2/common_interfaces/pull/242。
+
+`image_transport`
+^^^^^^^^^^^^^^^^^
+
+支持惰性订阅者
+""""""""""""""
+
+更多详情请参阅 https://github.com/ros-perception/image_common/issues/272。
+
+开放设置回调组的选项
+"""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros-perception/image_common/issues/274。
+
+启用允许列表
+""""""""""""
+
+新增参数，允许用户在运行时有选择地禁用 `image_transport` 插件。
+
+更多详情请参阅 https://github.com/ros-perception/image_common/issues/264。
+
+使用自定义 QoS 发布和订阅
+"""""""""""""""""""""""""
+
+允许用户在创建 `image_transport` 发布者和订阅者时传入自定义服务质量（QoS）配置。
+
+更多详情请参阅 https://github.com/ros-perception/image_common/issues/288。
+
+为 Republish 新增 rclcpp 组件
+"""""""""""""""""""""""""""""
+
+用户现在可以将 `image_transport` republisher 节点作为 rclcpp_component 启动。
+
+更多详情请参阅 https://github.com/ros-perception/image_common/issues/275。
+
+`message_filters`
+^^^^^^^^^^^^^^^^^
+
+支持 TypeAdapter
+""""""""""""""""
+
+允许用户在 message_filters 中使用类型适配（Type Adaptation）。
+
+更多信息请参阅 https://github.com/ros2/message_filters/pull/96。
+
+`rcl`
+^^^^^
+
+新增获取类型描述的服务
+"""""""""""""""""""""
+
+实现 `~/get_type_description` 服务，允许外部用户获取节点所提供的每种类型的描述信息。
+根据 `REP 2016 <https://github.com/ros-infrastructure/rep/pull/381>`__，每个节点都会提供该服务。
+
+更多详情请参阅 https://github.com/ros2/rcl/pull/1052。
+
+`rclcpp`
+^^^^^^^^
+
+新增服务类型支持辅助函数
+"""""""""""""""""""""""
+
+新增服务类型支持辅助函数 `rclcpp::get_service_typesupport_handle`，用于提取服务的类型支持句柄。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2209。
+
+`rclpy`
+^^^^^^^
+
+ParameterEventHandler
+"""""""""""""""""""""
+
+新增 `ParameterEventHandler` 类，允许通过参数事件监视参数变化并作出响应。
+
+更多详情请参阅 https://github.com/ros2/rclpy/pull/1135。
+
+`ros2cli`
+^^^^^^^^^
+
+新增 `--log-file-name` 命令行参数
+"""""""""""""""""""""""""""""""""
+
+现在可以使用 `--log-file-name` 命令行参数指定日志文件名前缀。
+
+.. code-block:: console
+
+   $ ros2 run demo_nodes_cpp talker --ros-args --log-file-name filename
+
+更多信息请参阅 https://github.com/ros2/ros2cli/issues/856。
+
+在订阅选项中新增 QoS
+"""""""""""""""""""
+
+`TopicStatisticsOptions` 新增用户可设置的 QoS 参数，允许统计功能使用与订阅本身不同的 QoS 配置。
+
+更多详情请参阅 https://github.com/ros2/rclcpp/pull/2323。
+
+新增客户端和服务数量统计
+""""""""""""""""""""""
+
+现在可以获取某个服务创建的客户端数量。
+
+`ros2action`
+^^^^^^^^^^^^
+
+支持 `type` 子命令
+"""""""""""""""""
+
+现在可以使用 `type` 子命令检查 action 类型。
+
+.. code-block:: console
+
+   $ ros2 action type /fibonacci
+   action_tutorials_interfaces/action/Fibonacci
+
+更多信息请参阅 https://github.com/ros2/ros2cli/pull/894。
+
+`rosbag2`
+^^^^^^^^^
+
+服务录制和回放
+""""""""""""""
+
+现在可以通过 `ros2bag` 命令行接口录制和回放服务数据。
+
+该功能基于 Iron Irwini 已提供的 `服务内省 <https://github.com/ros2/ros2/issues/1285>`__。
+`服务录制和显示 <https://github.com/ros2/rosbag2/pull/1480>`__ 增加了将服务数据录制到 bag 文件中的能力。
+`服务回放 <https://github.com/ros2/rosbag2/pull/1481>`__ 则可以从 bag 文件中回放这些服务数据。
+
+录制所有服务数据：
+
+.. code-block:: console
+
+   $ ros2 bag record --all-services
+
+录制所有服务和所有话题数据：
+
+.. code-block:: console
+
+   $ ros2 bag record --all
+
+从 bag 文件中回放服务数据：
+
+.. code-block:: console
+
+   $ ros2 bag play --publish-service-requests bag_path
+
+更多信息请参阅 `设计文档 <https://github.com/ros2/rosbag2/blob/rolling/docs/design/rosbag2_record_replay_service.md>`__。
+
+新增过滤模式
+""""""""""""
+
+现在可以根据话题类型进行过滤。
+
+.. code-block:: console
+
+   $ ros2 bag record --topic_types sensor_msgs/msg/Image sensor_msgs/msg/CameraInfo
+
+.. code-block:: console
+
+   $ ros2 bag record --topic_types sensor_msgs/msg/Image
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1577 和 https://github.com/ros2/rosbag2/pull/1582。
+
+Player 和 Recorder 现在作为 rclcpp 组件公开
+"""""""""""""""""""""""""""""""""""""""""""
+
+这使得录制或回放数据时，在使用进程内通信的情况下可以实现“零拷贝”。
+处理高带宽数据流时，这可以显著降低录制或回放过程中的 CPU 负载，并有助于避免传输层的数据丢失。
+此外，还可以为可组合节点 `rosbag2_transport::Player` 和 `rosbag2_transport::Recorder` 使用 YAML 配置文件。
+
+更多详情请参阅 `rosbag2 组合使用说明 <https://github.com/ros2/rosbag2/tree/jazzy?tab=readme-ov-file#using-with-composition>`__。
+
+新增禁用录制器键盘控制的选项
+"""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1607。
+
+录制时使用 message_info 中间件发送和接收时间戳
+"""""""""""""""""""""""""""""""""""""""""""""
+
+在可用的情况下，`rosbag2` 现在会使用中间件提供的发送时间戳和接收时间戳。
+这些时间戳更能准确地反映数据实际发送和接收的时间。
+请注意，目前只有 MCAP 文件（默认格式）支持将这些时间戳保存到 bag 中。
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1531。
+
+录制选项新增压缩线程优先级
+""""""""""""""""""""""""
+
+现在可以指定执行压缩操作的线程优先级。
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1457。
+
+新增按时间拆分已有 ros2 bag 的能力
+""""""""""""""""""""""""""""""""""
+
+在 `StorageOptions` 中新增 `start_time_ns` 和 `end_time_ns`，以便在执行 `ros2 bag convert` 时排除不在 `[start_time;end_time]` 范围内的消息。
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1455。
+
+直接在 bag 文件中存储序列化元数据
+"""""""""""""""""""""""""""""""""
+
+`rosbag2` 一直将元数据存储在与 bag 文件关联的 `metadata.yaml` 文件中。
+现在，元数据也会存储在每个 bag 文件内部：打开文件时写入一次，写入的 bag 文件关闭时再写入一次。
+这样 bag 文件就可以自包含，在 rosbag2 player 或第三方应用程序中使用时，不再依赖 `metadata.yaml` 文件。
+如果需要，仍可以使用 `ros2 bag reindex` 恢复 `metadata.yaml` 文件。
+
+在元数据中存储 ROS_DISTRO 名称
+"""""""""""""""""""""""""""""""
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1241。
+
+Python 绑定新增内省 QoS 方法
+"""""""""""""""""""""""""""
+
+现在可以通过 Python 绑定检查 QoS 设置。
+
+更多详情请参阅 https://github.com/ros2/rosbag2/pull/1648。
+
+`rosidl`
+^^^^^^^^
+
+新增支持 key 注解的接口
+"""""""""""""""""""""
+
+`key` 注解用于指示某个数据成员属于键字段。
+一个类型可以有零个或多个键字段，并且该注解可以应用于多种类型的结构体字段。
+
+更多详情请参阅 https://github.com/ros2/rosidl/pull/796 和 https://github.com/ros2/rosidl_typesupport_fastrtps/pull/116。
+
+`rviz2`
+^^^^^^^
+
+TF 显示新增正则表达式过滤字段
+""""""""""""""""""""""""""""
+
+当 `/tf` 中存在大量 frame 时，可能很难在 RViz 中正确显示它们，尤其是多个 frame 相互重叠时。
+通常的解决方法是在 TF 显示的 Frames 字段中启用或禁用所需的 frame。
+现在可以使用正则表达式过滤 frame。
+
+更多详情请参阅 https://github.com/ros2/rviz/pull/1032。
+
+在话题状态中附加测得的订阅频率
+"""""""""""""""""""""""""""""
+
+现在可以在话题状态组件中查看 Hz。
+
+更多详情请参阅 https://github.com/ros2/rviz/issues/1113。
+
+重置功能
+""""""""
+
+现在可以通过新增服务或使用键盘快捷键 `R` 重置 Time。
+
+更多详情请参阅 https://github.com/ros2/rviz/issues/1109 和 https://github.com/ros2/rviz/issues/1088。
+
+新增对 point_cloud_transport 的支持
+"""""""""""""""""""""""""""""""""""
+
+现在可以使用 `point_cloud_transport` 功能包订阅点云。
+
+更多详情请参阅 https://github.com/ros2/rviz/pull/1008。
+
+与 ROS 版 RViz 的功能保持一致
+"""""""""""""""""""""""""""""
+
+现在可以使用 ROS 1 版本中已有的相同插件：
+
+* DepthCloud
+* AccelStamped
+* TwistStamped
+* WrenchStamped
+* Effort
+
+Camera info 显示
+"""""""""""""""
+
+现在可以在 3D 场景中可视化 CameraInfo 消息。
+
+更多详情请参阅 https://github.com/ros2/rviz/pull/1166。
+
+`rcpputils`
+^^^^^^^^^^^
+
+新增 tl_expected
+"""""""""""""""
+
+`std::expected <https://en.cppreference.com/w/cpp/utility/expected>`__ 是 C++23 特性，ROS 2 目前尚未支持 C++23。
+不过，可以通过回移植实现，在 rcpputils 中使用 `tl::expected`。
+
+更多详情请参阅 https://github.com/ros2/rcpputils/pull/185。
+
+`rcutils`
+^^^^^^^^^
+
+在日志格式中添加易读日期
+"""""""""""""""""""""""
+
+现在，在使用控制台日志时，可以通过 `RCUTILS_CONSOLE_OUTPUT_FORMAT` 环境变量中的 `{date_time_with_ms}` 标记，以人类可读的格式输出日期。
+
+更多详情请参阅 https://github.com/ros2/rcutils/pull/441。
+
