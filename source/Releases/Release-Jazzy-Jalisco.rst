@@ -149,6 +149,47 @@ Tier 3 平台：
 
 请参阅`Jazzy 安装说明 <../../jazzy/Installation.html>`_。
 
+ROS 2 与 Gazebo 集成方式的变化
+------------------------------
+
+从 Jazzy Jalisco 开始，我们将简化 ROS 2 与 `Gazebo <https://gazebosim.org>`__ 的集成方式。
+每个 ROS 2 发行版都会有一个与之配套、推荐使用且受支持的 Gazebo 发行版。
+对于 Jazzy Jalisco，推荐使用的 Gazebo 发行版为 Harmonic。
+
+为了让 ROS 2 功能包更容易使用 Gazebo 功能包，现在新增了一组 `gz_*_vendor` 功能包：
+
+* gz_common_vendor：https://github.com/gazebo-release/gz_common_vendor
+* gz_cmake_vendor：https://github.com/gazebo-release/gz_cmake_vendor
+* gz_math_vendor：https://github.com/gazebo-release/gz_math_vendor
+* gz_transport_vendor：https://github.com/gazebo-release/gz_transport_vendor
+* gz_sensor_vendor：https://github.com/gazebo-release/gz_sensor_vendor
+* gz_sim_vendor：https://github.com/gazebo-release/gz_sim_vendor
+* gz_tools_vendor：https://github.com/gazebo-release/gz_tools_vendor
+* gz_utils_vendor：https://github.com/gazebo-release/gz_utils_vendor
+* sdformat_vendor：https://github.com/gazebo-release/sdformat_vendor
+
+ROS 2 功能包可以通过在 `package.xml` 中添加依赖来使用这些功能包，例如：
+
+.. code-block::
+
+   <depend>gz_math_vendor</depend>
+
+然后在 `CMakeLists.txt` 中使用，例如：
+
+.. code-block::
+
+   find_package(gz_math_vendor REQUIRED)
+   find_package(gz-math)
+
+   add_executable(my_executable src/exe.cpp)
+   target_link_libraries(my_executable gz-math::core)
+
+.. note::
+
+   Jazzy Jalisco 仍然可以使用其他版本的 Gazebo。
+   但这些版本不会像推荐版本那样经过充分测试，也不会与 ROS 2 进行同等程度的集成。
+   更多信息请参阅 https://gazebosim.org/docs/harmonic/ros_installation。
+
 本次发行版的重要变化
 --------------------
 
