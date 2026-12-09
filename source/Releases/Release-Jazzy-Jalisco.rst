@@ -170,13 +170,13 @@ ROS 2 与 Gazebo 集成方式的变化
 
 ROS 2 功能包可以通过在 `package.xml` 中添加依赖来使用这些功能包，例如：
 
-.. code-block::
+.. code::
 
    <depend>gz_math_vendor</depend>
 
 然后在 `CMakeLists.txt` 中使用，例如：
 
-.. code-block::
+.. code::
 
    find_package(gz_math_vendor REQUIRED)
    find_package(gz-math)
