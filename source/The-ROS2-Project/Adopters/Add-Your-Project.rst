@@ -3,7 +3,7 @@
 
 使用下方表单为你的组织或项目生成 YAML 条目。
 生成后，可以复制 YAML 片段，并向以下文件提交 Pull Request：
-`adopters.yaml <https://github.com/ros2/ros2_documentation/blob/rolling/source/The-ROS2-Project/Adopters/adopters.yamlA`__
+`adopters.yaml <https://github.com/ros2/ros2_documentation/blob/rolling/source/The-ROS2-Project/Adopters/adopters.yaml>`__
 （位于 ``rolling`` 分支）。
 
 政策
@@ -25,9 +25,9 @@
 .. note::
 
    所有提交到 ROS 2 文档仓库的 Pull Request 都必须包含
-   `Developer Certificate of Origin (DCO) <https://developercertificate.org/A`__ 签署。
+   `Developer Certificate of Origin (DCO) <https://developercertificate.org/>`__ 签署。
    如果使用 GitHub 网页编辑器，
-   `DCO bot <https://github.com/apps/dcoA`__ 会在 PR 中发表评论，并说明
+   `DCO bot <https://github.com/apps/dco>`__ 会在 PR 中发表评论，并说明
    如何在缺少签署时补充签署。
    如果通过命令行签署，请使用 ``git commit --signoff``.
 
