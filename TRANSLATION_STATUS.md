@@ -673,3 +673,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `source/How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container.rst`：恢复上游完整教程结构，补齐工作空间创建、Dev Container 扩展配置、VS Code 插件列表、挂载参数、postCreateCommand、完整 Dockerfile、用户权限、RViz/X11 显示测试和故障提示；保留 JSON、Dockerfile、shell 命令及配置键。提交：`29488e1616a53a0cd318a26adaaafd6e6e5ddaa1`、`cf8c85a44332af84fa5a05f4fd8881b25f51919d`。
 
 - `source/The-ROS2-Project/Adopters/Add-Your-Project.rst`：复核恢复的 raw HTML 表单，修复链接和表单标签的结束分隔符，确认字段 ID、checkbox 的 YAML 原始值及按钮事件 ID 未改变。修复提交：`10361e4872170d4f946f109915c3f5e309fe08c7`、`287595ac1b34a1da8b1f425905911389c7aba5ca`、`7e66a65b1c528d48521f9247f541e58015649ffe`、`4bcebf84131d349cf7d9c5e7db9a57ae1ffddf82`。
+
+- `source/Tutorials/Miscellaneous/Deploying-ROS-2-on-IBM-Cloud.rst`：将原约 1.6 KB 的摘要扩展为约 15 KB 的完整中文教程，补齐 Docker 基础镜像、Dockerfile 构建、本地运行、IBM Cloud Container Registry、上传镜像、自定义 overlay 功能包、多阶段 Docker 构建、镜像清理、Kubernetes 集群配置、Deployment YAML、Pod 内 CLI 操作和总结。保留原始命令、YAML/Dockerfile 代码结构、示例输出和外部链接；翻译 Dockerfile 注释及正文说明。提交：`30036c8ef61b188ce46d963066795dc7ad57cfcf`、`e89510345d73eb82f0c8f1961915e8f04b586a60`。
