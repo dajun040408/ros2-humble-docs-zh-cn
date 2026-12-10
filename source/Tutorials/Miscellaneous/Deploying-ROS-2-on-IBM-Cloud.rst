@@ -87,10 +87,10 @@ b) ROS 2 镜像
 ^^^^^^^^^^^^^^
 
 ROS
-`announced <https://discourse.openrobotics.org/t/announcing-official-docker-images-for-ros2/7381/2>`__
+ROS 于 2019 年 1 月 `宣布推出官方 Docker 镜像 <https://discourse.openrobotics.org/t/announcing-official-docker-images-for-ros2/7381/2>`__，
 于 2019 年 1 月宣布为多个 ROS 发行版提供官方 Docker 镜像。
 有关 ROS 2 Docker 镜像的详细使用说明，请参阅
-`here <https://hub.docker.com/_/ros/>`__.
+`ROS 官方 Docker 镜像说明 <https://hub.docker.com/_/ros/>`__。
 
 这里不再展开介绍，直接开始创建本地 ROS 2 Docker 镜像。我们将
 创建本地 ROS 2 Docker 镜像。
@@ -110,13 +110,13 @@ ROS
    $ $EDITOR Dockerfile
 
 将以下内容写入 *Dockerfile* 并保存（也可以在
-`here <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/ros2_basic/Dockerfile>`__):
+`ros2_basic Dockerfile <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/ros2_basic/Dockerfile>`__）：
 
 .. code-block:: bash
 
    FROM ros:foxy
 
-   # install ros package
+   # 安装 ROS 软件包
    RUN apt-get update && apt-get install -y \
          ros-${ROS_DISTRO}-demo-nodes-cpp \
          ros-${ROS_DISTRO}-demo-nodes-py && \
@@ -124,7 +124,7 @@ ROS
 
    WORKDIR /ros2_home
 
-   # launch ros package
+   # 启动 ROS 软件包
    CMD ["ros2", "launch", "demo_nodes_cpp", "talker_listener.launch.py"]
 
 - **FROM**：基于 ``ros:foxy`` Docker 镜像创建一个镜像层。
@@ -274,17 +274,17 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
 这取决于 Dockerfile 的配置方式。
 我们使用 ROS 2 提供的 `Docker 官方镜像示例 <https://hub.docker.com/_/ros/>`__。
 新建一个目录并创建 Dockerfile（也可以覆盖现有文件），然后写入以下内容（也可以下载该文件：
-`here <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/git_pkgs_docker/Dockerfile>`__)
+`自定义功能包 Dockerfile <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/git_pkgs_docker/Dockerfile>`__）
 
 .. code-block:: bash
 
    ARG FROM_IMAGE=ros:foxy
    ARG OVERLAY_WS=/opt/ros/overlay_ws
 
-   # multi-stage for caching
+   # 多阶段构建：缓存依赖
    FROM $FROM_IMAGE AS cacher
 
-   # clone overlay source
+   # 克隆 overlay 工作空间源码
    ARG OVERLAY_WS
    WORKDIR $OVERLAY_WS/src
    RUN echo "\
@@ -296,7 +296,7 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
    " > ../overlay.repos
    RUN vcs import ./ < ../overlay.repos
 
-   # copy manifests for caching
+   # 复制清单文件以便缓存
    WORKDIR /opt
    RUN mkdir -p /tmp/opt && \
        find ./ -name "package.xml" | \
@@ -304,10 +304,10 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
        find ./ -name "COLCON_IGNORE" | \
          xargs cp --parents -t /tmp/opt || true
 
-   # multi-stage for building
+   # 多阶段构建：编译
    FROM $FROM_IMAGE AS builder
 
-   # install overlay dependencies
+   # 安装 overlay 工作空间的依赖项
    ARG OVERLAY_WS
    WORKDIR $OVERLAY_WS
    COPY --from=cacher /tmp/$OVERLAY_WS/src ./src
@@ -319,7 +319,7 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
          --ignore-src \
        && rm -rf /var/lib/apt/lists/*
 
-   # build overlay source
+   # 编译 overlay 工作空间源码
    COPY --from=cacher $OVERLAY_WS/src ./src
    ARG OVERLAY_MIXINS="release"
    RUN . /opt/ros/$ROS_DISTRO/setup.sh && \
@@ -329,13 +329,13 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
            demo_nodes_py \
          --mixin $OVERLAY_MIXINS
 
-   # source entrypoint setup
+   # 加载入口脚本所需的环境配置
    ENV OVERLAY_WS $OVERLAY_WS
    RUN sed --in-place --expression \
          '$isource "$OVERLAY_WS/install/setup.bash"' \
          /ros_entrypoint.sh
 
-   # run launch file
+   # 运行 launch 文件
    CMD ["ros2", "launch", "demo_nodes_cpp", "talker_listener.launch.py"]
 
 通过查看上述内容，可以将从 GitHub 获取的自定义功能包添加到镜像中，
@@ -360,7 +360,7 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
 
 .. code-block:: bash
 
-   # install overlay dependencies
+   # 安装 overlay 工作空间的依赖项
    ARG OVERLAY_WS
    WORKDIR $OVERLAY_WS
    COPY --from=cacher /tmp/$OVERLAY_WS/src ./src
@@ -376,7 +376,7 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
 
 .. code-block:: bash
 
-   # build overlay source
+   # 编译 overlay 工作空间源码
    COPY --from=cacher $OVERLAY_WS/src ./src
    ARG OVERLAY_MIXINS="release"
    RUN . /opt/ros/$ROS_DISTRO/setup.sh && \
@@ -390,7 +390,7 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
 
 .. code-block:: bash
 
-   # run launch file
+   # 运行 launch 文件
    CMD ["ros2", "launch", "demo_nodes_cpp", "talker_listener.launch.py"]
 
 同样，你也可以更换要使用的功能包、安装相应依赖，
@@ -453,7 +453,7 @@ a) 创建集群
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 通过 IBM Cloud 控制台创建集群。
-The instructions are found `here <https://cloud.ibm.com/docs/containers?topic=containers-clusters#clusters_ui>`__.
+具体说明请参阅 `IBM Cloud 创建 Kubernetes 集群的文档 <https://cloud.ibm.com/docs/containers?topic=containers-clusters#clusters_ui>`__。
 下面列出本示例使用的设置。
 这些设置仅供参考，你可以根据需要进行修改。
 但请确保理解每项选择可能带来的影响：
@@ -493,7 +493,7 @@ The instructions are found `here <https://cloud.ibm.com/docs/containers?topic=co
 - 标签：*version:1*
 
 创建集群后，页面会显示如何配置 CLI 工具以及如何访问集群。
-Please follow these instructions (or check the instructions `here <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/Kubernetes-Cluster-Set-up.md>`__)
+请按照页面说明操作（也可以参阅 `Kubernetes 集群配置说明 <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/Kubernetes-Cluster-Set-up.md>`__）
 并等待进度条显示你创建的工作节点
 已就绪，即集群名称旁显示 *Normal*。
 也可以从 IBM Cloud 控制台的 Kubernetes 页面进入该界面。
@@ -587,5 +587,5 @@ b) 部署 Docker 镜像（终于到了这一步！）
 至此，你已经掌握了如何使用 GitHub 上的 ROS 2 功能包创建自己的 Docker 镜像。
 稍作修改后，也可以使用本地 ROS 2 功能包。
 这部分内容可以留待另一篇文章介绍。
-However, you are encouraged to check out the following `Dockerfile <https://github.com/mm-nasr/ros2_ibmcloud/tree/main/dockers/local_pkgs_docker>`__ which uses a local copy of the demos repository.
+不过，建议查看使用 demos 仓库本地副本的 `Dockerfile <https://github.com/mm-nasr/ros2_ibmcloud/tree/main/dockers/local_pkgs_docker>`__。
 同样，你也可以使用自己的本地功能包。
