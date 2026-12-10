@@ -677,3 +677,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `source/Tutorials/Miscellaneous/Deploying-ROS-2-on-IBM-Cloud.rst`：将原约 1.6 KB 的摘要扩展为约 15 KB 的完整中文教程，补齐 Docker 基础镜像、Dockerfile 构建、本地运行、IBM Cloud Container Registry、上传镜像、自定义 overlay 功能包、多阶段 Docker 构建、镜像清理、Kubernetes 集群配置、Deployment YAML、Pod 内 CLI 操作和总结。保留原始命令、YAML/Dockerfile 代码结构、示例输出和外部链接；翻译 Dockerfile 注释及正文说明。提交：`30036c8ef61b188ce46d963066795dc7ad57cfcf`、`e89510345d73eb82f0c8f1961915e8f04b586a60`。
 
 - `source/Tutorials/Demos/Logging-and-logger-configuration.rst`：对照 Humble 上游恢复完整日志教程，补齐仅记录一次、跳过首次、节流日志及跳过首次的节流日志，补充 C++/Python 示例、ROS_LOG_DIR/ROS_HOME、程序内/外 Logger 配置、LoggerConfig 组件、命令行级别配置、控制台格式/着色/stdout/stderr/缓冲配置。保留全部代码示例和 12 组平台 tabs，代码块 38 个与上游一致；修复原中文摘要中遗漏的部分 C++ 示例、Windows/macOS 配置和说明。提交：`3cb41b3cbbff89f6102daef918c5be355f55beef`、`90e2ba25432cc581693b717a06531162db7c77d8`。
+
+
+## 2026-12-10 Humble 补译批次（续）
+
+- `source/Tutorials/Advanced/Recording-A-Bag-From-Your-Own-Node-Py.rst`：对照 Humble 上游完整恢复 Python bag 录制教程，补齐 `SequentialWriter`、`TopicMetadata`、订阅回调序列化说明、两种合成数据生成方式（定时器节点与非节点可执行程序）、全部入口点配置、Linux/macOS/Windows 构建和环境加载步骤、bag 回放与总结。保留全部 Python 代码和命令；代码块 49 个、tabs 6 个、标题层级 20 个，与上游一致。修正教程元数据翻译。提交：`70020f3313518bf525732f0dafd7eaadec9f9999`、`e8c3fd8727c0aa5535efadd6cc74031b0ca7073c`。
+- `source/Tutorials/Miscellaneous/Eclipse-Oxygen-with-ROS-2-and-rviz2.rst`：对照上游恢复完整 Eclipse Oxygen / EGit 工作流，补齐 C++ 项目创建、Git 仓库导入、pluginlib 和 tinyxml2_vendor 依赖项目导入、Project Presentation、ament 构建命令、ROS 环境加载、索引器/Qt5 include 配置及调试配置说明。保留上游全部 35 张图片引用和 2 个代码块。提交：`e55934a1f1cb08813cb997a6b64322872ff4c3fe`。
+- `source/How-To-Guides/Configure-ZeroCopy-loaned-messages.rst`：对照上游恢复完整零拷贝借用消息说明，补齐 POD 与非 POD 消息区别、借用内存及所有权转移的 C++ 代码注释、RMW 支持表、运行示例、RMW 不支持时的本地分配行为，以及发布者/订阅者通过 `ROS_DISABLE_LOANED_MESSAGES` 环境变量启用或禁用借用消息的 Linux/macOS/Windows 配置步骤。代码块 15 个、tabs 2 个、标题层级 7 个，与上游一致。提交：`8423a44641bf543f61619bd5fcd9081afabacdfb`、`570da8fa7287b2a1c9b76f6dcf6f7b2887b4f728`。
+- 本批所有文件已推送至 `main`。中间提交触发的 Actions 可能被后续提交取消；最终上线状态须以包含本批最新提交的统一 Build/Deploy 工作流为准。
+- 本批属于按上游内容缺口进行的重点补译，不代表全站 297 篇 Humble 页面已逐句验收。完整变更日志、发行说明和其他候选页面仍需继续核对。
