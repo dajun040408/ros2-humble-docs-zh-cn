@@ -156,7 +156,7 @@ ROS 2 与 Gazebo 集成方式的变化
 每个 ROS 2 发行版都会有一个与之配套、推荐使用且受支持的 Gazebo 发行版。
 对于 Jazzy Jalisco，推荐使用的 Gazebo 发行版为 Harmonic。
 
-为了让 ROS 2 功能包更容易使用 Gazebo 功能包，现在新增了一组 `gz_*_vendor` 功能包：
+为了让 ROS 2 功能包更容易使用 Gazebo 功能包，现在新增了一组 ``gz_*_vendor`` 功能包：
 
 * gz_common_vendor：https://github.com/gazebo-release/gz_common_vendor
 * gz_cmake_vendor：https://github.com/gazebo-release/gz_cmake_vendor
@@ -168,13 +168,13 @@ ROS 2 与 Gazebo 集成方式的变化
 * gz_utils_vendor：https://github.com/gazebo-release/gz_utils_vendor
 * sdformat_vendor：https://github.com/gazebo-release/sdformat_vendor
 
-ROS 2 功能包可以通过在 `package.xml` 中添加依赖来使用这些功能包，例如：
+ROS 2 功能包可以通过在 ``package.xml`` 中添加依赖来使用这些功能包，例如：
 
 .. code::
 
    <depend>gz_math_vendor</depend>
 
-然后在 `CMakeLists.txt` 中使用，例如：
+然后在 ``CMakeLists.txt`` 中使用，例如：
 
 .. code::
 
@@ -193,7 +193,7 @@ ROS 2 功能包可以通过在 `package.xml` 中添加依赖来使用这些功�
 本次 ROS 2 发行版的新功能
 --------------------------
 
-`common_interfaces`
+``common_interfaces``
 ^^^^^^^^^^^^^^^^^^^^
 
 新增 VelocityStamped 消息
@@ -206,11 +206,11 @@ ROS 2 功能包可以通过在 `package.xml` 中添加依赖来使用这些功�
 Marker.msg 新增 ARROW_STRIP 类型
 """"""""""""""""""""""""""""""""
 
-在 Marker.msg 中新增 Marker 类型 `ARROW_STRIP`。
+在 Marker.msg 中新增 Marker 类型 ``ARROW_STRIP``。
 
 更多详情请参阅 https://github.com/ros2/common_interfaces/pull/242。
 
-`image_transport`
+``image_transport``
 ^^^^^^^^^^^^^^^^^
 
 支持惰性订阅者
@@ -226,25 +226,25 @@ Marker.msg 新增 ARROW_STRIP 类型
 启用允许列表
 """"""""""""
 
-新增参数，允许用户在运行时有选择地禁用 `image_transport` 插件。
+新增参数，允许用户在运行时有选择地禁用 ``image_transport`` 插件。
 
 更多详情请参阅 https://github.com/ros-perception/image_common/issues/264。
 
 使用自定义 QoS 发布和订阅
 """""""""""""""""""""""""
 
-允许用户在创建 `image_transport` 发布者和订阅者时传入自定义服务质量（QoS）配置。
+允许用户在创建 ``image_transport`` 发布者和订阅者时传入自定义服务质量（QoS）配置。
 
 更多详情请参阅 https://github.com/ros-perception/image_common/issues/288。
 
 为 Republish 新增 rclcpp 组件
 """""""""""""""""""""""""""""
 
-用户现在可以将 `image_transport` republisher 节点作为 rclcpp_component 启动。
+用户现在可以将 ``image_transport`` republisher 节点作为 rclcpp_component 启动。
 
 更多详情请参阅 https://github.com/ros-perception/image_common/issues/275。
 
-`message_filters`
+``message_filters``
 ^^^^^^^^^^^^^^^^^
 
 支持 TypeAdapter
@@ -254,44 +254,44 @@ Marker.msg 新增 ARROW_STRIP 类型
 
 更多信息请参阅 https://github.com/ros2/message_filters/pull/96。
 
-`rcl`
+``rcl``
 ^^^^^
 
 新增获取类型描述的服务
 """""""""""""""""""""
 
-实现 `~/get_type_description` 服务，允许外部用户获取节点所提供的每种类型的描述信息。
+实现 ``~/get_type_description`` 服务，允许外部用户获取节点所提供的每种类型的描述信息。
 根据 `REP 2016 <https://github.com/ros-infrastructure/rep/pull/381>`__，每个节点都会提供该服务。
 
 更多详情请参阅 https://github.com/ros2/rcl/pull/1052。
 
-`rclcpp`
+``rclcpp``
 ^^^^^^^^
 
 新增服务类型支持辅助函数
 """""""""""""""""""""""
 
-新增服务类型支持辅助函数 `rclcpp::get_service_typesupport_handle`，用于提取服务的类型支持句柄。
+新增服务类型支持辅助函数 ``rclcpp::get_service_typesupport_handle``，用于提取服务的类型支持句柄。
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2209。
 
-`rclpy`
+``rclpy``
 ^^^^^^^
 
 ParameterEventHandler
 """""""""""""""""""""
 
-新增 `ParameterEventHandler` 类，允许通过参数事件监视参数变化并作出响应。
+新增 ``ParameterEventHandler`` 类，允许通过参数事件监视参数变化并作出响应。
 
 更多详情请参阅 https://github.com/ros2/rclpy/pull/1135。
 
-`ros2cli`
+``ros2cli``
 ^^^^^^^^^
 
-新增 `--log-file-name` 命令行参数
+新增 ``--log-file-name`` 命令行参数
 """""""""""""""""""""""""""""""""
 
-现在可以使用 `--log-file-name` 命令行参数指定日志文件名前缀。
+现在可以使用 ``--log-file-name`` 命令行参数指定日志文件名前缀。
 
 .. code-block:: console
 
@@ -302,7 +302,7 @@ ParameterEventHandler
 在订阅选项中新增 QoS
 """""""""""""""""""
 
-`TopicStatisticsOptions` 新增用户可设置的 QoS 参数，允许统计功能使用与订阅本身不同的 QoS 配置。
+``TopicStatisticsOptions`` 新增用户可设置的 QoS 参数，允许统计功能使用与订阅本身不同的 QoS 配置。
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2323。
 
@@ -311,13 +311,13 @@ ParameterEventHandler
 
 现在可以获取某个服务创建的客户端数量。
 
-`ros2action`
+``ros2action``
 ^^^^^^^^^^^^
 
-支持 `type` 子命令
+支持 ``type`` 子命令
 """""""""""""""""
 
-现在可以使用 `type` 子命令检查 action 类型。
+现在可以使用 ``type`` 子命令检查 action 类型。
 
 .. code-block:: console
 
@@ -326,13 +326,13 @@ ParameterEventHandler
 
 更多信息请参阅 https://github.com/ros2/ros2cli/pull/894。
 
-`rosbag2`
+``rosbag2``
 ^^^^^^^^^
 
 服务录制和回放
 """"""""""""""
 
-现在可以通过 `ros2bag` 命令行接口录制和回放服务数据。
+现在可以通过 ``ros2bag`` 命令行接口录制和回放服务数据。
 
 该功能基于 Iron Irwini 已提供的 `服务内省 <https://github.com/ros2/ros2/issues/1285>`__。
 `服务录制和显示 <https://github.com/ros2/rosbag2/pull/1480>`__ 增加了将服务数据录制到 bag 文件中的能力。
@@ -378,7 +378,7 @@ Player 和 Recorder 现在作为 rclcpp 组件公开
 
 这使得录制或回放数据时，在使用进程内通信的情况下可以实现“零拷贝”。
 处理高带宽数据流时，这可以显著降低录制或回放过程中的 CPU 负载，并有助于避免传输层的数据丢失。
-此外，还可以为可组合节点 `rosbag2_transport::Player` 和 `rosbag2_transport::Recorder` 使用 YAML 配置文件。
+此外，还可以为可组合节点 ``rosbag2_transport::Player`` 和 ``rosbag2_transport::Recorder`` 使用 YAML 配置文件。
 
 更多详情请参阅 `rosbag2 组合使用说明 <https://github.com/ros2/rosbag2/tree/jazzy?tab=readme-ov-file#using-with-composition>`__。
 
@@ -390,7 +390,7 @@ Player 和 Recorder 现在作为 rclcpp 组件公开
 录制时使用 message_info 中间件发送和接收时间戳
 """""""""""""""""""""""""""""""""""""""""""""
 
-在可用的情况下，`rosbag2` 现在会使用中间件提供的发送时间戳和接收时间戳。
+在可用的情况下，``rosbag2`` 现在会使用中间件提供的发送时间戳和接收时间戳。
 这些时间戳更能准确地反映数据实际发送和接收的时间。
 请注意，目前只有 MCAP 文件（默认格式）支持将这些时间戳保存到 bag 中。
 
@@ -406,17 +406,17 @@ Player 和 Recorder 现在作为 rclcpp 组件公开
 新增按时间拆分已有 ros2 bag 的能力
 """"""""""""""""""""""""""""""""""
 
-在 `StorageOptions` 中新增 `start_time_ns` 和 `end_time_ns`，以便在执行 `ros2 bag convert` 时排除不在 `[start_time;end_time]` 范围内的消息。
+在 ``StorageOptions`` 中新增 ``start_time_ns`` 和 ``end_time_ns``，以便在执行 ``ros2 bag convert`` 时排除不在 ``[start_time;end_time]`` 范围内的消息。
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1455。
 
 直接在 bag 文件中存储序列化元数据
 """""""""""""""""""""""""""""""""
 
-`rosbag2` 一直将元数据存储在与 bag 文件关联的 `metadata.yaml` 文件中。
+``rosbag2`` 一直将元数据存储在与 bag 文件关联的 ``metadata.yaml`` 文件中。
 现在，元数据也会存储在每个 bag 文件内部：打开文件时写入一次，写入的 bag 文件关闭时再写入一次。
-这样 bag 文件就可以自包含，在 rosbag2 player 或第三方应用程序中使用时，不再依赖 `metadata.yaml` 文件。
-如果需要，仍可以使用 `ros2 bag reindex` 恢复 `metadata.yaml` 文件。
+这样 bag 文件就可以自包含，在 rosbag2 player 或第三方应用程序中使用时，不再依赖 ``metadata.yaml`` 文件。
+如果需要，仍可以使用 ``ros2 bag reindex`` 恢复 ``metadata.yaml`` 文件。
 
 在元数据中存储 ROS_DISTRO 名称
 """""""""""""""""""""""""""""""
@@ -430,24 +430,24 @@ Python 绑定新增内省 QoS 方法
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1648。
 
-`rosidl`
+``rosidl``
 ^^^^^^^^
 
 新增支持 key 注解的接口
 """""""""""""""""""""
 
-`key` 注解用于指示某个数据成员属于键字段。
+``key`` 注解用于指示某个数据成员属于键字段。
 一个类型可以有零个或多个键字段，并且该注解可以应用于多种类型的结构体字段。
 
 更多详情请参阅 https://github.com/ros2/rosidl/pull/796 和 https://github.com/ros2/rosidl_typesupport_fastrtps/pull/116。
 
-`rviz2`
+``rviz2``
 ^^^^^^^
 
 TF 显示新增正则表达式过滤字段
 """"""""""""""""""""""""""""
 
-当 `/tf` 中存在大量 frame 时，可能很难在 RViz 中正确显示它们，尤其是多个 frame 相互重叠时。
+当 ``/tf`` 中存在大量 frame 时，可能很难在 RViz 中正确显示它们，尤其是多个 frame 相互重叠时。
 通常的解决方法是在 TF 显示的 Frames 字段中启用或禁用所需的 frame。
 现在可以使用正则表达式过滤 frame。
 
@@ -463,14 +463,14 @@ TF 显示新增正则表达式过滤字段
 重置功能
 """"""""
 
-现在可以通过新增服务或使用键盘快捷键 `R` 重置 Time。
+现在可以通过新增服务或使用键盘快捷键 ``R`` 重置 Time。
 
 更多详情请参阅 https://github.com/ros2/rviz/issues/1109 和 https://github.com/ros2/rviz/issues/1088。
 
 新增对 point_cloud_transport 的支持
 """""""""""""""""""""""""""""""""""
 
-现在可以使用 `point_cloud_transport` 功能包订阅点云。
+现在可以使用 ``point_cloud_transport`` 功能包订阅点云。
 
 更多详情请参阅 https://github.com/ros2/rviz/pull/1008。
 
@@ -492,31 +492,31 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rviz/pull/1166。
 
-`rcpputils`
+``rcpputils``
 ^^^^^^^^^^^
 
 新增 tl_expected
 """""""""""""""
 
 `std::expected <https://en.cppreference.com/w/cpp/utility/expected>`__ 是 C++23 特性，ROS 2 目前尚未支持 C++23。
-不过，可以通过回移植实现，在 rcpputils 中使用 `tl::expected`。
+不过，可以通过回移植实现，在 rcpputils 中使用 ``tl::expected``。
 
 更多详情请参阅 https://github.com/ros2/rcpputils/pull/185。
 
-`rcutils`
+``rcutils``
 ^^^^^^^^^
 
 在日志格式中添加易读日期
 """""""""""""""""""""""
 
-现在，在使用控制台日志时，可以通过 `RCUTILS_CONSOLE_OUTPUT_FORMAT` 环境变量中的 `{date_time_with_ms}` 标记，以人类可读的格式输出日期。
+现在，在使用控制台日志时，可以通过 ``RCUTILS_CONSOLE_OUTPUT_FORMAT`` 环境变量中的 ``{date_time_with_ms}`` 标记，以人类可读的格式输出日期。
 
 更多详情请参阅 https://github.com/ros2/rcutils/pull/441。
 
 相较 Iron 发行版的变更
 ------------------------
 
-`common_interfaces`
+``common_interfaces``
 ^^^^^^^^^^^^^^^^^^^^
 
 为 geometry_msgs/Polygon 和 PolygonStamped 新增 ID
@@ -527,20 +527,20 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/common_interfaces/pull/232。
 
-`geometry2`
+``geometry2``
 ^^^^^^^^^^^
 
 移除已弃用的头文件
 """""""""""""""""
 
-在 Humble 中，以下头文件已被弃用：`tf2_bullet/tf2_bullet.h`、`tf2_eigen/tf2_eigen.h`、`tf2_geometry_msgs/tf2_geometry_msgs.h`、`tf2_kdl/tf2_kdl.h` 和 `tf2_sensor_msgs/tf2_sensor_msgs.h`。
-建议改用对应的 `.hpp` 头文件。
-在 Jazzy 中，上述 `.h` 头文件已被完全移除。
+在 Humble 中，以下头文件已被弃用：``tf2_bullet/tf2_bullet.h``、``tf2_eigen/tf2_eigen.h``、``tf2_geometry_msgs/tf2_geometry_msgs.h``、``tf2_kdl/tf2_kdl.h`` 和 ``tf2_sensor_msgs/tf2_sensor_msgs.h``。
+建议改用对应的 ``.hpp`` 头文件。
+在 Jazzy 中，上述 ``.h`` 头文件已被完全移除。
 
-`wait_for_transform_async` 和 `wait_for_transform_full_async` 的返回类型发生变化
+``wait_for_transform_async`` 和 ``wait_for_transform_full_async`` 的返回类型发生变化
 """""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 
-此前，`Buffer` 类的这两个方法会返回一个 future，其中包含 true 或 false。
+此前，``Buffer`` 类的这两个方法会返回一个 future，其中包含 true 或 false。
 在 Jazzy 中，future 将包含正在等待的变换信息。
 
 启用 Twist 插值器
@@ -550,13 +550,13 @@ Camera info 显示
 
 更多信息请参阅 https://github.com/ros2/geometry2/pull/646。
 
-`rcl`
+``rcl``
 ^^^^^
 
 定时器调用时记录实际调用时间和预期调用时间
 """""""""""""""""""""""""""""""""""""""""""
 
-新增定时器 API `rcl_timer_call_with_info`，用于在定时器被调用时收集实际调用时间和预期调用时间。
+新增定时器 API ``rcl_timer_call_with_info``，用于在定时器被调用时收集实际调用时间和预期调用时间。
 
 更多详情请参阅 https://github.com/ros2/rcl/pull/1113。
 
@@ -568,7 +568,7 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rcl/issues/1146。
 
-`rclcpp`
+``rclcpp``
 ^^^^^^^^
 
 修复数据竞争问题
@@ -578,27 +578,27 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rclcpp/issues/2500。
 
-在执行器中使用 `rclcpp::WaitSet`
+在执行器中使用 ``rclcpp::WaitSet``
 """"""""""""""""""""""""""""""""
 
-通过让默认的单线程/多线程执行器在实体集合重建方面采用与静态单线程执行器相同的方式，减少 `rcl_wait_set` 的创建和销毁次数。
+通过让默认的单线程/多线程执行器在实体集合重建方面采用与静态单线程执行器相同的方式，减少 ``rcl_wait_set`` 的创建和销毁次数。
 由于这项变更，执行器中的回调不再保证按照一致的顺序执行，即使它们属于同一个实体也是如此。
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2142 和 https://github.com/ros2/rclcpp/issues/2532。
 
-`rclcpp::get_typesupport_handle` 已弃用
+``rclcpp::get_typesupport_handle`` 已弃用
 """""""""""""""""""""""""""""""""""""""
 
-用于提取消息类型支持句柄的 `rclcpp::get_typesupport_handle` 已被弃用，并将在未来版本中移除。
-应改用 `rclcpp::get_message_typesupport_handle`。
+用于提取消息类型支持句柄的 ``rclcpp::get_typesupport_handle`` 已被弃用，并将在未来版本中移除。
+应改用 ``rclcpp::get_message_typesupport_handle``。
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2209。
 
-移除已弃用的 `rclcpp/qos_event.hpp` 头文件
+移除已弃用的 ``rclcpp/qos_event.hpp`` 头文件
 """""""""""""""""""""""""""""""""""""""""
 
-在 Iron 中，`rclcpp/qos_event.hpp` 头文件已被弃用，建议改用 `rclcpp/event_handler.hpp`。
-在 Jazzy 中，`rclcpp/qos_event.hpp` 头文件已被完全移除。
+在 Iron 中，``rclcpp/qos_event.hpp`` 头文件已被弃用，建议改用 ``rclcpp/event_handler.hpp``。
+在 Jazzy 中，``rclcpp/qos_event.hpp`` 头文件已被完全移除。
 
 移除已弃用的订阅回调签名
 """""""""""""""""""""""
@@ -614,11 +614,11 @@ Camera info 显示
 定时器调用时记录实际调用时间和预期调用时间
 """""""""""""""""""""""""""""""""""""""""""
 
-定时器回调新增 `rclcpp::TimerInfo` 参数，用于收集定时器被调用时的实际调用时间和预期调用时间。
+定时器回调新增 ``rclcpp::TimerInfo`` 参数，用于收集定时器被调用时的实际调用时间和预期调用时间。
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2343。
 
-`rclcpp_action`
+``rclcpp_action``
 ^^^^^^^^^^^^^^^
 
 取消后执行回调
@@ -629,23 +629,23 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2281。
 
-`rclcpp_lifecycle`
+``rclcpp_lifecycle``
 ^^^^^^^^^^^^^^^^^^
 
 新增节点接口 TypeDescriptionsInterface
 """""""""""""""""""""""""""""""""""""""
 
-新增节点接口 `TypeDescriptionsInterface`，用于提供 `GetTypeDescription` 服务。
+新增节点接口 ``TypeDescriptionsInterface``，用于提供 ``GetTypeDescription`` 服务。
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2224。
 
-`rclpy`
+``rclpy``
 ^^^^^^^
 
-`rclpy.node.Node.declare_parameter`
+``rclpy.node.Node.declare_parameter``
 """""""""""""""""""""""""""""""""""
 
-`rclpy.node.Node.declare_parameter` 不允许用户在没有默认值的情况下对参数进行静态类型声明。
+``rclpy.node.Node.declare_parameter`` 不允许用户在没有默认值的情况下对参数进行静态类型声明。
 
 更多详情请参阅 https://github.com/ros2/rclpy/pull/1216。
 
@@ -656,20 +656,20 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rclcpp/pull/2224、https://github.com/ros2/rclpy/issues/1240、https://github.com/ros2/rclpy/issues/1237、https://github.com/ros2/rclpy/issues/1231、https://github.com/ros2/rclpy/issues/1241 和 https://github.com/ros2/rclpy/issues/1233。
 
-`rosbag2`
+``rosbag2``
 ^^^^^^^^^
 
-重命名 `--exclude` CLI 选项
+重命名 ``--exclude`` CLI 选项
 """"""""""""""""""""""""""
 
-`--exclude` CLI 选项已重命名为 `--exclude-regex`，以便更准确地反映其功能。
+``--exclude`` CLI 选项已重命名为 ``--exclude-regex``，以便更准确地反映其功能。
 
 更多信息请参阅 https://github.com/ros2/rosbag2/pull/1480。
 
-`offered_qos_profiles` 的表示方式发生变化
+``offered_qos_profiles`` 的表示方式发生变化
 """""""""""""""""""""""""""""""""""""""""
 
-现在，代码中使用枚举值表示 `offered_qos_profiles`；元数据中使用人类可读的 QoS 设置字符串值；覆盖 QoS 配置文件的 YAML 文件中也采用相应的字符串表示。
+现在，代码中使用枚举值表示 ``offered_qos_profiles``；元数据中使用人类可读的 QoS 设置字符串值；覆盖 QoS 配置文件的 YAML 文件中也采用相应的字符串表示。
 
 示例请参阅 https://github.com/ros2/rosbag2/tree/jazzy?tab=readme-ov-file#overriding-qos-profiles。
 
@@ -678,7 +678,7 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1609。
 
-关闭 bag 时新增 `BagSplitInfo` 服务调用
+关闭 bag 时新增 ``BagSplitInfo`` 服务调用
 """"""""""""""""""""""""""""""""""""""""
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1422。
@@ -688,7 +688,7 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1557、https://github.com/ros2/rosbag2/pull/1301 和 https://github.com/ros2/rosbag2/pull/1464。
 
-将存储层返回的 `topic_id` 添加到 `TopicMetadata`
+将存储层返回的 ``topic_id`` 添加到 ``TopicMetadata``
 """"""""""""""""""""""""""""""""""""""""""""""""
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1538。
@@ -698,20 +698,20 @@ Camera info 显示
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1425。
 
-提升 `SqliteStorage::get_bagfile_size()` 的性能
+提升 ``SqliteStorage::get_bagfile_size()`` 的性能
 """""""""""""""""""""""""""""""""""""""""""""
 
 这项优化降低了使用 SQLite3 存储插件录制时，在 bag 拆分操作期间丢失消息的概率。
 
 更多详情请参阅 https://github.com/ros2/rosbag2/pull/1516。
 
-`rqt_bag`
+``rqt_bag``
 ^^^^^^^^^
 
 改进性能并更新 rosbag API
 """"""""""""""""""""""""
 
-rosbag2 API 和 Ubuntu Noble 库版本存在一些破坏性变更，因此 `rqt_bag` 需要进行相应修改。
+rosbag2 API 和 Ubuntu Noble 库版本存在一些破坏性变更，因此 ``rqt_bag`` 需要进行相应修改。
 
 更多详情请参阅 https://github.com/ros-visualization/rqt_bag/pull/156。
 
@@ -745,8 +745,8 @@ rosbag2 API 和 Ubuntu Noble 库版本存在一些破坏性变更，因此 `rqt_
 
     2024 年 4 月 22 日，星期一 - 分支
         从 Rolling Ridley 创建分支。
-        重新开放 `rosdistro`，接受面向 Rolling 的 ROS Base [1]_ 软件包 PR。
-        Jazzy 开发从 `ros-rolling-*` 软件包切换到 `ros-jazzy-*` 软件包。
+        重新开放 ``rosdistro``，接受面向 Rolling 的 ROS Base [1]_ 软件包 PR。
+        Jazzy 开发从 ``ros-rolling-*`` 软件包切换到 ``ros-jazzy-*`` 软件包。
 
     2024 年 4 月 29 日，星期一 - Beta 阶段
         提供更新后的 ROS Desktop [2]_ 软件包。
@@ -760,12 +760,12 @@ rosbag2 API 和 Ubuntu Noble 库版本存在一些破坏性变更，因此 `rqt_
         提供更新后的 ROS Desktop [2]_ 软件包。
 
     2024 年 5 月 20 日，星期一 - 发行版冻结
-        冻结所有 Jazzy 分支中的 ROS 2 桌面软件包以及 `rosdistro`。
-        不再合并任何面向 `jazzy` 分支，或针对 `rosdistro` 仓库中 `jazzy/distribution.yaml` 的 Pull Request。
+        冻结所有 Jazzy 分支中的 ROS 2 桌面软件包以及 ``rosdistro``。
+        不再合并任何面向 ``jazzy`` 分支，或针对 ``rosdistro`` 仓库中 ``jazzy/distribution.yaml`` 的 Pull Request。
 
     2024 年 5 月 23 日，星期四 - 正式发布
         发布发行公告。
-        解除 ROS 2 桌面软件包的源码冻结，并重新开放 `rosdistro` 中面向 Jazzy 的 Pull Request。
+        解除 ROS 2 桌面软件包的源码冻结，并重新开放 ``rosdistro`` 中面向 Jazzy 的 Pull Request。
 
-.. [1] `ros_base` 变体的说明参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
-.. [2] `desktop` 变体的说明参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
+.. [1] ``ros_base`` 变体的说明参见 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
+.. [2] ``desktop`` 变体的说明参见 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
