@@ -4,7 +4,7 @@ Lyrical Luth 支持的平台
 ROS Lyrical supports the following platforms according to :doc:`the platform support tiers <../../The-ROS2-Project/Platform-Support-Tiers>`:
 
 +--------------+-------------------+-------------------+---------------+-------------------+-----------+-----------------+----------------+
-| Architecture | Ubuntu Resolute   | Ubuntu Noble*     | Windows 11    | RHEL 10           | macOS     | Debian Trixie*  | OpenEmbedded / |
+| 架构        | Ubuntu Resolute   | Ubuntu Noble*     | Windows 11    | RHEL 10           | macOS     | Debian Trixie*  | OpenEmbedded / |
 |              | (26.04)           | (24.04)           | (VS2022)      |                   |           | (13)            | Yocto Project  |
 +==============+===================+===================+===============+===================+===========+=================+================+
 | amd64        | Tier 1 [d][a]     | Tier 3            | Tier 1 [a]    | Tier 2 [d][a]     | Tier 3    | Tier 3          | Tier 3         |
@@ -33,9 +33,9 @@ ROS Lyrical supports the following platforms according to :doc:`the platform sup
 -----------------------
 
 +---------------+-----------------+---------------+---------------+----------+----------+------------------+--------------------+
-|               | Required Support                |                             Recommended Support                             |
+|               | 必需支持                |                             建议支持                             |
 +===============+=================+===============+===============+==========+==========+==================+====================+
-| Package       | Ubuntu Resolute | Windows 11    | Ubuntu Noble  | RHEL 10  | macOS*** | Debian Trixie    | OpenEmbedded       |
+| 软件包       | Ubuntu Resolute | Windows 11    | Ubuntu Noble  | RHEL 10  | macOS*** | Debian Trixie    | OpenEmbedded       |
 +---------------+-----------------+---------------+---------------+----------+----------+------------------+--------------------+
 | CMake         | 4.2.3           | 3.28.3        | 3.28.3        | 3.30.5   | 4.3.2    | 3.31.6           | 4.3.2              |
 +---------------+-----------------+---------------+---------------+----------+----------+------------------+--------------------+
@@ -59,12 +59,12 @@ ROS Lyrical supports the following platforms according to :doc:`the platform sup
 +---------------+-----------------+---------------+---------------+----------+----------+------------------+--------------------+
 
 \" \* \" means that this is not the upstream version (available on the
-official Operating System repositories) but a package distributed by
+表示该版本不是上游版本（即操作系统官方软件仓库中提供的版本），而是由
 OSRF or the community (package built and distributed on custom
-repositories).
+自定义软件仓库构建和分发）。
 
 \" \*\* \" 表示该依赖项可能发生多次版本变化，因为该依赖项使用的软件包管理器会持续更新依赖，而没有稳定的 API。
-the dependency without a stable API.
+因为该依赖项使用的软件包管理器会持续更新依赖，而没有稳定的 API。
 
 本文档仅记录 ROS 发行版首次发布时的依赖版本，后续不会随着依赖项升级而更新。
 因此，这些版本可视为最低版本基线。
@@ -90,11 +90,11 @@ ROS Lyrical 的默认中间件是 **rmw_fastrtps_cpp**。
 +---------------------------+-------------------------+---------------+-------------------------------+
 | 中间件库        | 中间件提供方     | 支持等级 | 架构                 |
 +===========================+=========================+===============+===============================+
-| rmw_fastrtps_cpp          | eProsima Fast-DDS       | Tier 1        | All Architectures             |
+| rmw_fastrtps_cpp          | eProsima Fast-DDS       | Tier 1        | All 架构             |
 +---------------------------+-------------------------+---------------+-------------------------------+
-| rmw_connextdds            | RTI Connext             | Tier 1        | All Architectures except arm64|
+| rmw_connextdds            | RTI Connext             | Tier 1        | 除 arm64 外的所有架构|
 +---------------------------+-------------------------+---------------+-------------------------------+
-| rmw_cyclonedds_cpp        | Eclipse Cyclone DDS     | Tier 1        | All Architectures             |
+| rmw_cyclonedds_cpp        | Eclipse Cyclone DDS     | Tier 1        | 所有架构             |
 +---------------------------+-------------------------+---------------+-------------------------------+
 | rmw_zenoh_cpp             | Eclipse Zenoh           | Tier 1        | All Architectures             |
 +---------------------------+-------------------------+---------------+-------------------------------+
