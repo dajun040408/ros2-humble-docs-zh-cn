@@ -163,6 +163,8 @@ https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/topics
     [INFO] [1651094618.822691832] [content_filtering_publisher]: Publishing: '140.000000'
     [INFO] [1651094619.822688452] [content_filtering_publisher]: Publishing: '150.000000'
     [INFO] [1651094620.822645327] [content_filtering_publisher]: Publishing: '-100.000000'
+    [INFO] [1651094621.822689219] [content_filtering_publisher]: Publishing: '-90.000000'
+    [INFO] [1651094622.822694292] [content_filtering_publisher]: Publishing: '-80.000000'
     [...]
 
 订阅者节点
@@ -254,15 +256,22 @@ https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/topics
     [INFO] [1651094594.823805294] [content_filtering_subscriber]: I receive an emergency temperature data: [-100.000000]
     [INFO] [1651094595.823419993] [content_filtering_subscriber]: I receive an emergency temperature data: [-90.000000]
     [INFO] [1651094596.823410859] [content_filtering_subscriber]: I receive an emergency temperature data: [-80.000000]
-    [INFO] [1651094597.823350657] [content_filtering_subscriber]: I receive an emergency temperature data: [-70.000000]
+    [INFO] [1651094597.823350377] [content_filtering_subscriber]: I receive an emergency temperature data: [-70.000000]
     [INFO] [1651094598.823282657] [content_filtering_subscriber]: I receive an emergency temperature data: [-60.000000]
     [INFO] [1651094599.823297857] [content_filtering_subscriber]: I receive an emergency temperature data: [-50.000000]
-    [INFO] [1651094600.823355657] [content_filtering_subscriber]: I receive an emergency temperature data: [-40.000000]
+    [INFO] [1651094600.823355597] [content_filtering_subscriber]: I receive an emergency temperature data: [-40.000000]
     [INFO] [1651094615.823315377] [content_filtering_subscriber]: I receive an emergency temperature data: [110.000000]
     [INFO] [1651094616.823258458] [content_filtering_subscriber]: I receive an emergency temperature data: [120.000000]
     [INFO] [1651094617.823323525] [content_filtering_subscriber]: I receive an emergency temperature data: [130.000000]
-    [INFO] [1651094618.823315377] [content_filtering_subscriber]: I receive an emergency temperature data: [140.000000]
+    [INFO] [1651094618.823315527] [content_filtering_subscriber]: I receive an emergency temperature data: [140.000000]
     [INFO] [1651094619.823331424] [content_filtering_subscriber]: I receive an emergency temperature data: [150.000000]
+    [INFO] [1651094620.823271748] [content_filtering_subscriber]: I receive an emergency temperature data: [-100.000000]
+    [INFO] [1651094621.823343550] [content_filtering_subscriber]: I receive an emergency temperature data: [-90.000000]
+    [INFO] [1651094622.823286326] [content_filtering_subscriber]: I receive an emergency temperature data: [-80.000000]
+    [INFO] [1651094623.823371031] [content_filtering_subscriber]: I receive an emergency temperature data: [-70.000000]
+    [INFO] [1651094624.823333112] [content_filtering_subscriber]: I receive an emergency temperature data: [-60.000000]
+    [INFO] [1651094625.823266469] [content_filtering_subscriber]: I receive an emergency temperature data: [-50.000000]
+    [INFO] [1651094626.823284093] [content_filtering_subscriber]: I receive an emergency temperature data: [-40.000000]
 
 你应该看到一条显示所用内容过滤选项的消息，以及仅当温度低于 -30.0 或高于 100.0 时才输出的接收日志。
 
@@ -293,6 +302,8 @@ https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/topics
     [INFO] [1651096653.245858329] [content_filtering_subscriber]: I receive a temperature data: [20.000000]
     [INFO] [1651096654.245916370] [content_filtering_subscriber]: I receive a temperature data: [30.000000]
     [INFO] [1651096655.245933741] [content_filtering_subscriber]: I receive a temperature data: [40.000000]
+    [INFO] [1651096656.245833975] [content_filtering_subscriber]: I receive a temperature data: [50.000000]
+    [INFO] [1651096657.245971483] [content_filtering_subscriber]: I receive a temperature data: [60.000000]
     [INFO] [1651096656.245833975] [content_filtering_subscriber]: I receive a temperature data: [50.000000]
 
 可以看到日志中出现了 ``Content filter is not enabled`` 警告，因为底层 RMW 实现不支持该功能。不过，演示程序仍然成功创建了普通订阅，因此会接收全部温度数据。
