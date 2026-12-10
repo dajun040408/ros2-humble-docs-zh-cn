@@ -12,7 +12,7 @@ Jazzy Jalisco 完整变更日志
 
 * 更新 package.xml 中的维护者名单 (`#665 <https://github.com/ros2/demos/issues/665>`__)
 * Fix format-security warning with clang. (`#663 <https://github.com/ros2/demos/issues/663>`__)
-* Migrate std::bind calls to lambda expressions (`#659 <https://github.com/ros2/demos/issues/659>`__)
+* 将 std::bind 调用改为 lambda 表达式 (`#659 <https://github.com/ros2/demos/issues/659>`__)
 * 贡献者： Chris Lalancette, Felipe Gomes de Melo, Michael Jeronimo
 
 
@@ -375,7 +375,7 @@ Jazzy Jalisco 完整变更日志
 `ament_copyright <https://github.com/ament/ament_lint/tree/jazzy/ament_copyright/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Small fixes for modern flake8. (`#484 <https://github.com/ament/ament_lint/issues/484>`__)
+* 修复新版 flake8 报告的问题 (`#484 <https://github.com/ament/ament_lint/issues/484>`__)
 * Fix add-copyright year function (`#466 <https://github.com/ament/ament_lint/issues/466>`__)
 * 更新 package.xml 中的维护者名单 (`#474 <https://github.com/ament/ament_lint/issues/474>`__)
 * 贡献者： Chris Lalancette, Lloyd Pearson, Michael Jeronimo
@@ -538,7 +538,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Update to yaml-cpp 0.8.0. (`#305 <https://github.com/ros-perception/image_common/issues/305>`__)
-* Switch from rcpputils::fs to std::filesystem (`#300 <https://github.com/ros-perception/image_common/issues/300>`__)
+* 从 rcpputils::fs 切换到 std::filesystem (`#300 <https://github.com/ros-perception/image_common/issues/300>`__)
 * Removed C headers: camera_info_manager camera_calibration_parsers (`#290 <https://github.com/ros-perception/image_common/issues/290>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Christophe Bedard
 
@@ -547,7 +547,7 @@ Jazzy Jalisco 完整变更日志
 `camera_info_manager <https://github.com/ros-perception/image_common/tree/jazzy/camera_info_manager/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Switch from rcpputils::fs to std::filesystem (`#300 <https://github.com/ros-perception/image_common/issues/300>`__)
+* 从 rcpputils::fs 切换到 std::filesystem (`#300 <https://github.com/ros-perception/image_common/issues/300>`__)
 * Removed C headers: camera_info_manager camera_calibration_parsers (`#290 <https://github.com/ros-perception/image_common/issues/290>`__)
 * 贡献者： Alejandro Hernández Cordero, Christophe Bedard
 
@@ -575,7 +575,7 @@ Jazzy Jalisco 完整变更日志
 
 * [composition] add launch action console output in the verify section (`#677 <https://github.com/ros2/demos/issues/677>`__) (`#681 <https://github.com/ros2/demos/issues/681>`__) (cherry picked from commit 34d29db73e78a84a174ad8699a2d646b0eeb1cdf) Co-authored-by: Mikael Arguedas <mikael.arguedas@gmail.com>
 * 更新 package.xml 中的维护者名单 (`#665 <https://github.com/ros2/demos/issues/665>`__)
-* Migrate std::bind calls to lambda expressions (`#659 <https://github.com/ros2/demos/issues/659>`__)
+* 将 std::bind 调用改为 lambda 表达式 (`#659 <https://github.com/ros2/demos/issues/659>`__)
 * 贡献者： Felipe Gomes de Melo, Michael Jeronimo, mergify[bot]
 
 
@@ -659,7 +659,7 @@ Jazzy Jalisco 完整变更日志
 `example_interfaces <https://github.com/ros2/example_interfaces/tree/jazzy/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update to C++17. (`#18 <https://github.com/ros2/example_interfaces/issues/18>`__)
+* 更新到 C++17 (`#18 <https://github.com/ros2/example_interfaces/issues/18>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -692,7 +692,7 @@ Jazzy Jalisco 完整变更日志
 `geometry_msgs <https://github.com/ros2/common_interfaces/tree/jazzy/geometry_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove references to index.ros.org. (`#244 <https://github.com/ros2/common_interfaces/issues/244>`__)
+* 移除指向 index.ros.org 的引用 (`#244 <https://github.com/ros2/common_interfaces/issues/244>`__)
 * Create new messages with all fields needed to define a velocity and transform it  (`#240 <https://github.com/ros2/common_interfaces/issues/240>`__) Co-authored-by: Dr. Denis <denis@stoglrobotics.de> Co-authored-by: Addisu Z. Taddese <addisuzt@intrinsic.ai> Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
 * 明确许可证说明 (`#241 <https://github.com/ros2/common_interfaces/issues/241>`__) In particular, every package in this repository is Apache 2.0 licensed except for sensor_msgs_py.  So move the CONTRIBUTING.md and LICENSE files down into the individual packages, and make sure that sensor_msgs_py has the correct CONTRIBUTING.md file (it already had the correct LICENSE file).
 * adding IDs to geometry_msgs/Polygon, PolygonStamped (`#232 <https://github.com/ros2/common_interfaces/issues/232>`__)
@@ -760,7 +760,7 @@ Jazzy Jalisco 完整变更日志
 
 * A few uncrustify fixes for 0.78. (`#667 <https://github.com/ros2/demos/issues/667>`__)
 * 更新 package.xml 中的维护者名单 (`#665 <https://github.com/ros2/demos/issues/665>`__)
-* Migrate std::bind calls to lambda expressions (`#659 <https://github.com/ros2/demos/issues/659>`__)
+* 将 std::bind 调用改为 lambda 表达式 (`#659 <https://github.com/ros2/demos/issues/659>`__)
 * 贡献者： Chris Lalancette, Felipe Gomes de Melo, Michael Jeronimo
 
 
@@ -796,7 +796,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新 package.xml 中的维护者名单 (`#665 <https://github.com/ros2/demos/issues/665>`__)
-* Migrate std::bind calls to lambda expressions (`#659 <https://github.com/ros2/demos/issues/659>`__)
+* 将 std::bind 调用改为 lambda 表达式 (`#659 <https://github.com/ros2/demos/issues/659>`__)
 * Fix executable name in README (`#618 <https://github.com/ros2/demos/issues/618>`__)
 * 贡献者： Felipe Gomes de Melo, Michael Jeronimo, Yadunund
 
@@ -805,7 +805,7 @@ Jazzy Jalisco 完整变更日志
 `kdl_parser <https://github.com/ros/kdl_parser/tree/jazzy/kdl_parser/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update to C++17. (`#82 <https://github.com/ros/kdl_parser/issues/82>`__)
+* 更新到 C++17 (`#82 <https://github.com/ros/kdl_parser/issues/82>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -815,7 +815,7 @@ Jazzy Jalisco 完整变更日志
 
 * Shorten lambdas so newer uncrustify is happier. (`#42 <https://github.com/ros-tooling/keyboard_handler/issues/42>`__)
 * Fixed C++20 warning implicit capture of this in lambda (`#41 <https://github.com/ros-tooling/keyboard_handler/issues/41>`__)
-* Update to C++17. (`#37 <https://github.com/ros-tooling/keyboard_handler/issues/37>`__)
+* 更新到 C++17 (`#37 <https://github.com/ros-tooling/keyboard_handler/issues/37>`__)
 * 贡献者： AiVerisimilitude, Chris Lalancette
 
 
@@ -832,7 +832,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * (launch) fix describe of PathJoinSubstitution (`#771 <https://github.com/ros2/launch/issues/771>`__)
-* Small fixes for modern flake8. (`#772 <https://github.com/ros2/launch/issues/772>`__)
+* 修复新版 flake8 报告的问题 (`#772 <https://github.com/ros2/launch/issues/772>`__)
 * Cleanup some type annotations.
 * Rework task exceptions loop. (`#755 <https://github.com/ros2/launch/issues/755>`__)
 * add format overriding by environment variables (`#722 <https://github.com/ros2/launch/issues/722>`__)
@@ -977,7 +977,7 @@ Jazzy Jalisco 完整变更日志
 
 * A few uncrustify fixes for 0.78. (`#667 <https://github.com/ros2/demos/issues/667>`__)
 * 更新 package.xml 中的维护者名单 (`#665 <https://github.com/ros2/demos/issues/665>`__)
-* Migrate std::bind calls to lambda expressions (`#659 <https://github.com/ros2/demos/issues/659>`__)
+* 将 std::bind 调用改为 lambda 表达式 (`#659 <https://github.com/ros2/demos/issues/659>`__)
 * Switch to using RCLCPP logging macros in the lifecycle package. (`#644 <https://github.com/ros2/demos/issues/644>`__)
 * 贡献者： Chris Lalancette, Felipe Gomes de Melo, Michael Jeronimo
 
@@ -995,7 +995,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新 package.xml 中的维护者名单 (`#665 <https://github.com/ros2/demos/issues/665>`__)
-* Migrate std::bind calls to lambda expressions (`#659 <https://github.com/ros2/demos/issues/659>`__)
+* 将 std::bind 调用改为 lambda 表达式 (`#659 <https://github.com/ros2/demos/issues/659>`__)
 * 贡献者： Felipe Gomes de Melo, Michael Jeronimo
 
 
@@ -1119,7 +1119,7 @@ Jazzy Jalisco 完整变更日志
 `pluginlib <https://github.com/ros/pluginlib/tree/jazzy/pluginlib/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Switch from rcpputils::fs to std::filesystem (`#254 <https://github.com/ros/pluginlib/issues/254>`__)
+* 从 rcpputils::fs 切换到 std::filesystem (`#254 <https://github.com/ros/pluginlib/issues/254>`__)
 * Remove redundant throw of a std::runtime_error (`#232 <https://github.com/ros/pluginlib/issues/232>`__)
 * 更新到 C++17 (`#251 <https://github.com/ros/pluginlib/issues/251>`__)
 * Fix wShadow compile warning (`#250 <https://github.com/ros/pluginlib/issues/250>`__)
@@ -1188,7 +1188,7 @@ Jazzy Jalisco 完整变更日志
 `qt_gui_cpp <https://github.com/ros-visualization/qt_gui_core/tree/jazzy/qt_gui_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Switch from rcpputils::fs to std::filesystem (`#288 <https://github.com/ros-visualization/qt_gui_core/issues/288>`__)
+* 从 rcpputils::fs 切换到 std::filesystem (`#288 <https://github.com/ros-visualization/qt_gui_core/issues/288>`__)
 * 添加查找提示，以选中所需的 Python 版本 (`#287 <https://github.com/ros-visualization/qt_gui_core/issues/287>`__)
 * 更新到 C++17 (`#278 <https://github.com/ros-visualization/qt_gui_core/issues/278>`__)
 * fix unload warning (`#274 <https://github.com/ros-visualization/qt_gui_core/issues/274>`__)
@@ -1224,13 +1224,13 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix up rmw_cyclonedds timestamp testing. (`#1156 <https://github.com/ros2/rcl/issues/1156>`__) (`#1157 <https://github.com/ros2/rcl/issues/1157>`__) We are about to fix it so that rmw_cyclonedds has receive_timestamp support, so we also need to enable that support here in rcl.  We actually rewrite the logic a bit because now the only combination that doesn't work is rmw_connextdds on Windows. (cherry picked from commit 6d53d24a863c3e9e4a41e9fe5f550271210d9d9d) Co-authored-by: Chris Lalancette <clalancette@gmail.com>
-* Fixed warnings - strict-prototypes (`#1148 <https://github.com/ros2/rcl/issues/1148>`__) (`#1150 <https://github.com/ros2/rcl/issues/1150>`__)
+* 修复与 strict-prototypes 有关的警告 (`#1148 <https://github.com/ros2/rcl/issues/1148>`__) (`#1150 <https://github.com/ros2/rcl/issues/1150>`__)
 * chore: Minor style improvements (`#1147 <https://github.com/ros2/rcl/issues/1147>`__) Co-authored-by: Janosch Machowinski <J.Machowinski@cellumation.com>
 * improved rcl_wait in the area of timeout computation and spurious wakeups (`#1146 <https://github.com/ros2/rcl/issues/1146>`__) Added special handling for timers with a clock that has time override enabled. For these timer we should not compute a timeout, as the waitset is waken up by the associated guard condition. Before this change, the waitset could wait up, because of an expected ready timer, that was acutally not ready, as the time update to the ROS_TIME had not yet arrived.
 * Add tracepoint for publish_serialized_publish (`#1136 <https://github.com/ros2/rcl/issues/1136>`__) * Add tracepoint for publish_serialized_publish * Add: tracepoint for rcl_take_serialized_message ---------
 * Revert "improved rcl_wait in the area of timeout computation and spurious wakeups (`#1135 <https://github.com/ros2/rcl/issues/1135>`__)" (`#1142 <https://github.com/ros2/rcl/issues/1142>`__) This reverts commit 3c6c5dc47dac23d70722a60b2c0a387d2e71b71d.
 * improved rcl_wait in the area of timeout computation and spurious wakeups (`#1135 <https://github.com/ros2/rcl/issues/1135>`__) * feat: Allow usage of rcl_timer_clock with const rcl_timer_t* * fix: Fixed purious wake-ups on ROS_TIME timers with ROS_TIME enabled Added special handling for timers with a clock that has time override enabled. For theses timer we should not compute a timeout, as the waitset is waken up by the associated guard condition. Before this change, the waitset could wait up, because of an expected ready timer, that was acutally not ready, as the time update to the ROS_TIME had not yet arrived. * feat: Added rcl_timer_get_next_call_time * fix(rcl_wait): Improved timeout computation in case of many timers This commit changes the computation of the timer timeout, to be more precise, in the case, of many registered timers. --------- Co-authored-by: Janosch Machowinski <j.machowinski@nospam.org>
-* Generate version header using ament_generate_version_header(..) (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
+* 使用 ament_generate_version_header(..) 生成版本头文件 (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
 * Add rcl_timer_call_with_info function that retrieves the expected and the actual timer trigger times (`#1113 <https://github.com/ros2/rcl/issues/1113>`__) Co-authored-by: Alexis Tsogias <a.tsogias@cellumation.com> Co-authored-by: Michael Carroll <carroll.michael@gmail.com> Co-authored-by: Tomoya Fujita <Tomoya.Fujita@sony.com>
 * document out parameters for rcl_get_node_names and rcl_get_node_names_with_enclaves (`#1137 <https://github.com/ros2/rcl/issues/1137>`__) * document out params for rcl_get_node_names Co-authored-by: Chris Lalancette <clalancette@gmail.com>
 * Cleanups for uncrustify 0.78. (`#1134 <https://github.com/ros2/rcl/issues/1134>`__) Mostly this is expanding macros, as this is just easier to read anyway.  But we also mark one section as INDENT-OFF.
@@ -1267,13 +1267,13 @@ Jazzy Jalisco 完整变更日志
 * Move test_namespace into the correct directory. (`#1087 <https://github.com/ros2/rcl/issues/1087>`__)
 * Reset errors in tests to reduce warnings (`#1085 <https://github.com/ros2/rcl/issues/1085>`__)
 * Cleanup error reporting in the type hash code. (`#1084 <https://github.com/ros2/rcl/issues/1084>`__)
-* Instrument loaned message publication code path (`#1083 <https://github.com/ros2/rcl/issues/1083>`__)
+* 为借用消息的发布路径添加跟踪点 (`#1083 <https://github.com/ros2/rcl/issues/1083>`__)
 * Add ``~/get_type_description`` service (rep2011) (`#1052 <https://github.com/ros2/rcl/issues/1052>`__)
 * Modifies timers API to select autostart state (`#1004 <https://github.com/ros2/rcl/issues/1004>`__)
 * test publisher/subscription with the c/cpp typesupport for test_msgs::msg::array (`#1074 <https://github.com/ros2/rcl/issues/1074>`__)
 * validation result should be used to print the error message. (`#1077 <https://github.com/ros2/rcl/issues/1077>`__)
 * improve error msg of ``rcl_expand_topic_name`` (`#1076 <https://github.com/ros2/rcl/issues/1076>`__)
-* Use TRACETOOLS\_ prefix for tracepoint-related macros (`#1058 <https://github.com/ros2/rcl/issues/1058>`__)
+* 跟踪点相关宏统一使用 TRACETOOLS_ 前缀 (`#1058 <https://github.com/ros2/rcl/issues/1058>`__)
 * fix comment (`#1073 <https://github.com/ros2/rcl/issues/1073>`__)
 * localhost_only prevails auto discovery options if enabled. (`#1069 <https://github.com/ros2/rcl/issues/1069>`__)
 * Avoid dynamic allocation of message before sending over rosout (`#1067 <https://github.com/ros2/rcl/issues/1067>`__)
@@ -1286,7 +1286,7 @@ Jazzy Jalisco 完整变更日志
 `rcl_action <https://github.com/ros2/rcl/tree/jazzy/rcl_action/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Generate version header using ament_generate_version_header(..) (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
+* 使用 ament_generate_version_header(..) 生成版本头文件 (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
 * add RCL_RET_TIMEOUT to action service response. (`#1138 <https://github.com/ros2/rcl/issues/1138>`__) * add RCL_RET_TIMEOUT to action service response. * address review comment. ---------
 * 更新质量声明文档 (`#1131 <https://github.com/ros2/rcl/issues/1131>`__)
 * Remove most remaining uses of ament_target_dependencies. (`#1102 <https://github.com/ros2/rcl/issues/1102>`__)
@@ -1308,11 +1308,11 @@ Jazzy Jalisco 完整变更日志
 `rcl_lifecycle <https://github.com/ros2/rcl/tree/jazzy/rcl_lifecycle/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed warnings - strict-prototypes (`#1148 <https://github.com/ros2/rcl/issues/1148>`__) (`#1150 <https://github.com/ros2/rcl/issues/1150>`__)
-* Generate version header using ament_generate_version_header(..) (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
+* 修复与 strict-prototypes 有关的警告 (`#1148 <https://github.com/ros2/rcl/issues/1148>`__) (`#1150 <https://github.com/ros2/rcl/issues/1150>`__)
+* 使用 ament_generate_version_header(..) 生成版本头文件 (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
 * 更新质量声明文档 (`#1131 <https://github.com/ros2/rcl/issues/1131>`__)
 * Remove most remaining uses of ament_target_dependencies. (`#1102 <https://github.com/ros2/rcl/issues/1102>`__)
-* Use TRACETOOLS\_ prefix for tracepoint-related macros (`#1058 <https://github.com/ros2/rcl/issues/1058>`__)
+* 跟踪点相关宏统一使用 TRACETOOLS_ 前缀 (`#1058 <https://github.com/ros2/rcl/issues/1058>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, G.A. vd. Hoorn, mergify[bot]
 
 
@@ -1355,7 +1355,7 @@ Jazzy Jalisco 完整变更日志
 `rcl_yaml_param_parser <https://github.com/ros2/rcl/tree/jazzy/rcl_yaml_param_parser/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Generate version header using ament_generate_version_header(..) (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
+* 使用 ament_generate_version_header(..) 生成版本头文件 (`#1141 <https://github.com/ros2/rcl/issues/1141>`__)
 * 更新质量声明文档 (`#1131 <https://github.com/ros2/rcl/issues/1131>`__)
 * Fix for incorrect integer value conversion on Windows (`#1126 <https://github.com/ros2/rcl/issues/1126>`__)
 * Just remove rcpputils::fs dependency (`#1105 <https://github.com/ros2/rcl/issues/1105>`__)
@@ -1369,7 +1369,7 @@ Jazzy Jalisco 完整变更日志
 * add impl pointer for ExecutorOptions (`#2523 <https://github.com/ros2/rclcpp/issues/2523>`__) (`#2525 <https://github.com/ros2/rclcpp/issues/2525>`__) * add impl pointer for ExecutorOptions (cherry picked from commit 343b29b617b163ad72b9fe3f6441dd4ed3d3af09) Co-authored-by: William Woodall <william@osrfoundation.org>
 * Fixup Executor::spin_all() regression fix (`#2517 <https://github.com/ros2/rclcpp/issues/2517>`__) (`#2521 <https://github.com/ros2/rclcpp/issues/2521>`__) * test(Executors): Added tests for busy waiting Checks if executors are busy waiting while they should block in spin_some or spin_all. * fix: Reworked spinAll test This test was strange. It looked like, it assumed that spin_all did not return instantly. Also it was racy, as the thread could terminate instantly. * fix(Executor): Fixed spin_all not returning instantly is no work was available * Update rclcpp/test/rclcpp/executors/test_executors.cpp * test(executors): Added test for busy waiting while calling spin * fix(executor): Reset wait_result on every call to spin_some_impl Before, the method would not recollect available work in case of spin_some, spin_all. This would lead to the method behaving differently than to what the documentation states. * restore previous test logic for now * refactor spin_some_impl's logic and improve busy wait tests * added some more comments about the implementation --------- Co-authored-by: Janosch Machowinski <J.Machowinski@cellumation.com> Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Tomoya Fujita <Tomoya.Fujita@sony.com> Co-authored-by: William Woodall <william@osrfoundation.org>
 * Revise the description of service configure_introspection() (`#2511 <https://github.com/ros2/rclcpp/issues/2511>`__) (`#2513 <https://github.com/ros2/rclcpp/issues/2513>`__)
-* Remove references to index.ros.org. (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
+* 移除指向 index.ros.org 的引用 (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
 * Reduce overhead for inheriting from rclcpp::Executor when base functionality is not reused (`#2506 <https://github.com/ros2/rclcpp/issues/2506>`__)
 * [wjwwood] Updated "Data race fixes" (`#2500 <https://github.com/ros2/rclcpp/issues/2500>`__) * Fix callback group logic in executor * fix: Fixed unnecessary copy of wait_set * fix(executor): Fixed race conditions with rebuild of wait_sets Before this change, the rebuild of wait set would be triggered after the wait set was waken up. With bad timing, this could lead to the rebuild not happening with multi threaded executor. * fix(Executor): Fixed lost of entities rebuild request * chore: Added assert for not set callback_group in execute_any_executable * Add test for cbg getting reset Co-authored-by: Janosch Machowinski <j.machowinski@nospam.org> * chore: renamed test cases to snake_case * style * fixup test to avoid polling and short timeouts * fix: Use correct notify_waitable\_ instance * fix(StaticSingleThreadedExecutor): Added missing special case handling for current_notify_waitable\_ * fix(TestCallbackGroup): Fixed test after change to timers --------- Co-authored-by: Janosch Machowinski <j.machowinski@cellumation.com> Co-authored-by: Michael Carroll <mjcarroll@intrinsic.ai> Co-authored-by: Janosch Machowinski <j.machowinski@nospam.org>
 * fixup var names to snake case (`#2501 <https://github.com/ros2/rclcpp/issues/2501>`__)
@@ -1437,7 +1437,7 @@ Jazzy Jalisco 完整变更日志
 * Decouple rosout publisher init from node init. (`#2174 <https://github.com/ros2/rclcpp/issues/2174>`__)
 * fix the depth to relative in list_parameters (`#2300 <https://github.com/ros2/rclcpp/issues/2300>`__)
 * Fix the return type of Rate::period. (`#2301 <https://github.com/ros2/rclcpp/issues/2301>`__)
-* Update API docs links in package READMEs (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
+* 更新各包 README 中的 API 文档链接 (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
 * Cleanup flaky timers_manager tests. (`#2299 <https://github.com/ros2/rclcpp/issues/2299>`__)
 * Topic correct typeadapter deduction (`#2294 <https://github.com/ros2/rclcpp/issues/2294>`__)
 * Fix C++20 allocator construct deprecation (`#2292 <https://github.com/ros2/rclcpp/issues/2292>`__)
@@ -1454,7 +1454,7 @@ Jazzy Jalisco 完整变更日志
 * Adding Missing Group Exceptions (`#2256 <https://github.com/ros2/rclcpp/issues/2256>`__)
 * Change associated clocks storage to unordered_set (`#2257 <https://github.com/ros2/rclcpp/issues/2257>`__)
 * associated clocks should be protected by mutex. (`#2255 <https://github.com/ros2/rclcpp/issues/2255>`__)
-* Instrument loaned message publication code path (`#2240 <https://github.com/ros2/rclcpp/issues/2240>`__)
+* 为借用消息的发布路径添加跟踪点 (`#2240 <https://github.com/ros2/rclcpp/issues/2240>`__)
 * Implement get_node_type_descriptions_interface for lifecyclenode and add smoke test for it (`#2237 <https://github.com/ros2/rclcpp/issues/2237>`__)
 * Add new node interface TypeDescriptionsInterface to provide GetTypeDescription service (`#2224 <https://github.com/ros2/rclcpp/issues/2224>`__)
 * Move always_false_v to detail namespace (`#2232 <https://github.com/ros2/rclcpp/issues/2232>`__)
@@ -1464,7 +1464,7 @@ Jazzy Jalisco 完整变更日志
 * Enable callback group tests for connextdds (`#2182 <https://github.com/ros2/rclcpp/issues/2182>`__)
 * Fix up misspellings of "receive". (`#2208 <https://github.com/ros2/rclcpp/issues/2208>`__)
 * Remove flaky stressAddRemoveNode test (`#2206 <https://github.com/ros2/rclcpp/issues/2206>`__)
-* Use TRACETOOLS\_ prefix for tracepoint-related macros (`#2162 <https://github.com/ros2/rclcpp/issues/2162>`__)
+* 跟踪点相关宏统一使用 TRACETOOLS_ 前缀 (`#2162 <https://github.com/ros2/rclcpp/issues/2162>`__)
 * remove nolint since ament_cpplint updated for the c++17 header (`#2198 <https://github.com/ros2/rclcpp/issues/2198>`__)
 * Feature/available capacity of ipm (`#2173 <https://github.com/ros2/rclcpp/issues/2173>`__)
 * add mutex to protect events_executor current entity collection (`#2187 <https://github.com/ros2/rclcpp/issues/2187>`__)
@@ -1480,7 +1480,7 @@ Jazzy Jalisco 完整变更日志
 `rclcpp_action <https://github.com/ros2/rclcpp/tree/jazzy/rclcpp_action/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove references to index.ros.org. (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
+* 移除指向 index.ros.org 的引用 (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
 * Callback after cancel (`#2281 <https://github.com/ros2/rclcpp/issues/2281>`__) * feat(Client): Added function to stop callbacks of a goal handle This function allows us to drop the handle in a locked context. If we do not do this within a lock, there will be a race condition between the deletion of the shared_ptr of the handle and the result / feedback callbacks. * fix: make Client goal handle recursive This fixes deadlocks due to release of goal handles in callbacks etc. * fix(ActionGoalClient): Fixed memory leak for nominal case This fixes a memory leak due to a self reference in the ClientGoalHandle. Note, this fix will only work, if the ClientGoalHandle ever receives a result callback. * doc: Updated documentation of rclcpp_action::Client::async_send_goal * docs: Made the async_send_goal documentation more explicit Co-authored-by: Janosch Machowinski <J.Machowinski@cellumation.com>
 * Remake of "fix: Fixed race condition in action server between is_ready and take" (`#2495 <https://github.com/ros2/rclcpp/issues/2495>`__) Some background information: is_ready, take_data and execute data may be called from different threads in any order. The code in the old state expected them to be called in series, without interruption. This lead to multiple race conditions, as the state of the pimpl objects was altered by the three functions in a non thread safe way. Co-authored-by: Janosch Machowinski <j.machowinski@nospam.org>
 * update rclcpp::Waitable API to use references and const (`#2467 <https://github.com/ros2/rclcpp/issues/2467>`__)
@@ -1489,7 +1489,7 @@ Jazzy Jalisco 完整变更日志
 * Various cleanups to deal with uncrustify 0.78. (`#2439 <https://github.com/ros2/rclcpp/issues/2439>`__) These should also work with uncrustify 0.72.
 * 更新质量声明文档 (`#2427 <https://github.com/ros2/rclcpp/issues/2427>`__)
 * 改用 target_link_libraries (`#2374 <https://github.com/ros2/rclcpp/issues/2374>`__)
-* Update API docs links in package READMEs (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
+* 更新各包 README 中的 API 文档链接 (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
 * fix(ClientGoalHandle): Made mutex recursive to prevent deadlocks (`#2267 <https://github.com/ros2/rclcpp/issues/2267>`__)
 * Correct the position of a comment. (`#2290 <https://github.com/ros2/rclcpp/issues/2290>`__)
 * Fix a typo in a comment. (`#2283 <https://github.com/ros2/rclcpp/issues/2283>`__)
@@ -1501,7 +1501,7 @@ Jazzy Jalisco 完整变更日志
 `rclcpp_components <https://github.com/ros2/rclcpp/tree/jazzy/rclcpp_components/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove references to index.ros.org. (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
+* 移除指向 index.ros.org 的引用 (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
 * Add EXECUTOR docs (`#2440 <https://github.com/ros2/rclcpp/issues/2440>`__)
 * 更新质量声明文档 (`#2427 <https://github.com/ros2/rclcpp/issues/2427>`__)
 * crash on no class found (`#2415 <https://github.com/ros2/rclcpp/issues/2415>`__) * crash on no class found * error on no class found instead of no callback groups Co-authored-by: Chris Lalancette <clalancette@gmail.com>
@@ -1509,7 +1509,7 @@ Jazzy Jalisco 完整变更日志
 * feat(rclcpp_components): support events executor in node main template (`#2366 <https://github.com/ros2/rclcpp/issues/2366>`__)
 * fix(rclcpp_components): increase the service queue sizes in component_container (`#2363 <https://github.com/ros2/rclcpp/issues/2363>`__)
 * Add missing header required by the rclcpp::NodeOptions type (`#2324 <https://github.com/ros2/rclcpp/issues/2324>`__)
-* Update API docs links in package READMEs (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
+* 更新各包 README 中的 API 文档链接 (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
 * 贡献者： Adam Aposhian, Chris Lalancette, Christophe Bedard, Daisuke Nishimatsu, Ignacio Vizzo, M. Fatih Cırıt, Ruddick Lawrence
 
 
@@ -1518,13 +1518,13 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Revert "call shutdown in LifecycleNode dtor to avoid leaving the device in un… (`#2450 <https://github.com/ros2/rclcpp/issues/2450>`__)" (`#2522 <https://github.com/ros2/rclcpp/issues/2522>`__) (`#2524 <https://github.com/ros2/rclcpp/issues/2524>`__) This reverts commit 04ea0bb00293387791522590b7347a2282cda290. (cherry picked from commit 42b0b5775b4e68718c5949308c9e1a059930ded7) Co-authored-by: Chris Lalancette <clalancette@gmail.com>
-* Remove references to index.ros.org. (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
+* 移除指向 index.ros.org 的引用 (`#2504 <https://github.com/ros2/rclcpp/issues/2504>`__)
 * call shutdown in LifecycleNode dtor to avoid leaving the device in un… (`#2450 <https://github.com/ros2/rclcpp/issues/2450>`__) * call shutdown in LifecycleNode dtor to avoid leaving the device in unknown state. * add test to verify LifecycleNode::shutdown is called on destructor. ---------
 * 更新质量声明文档 (`#2427 <https://github.com/ros2/rclcpp/issues/2427>`__)
 * Increase timeout for rclcpp_lifecycle to 360 (`#2395 <https://github.com/ros2/rclcpp/issues/2395>`__)
 * Fix rclcpp_lifecycle inclusion on Windows. (`#2331 <https://github.com/ros2/rclcpp/issues/2331>`__)
 * add clients & services count (`#2072 <https://github.com/ros2/rclcpp/issues/2072>`__)
-* Update API docs links in package READMEs (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
+* 更新各包 README 中的 API 文档链接 (`#2302 <https://github.com/ros2/rclcpp/issues/2302>`__)
 * add logger level service to lifecycle node. (`#2277 <https://github.com/ros2/rclcpp/issues/2277>`__)
 * Stop using constref signature of benchmark DoNotOptimize. (`#2238 <https://github.com/ros2/rclcpp/issues/2238>`__)
 * Implement get_node_type_descriptions_interface for lifecyclenode and add smoke test for it (`#2237 <https://github.com/ros2/rclcpp/issues/2237>`__)
@@ -1543,7 +1543,7 @@ Jazzy Jalisco 完整变更日志
 * Allow specifying qos (`#1225 <https://github.com/ros2/rclpy/issues/1225>`__)
 * update RCL_RET_TIMEOUT error handling with action service response. (`#1258 <https://github.com/ros2/rclpy/issues/1258>`__)
 * Add types to time_source.py (`#1259 <https://github.com/ros2/rclpy/issues/1259>`__)
-* Small fixes for modern flake8. (`#1264 <https://github.com/ros2/rclpy/issues/1264>`__)
+* 修复新版 flake8 报告的问题 (`#1264 <https://github.com/ros2/rclpy/issues/1264>`__)
 * Add types to qos_overriding_options.py (`#1248 <https://github.com/ros2/rclpy/issues/1248>`__)
 * Add types to context.py (`#1240 <https://github.com/ros2/rclpy/issues/1240>`__)
 * Add back Type hash __slots_\_ and add test cases. (`#1245 <https://github.com/ros2/rclpy/issues/1245>`__)
@@ -1660,7 +1660,7 @@ Jazzy Jalisco 完整变更日志
 * 改用 target_link_libraries (`#361 <https://github.com/ros2/rmw/issues/361>`__)
 * Remove unnecessary c++14 flag. (`#360 <https://github.com/ros2/rmw/issues/360>`__)
 * definition of local means being in the same context. (`#359 <https://github.com/ros2/rmw/issues/359>`__)
-* typo fix. (`#355 <https://github.com/ros2/rmw/issues/355>`__)
+* 修正拼写错误 (`#355 <https://github.com/ros2/rmw/issues/355>`__)
 * 贡献者： Chris Lalancette, Tomoya Fujita, mergify[bot]
 
 
@@ -1681,11 +1681,11 @@ Jazzy Jalisco 完整变更日志
 * Revert "Mitigate discovery race condition between clients and services (`#132 <https://github.com/ros2/rmw_connextdds/issues/132>`__)" (`#146 <https://github.com/ros2/rmw_connextdds/issues/146>`__) This reverts commit 7c95abbfc4559b293ebf5e94e20250bdd99d3ac6.
 * Mitigate discovery race condition between clients and services (`#132 <https://github.com/ros2/rmw_connextdds/issues/132>`__) * Mitigate discovery race condition between clients and services.
 * Add: tracepoint for subscribe serialized_message (`#145 <https://github.com/ros2/rmw_connextdds/issues/145>`__) * Add: tracepoint for take_serialized_message * Fix: TRACETOOLS_TRACEPOINT args * Update rmw_connextdds_common/src/common/rmw_subscription.cpp Co-authored-by: Christophe Bedard <bedard.christophe@gmail.com>
-* Support Fast CDR v2 (`#141 <https://github.com/ros2/rmw_connextdds/issues/141>`__)
+* 支持 Fast CDR v2 (`#141 <https://github.com/ros2/rmw_connextdds/issues/141>`__)
 * Fix the rmw_connextdds_common build with gcc 13.2. (`#142 <https://github.com/ros2/rmw_connextdds/issues/142>`__) The most important fix here is to #include <cstdint>, but also make sure we #include for all used STL functions.
 * Fix basic request reply mapping for ConnextDDS Pro (`#139 <https://github.com/ros2/rmw_connextdds/issues/139>`__)
 * Add ros2_tracing tracepoints (`#120 <https://github.com/ros2/rmw_connextdds/issues/120>`__)
-* avoid using dds common public mutex directly (`#134 <https://github.com/ros2/rmw_connextdds/issues/134>`__)
+* 避免直接使用 DDS 公共互斥锁 (`#134 <https://github.com/ros2/rmw_connextdds/issues/134>`__)
 * Fix a couple of warnings pointed out by clang. (`#133 <https://github.com/ros2/rmw_connextdds/issues/133>`__)
 * Add rmw count clients services impl (`#93 <https://github.com/ros2/rmw_connextdds/issues/93>`__)
 * Conditional internal API access to support Connext 7+ (`#121 <https://github.com/ros2/rmw_connextdds/issues/121>`__)
@@ -1716,14 +1716,14 @@ Jazzy Jalisco 完整变更日志
 * Set received_timestamp to system_clock::now() in message_info (`#491 <https://github.com/ros2/rmw_cyclonedds/issues/491>`__) (`#493 <https://github.com/ros2/rmw_cyclonedds/issues/493>`__) * Set received_timestamp to steady_clock::now() in message_info * Use 'system_clock' instead of 'steady_clock' * Also update receive_timestamp for services. (cherry picked from commit 76c9d8f38a03d160b258902af6d1d06f6ed9391e) Co-authored-by: Michael Orlov <morlovmr@gmail.com>
 * Add tracepoint for publish/subscribe serialized message (`#485 <https://github.com/ros2/rmw_cyclonedds/issues/485>`__) Co-authored-by: eboasson <eb@ilities.com>
 * Remove a bunch of unnecessary macros. (`#482 <https://github.com/ros2/rmw_cyclonedds/issues/482>`__)
-* compare string contents but string pointer addresses. (`#481 <https://github.com/ros2/rmw_cyclonedds/issues/481>`__)
+* 修正字符串内容与指针地址的比较逻辑 (`#481 <https://github.com/ros2/rmw_cyclonedds/issues/481>`__)
 * Add timestamp to rmw_publish tracepoint (`#454 <https://github.com/ros2/rmw_cyclonedds/issues/454>`__)
-* avoid using dds common public mutex directly (`#474 <https://github.com/ros2/rmw_cyclonedds/issues/474>`__)
+* 避免直接使用 DDS 公共互斥锁 (`#474 <https://github.com/ros2/rmw_cyclonedds/issues/474>`__)
 * Add rmw count clients,services impl (`#427 <https://github.com/ros2/rmw_cyclonedds/issues/427>`__)
 * Minor revamp of the CMakeLists.txt. (`#468 <https://github.com/ros2/rmw_cyclonedds/issues/468>`__)
 * Clear out errors once we have handled them. (`#464 <https://github.com/ros2/rmw_cyclonedds/issues/464>`__)
-* Instrument loaned message publication code path
-* Use TRACETOOLS\_ prefix for tracepoint-related macros (`#450 <https://github.com/ros2/rmw_cyclonedds/issues/450>`__)
+* 为借用消息的发布路径添加跟踪点
+* 跟踪点相关宏统一使用 TRACETOOLS_ 前缀 (`#450 <https://github.com/ros2/rmw_cyclonedds/issues/450>`__)
 * 贡献者： Chen Lihui, Chris Lalancette, Christophe Bedard, Christopher Wecht, Lee, Minju, Tomoya Fujita, h-suzuki-isp, mergify[bot]
 
 
@@ -1741,13 +1741,13 @@ Jazzy Jalisco 完整变更日志
 `rmw_fastrtps_cpp <https://github.com/ros2/rmw_fastrtps/tree/jazzy/rmw_fastrtps_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Support Fast CDR v2 (`#746 <https://github.com/ros2/rmw_fastrtps/issues/746>`__) * Require fastcdr version 2 * Changes to build rmw_fastrtps_shared_cpp * Changes to build rmw_fastrtps_cpp * Changes to build rmw_fastrtps_dynamic_cpp
+* 支持 Fast CDR v2 (`#746 <https://github.com/ros2/rmw_fastrtps/issues/746>`__) * Require fastcdr version 2 * Changes to build rmw_fastrtps_shared_cpp * Changes to build rmw_fastrtps_cpp * Changes to build rmw_fastrtps_dynamic_cpp
 * Capture ``std::bad_alloc`` on deserializeROSmessage. (`#665 <https://github.com/ros2/rmw_fastrtps/issues/665>`__)
 * Switch to target_link_libraries for linking. (`#734 <https://github.com/ros2/rmw_fastrtps/issues/734>`__)
-* avoid using dds common public mutex directly (`#725 <https://github.com/ros2/rmw_fastrtps/issues/725>`__)
+* 避免直接使用 DDS 公共互斥锁 (`#725 <https://github.com/ros2/rmw_fastrtps/issues/725>`__)
 * Add rmw_count clients,services impl (`#641 <https://github.com/ros2/rmw_fastrtps/issues/641>`__)
 * Improve node graph delivery by using a unique listening port (`#711 <https://github.com/ros2/rmw_fastrtps/issues/711>`__)
-* Use TRACETOOLS\_ prefix for tracepoint-related macros (`#686 <https://github.com/ros2/rmw_fastrtps/issues/686>`__)
+* 跟踪点相关宏统一使用 TRACETOOLS_ 前缀 (`#686 <https://github.com/ros2/rmw_fastrtps/issues/686>`__)
 * 贡献者： Chen Lihui, Chris Lalancette, Christophe Bedard, Lee, Miguel Company, Minju
 
 
@@ -1755,12 +1755,12 @@ Jazzy Jalisco 完整变更日志
 `rmw_fastrtps_dynamic_cpp <https://github.com/ros2/rmw_fastrtps/tree/jazzy/rmw_fastrtps_dynamic_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Support Fast CDR v2 (`#746 <https://github.com/ros2/rmw_fastrtps/issues/746>`__) * Require fastcdr version 2 * Changes to build rmw_fastrtps_shared_cpp * Changes to build rmw_fastrtps_cpp * Changes to build rmw_fastrtps_dynamic_cpp
-* compare string contents but string pointer addresses. (`#744 <https://github.com/ros2/rmw_fastrtps/issues/744>`__)
+* 支持 Fast CDR v2 (`#746 <https://github.com/ros2/rmw_fastrtps/issues/746>`__) * Require fastcdr version 2 * Changes to build rmw_fastrtps_shared_cpp * Changes to build rmw_fastrtps_cpp * Changes to build rmw_fastrtps_dynamic_cpp
+* 修正字符串内容与指针地址的比较逻辑 (`#744 <https://github.com/ros2/rmw_fastrtps/issues/744>`__)
 * Improve wide string (de)serialization in rwm_dynamic_fastrtps_cpp (`#740 <https://github.com/ros2/rmw_fastrtps/issues/740>`__) * Move type support headers to src * Fix references to moved headers * move macros.hpp to src/serialization_helpers.hpp * Move other non-api headers * Move common code into serialize_wide_string. * Move common code into deserialize_wide_string. * Move serialization into serialization_helpers.hpp * Move deserialization into serialization_helpers.hpp * Fix header guards * Linters * Do not account for extra character on serialized size calculation * Remove dependency on rosidl_typesupport_fastrtps_c(pp) ---------
 * Capture ``std::bad_alloc`` on deserializeROSmessage. (`#665 <https://github.com/ros2/rmw_fastrtps/issues/665>`__)
 * Switch to target_link_libraries for linking. (`#734 <https://github.com/ros2/rmw_fastrtps/issues/734>`__)
-* avoid using dds common public mutex directly (`#725 <https://github.com/ros2/rmw_fastrtps/issues/725>`__)
+* 避免直接使用 DDS 公共互斥锁 (`#725 <https://github.com/ros2/rmw_fastrtps/issues/725>`__)
 * Account for alignment on is_plain calculations. (`#716 <https://github.com/ros2/rmw_fastrtps/issues/716>`__)
 * Add rmw_count clients,services impl (`#641 <https://github.com/ros2/rmw_fastrtps/issues/641>`__)
 * Improve node graph delivery by using a unique listening port (`#711 <https://github.com/ros2/rmw_fastrtps/issues/711>`__)
@@ -1773,21 +1773,21 @@ Jazzy Jalisco 完整变更日志
 
 * Allow pkcs11 when calling rmw_dds_common::get_security_files. (`#565 <https://github.com/ros2/rmw_fastrtps/issues/565>`__) Co-authored-by: Miguel Company <MiguelCompany@eprosima.com>
 * Add tracepoint for publish/subscribe serialized_message (`#748 <https://github.com/ros2/rmw_fastrtps/issues/748>`__) * Add: tracepoint for generic pub/sub * Fix: correspond to PR 454 * Fix: change write to write_to_timestamp ---------
-* Support Fast CDR v2 (`#746 <https://github.com/ros2/rmw_fastrtps/issues/746>`__) * Require fastcdr version 2 * Changes to build rmw_fastrtps_shared_cpp * Changes to build rmw_fastrtps_cpp * Changes to build rmw_fastrtps_dynamic_cpp
+* 支持 Fast CDR v2 (`#746 <https://github.com/ros2/rmw_fastrtps/issues/746>`__) * Require fastcdr version 2 * Changes to build rmw_fastrtps_shared_cpp * Changes to build rmw_fastrtps_cpp * Changes to build rmw_fastrtps_dynamic_cpp
 * Remove an unnecessary constructor. (`#743 <https://github.com/ros2/rmw_fastrtps/issues/743>`__) We can just use brace initialization here, and this allows us to side-step an uncrustify issue with the constructor.
 * Add timestamp to rmw_publish tracepoint (`#694 <https://github.com/ros2/rmw_fastrtps/issues/694>`__)
 * Switch to Unix line endings. (`#736 <https://github.com/ros2/rmw_fastrtps/issues/736>`__)
 * Switch to target_link_libraries for linking. (`#734 <https://github.com/ros2/rmw_fastrtps/issues/734>`__)
 * Quiet compiler warning in Release mode. (`#730 <https://github.com/ros2/rmw_fastrtps/issues/730>`__)
-* avoid using dds common public mutex directly (`#725 <https://github.com/ros2/rmw_fastrtps/issues/725>`__)
+* 避免直接使用 DDS 公共互斥锁 (`#725 <https://github.com/ros2/rmw_fastrtps/issues/725>`__)
 * Add rmw_count clients,services impl (`#641 <https://github.com/ros2/rmw_fastrtps/issues/641>`__)
 * Switch to using rclcpp::unique_lock. (`#712 <https://github.com/ros2/rmw_fastrtps/issues/712>`__)
 * Use DataWriter Qos to configure max_blocking_time on rmw_send_response (`#704 <https://github.com/ros2/rmw_fastrtps/issues/704>`__)
 * Clear out errors once we have handled them. (`#701 <https://github.com/ros2/rmw_fastrtps/issues/701>`__)
-* Instrument loaned message publication code path (`#698 <https://github.com/ros2/rmw_fastrtps/issues/698>`__)
+* 为借用消息的发布路径添加跟踪点 (`#698 <https://github.com/ros2/rmw_fastrtps/issues/698>`__)
 * Add in a missing data_reader check when creating subscription. (`#697 <https://github.com/ros2/rmw_fastrtps/issues/697>`__)
-* Use TRACETOOLS\_ prefix for tracepoint-related macros (`#686 <https://github.com/ros2/rmw_fastrtps/issues/686>`__)
-* typo fix. (`#693 <https://github.com/ros2/rmw_fastrtps/issues/693>`__)
+* 跟踪点相关宏统一使用 TRACETOOLS_ 前缀 (`#686 <https://github.com/ros2/rmw_fastrtps/issues/686>`__)
+* 修正拼写错误 (`#693 <https://github.com/ros2/rmw_fastrtps/issues/693>`__)
 * address clang nightly build error. (`#689 <https://github.com/ros2/rmw_fastrtps/issues/689>`__)
 * Check for errors while doing an rmw_discovery_options_copy. (`#690 <https://github.com/ros2/rmw_fastrtps/issues/690>`__)
 * 贡献者： Chen Lihui, Chris Lalancette, Christophe Bedard, Christopher Wecht, IkerLuengo, Lee, Miguel Company, Minju, Tomoya Fujita, h-suzuki-isp
@@ -1819,7 +1819,7 @@ Jazzy Jalisco 完整变更日志
 
 * call get_action_interfaces() properly. (`#898 <https://github.com/ros2/ros2cli/issues/898>`__) (`#900 <https://github.com/ros2/ros2cli/issues/900>`__) (cherry picked from commit 305ef763b83e42ebddc4802ac788869d178b6e93) Co-authored-by: Tomoya Fujita <Tomoya.Fujita@sony.com>
 * support ``ros2 action type <action name>``. (`#894 <https://github.com/ros2/ros2cli/issues/894>`__) * support ``ros2 action type <action name>``. * add review comments. ---------
-* Load a message/request/goal from standard input (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
+* 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * 贡献者： Tomoya Fujita, mergify[bot], ymd-stella
 
 
@@ -1829,9 +1829,9 @@ Jazzy Jalisco 完整变更日志
 
 * Add option to disable recorder keyboard controls (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
-* Added exclude-topic-types to record (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
+* 为录制添加 exclude-topic-types 选项 (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
 * Overhaul in the rosbag2_transport::TopicFilter class and relevant tests (`#1585 <https://github.com/ros2/rosbag2/issues/1585>`__)
-* Filter topic by type  (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
+* 按类型筛选话题 (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
 * 支持录制服务并显示已录制服务的信息 (`#1480 <https://github.com/ros2/rosbag2/issues/1480>`__)
 * Add python3-yaml as a dependency (`#1490 <https://github.com/ros2/rosbag2/issues/1490>`__)
 * Fix the description of paramter '--topics' for play (`#1426 <https://github.com/ros2/rosbag2/issues/1426>`__)
@@ -1853,7 +1853,7 @@ Jazzy Jalisco 完整变更日志
 * make handles not inheritable to prevent from blocking durning tab-completion (`#852 <https://github.com/ros2/ros2cli/issues/852>`__)
 * Add ros2 service info (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
 * catch ExternalShutdownException ros2cli main. (`#854 <https://github.com/ros2/ros2cli/issues/854>`__)
-* Load a message/request/goal from standard input (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
+* 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
 * Add marshalling functions for rclpy.type_hash.TypeHash (rep2011) (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
 * [service introspection] ros2 service echo (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
@@ -1919,7 +1919,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add ros2 service info (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
-* Load a message/request/goal from standard input (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
+* 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
 * [service introspection] ros2 service echo (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Emerson Knapp, Lee, Minju, ymd-stella
@@ -1930,7 +1930,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Remove parentheses from assert statement. (`#878 <https://github.com/ros2/ros2cli/issues/878>`__)
-* Load a message/request/goal from standard input (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
+* 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * Add marshalling functions for rclpy.type_hash.TypeHash (rep2011) (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
 * [service introspection] ros2 service echo (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Chris Lalancette, Hans-Joachim Krauch, ymd-stella
@@ -1951,7 +1951,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Use std::filesystem instead of rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
+* 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * Add default initialization for CompressionOptions (`#1539 <https://github.com/ros2/rosbag2/issues/1539>`__)
@@ -1967,7 +1967,7 @@ Jazzy Jalisco 完整变更日志
 `rosbag2_compression_zstd <https://github.com/ros2/rosbag2/tree/jazzy/rosbag2_compression_zstd/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Use std::filesystem instead of rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
+* 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 贡献者： Chris Lalancette, Roman Sokolkov
 
@@ -1978,8 +1978,8 @@ Jazzy Jalisco 完整变更日志
 
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Update to use yaml-cpp version 0.8.0. (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
-* Use std::filesystem instead of rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
+* 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
+* 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * call cv.wait_until only if necessary. (`#1521 <https://github.com/ros2/rosbag2/issues/1521>`__)
@@ -1990,9 +1990,9 @@ Jazzy Jalisco 完整变更日志
 * Replace TSAUniqueLock implementation with rcpputils::unique_lock (`#1454 <https://github.com/ros2/rosbag2/issues/1454>`__)
 * Add BagSplitInfo service call on bag close (`#1422 <https://github.com/ros2/rosbag2/issues/1422>`__)
 * Rewrite TimeControllerClockTest.unpaused_sleep_returns_true to be correct (`#1384 <https://github.com/ros2/rosbag2/issues/1384>`__)
-* Implement storing and loading ROS_DISTRO from metadata.yaml and mcap files (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
+* 支持在 metadata.yaml 和 MCAP 文件中保存并读取 ROS_DISTRO (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
 * Don't crash when type definition cannot be found (`#1350 <https://github.com/ros2/rosbag2/issues/1350>`__)
-* Add recorder stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__)
+* 为录制器添加 stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__)
 * 贡献者： Barry Xu, Chris Lalancette, Emerson Knapp, Michael Orlov, Patrick Roncagliolo, Peter Favrholdt, Roman Sokolkov, Tomoya Fujita, jmachowinski
 
 
@@ -2027,7 +2027,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Update to use yaml-cpp version 0.8.0. (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
+* 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
 * Add option to set compression threads priority (`#1457 <https://github.com/ros2/rosbag2/issues/1457>`__)
 * Add per group statistics for rosbag2_performance_benchmarking report (`#1306 <https://github.com/ros2/rosbag2/issues/1306>`__)
 * Set CPU affinity for producers and recorder from benchmark parameters (`#1305 <https://github.com/ros2/rosbag2/issues/1305>`__)
@@ -2045,11 +2045,11 @@ Jazzy Jalisco 完整变更日志
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
 * Switch rclpy to be an exec_depend here. (`#1606 <https://github.com/ros2/rosbag2/issues/1606>`__)
 * Gracefully handle SIGINT and SIGTERM signals for play and burst CLI (`#1557 <https://github.com/ros2/rosbag2/issues/1557>`__)
-* Added exclude-topic-types to record (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
+* 为录制添加 exclude-topic-types 选项 (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
 * Fix for false negative tests in rosbag2_py (`#1592 <https://github.com/ros2/rosbag2/issues/1592>`__)
 * Update rosbag2_py stubs (`#1593 <https://github.com/ros2/rosbag2/issues/1593>`__)
 * Add Python stubs for rosbag2_py (`#1459 <https://github.com/ros2/rosbag2/issues/1459>`__) (`#1569 <https://github.com/ros2/rosbag2/issues/1569>`__)
-* Filter topic by type  (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
+* 按类型筛选话题 (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * Install signal handlers in recorder only inside record method (`#1464 <https://github.com/ros2/rosbag2/issues/1464>`__)
 * add missing import otherwise it doesnt compile (`#1524 <https://github.com/ros2/rosbag2/issues/1524>`__)
@@ -2060,7 +2060,7 @@ Jazzy Jalisco 完整变更日志
 * ros2 bag convert now excludes messages not in [start_time;end_time] (`#1455 <https://github.com/ros2/rosbag2/issues/1455>`__)
 * Add support for compression to python API (`#1425 <https://github.com/ros2/rosbag2/issues/1425>`__)
 * Gracefully handle SIGINT and SIGTERM in rosbag2 recorder (`#1301 <https://github.com/ros2/rosbag2/issues/1301>`__)
-* Implement storing and loading ROS_DISTRO from metadata.yaml and mcap files (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
+* 支持在 metadata.yaml 和 MCAP 文件中保存并读取 ROS_DISTRO (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
 * Add binding to close the writer (`#1339 <https://github.com/ros2/rosbag2/issues/1339>`__)
 * 贡献者： Alejandro Hernández Cordero, Andrew Symington, Barry Xu, Bernd Pfrommer, Chris Lalancette, Emerson Knapp, Michael Orlov, Mikael Arguedas, Patrick Roncagliolo, Peter Favrholdt, Roman Sokolkov, Yadu, jmachowinski
 
@@ -2071,8 +2071,8 @@ Jazzy Jalisco 完整变更日志
 
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Update to use yaml-cpp version 0.8.0. (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
-* Use std::filesystem instead of rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
+* 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
+* 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * Remove rcpputils::fs dependencies from rosbag2_storages (`#1558 <https://github.com/ros2/rosbag2/issues/1558>`__)
@@ -2081,7 +2081,7 @@ Jazzy Jalisco 完整变更日志
 * 在代码中使用枚举值表示 offered_qos_profiles，在序列化的元数据中使用字符串名称 (`#1476 <https://github.com/ros2/rosbag2/issues/1476>`__)
 * ros2 bag convert now excludes messages not in [start_time;end_time] (`#1455 <https://github.com/ros2/rosbag2/issues/1455>`__)
 * Fix missing cstdint include (`#1383 <https://github.com/ros2/rosbag2/issues/1383>`__)
-* Implement storing and loading ROS_DISTRO from metadata.yaml and mcap files (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
+* 支持在 metadata.yaml 和 MCAP 文件中保存并读取 ROS_DISTRO (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
 * 贡献者： Barry Xu, Chris Lalancette, Emerson Knapp, Michael Orlov, Patrick Roncagliolo, Peter Favrholdt, Roman Sokolkov, Zac Stanton, jmachowinski
 
 
@@ -2091,7 +2091,7 @@ Jazzy Jalisco 完整变更日志
 
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Update to use yaml-cpp version 0.8.0. (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
+* 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
 * Check existence of a file before passing it to the mcap reader (`#1594 <https://github.com/ros2/rosbag2/issues/1594>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * Use rw_lock to protect mcap metadata lists. (`#1561 <https://github.com/ros2/rosbag2/issues/1561>`__)
@@ -2100,7 +2100,7 @@ Jazzy Jalisco 完整变更日志
 * Link and compile against rosbag2_storage_mcap: Fixed issue 1492 (`#1496 <https://github.com/ros2/rosbag2/issues/1496>`__)
 * 在代码中使用枚举值表示 offered_qos_profiles，在序列化的元数据中使用字符串名称 (`#1476 <https://github.com/ros2/rosbag2/issues/1476>`__)
 * Store serialized metadata in MCAP file (`#1423 <https://github.com/ros2/rosbag2/issues/1423>`__)
-* Implement storing and loading ROS_DISTRO from metadata.yaml and mcap files (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
+* 支持在 metadata.yaml 和 MCAP 文件中保存并读取 ROS_DISTRO (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Christopher Wecht, Emerson Knapp, Michael Orlov, Patrick Roncagliolo, Roman Sokolkov, Tomoya Fujita, jmachowinski, uupks
 
 
@@ -2110,7 +2110,7 @@ Jazzy Jalisco 完整变更日志
 
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Update to use yaml-cpp version 0.8.0. (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
+* 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * Remove rcpputils::fs dependencies from rosbag2_storages (`#1558 <https://github.com/ros2/rosbag2/issues/1558>`__)
@@ -2119,7 +2119,7 @@ Jazzy Jalisco 完整变更日志
 * 将 rosbag2_storage_sqlite3 更新到 C++17 (`#1501 <https://github.com/ros2/rosbag2/issues/1501>`__)
 * 在代码中使用枚举值表示 offered_qos_profiles，在序列化的元数据中使用字符串名称 (`#1476 <https://github.com/ros2/rosbag2/issues/1476>`__)
 * Stop inheriting from std::iterator. (`#1424 <https://github.com/ros2/rosbag2/issues/1424>`__)
-* Implement storing and loading ROS_DISTRO from metadata.yaml and mcap files (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
+* 支持在 metadata.yaml 和 MCAP 文件中保存并读取 ROS_DISTRO (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
 * Store metadata in db3 file (`#1294 <https://github.com/ros2/rosbag2/issues/1294>`__)
 * 贡献者： Barry Xu, Chris Lalancette, Emerson Knapp, Michael Orlov, Patrick Roncagliolo, Roman Sokolkov, jmachowinski
 
@@ -2132,7 +2132,7 @@ Jazzy Jalisco 完整变更日志
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 支持录制服务并显示已录制服务的信息 (`#1480 <https://github.com/ros2/rosbag2/issues/1480>`__)
 * Add extra checks in execute_and_wait_until_completion(..) (`#1346 <https://github.com/ros2/rosbag2/issues/1346>`__)
-* Address flakiness in rosbag2_play_end_to_end tests (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__)
+* 修复 rosbag2_play_end_to_end 测试偶发失败的问题 (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__)
 * 贡献者： Barry Xu, Chris Lalancette, Michael Orlov
 
 
@@ -2150,16 +2150,16 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Added exclude-topic-types to record (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
-* Use std::filesystem instead of rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
-* Filter topic by type  (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
+* 为录制添加 exclude-topic-types 选项 (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
+* 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
+* 按类型筛选话题 (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
 * Improve performance in SqliteStorage::get_bagfile_size() (`#1516 <https://github.com/ros2/rosbag2/issues/1516>`__)
 * 支持录制服务并显示已录制服务的信息 (`#1480 <https://github.com/ros2/rosbag2/issues/1480>`__)
 * Mark play_end_to_end test as xfail in Windows (`#1452 <https://github.com/ros2/rosbag2/issues/1452>`__)
-* Implement storing and loading ROS_DISTRO from metadata.yaml and mcap files (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
-* Address flakiness in rosbag2_play_end_to_end tests (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__)
+* 支持在 metadata.yaml 和 MCAP 文件中保存并读取 ROS_DISTRO (`#1241 <https://github.com/ros2/rosbag2/issues/1241>`__)
+* 修复 rosbag2_play_end_to_end 测试偶发失败的问题 (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Cristóbal Arroyo, Emerson Knapp, Michael Orlov, Roman Sokolkov, jmachowinski
 
 
@@ -2172,13 +2172,13 @@ Jazzy Jalisco 完整变更日志
 * Add option to disable recorder keyboard controls (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
-* Update to use yaml-cpp version 0.8.0. (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
+* 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
 * Gracefully handle SIGINT and SIGTERM signals for play and burst CLI (`#1557 <https://github.com/ros2/rosbag2/issues/1557>`__)
-* Added exclude-topic-types to record (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
-* Use std::filesystem instead of rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
+* 为录制添加 exclude-topic-types 选项 (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
+* 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
 * Add transactional state mutex for RecorderImpl class. (`#1547 <https://github.com/ros2/rosbag2/issues/1547>`__)
 * Overhaul in the rosbag2_transport::TopicFilter class and relevant tests (`#1585 <https://github.com/ros2/rosbag2/issues/1585>`__)
-* Filter topic by type  (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
+* 按类型筛选话题 (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
 * fix: use size_t instead of uint64_t in play_options YAML converter (`#1575 <https://github.com/ros2/rosbag2/issues/1575>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
 * 将存储层返回的 topic_id 加入 TopicMetadata (`#1538 <https://github.com/ros2/rosbag2/issues/1538>`__)
@@ -2207,7 +2207,7 @@ Jazzy Jalisco 完整变更日志
 * Fix a clang warning about uninitialized variable. (`#1370 <https://github.com/ros2/rosbag2/issues/1370>`__)
 * [bugfix] for parameters not passing to recorder's node from child component (`#1360 <https://github.com/ros2/rosbag2/issues/1360>`__)
 * Change subscriptions from GenericSubscripton to SubscriptionBase (`#1337 <https://github.com/ros2/rosbag2/issues/1337>`__)
-* Add recorder stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__)
+* 为录制器添加 stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Bernd Pfrommer, Chris Lalancette, Christoph Fröhlich, Daisuke Nishimatsu, Emerson Knapp, Michael Orlov, Patrick Roncagliolo, Roman Sokolkov, Tomoya Fujita, jmachowinski, mergify[bot]
 
 
@@ -2216,7 +2216,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Improve deprecation notice of rosidl_target_interface to give a hint on how to update the code (`#788 <https://github.com/ros2/rosidl/issues/788>`__)
-* Add rosidl_find_package_idl helper function (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
+* 添加 rosidl_find_package_idl 辅助函数 (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
 * Remove unused splitting of .srv files in CMake (`#753 <https://github.com/ros2/rosidl/issues/753>`__)
 * 贡献者： Alexis Paques, Mike Purvis, Shane Loretz
 
@@ -2236,9 +2236,9 @@ Jazzy Jalisco 完整变更日志
 `rosidl_generator_c <https://github.com/ros2/rosidl/tree/jazzy/rosidl_generator_c/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed warnings - strict-prototypes (`#800 <https://github.com/ros2/rosidl/issues/800>`__) (`#802 <https://github.com/ros2/rosidl/issues/802>`__)
+* 修复与 strict-prototypes 有关的警告 (`#800 <https://github.com/ros2/rosidl/issues/800>`__) (`#802 <https://github.com/ros2/rosidl/issues/802>`__)
 * 添加查找提示，以选中所需的 Python 版本 (`#785 <https://github.com/ros2/rosidl/issues/785>`__)
-* Add rosidl_find_package_idl helper function (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
+* 添加 rosidl_find_package_idl 辅助函数 (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
 * Fix IWYU for clangd in C and C++ (`#742 <https://github.com/ros2/rosidl/issues/742>`__)
 * 贡献者： Alexis Paques, Chris Lalancette, Mike Purvis, mergify[bot]
 
@@ -2249,7 +2249,7 @@ Jazzy Jalisco 完整变更日志
 
 * 添加查找提示，以选中所需的 Python 版本 (`#785 <https://github.com/ros2/rosidl/issues/785>`__)
 * Fix constant generation for C++ floats (`#772 <https://github.com/ros2/rosidl/issues/772>`__)
-* Add rosidl_find_package_idl helper function (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
+* 添加 rosidl_find_package_idl 辅助函数 (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
 * Fixed visibility control file added to wrong header list variable. (`#755 <https://github.com/ros2/rosidl/issues/755>`__)
 * Fix deprecation warnings for message constants (`#750 <https://github.com/ros2/rosidl/issues/750>`__)
 * Generate typesupport declarations for actions, messages and services (`#703 <https://github.com/ros2/rosidl/issues/703>`__)
@@ -2261,7 +2261,7 @@ Jazzy Jalisco 完整变更日志
 `rosidl_generator_dds_idl <https://github.com/ros2/rosidl_dds/tree/jazzy/rosidl_generator_dds_idl/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove unnecessary parentheses. (`#61 <https://github.com/ros2/rosidl_dds/issues/61>`__)
+* 删除多余的圆括号 (`#61 <https://github.com/ros2/rosidl_dds/issues/61>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -2281,7 +2281,7 @@ Jazzy Jalisco 完整变更日志
 `rosidl_generator_tests <https://github.com/ros2/rosidl/tree/jazzy/rosidl_generator_tests/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed warnings - strict-prototypes (`#800 <https://github.com/ros2/rosidl/issues/800>`__) (`#802 <https://github.com/ros2/rosidl/issues/802>`__)
+* 修复与 strict-prototypes 有关的警告 (`#800 <https://github.com/ros2/rosidl/issues/800>`__) (`#802 <https://github.com/ros2/rosidl/issues/802>`__)
 * Increased the cpplint timeout to 300 seconds (`#797 <https://github.com/ros2/rosidl/issues/797>`__)
 * Fixes for modern uncrustify. (`#793 <https://github.com/ros2/rosidl/issues/793>`__)
 * Fix constant generation for C++ floats (`#772 <https://github.com/ros2/rosidl/issues/772>`__)
@@ -2294,7 +2294,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 添加查找提示，以选中所需的 Python 版本 (`#785 <https://github.com/ros2/rosidl/issues/785>`__)
-* Remove unnecessary parentheses. (`#783 <https://github.com/ros2/rosidl/issues/783>`__)
+* 删除多余的圆括号 (`#783 <https://github.com/ros2/rosidl/issues/783>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -2302,9 +2302,9 @@ Jazzy Jalisco 完整变更日志
 `rosidl_parser <https://github.com/ros2/rosidl/tree/jazzy/rosidl_parser/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Adding interfaces to support ``@key`` annotation (`#796 <https://github.com/ros2/rosidl/issues/796>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
+* 添加支持 ``@key`` 注解的接口 (`#796 <https://github.com/ros2/rosidl/issues/796>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
 * Small fix for newer flake8 compatibility. (`#792 <https://github.com/ros2/rosidl/issues/792>`__)
-* Remove unnecessary parentheses. (`#783 <https://github.com/ros2/rosidl/issues/783>`__)
+* 删除多余的圆括号 (`#783 <https://github.com/ros2/rosidl/issues/783>`__)
 * 贡献者： Chris Lalancette, Miguel Company
 
 
@@ -2312,7 +2312,7 @@ Jazzy Jalisco 完整变更日志
 `rosidl_pycommon <https://github.com/ros2/rosidl/tree/jazzy/rosidl_pycommon/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove unnecessary parentheses. (`#783 <https://github.com/ros2/rosidl/issues/783>`__)
+* 删除多余的圆括号 (`#783 <https://github.com/ros2/rosidl/issues/783>`__)
 * Fix same named types overriding typesources (`#759 <https://github.com/ros2/rosidl/issues/759>`__)
 * 贡献者： Chris Lalancette, Emerson Knapp
 
@@ -2347,8 +2347,8 @@ Jazzy Jalisco 完整变更日志
 `rosidl_typesupport_c <https://github.com/ros2/rosidl_typesupport/tree/jazzy/rosidl_typesupport_c/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed warnings - strict-prototypes (`#155 <https://github.com/ros2/rosidl_typesupport/issues/155>`__) (`#156 <https://github.com/ros2/rosidl_typesupport/issues/156>`__)
-* compare string contents but string pointer addresses. (`#153 <https://github.com/ros2/rosidl_typesupport/issues/153>`__)
+* 修复与 strict-prototypes 有关的警告 (`#155 <https://github.com/ros2/rosidl_typesupport/issues/155>`__) (`#156 <https://github.com/ros2/rosidl_typesupport/issues/156>`__)
+* 修正字符串内容与指针地址的比较逻辑 (`#153 <https://github.com/ros2/rosidl_typesupport/issues/153>`__)
 * 添加查找提示，以选中所需的 Python 版本 (`#150 <https://github.com/ros2/rosidl_typesupport/issues/150>`__)
 * Don't override user provided compile definitions (`#145 <https://github.com/ros2/rosidl_typesupport/issues/145>`__)
 * 贡献者： Chris Lalancette, Emerson Knapp, Tomoya Fujita, mergify[bot]
@@ -2358,7 +2358,7 @@ Jazzy Jalisco 完整变更日志
 `rosidl_typesupport_cpp <https://github.com/ros2/rosidl_typesupport/tree/jazzy/rosidl_typesupport_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* compare string contents but string pointer addresses. (`#153 <https://github.com/ros2/rosidl_typesupport/issues/153>`__)
+* 修正字符串内容与指针地址的比较逻辑 (`#153 <https://github.com/ros2/rosidl_typesupport/issues/153>`__)
 * 添加查找提示，以选中所需的 Python 版本 (`#150 <https://github.com/ros2/rosidl_typesupport/issues/150>`__)
 * Don't override user provided compile definitions (`#145 <https://github.com/ros2/rosidl_typesupport/issues/145>`__)
 * Added C interfaces to obtain service and action type support. (`#143 <https://github.com/ros2/rosidl_typesupport/issues/143>`__)
@@ -2369,8 +2369,8 @@ Jazzy Jalisco 完整变更日志
 `rosidl_typesupport_fastrtps_c <https://github.com/ros2/rosidl_typesupport_fastrtps/tree/jazzy/rosidl_typesupport_fastrtps_c/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Adding interfaces to support ``@key`` annotation (`#116 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/116>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
-* Support Fast CDR v2 (`#114 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/114>`__)
+* 添加支持 ``@key`` 注解的接口 (`#116 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/116>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
+* 支持 Fast CDR v2 (`#114 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/114>`__)
 * Improve wide string (de)serialization (`#113 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/113>`__)
 * 添加查找提示，以选中所需的 Python 版本 (`#112 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/112>`__) Co-authored-by: Michael Carroll <michael@openrobotics.org>
 * 更新到 C++17 (`#111 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/111>`__)
@@ -2383,8 +2383,8 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix how header template works to prevent double-inclusion (`#117 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/117>`__) Co-authored-by: Alejandro Hernández Cordero <ahcorde@gmail.com>
-* Adding interfaces to support ``@key`` annotation (`#116 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/116>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
-* Support Fast CDR v2 (`#114 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/114>`__)
+* 添加支持 ``@key`` 注解的接口 (`#116 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/116>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
+* 支持 Fast CDR v2 (`#114 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/114>`__)
 * Improve wide string (de)serialization (`#113 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/113>`__)
 * 添加查找提示，以选中所需的 Python 版本 (`#112 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/112>`__) Co-authored-by: Michael Carroll <michael@openrobotics.org>
 * 更新到 C++17 (`#111 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/111>`__)
@@ -2397,10 +2397,10 @@ Jazzy Jalisco 完整变更日志
 `rosidl_typesupport_introspection_c <https://github.com/ros2/rosidl/tree/jazzy/rosidl_typesupport_introspection_c/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed warnings - strict-prototypes (`#800 <https://github.com/ros2/rosidl/issues/800>`__) (`#802 <https://github.com/ros2/rosidl/issues/802>`__)
-* Adding interfaces to support ``@key`` annotation (`#796 <https://github.com/ros2/rosidl/issues/796>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
+* 修复与 strict-prototypes 有关的警告 (`#800 <https://github.com/ros2/rosidl/issues/800>`__) (`#802 <https://github.com/ros2/rosidl/issues/802>`__)
+* 添加支持 ``@key`` 注解的接口 (`#796 <https://github.com/ros2/rosidl/issues/796>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
 * 添加查找提示，以选中所需的 Python 版本 (`#785 <https://github.com/ros2/rosidl/issues/785>`__)
-* Add rosidl_find_package_idl helper function (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
+* 添加 rosidl_find_package_idl 辅助函数 (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
 * update comment (`#757 <https://github.com/ros2/rosidl/issues/757>`__)
 * 贡献者： Chen Lihui, Chris Lalancette, Miguel Company, Mike Purvis, mergify[bot]
 
@@ -2409,10 +2409,10 @@ Jazzy Jalisco 完整变更日志
 `rosidl_typesupport_introspection_cpp <https://github.com/ros2/rosidl/tree/jazzy/rosidl_typesupport_introspection_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Adding interfaces to support ``@key`` annotation (`#796 <https://github.com/ros2/rosidl/issues/796>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
+* 添加支持 ``@key`` 注解的接口 (`#796 <https://github.com/ros2/rosidl/issues/796>`__) Co-authored-by: Mario Dominguez <mariodominguez@eprosima.com>
 * 添加查找提示，以选中所需的 Python 版本 (`#785 <https://github.com/ros2/rosidl/issues/785>`__)
 * 改用 target_link_libraries (`#776 <https://github.com/ros2/rosidl/issues/776>`__)
-* Add rosidl_find_package_idl helper function (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
+* 添加 rosidl_find_package_idl 辅助函数 (`#754 <https://github.com/ros2/rosidl/issues/754>`__)
 * update comment (`#757 <https://github.com/ros2/rosidl/issues/757>`__)
 * Fix deprecation warnings for message constants (`#750 <https://github.com/ros2/rosidl/issues/750>`__)
 * 贡献者： Chen Lihui, Chris Lalancette, Emerson Knapp, Miguel Company, Mike Purvis
@@ -2448,7 +2448,7 @@ Jazzy Jalisco 完整变更日志
 `rqt <https://github.com/ros-visualization/rqt/tree/jazzy/rqt/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add a test dependency on pytest. (`#306 <https://github.com/ros-visualization/rqt/issues/306>`__)
+* 将 pytest 添加为测试依赖 (`#306 <https://github.com/ros-visualization/rqt/issues/306>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -2457,7 +2457,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add in copyright tests to rqt_bag. (`#154 <https://github.com/ros-visualization/rqt_bag/issues/154>`__)
-* Add a test dependency on pytest. (`#153 <https://github.com/ros-visualization/rqt_bag/issues/153>`__)
+* 将 pytest 添加为测试依赖 (`#153 <https://github.com/ros-visualization/rqt_bag/issues/153>`__)
 * Revert "Add a dependency on pytest to rqt_bag and rqt_bag_plugins. (#… (`#151 <https://github.com/ros-visualization/rqt_bag/issues/151>`__)
 * Update maintainer to myself. (`#150 <https://github.com/ros-visualization/rqt_bag/issues/150>`__)
 * 更新 package.xml 中的维护者名单 (`#149 <https://github.com/ros-visualization/rqt_bag/issues/149>`__)
@@ -2472,7 +2472,7 @@ Jazzy Jalisco 完整变更日志
 `rqt_bag_plugins <https://github.com/ros-visualization/rqt_bag/tree/jazzy/rqt_bag_plugins/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add a test dependency on pytest. (`#153 <https://github.com/ros-visualization/rqt_bag/issues/153>`__)
+* 将 pytest 添加为测试依赖 (`#153 <https://github.com/ros-visualization/rqt_bag/issues/153>`__)
 * Revert "Add a dependency on pytest to rqt_bag and rqt_bag_plugins. (#… (`#151 <https://github.com/ros-visualization/rqt_bag/issues/151>`__)
 * Update maintainer to myself. (`#150 <https://github.com/ros-visualization/rqt_bag/issues/150>`__)
 * 更新 package.xml 中的维护者名单 (`#149 <https://github.com/ros-visualization/rqt_bag/issues/149>`__)
@@ -2484,7 +2484,7 @@ Jazzy Jalisco 完整变更日志
 `rqt_console <https://github.com/ros-visualization/rqt_console/tree/jazzy/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add a test dependency on pytest. (`#45 <https://github.com/ros-visualization/rqt_console/issues/45>`__)
+* 将 pytest 添加为测试依赖 (`#45 <https://github.com/ros-visualization/rqt_console/issues/45>`__)
 * 贡献者： Arne Hitzmann, Chris Lalancette
 
 
@@ -2528,7 +2528,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add in copyright tests to rqt_bag. (`#95 <https://github.com/ros-visualization/rqt_plot/issues/95>`__)
-* Add a test dependency on pytest. (`#94 <https://github.com/ros-visualization/rqt_plot/issues/94>`__)
+* 将 pytest 添加为测试依赖 (`#94 <https://github.com/ros-visualization/rqt_plot/issues/94>`__)
 * Add in a pytest dependency for running tests. (`#92 <https://github.com/ros-visualization/rqt_plot/issues/92>`__)
 * Fix regression from #87 (`#90 <https://github.com/ros-visualization/rqt_plot/issues/90>`__)
 * 贡献者： Chris Lalancette, Yadunund
@@ -2909,7 +2909,7 @@ Jazzy Jalisco 完整变更日志
 `test_launch_ros <https://github.com/ros2/launch_ros/tree/jazzy/test_launch_ros/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Small fixes for modern flake8. (`#395 <https://github.com/ros2/launch_ros/issues/395>`__)
+* 修复新版 flake8 报告的问题 (`#395 <https://github.com/ros2/launch_ros/issues/395>`__)
 * add "--log-file-name" command line argument for test. (`#387 <https://github.com/ros2/launch_ros/issues/387>`__)
 * Fix an assert in the test_launch_ros tests. (`#367 <https://github.com/ros2/launch_ros/issues/367>`__)
 * Fix misspelled "receive". (`#362 <https://github.com/ros2/launch_ros/issues/362>`__)
@@ -2978,7 +2978,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add explicit context fields test to test_ros2trace (`#107 <https://github.com/ros2/ros2_tracing/issues/107>`__)
-* Allow tracing tests to be run in parallel with other tests (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
+* 允许跟踪测试与其他测试并行运行 (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
 * Make test_ros2trace depend on test_tracetools_launch.
 * Switch to custom lttng-ctl Python bindings (`#81 <https://github.com/ros2/ros2_tracing/issues/81>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard
@@ -3019,13 +3019,13 @@ Jazzy Jalisco 完整变更日志
 * Use lttng_ust_tracef instead of lttng_ust__tracef (`#103 <https://github.com/ros2/ros2_tracing/issues/103>`__)
 * Use a memcmp for the expected symbol name. (`#100 <https://github.com/ros2/ros2_tracing/issues/100>`__)
 * Fix the build on RHEL-9. (`#98 <https://github.com/ros2/ros2_tracing/issues/98>`__)
-* Allow tracing tests to be run in parallel with other tests (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
+* 允许跟踪测试与其他测试并行运行 (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
 * Fix interference between test_tracetools and ros2lifecycle tests (`#96 <https://github.com/ros2/ros2_tracing/issues/96>`__)
 * Make tracing test assert messages more descriptive (`#93 <https://github.com/ros2/ros2_tracing/issues/93>`__)
 * Update tests and docs after new rmw_publish timestamp field (`#90 <https://github.com/ros2/ros2_tracing/issues/90>`__)
 * Switch to target_link_libraries in test_tracetools. (`#83 <https://github.com/ros2/ros2_tracing/issues/83>`__)
 * Improve test coverage of rclcpp_callback_register in test_tracetools (`#69 <https://github.com/ros2/ros2_tracing/issues/69>`__)
-* Disable tracing on Android (`#71 <https://github.com/ros2/ros2_tracing/issues/71>`__)
+* 在 Android 上禁用跟踪 (`#71 <https://github.com/ros2/ros2_tracing/issues/71>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, Przemysław Dąbrowski, h-suzuki-isp
 
 
@@ -3041,7 +3041,7 @@ Jazzy Jalisco 完整变更日志
 `tf2 <https://github.com/ros2/geometry2/tree/jazzy/tf2/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Enable Twist interpolator (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
+* 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
 * Warning Message Intervals for canTransform (`#663 <https://github.com/ros2/geometry2/issues/663>`__)
 * Nacho/minor fixes tf2 cache (`#658 <https://github.com/ros2/geometry2/issues/658>`__)
 * Removing console_bridge (`#655 <https://github.com/ros2/geometry2/issues/655>`__)
@@ -3055,7 +3055,7 @@ Jazzy Jalisco 完整变更日志
 `tf2_bullet <https://github.com/ros2/geometry2/tree/jazzy/tf2_bullet/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Removed obsolete headers (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
+* 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
 * 贡献者： Alejandro Hernández Cordero
 
 
@@ -3063,7 +3063,7 @@ Jazzy Jalisco 完整变更日志
 `tf2_eigen <https://github.com/ros2/geometry2/tree/jazzy/tf2_eigen/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Removed obsolete headers (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
+* 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
 * normalize quaternions on tf2_eigen (`#644 <https://github.com/ros2/geometry2/issues/644>`__)
 * Fix clang build warnings. (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
 * Add another reference for twist transformation. Comment correction. (`#620 <https://github.com/ros2/geometry2/issues/620>`__)
@@ -3084,8 +3084,8 @@ Jazzy Jalisco 完整变更日志
 `tf2_geometry_msgs <https://github.com/ros2/geometry2/tree/jazzy/tf2_geometry_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Enable Twist interpolator (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
-* Removed obsolete headers (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
+* 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
+* 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
 * Add doTransform support for Point32, Polygon and PolygonStamped (backport `#616 <https://github.com/ros2/geometry2/issues/616>`__) (`#619 <https://github.com/ros2/geometry2/issues/619>`__)
 * 贡献者： Alejandro Hernández Cordero, mergify[bot]
 
@@ -3094,7 +3094,7 @@ Jazzy Jalisco 完整变更日志
 `tf2_kdl <https://github.com/ros2/geometry2/tree/jazzy/tf2_kdl/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Removed obsolete headers (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
+* 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
 * 贡献者： Alejandro Hernández Cordero
 
 
@@ -3102,7 +3102,7 @@ Jazzy Jalisco 完整变更日志
 `tf2_py <https://github.com/ros2/geometry2/tree/jazzy/tf2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Enable Twist interpolator (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
+* 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
 * 贡献者： Alejandro Hernández Cordero
 
 
@@ -3111,7 +3111,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Compile fix for upcomming changes to rclcpp::Executor (`#668 <https://github.com/ros2/geometry2/issues/668>`__)
-* Enable Twist interpolator (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
+* 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
 * Adding NodeInterfaces to Buffer (`#656 <https://github.com/ros2/geometry2/issues/656>`__)
 * Reformat some code to make uncrustify happier. (`#654 <https://github.com/ros2/geometry2/issues/654>`__)
 * Enable intra-process (`#649 <https://github.com/ros2/geometry2/issues/649>`__) (`#642 <https://github.com/ros2/geometry2/issues/642>`__)
@@ -3138,7 +3138,7 @@ Jazzy Jalisco 完整变更日志
 `tf2_sensor_msgs <https://github.com/ros2/geometry2/tree/jazzy/tf2_sensor_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Removed obsolete headers (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
+* 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
 * Fix clang build warnings. (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette
 
@@ -3179,7 +3179,7 @@ Jazzy Jalisco 完整变更日志
 * Update tests and docs after new rmw_publish timestamp field (`#90 <https://github.com/ros2/ros2_tracing/issues/90>`__)
 * Add timestamp to rmw_publish tracepoint (`#74 <https://github.com/ros2/ros2_tracing/issues/74>`__)
 * Add TRACETOOLS\_ prefix to tracepoint-related public macros (`#56 <https://github.com/ros2/ros2_tracing/issues/56>`__)
-* Disable tracing on Android (`#71 <https://github.com/ros2/ros2_tracing/issues/71>`__)
+* 在 Android 上禁用跟踪 (`#71 <https://github.com/ros2/ros2_tracing/issues/71>`__)
 * Add new rclcpp_subscription_init tracepoint to support new intra-process comms
 * 贡献者： Chris Lalancette, Christophe Bedard, Christopher Wecht, Przemysław Dąbrowski
 
@@ -3202,7 +3202,7 @@ Jazzy Jalisco 完整变更日志
 
 * 替换所有 index.ros.org 引用 (`#114 <https://github.com/ros2/ros2_tracing/issues/114>`__)
 * Improve tracetools_test and simplify test_tracetools code (`#109 <https://github.com/ros2/ros2_tracing/issues/109>`__)
-* Allow tracing tests to be run in parallel with other tests (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
+* 允许跟踪测试与其他测试并行运行 (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard
 
 
@@ -3213,7 +3213,7 @@ Jazzy Jalisco 完整变更日志
 * 替换所有 index.ros.org 引用 (`#114 <https://github.com/ros2/ros2_tracing/issues/114>`__)
 * Improve tracetools_test and simplify test_tracetools code (`#109 <https://github.com/ros2/ros2_tracing/issues/109>`__)
 * Improve assertEventOrder failure output (`#106 <https://github.com/ros2/ros2_tracing/issues/106>`__)
-* Allow tracing tests to be run in parallel with other tests (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
+* 允许跟踪测试与其他测试并行运行 (`#95 <https://github.com/ros2/ros2_tracing/issues/95>`__)
 * Fix interference between test_tracetools and ros2lifecycle tests (`#96 <https://github.com/ros2/ros2_tracing/issues/96>`__)
 * Make tracing test assert messages more descriptive (`#93 <https://github.com/ros2/ros2_tracing/issues/93>`__)
 * Fix use of mutable default arg in tracetools_test (`#84 <https://github.com/ros2/ros2_tracing/issues/84>`__)
@@ -3281,7 +3281,7 @@ Jazzy Jalisco 完整变更日志
 `urdf <https://github.com/ros2/urdf/tree/jazzy/urdf/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Switch to target_link_libraries (`#36 <https://github.com/ros2/urdf/issues/36>`__)
+* 改用 target_link_libraries (`#36 <https://github.com/ros2/urdf/issues/36>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -3289,7 +3289,7 @@ Jazzy Jalisco 完整变更日志
 `urdf_parser_plugin <https://github.com/ros2/urdf/tree/jazzy/urdf_parser_plugin/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Switch to target_link_libraries (`#36 <https://github.com/ros2/urdf/issues/36>`__)
+* 改用 target_link_libraries (`#36 <https://github.com/ros2/urdf/issues/36>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -3297,7 +3297,7 @@ Jazzy Jalisco 完整变更日志
 `visualization_msgs <https://github.com/ros2/common_interfaces/tree/jazzy/visualization_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove references to index.ros.org. (`#244 <https://github.com/ros2/common_interfaces/issues/244>`__)
+* 移除指向 index.ros.org 的引用 (`#244 <https://github.com/ros2/common_interfaces/issues/244>`__)
 * Adds ARROW_STRIP to Marker.msg (`#242 <https://github.com/ros2/common_interfaces/issues/242>`__)
 * 明确许可证说明 (`#241 <https://github.com/ros2/common_interfaces/issues/241>`__) In particular, every package in this repository is Apache 2.0 licensed except for sensor_msgs_py.  So move the CONTRIBUTING.md and LICENSE files down into the individual packages, and make sure that sensor_msgs_py has the correct CONTRIBUTING.md file (it already had the correct LICENSE file).
 * 贡献者： Chris Lalancette, Tom Noble

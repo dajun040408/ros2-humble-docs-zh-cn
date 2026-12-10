@@ -37,7 +37,7 @@ Iron Irwini 完整变更日志
 * A couple more upgrades to C++17. (`#609 <https://github.com/ros2/demos/issues/609>`__)
 * Add README's for action_tutorials. (`#576 <https://github.com/ros2/demos/issues/576>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#589 <https://github.com/ros2/demos/issues/589>`__)
-* Remove action_msgs dependency (`#580 <https://github.com/ros2/demos/issues/580>`__)
+* 移除对 action_msgs 的依赖 (`#580 <https://github.com/ros2/demos/issues/580>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Jacob Perron, kagibson
 
 
@@ -122,7 +122,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#421 <https://github.com/ament/ament_lint/issues/421>`__)
-* [ament_lint_auto] General file exclusion with AMENT_LINT_AUTO_FILE_EXCLUDE (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
+* [ament_lint_auto] 支持通过 AMENT_LINT_AUTO_FILE_EXCLUDE 统一排除文件 (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
 * 更新维护者名单 (`#379 <https://github.com/ament/ament_lint/issues/379>`__)
 * 贡献者： Abrar Rahman Protyasha, Audrow Nash, methylDragon
 
@@ -146,7 +146,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#421 <https://github.com/ament/ament_lint/issues/421>`__)
-* [ament_lint_auto] General file exclusion with AMENT_LINT_AUTO_FILE_EXCLUDE (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
+* [ament_lint_auto] 支持通过 AMENT_LINT_AUTO_FILE_EXCLUDE 统一排除文件 (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
 * 更新维护者名单 (`#379 <https://github.com/ament/ament_lint/issues/379>`__)
 * 贡献者： Abrar Rahman Protyasha, Audrow Nash, methylDragon
 
@@ -156,7 +156,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#421 <https://github.com/ament/ament_lint/issues/421>`__)
-* [ament_lint_auto] General file exclusion with AMENT_LINT_AUTO_FILE_EXCLUDE (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
+* [ament_lint_auto] 支持通过 AMENT_LINT_AUTO_FILE_EXCLUDE 统一排除文件 (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
 * 更新维护者名单 (`#379 <https://github.com/ament/ament_lint/issues/379>`__)
 * 贡献者： Abrar Rahman Protyasha, Audrow Nash, methylDragon
 
@@ -389,7 +389,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#421 <https://github.com/ament/ament_lint/issues/421>`__)
-* [ament_lint_auto] General file exclusion with AMENT_LINT_AUTO_FILE_EXCLUDE (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
+* [ament_lint_auto] 支持通过 AMENT_LINT_AUTO_FILE_EXCLUDE 统一排除文件 (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
 * 更新维护者名单 (`#379 <https://github.com/ament/ament_lint/issues/379>`__)
 * 贡献者： Abrar Rahman Protyasha, Audrow Nash, methylDragon
 
@@ -493,7 +493,7 @@ Iron Irwini 完整变更日志
 
 * Add flake8 linter ignore support (`#424 <https://github.com/ament/ament_lint/issues/424>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#421 <https://github.com/ament/ament_lint/issues/421>`__)
-* [ament_lint_auto] General file exclusion with AMENT_LINT_AUTO_FILE_EXCLUDE (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
+* [ament_lint_auto] 支持通过 AMENT_LINT_AUTO_FILE_EXCLUDE 统一排除文件 (`#386 <https://github.com/ament/ament_lint/issues/386>`__)
 * 更新维护者名单 (`#379 <https://github.com/ament/ament_lint/issues/379>`__)
 * 贡献者： Abrar Rahman Protyasha, Audrow Nash, RFRIEDM-Trimble, methylDragon
 
@@ -651,7 +651,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将“ROS2”统一写为“ROS 2” (`#610 <https://github.com/ros2/demos/issues/610>`__)
-* update launch file name format to match documentation (`#588 <https://github.com/ros2/demos/issues/588>`__)
+* 调整 launch 文件命名格式，使其与文档一致 (`#588 <https://github.com/ros2/demos/issues/588>`__)
 * Added README.md for composition (`#598 <https://github.com/ros2/demos/issues/598>`__)
 * 将演示程序更新到 C++17 (`#594 <https://github.com/ros2/demos/issues/594>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#589 <https://github.com/ros2/demos/issues/589>`__)
@@ -676,7 +676,7 @@ Iron Irwini 完整变更日志
 * Add matched event demo for rclcpp and rclpy (`#607 <https://github.com/ros2/demos/issues/607>`__)
 * Fix the set_parameters_callback example program. (`#608 <https://github.com/ros2/demos/issues/608>`__)
 * [demo_nodes_cpp] Add YAML launch demos for topics (`#605 <https://github.com/ros2/demos/issues/605>`__)
-* update launch file name format to match documentation (`#588 <https://github.com/ros2/demos/issues/588>`__)
+* 调整 launch 文件命名格式，使其与文档一致 (`#588 <https://github.com/ros2/demos/issues/588>`__)
 * 支持服务内省 (`#602 <https://github.com/ros2/demos/issues/602>`__) * Add in a rclcpp and rclpy demo of introspection.
 * Added README.md for demo_cpp_nodes (`#599 <https://github.com/ros2/demos/issues/599>`__)
 * 将演示程序更新到 C++17 (`#594 <https://github.com/ros2/demos/issues/594>`__)
@@ -748,7 +748,7 @@ Iron Irwini 完整变更日志
 `dummy_robot_bringup <https://github.com/ros2/demos/tree/iron/dummy_robot/dummy_robot_bringup/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* update launch file name format to match documentation (`#588 <https://github.com/ros2/demos/issues/588>`__)
+* 调整 launch 文件命名格式，使其与文档一致 (`#588 <https://github.com/ros2/demos/issues/588>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#589 <https://github.com/ros2/demos/issues/589>`__)
 * 贡献者： Audrow Nash, Patrick Wspanialy
 
@@ -779,7 +779,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#17 <https://github.com/ros2/example_interfaces/issues/17>`__)
-* Remove action_msgs dependency (`#16 <https://github.com/ros2/example_interfaces/issues/16>`__)
+* 移除对 action_msgs 的依赖 (`#16 <https://github.com/ros2/example_interfaces/issues/16>`__)
 * 将 rolling 分支同步到 master
 * 贡献者： Audrow Nash, Jacob Perron
 
@@ -1068,7 +1068,7 @@ Iron Irwini 完整变更日志
 * 将 interactive_markers 更新到 C++17 (`#99 <https://github.com/ros-visualization/interactive_markers/issues/99>`__)
 * 更新维护者名单 (`#98 <https://github.com/ros-visualization/interactive_markers/issues/98>`__)
 * 将 rolling 分支同步到 ros2
-* update maintainer (`#92 <https://github.com/ros-visualization/interactive_markers/issues/92>`__)
+* 更新维护者信息 (`#92 <https://github.com/ros-visualization/interactive_markers/issues/92>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Dharini Dutia
 
 
@@ -1092,7 +1092,7 @@ Iron Irwini 完整变更日志
 * log link children as DEBUG instead of INFO (`#71 <https://github.com/ros/kdl_parser/issues/71>`__)
 * Enable the kdl_parser tests in ROS 2 (`#68 <https://github.com/ros/kdl_parser/issues/68>`__)
 * Add in a LICENSE file and fix up copyright headers (`#66 <https://github.com/ros/kdl_parser/issues/66>`__)
-* Use orocos_kdl_vendor and orocos-kdl target (`#64 <https://github.com/ros/kdl_parser/issues/64>`__)
+* 使用 orocos_kdl_vendor 和 orocos-kdl 目标 (`#64 <https://github.com/ros/kdl_parser/issues/64>`__)
 * Use the rcutils logger instead of printf (`#65 <https://github.com/ros/kdl_parser/issues/65>`__)
 * 贡献者： Chris Lalancette, Joseph Schornak, Scott K Logan, yuraSomatic
 
@@ -1110,7 +1110,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 laser_geometry 更新到 C++17 (`#90 <https://github.com/ros-perception/laser_geometry/issues/90>`__)
-* Update Maintainers (`#88 <https://github.com/ros-perception/laser_geometry/issues/88>`__)
+* 更新维护者名单 (`#88 <https://github.com/ros-perception/laser_geometry/issues/88>`__)
 * 将 rolling 分支同步到 ros2
 * 贡献者： Audrow Nash, Chris Lalancette
 
@@ -1126,7 +1126,7 @@ Iron Irwini 完整变更日志
 * Fix flake8 errors. (`#695 <https://github.com/ros2/launch/issues/695>`__)
 * add symlink to latest log directory (`#686 <https://github.com/ros2/launch/issues/686>`__)
 * Improve type checking (`#679 <https://github.com/ros2/launch/issues/679>`__)
-* Fixed typos (`#692 <https://github.com/ros2/launch/issues/692>`__)
+* 修正拼写错误 (`#692 <https://github.com/ros2/launch/issues/692>`__)
 * Pass modules to PythonExpression (`#655 <https://github.com/ros2/launch/issues/655>`__)
 * Allow ReadyToTest() usage in event handler (`#665 <https://github.com/ros2/launch/issues/665>`__)
 * Expose emulate_tty to xml and yaml launch (`#669 <https://github.com/ros2/launch/issues/669>`__)
@@ -1149,7 +1149,7 @@ Iron Irwini 完整变更日志
 `launch_pytest <https://github.com/ros2/launch/tree/iron/launch_pytest/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed typos (`#692 <https://github.com/ros2/launch/issues/692>`__)
+* 修正拼写错误 (`#692 <https://github.com/ros2/launch/issues/692>`__)
 * Drop unused data_files entry for example_processes (`#680 <https://github.com/ros2/launch/issues/680>`__)
 * Spelling correction
 * [rolling] 更新维护者名单（2022-11-07） (`#671 <https://github.com/ros2/launch/issues/671>`__)
@@ -1180,7 +1180,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Improve type checking (`#679 <https://github.com/ros2/launch/issues/679>`__)
-* Fixed typos (`#692 <https://github.com/ros2/launch/issues/692>`__)
+* 修正拼写错误 (`#692 <https://github.com/ros2/launch/issues/692>`__)
 * Allow ReadyToTest() usage in event handler (`#665 <https://github.com/ros2/launch/issues/665>`__)
 * Inherit markers from generate_test_description (`#670 <https://github.com/ros2/launch/issues/670>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#671 <https://github.com/ros2/launch/issues/671>`__)
@@ -1226,7 +1226,7 @@ Iron Irwini 完整变更日志
 `launch_xml <https://github.com/ros2/launch/tree/iron/launch_xml/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fixed typos (`#692 <https://github.com/ros2/launch/issues/692>`__)
+* 修正拼写错误 (`#692 <https://github.com/ros2/launch/issues/692>`__)
 * Expose emulate_tty to xml and yaml launch (`#669 <https://github.com/ros2/launch/issues/669>`__)
 * Expose sigterm_timeout and sigkill_timeout to xml frontend (`#667 <https://github.com/ros2/launch/issues/667>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#671 <https://github.com/ros2/launch/issues/671>`__)
@@ -1258,7 +1258,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Bump hmarr/auto-approve-action from 3.2.0 to 3.2.1
-* Mark benchmark _ as unused. (`#158 <https://github.com/ros-tooling/libstatistics_collector/issues/158>`__)
+* 将基准测试中的 _ 标记为 UNUSED (`#158 <https://github.com/ros-tooling/libstatistics_collector/issues/158>`__)
 * Bump hmarr/auto-approve-action from 3.1.0 to 3.2.0
 * Bump ros-tooling/action-ros-ci from 0.2 to 0.3
 * Bump pascalgn/automerge-action from 0.15.5 to 0.15.6
@@ -1289,7 +1289,7 @@ Iron Irwini 完整变更日志
 `lifecycle <https://github.com/ros2/demos/tree/iron/lifecycle/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* update launch file name format to match documentation (`#588 <https://github.com/ros2/demos/issues/588>`__)
+* 调整 launch 文件命名格式，使其与文档一致 (`#588 <https://github.com/ros2/demos/issues/588>`__)
 * 将演示程序更新到 C++17 (`#594 <https://github.com/ros2/demos/issues/594>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#589 <https://github.com/ros2/demos/issues/589>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Patrick Wspanialy
@@ -1310,7 +1310,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 支持使用 rosdoc2 生成文档 (`#606 <https://github.com/ros2/demos/issues/606>`__)
-* update launch file name format to match documentation (`#588 <https://github.com/ros2/demos/issues/588>`__)
+* 调整 launch 文件命名格式，使其与文档一致 (`#588 <https://github.com/ros2/demos/issues/588>`__)
 * Cleanup lifecycle_py to conform to ROS 2 standards. (`#604 <https://github.com/ros2/demos/issues/604>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#589 <https://github.com/ros2/demos/issues/589>`__)
 * Install the launch file for lifecycle_py. (`#586 <https://github.com/ros2/demos/issues/586>`__)
@@ -1344,7 +1344,7 @@ Iron Irwini 完整变更日志
 * mcap_vendor: only install public headers (`#1207 <https://github.com/ros2/rosbag2/issues/1207>`__)
 * Fixes policy CMP0135 warning for CMake >= 3.24 for mcap_vendor (`#1208 <https://github.com/ros2/rosbag2/issues/1208>`__)
 * mcap_vendor: download MCAP source via tarball (`#1204 <https://github.com/ros2/rosbag2/issues/1204>`__)
-* rosbag2_cpp: test more than one storage plugin (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
+* rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
 * rosbag2_storage_mcap: merge into rosbag2 repo (`#1163 <https://github.com/ros2/rosbag2/issues/1163>`__)
 * Fix Windows build (`#73 <https://github.com/ros-tooling/rosbag2_storage_mcap/issues/73>`__) Update mcap version to newest windows-compatible release. Add visibility macros for tests. Add clang-format preprocessor indentation for visibility_control to be readable.
 * mcap_vendor: update to v0.6.0 (`#69 <https://github.com/ros-tooling/rosbag2_storage_mcap/issues/69>`__)
@@ -1521,7 +1521,7 @@ Iron Irwini 完整变更日志
 `qt_dotgraph <https://github.com/ros-visualization/qt_gui_core/tree/iron/qt_dotgraph/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in LICENSE file
+* 添加 LICENSE 文件
 * Cast drawLine input arguments to int (`#264 <https://github.com/ros-visualization/qt_gui_core/issues/264>`__) (`#265 <https://github.com/ros-visualization/qt_gui_core/issues/265>`__)
 * 贡献者： Chris Lalancette, mergify[bot]
 
@@ -1530,7 +1530,7 @@ Iron Irwini 完整变更日志
 `qt_gui <https://github.com/ros-visualization/qt_gui_core/tree/iron/qt_gui/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in LICENSE file
+* 添加 LICENSE 文件
 * Fix flake8 errors introduced by the previous commit. (`#262 <https://github.com/ros-visualization/qt_gui_core/issues/262>`__)
 * Enable basic help information if no plugins are running (`#261 <https://github.com/ros-visualization/qt_gui_core/issues/261>`__)
 * 贡献者： Chris Lalancette, Michael Jeronimo
@@ -1540,7 +1540,7 @@ Iron Irwini 完整变更日志
 `qt_gui_app <https://github.com/ros-visualization/qt_gui_core/tree/iron/qt_gui_app/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in LICENSE file
+* 添加 LICENSE 文件
 * 贡献者： Chris Lalancette
 
 
@@ -1548,7 +1548,7 @@ Iron Irwini 完整变更日志
 `qt_gui_core <https://github.com/ros-visualization/qt_gui_core/tree/iron/qt_gui_core/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in LICENSE file
+* 添加 LICENSE 文件
 * 贡献者： Chris Lalancette
 
 
@@ -1560,7 +1560,7 @@ Iron Irwini 完整变更日志
 * Chen Lihui
 * fix shiboken error (`#267 <https://github.com/ros-visualization/qt_gui_core/issues/267>`__)
 * Conditionally run import tests when generators are built (`#269 <https://github.com/ros-visualization/qt_gui_core/issues/269>`__)
-* Add in LICENSE file
+* 添加 LICENSE 文件
 * 贡献者： Chris Lalancette, Christoph Hellmann Santos, Michael Carroll, Rhys Mainwaring, Scott K Logan
 
 
@@ -1568,7 +1568,7 @@ Iron Irwini 完整变更日志
 `qt_gui_py_common <https://github.com/ros-visualization/qt_gui_core/tree/iron/qt_gui_py_common/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in LICENSE file
+* 添加 LICENSE 文件
 * 贡献者： Chris Lalancette
 
 
@@ -1607,7 +1607,7 @@ Iron Irwini 完整变更日志
 * publish for rosout topic multiple times to avoid flaky test (`#1054 <https://github.com/ros2/rcl/issues/1054>`__)
 * Switch to target_link_libraries in rcl. (`#1051 <https://github.com/ros2/rcl/issues/1051>`__)
 * Calculate type hash from TypeDescription (rep2011) (`#1027 <https://github.com/ros2/rcl/issues/1027>`__)
-* Implement matched event (`#1033 <https://github.com/ros2/rcl/issues/1033>`__)
+* 实现发布者与订阅者匹配事件 (`#1033 <https://github.com/ros2/rcl/issues/1033>`__)
 * use user-defined allocator to configure logging. (`#1047 <https://github.com/ros2/rcl/issues/1047>`__)
 * user defined allocator should be used for rosout publisher. (`#1044 <https://github.com/ros2/rcl/issues/1044>`__)
 * Add in inconsistent_topic implementation. (`#1024 <https://github.com/ros2/rcl/issues/1024>`__)
@@ -1723,13 +1723,13 @@ Iron Irwini 完整变更日志
 * Fix unnecessary allocations in executor.cpp (`#2135 <https://github.com/ros2/rclcpp/issues/2135>`__)
 * add Logger::get_effective_level(). (`#2141 <https://github.com/ros2/rclcpp/issues/2141>`__)
 * Remove deprecated header (`#2139 <https://github.com/ros2/rclcpp/issues/2139>`__)
-* Implement matched event (`#2105 <https://github.com/ros2/rclcpp/issues/2105>`__)
+* 实现发布者与订阅者匹配事件 (`#2105 <https://github.com/ros2/rclcpp/issues/2105>`__)
 * use allocator via init_options argument. (`#2129 <https://github.com/ros2/rclcpp/issues/2129>`__)
 * Fixes to silence some clang warnings. (`#2127 <https://github.com/ros2/rclcpp/issues/2127>`__)
 * Documentation improvements on the executor (`#2125 <https://github.com/ros2/rclcpp/issues/2125>`__)
 * Avoid losing waitable handles while using MultiThreadedExecutor (`#2109 <https://github.com/ros2/rclcpp/issues/2109>`__)
 * Hook up the incompatible type event inside of rclcpp (`#2069 <https://github.com/ros2/rclcpp/issues/2069>`__)
-* Update all rclcpp packages to C++17. (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
+* 将所有 rclcpp 功能包更新到 C++17 (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
 * Fix clang warning: bugprone-use-after-move (`#2116 <https://github.com/ros2/rclcpp/issues/2116>`__)
 * Fix memory leak in tracetools::get_symbol() (`#2104 <https://github.com/ros2/rclcpp/issues/2104>`__)
 * 支持服务内省 (`#1985 <https://github.com/ros2/rclcpp/issues/1985>`__)
@@ -1804,7 +1804,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * extract the result response before the callback is issued. (`#2132 <https://github.com/ros2/rclcpp/issues/2132>`__)
-* Update all rclcpp packages to C++17. (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
+* 将所有 rclcpp 功能包更新到 C++17 (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
 * Fix the GoalUUID to_string representation (`#1999 <https://github.com/ros2/rclcpp/issues/1999>`__)
 * Explicitly set callback type (`#2059 <https://github.com/ros2/rclcpp/issues/2059>`__)
 * 更新维护者名单 (`#2043 <https://github.com/ros2/rclcpp/issues/2043>`__)
@@ -1818,7 +1818,7 @@ Iron Irwini 完整变更日志
 `rclcpp_components <https://github.com/ros2/rclcpp/tree/iron/rclcpp_components/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update all rclcpp packages to C++17. (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
+* 将所有 rclcpp 功能包更新到 C++17 (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
 * Improve component_manager_isolated shutdown (`#2085 <https://github.com/ros2/rclcpp/issues/2085>`__)
 * 更新维护者名单 (`#2043 <https://github.com/ros2/rclcpp/issues/2043>`__)
 * use unique ptr and remove unuseful container (`#2013 <https://github.com/ros2/rclcpp/issues/2013>`__)
@@ -1834,7 +1834,7 @@ Iron Irwini 完整变更日志
 * Add support for logging service. (`#2122 <https://github.com/ros2/rclcpp/issues/2122>`__)
 * Support publishing loaned messages in LifecyclePublisher (`#2159 <https://github.com/ros2/rclcpp/issues/2159>`__)
 * Fixes to silence some clang warnings. (`#2127 <https://github.com/ros2/rclcpp/issues/2127>`__)
-* Update all rclcpp packages to C++17. (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
+* 将所有 rclcpp 功能包更新到 C++17 (`#2121 <https://github.com/ros2/rclcpp/issues/2121>`__)
 * Use the correct macro for LifecycleNode::get_fully_qualified_name (`#2117 <https://github.com/ros2/rclcpp/issues/2117>`__)
 * add get_fully_qualified_name to rclcpp_lifecycle (`#2115 <https://github.com/ros2/rclcpp/issues/2115>`__)
 * Implement Unified Node Interface (NodeInterfaces class) (`#2041 <https://github.com/ros2/rclcpp/issues/2041>`__)
@@ -1868,7 +1868,7 @@ Iron Irwini 完整变更日志
 * Fix Time and Duration raising exception when compared to another type (`#1007 <https://github.com/ros2/rclpy/issues/1007>`__)
 * Make rcl_interfaces a build and exec dependency. (`#1100 <https://github.com/ros2/rclpy/issues/1100>`__)
 * Solving Atomic undefined on OSX with clang (`#1096 <https://github.com/ros2/rclpy/issues/1096>`__)
-* Implement matched event (`#1083 <https://github.com/ros2/rclpy/issues/1083>`__)
+* 实现发布者与订阅者匹配事件 (`#1083 <https://github.com/ros2/rclpy/issues/1083>`__)
 * Update service.py documentation (`#1094 <https://github.com/ros2/rclpy/issues/1094>`__)
 * Allow space or empty strings when using ros2 param set (`#1093 <https://github.com/ros2/rclpy/issues/1093>`__)
 * Hook up the incompatible type event inside of rclpy (`#1058 <https://github.com/ros2/rclpy/issues/1058>`__)
@@ -1887,7 +1887,7 @@ Iron Irwini 完整变更日志
 * Rewrite test code without depending on parameter client (`#1045 <https://github.com/ros2/rclpy/issues/1045>`__)
 * Add parallel callback test (`#1044 <https://github.com/ros2/rclpy/issues/1044>`__)
 * decorator should not be callable. (`#1050 <https://github.com/ros2/rclpy/issues/1050>`__)
-* typo fix. (`#1049 <https://github.com/ros2/rclpy/issues/1049>`__)
+* 修正拼写错误 (`#1049 <https://github.com/ros2/rclpy/issues/1049>`__)
 * Add in a warning for a depth of 0 with KEEP_LAST. (`#1048 <https://github.com/ros2/rclpy/issues/1048>`__)
 * Add feature of wait for message (`#953 <https://github.com/ros2/rclpy/issues/953>`__). (`#960 <https://github.com/ros2/rclpy/issues/960>`__)
 * Document rclpy.time.Time class (`#1040 <https://github.com/ros2/rclpy/issues/1040>`__)
@@ -1911,7 +1911,7 @@ Iron Irwini 完整变更日志
 * Add Parameter Client (`#959 <https://github.com/ros2/rclpy/issues/959>`__)
 * Change sphinx theme to readthedocs (`#950 <https://github.com/ros2/rclpy/issues/950>`__)
 * Name and type in descriptor(s) is ignored via declare_parameter(s). (`#957 <https://github.com/ros2/rclpy/issues/957>`__)
-* Typo fix (`#951 <https://github.com/ros2/rclpy/issues/951>`__)
+* 修正拼写错误 (`#951 <https://github.com/ros2/rclpy/issues/951>`__)
 * Add py.typed to package (`#946 <https://github.com/ros2/rclpy/issues/946>`__)
 * Fix rclpy.shutdown() from hanging when triggered from callback (`#947 <https://github.com/ros2/rclpy/pull/947>`__)
 * Check if the context is already shutdown. (`#939 <https://github.com/ros2/rclpy/issues/939>`__)
@@ -2041,9 +2041,9 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rmw_connextdds] New RMW discovery options (`#108 <https://github.com/ros2/rmw_connextdds/issues/108>`__)
-* Call get_type_hash_func (`#113 <https://github.com/ros2/rmw_connextdds/issues/113>`__)
+* 调用 get_type_hash_func (`#113 <https://github.com/ros2/rmw_connextdds/issues/113>`__)
 * Type hash distribution during discovery (rep2011) (`#104 <https://github.com/ros2/rmw_connextdds/issues/104>`__)
-* Implement matched event (`#101 <https://github.com/ros2/rmw_connextdds/issues/101>`__)
+* 实现发布者与订阅者匹配事件 (`#101 <https://github.com/ros2/rmw_connextdds/issues/101>`__)
 * Add in implementation of inconsistent topic. (`#103 <https://github.com/ros2/rmw_connextdds/issues/103>`__)
 * 实现 rmw_get_gid_for_client (`#92 <https://github.com/ros2/rmw_connextdds/issues/92>`__)
 * Fix assert statement to allow the seconds field of a DDS_Duration_t to be zero (`#88 <https://github.com/ros2/rmw_connextdds/issues/88>`__)
@@ -2070,10 +2070,10 @@ Iron Irwini 完整变更日志
 * Dynamic Subscription (BONUS: Allocators): rmw_cyclonedds (`#451 <https://github.com/ros2/rmw_cyclonedds/issues/451>`__)
 * Add stubs for new rmw interfaces (`#447 <https://github.com/ros2/rmw_cyclonedds/issues/447>`__)
 * [rmw_cyclonedds] Improve handling of dynamic discovery (`#429 <https://github.com/ros2/rmw_cyclonedds/issues/429>`__)
-* Call get_type_hash_func (`#448 <https://github.com/ros2/rmw_cyclonedds/issues/448>`__)
-* Type hash distribution in discovery (rep2011) (`#437 <https://github.com/ros2/rmw_cyclonedds/issues/437>`__)
+* 调用 get_type_hash_func (`#448 <https://github.com/ros2/rmw_cyclonedds/issues/448>`__)
+* 在发现阶段分发类型哈希（REP-2011） (`#437 <https://github.com/ros2/rmw_cyclonedds/issues/437>`__)
 * Disable inconsistent topic events. (`#444 <https://github.com/ros2/rmw_cyclonedds/issues/444>`__)
-* Implement matched event (`#435 <https://github.com/ros2/rmw_cyclonedds/issues/435>`__)
+* 实现发布者与订阅者匹配事件 (`#435 <https://github.com/ros2/rmw_cyclonedds/issues/435>`__)
 * Implement inconsistent topic. (`#431 <https://github.com/ros2/rmw_cyclonedds/issues/431>`__)
 * Make sure to add semicolons to the CHECK_TYPE_IDENTIFIER_MATCH. (`#432 <https://github.com/ros2/rmw_cyclonedds/issues/432>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#428 <https://github.com/ros2/rmw_cyclonedds/issues/428>`__)
@@ -2094,7 +2094,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Type hash in GraphCache, user_data encoding tools (`#70 <https://github.com/ros2/rmw_dds_common/issues/70>`__)
-* Mark benchmark _ as unused. (`#71 <https://github.com/ros2/rmw_dds_common/issues/71>`__)
+* 将基准测试中的 _ 标记为 UNUSED (`#71 <https://github.com/ros2/rmw_dds_common/issues/71>`__)
 * 将 rmw_dds_common 更新到 C++17 (`#69 <https://github.com/ros2/rmw_dds_common/issues/69>`__)
 * Change Gid.msg to be 16 bytes. (`#68 <https://github.com/ros2/rmw_dds_common/issues/68>`__)
 * Minor cleanups of test_qos. (`#67 <https://github.com/ros2/rmw_dds_common/issues/67>`__)
@@ -2112,8 +2112,8 @@ Iron Irwini 完整变更日志
 * Dynamic Subscription (BONUS: Allocators): rmw_fastrtps (`#687 <https://github.com/ros2/rmw_fastrtps/issues/687>`__)
 * Runtime Interface Reflection: rmw_fastrtps (`#655 <https://github.com/ros2/rmw_fastrtps/issues/655>`__)
 * [rmw_fastrtps] Improve handling of dynamic discovery (`#653 <https://github.com/ros2/rmw_fastrtps/issues/653>`__)
-* Call get_type_hash_func (`#680 <https://github.com/ros2/rmw_fastrtps/issues/680>`__)
-* Type hash distribution in discovery (rep2011) (`#671 <https://github.com/ros2/rmw_fastrtps/issues/671>`__)
+* 调用 get_type_hash_func (`#680 <https://github.com/ros2/rmw_fastrtps/issues/680>`__)
+* 在发现阶段分发类型哈希（REP-2011） (`#671 <https://github.com/ros2/rmw_fastrtps/issues/671>`__)
 * Implement inconsistent topic event (`#654 <https://github.com/ros2/rmw_fastrtps/issues/654>`__)
 * Update all rmw_fastrtps packages to C++17. (`#674 <https://github.com/ros2/rmw_fastrtps/issues/674>`__)
 * Rewrite how Topics are tracked in rmw_fastrtps_cpp. (`#669 <https://github.com/ros2/rmw_fastrtps/issues/669>`__)
@@ -2138,8 +2138,8 @@ Iron Irwini 完整变更日志
 * Dynamic Subscription (BONUS: Allocators): rmw_fastrtps (`#687 <https://github.com/ros2/rmw_fastrtps/issues/687>`__)
 * Runtime Interface Reflection: rmw_fastrtps (`#655 <https://github.com/ros2/rmw_fastrtps/issues/655>`__)
 * [rmw_fastrtps] Improve handling of dynamic discovery (`#653 <https://github.com/ros2/rmw_fastrtps/issues/653>`__)
-* Call get_type_hash_func (`#680 <https://github.com/ros2/rmw_fastrtps/issues/680>`__)
-* Type hash distribution in discovery (rep2011) (`#671 <https://github.com/ros2/rmw_fastrtps/issues/671>`__)
+* 调用 get_type_hash_func (`#680 <https://github.com/ros2/rmw_fastrtps/issues/680>`__)
+* 在发现阶段分发类型哈希（REP-2011） (`#671 <https://github.com/ros2/rmw_fastrtps/issues/671>`__)
 * Implement inconsistent topic event (`#654 <https://github.com/ros2/rmw_fastrtps/issues/654>`__)
 * Update all rmw_fastrtps packages to C++17. (`#674 <https://github.com/ros2/rmw_fastrtps/issues/674>`__)
 * Rewrite how Topics are tracked in rmw_fastrtps_cpp. (`#669 <https://github.com/ros2/rmw_fastrtps/issues/669>`__)
@@ -2166,8 +2166,8 @@ Iron Irwini 完整变更日志
 * Check for triggered guard conditions before waiting (`#685 <https://github.com/ros2/rmw_fastrtps/issues/685>`__)
 * Runtime Interface Reflection: rmw_fastrtps (`#655 <https://github.com/ros2/rmw_fastrtps/issues/655>`__)
 * [rmw_fastrtps] Improve handling of dynamic discovery (`#653 <https://github.com/ros2/rmw_fastrtps/issues/653>`__)
-* Type hash distribution in discovery (rep2011) (`#671 <https://github.com/ros2/rmw_fastrtps/issues/671>`__)
-* Implement matched event (`#645 <https://github.com/ros2/rmw_fastrtps/issues/645>`__)
+* 在发现阶段分发类型哈希（REP-2011） (`#671 <https://github.com/ros2/rmw_fastrtps/issues/671>`__)
+* 实现发布者与订阅者匹配事件 (`#645 <https://github.com/ros2/rmw_fastrtps/issues/645>`__)
 * Implement inconsistent topic event (`#654 <https://github.com/ros2/rmw_fastrtps/issues/654>`__)
 * Update all rmw_fastrtps packages to C++17. (`#674 <https://github.com/ros2/rmw_fastrtps/issues/674>`__)
 * Rewrite how Topics are tracked in rmw_fastrtps_cpp. (`#669 <https://github.com/ros2/rmw_fastrtps/issues/669>`__)
@@ -2239,24 +2239,24 @@ Iron Irwini 完整变更日志
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
 * rosbag2_py: parametrize tests across storage plugins (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
 * Added option to change node name for the recorder from the Python API (`#1180 <https://github.com/ros2/rosbag2/issues/1180>`__)
-* rosbag2_cpp: test more than one storage plugin (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
-* rosbag2_storage: expose default storage ID as method (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
+* rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
+* rosbag2_storage：通过方法公开默认存储 ID (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
 * Fix for ros2 bag play exit with non-zero code on SIGINT (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
 * ros2bag: move storage preset validation to sqlite3 plugin (`#1135 <https://github.com/ros2/rosbag2/issues/1135>`__)
 * Add option to prevent message loss while converting (`#1058 <https://github.com/ros2/rosbag2/issues/1058>`__)
-* Added support for excluding topics via regular expressions (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
-* Readers/info can accept a single bag storage file, and detect its storage id automatically (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
+* 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
+* 读取器和 info 命令支持直接接收单个 bag 存储文件，并自动识别其存储 ID (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
 * Add short -v option to ros2 bag list for verbose (`#1065 <https://github.com/ros2/rosbag2/issues/1065>`__)
-* Use a single variable for evaluating the filter regex (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
+* 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
 * Add additional mode of publishing sim time updates triggered by replayed messages (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
-* Renamed --topics-regex to --regex and -e in Player class to be consistent with Recorder (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
+* 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
 * Use first available writer in recording if default ``sqlite3`` not available. (`#1044 <https://github.com/ros2/rosbag2/issues/1044>`__)
-* Add the ability to record any key/value pair in 'custom' field in metadata.yaml (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
-* Added support for filtering topics via regular expressions on Playback (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
+* 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
+* 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
 * Fix incorrect boundary check for ``playback_duration`` and ``play_until_timestamp`` (`#1032 <https://github.com/ros2/rosbag2/issues/1032>`__)
-* Adds play until timestamp functionality (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
-* Add CLI verb for burst mode of playback (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
-* Add play-for specified number of seconds functionality (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
+* 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
+* 为突发回放模式添加命令行子命令 (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
+* 支持按指定秒数回放 (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
 * Make unpublished topics unrecorded by default (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
 * 贡献者： Agustin Alba Chicar, Chris Lalancette, DensoADAS, Emerson Knapp, EsipovPA, Esteve Fernandez, Geoffrey Biggs, Hunter L.Allen, Keisuke Shima, Michael Orlov, Sean Kelly, Tony Peng, Yadu, james-rms, kylemarcey, mergify[bot], ricardo-manriquez
 
@@ -2291,7 +2291,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
-* Remove action_msgs dependency (`#743 <https://github.com/ros2/ros2cli/issues/743>`__)
+* 移除对 action_msgs 的依赖 (`#743 <https://github.com/ros2/ros2cli/issues/743>`__)
 * 贡献者： Audrow Nash, Jacob Perron
 
 
@@ -2424,7 +2424,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#12 <https://github.com/ros2/ros_testing/issues/12>`__)
-* update maintainer
+* 更新维护者信息
 * 贡献者： Audrow Nash, Dharini Dutia, quarkytale
 
 
@@ -2460,7 +2460,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Move ros2trace tests to new test_ros2trace package (`#63 <https://github.com/ros2/ros2_tracing/issues/63>`__)
-* Error out if trace already exists unless 'append' option is used (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
+* 跟踪记录已存在时报告错误，除非启用 append 选项 (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
 * Improve 'ros2 trace' command error handling & add end-to-end tests (`#54 <https://github.com/ros2/ros2_tracing/issues/54>`__)
 * 贡献者： Christophe Bedard
 
@@ -2470,7 +2470,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#12 <https://github.com/ros2/ros_testing/issues/12>`__)
-* update maintainer
+* 更新维护者信息
 * 贡献者： Audrow Nash, Dharini Dutia, quarkytale
 
 
@@ -2479,7 +2479,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* Move sqlite3 storage implementation to rosbag2_storage_sqlite3 package (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
+* 将 sqlite3 存储实现移入 rosbag2_storage_sqlite3 包 (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
 * 贡献者： Emerson Knapp, Michael Orlov
 
 
@@ -2494,13 +2494,13 @@ Iron Irwini 完整变更日志
 * rosbag2_cpp：将本地消息定义的数据源移出 MCAP 插件 (`#1265 <https://github.com/ros2/rosbag2/issues/1265>`__)
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
-* set_read_order: return success (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
-* Add ``update_metadata(BagMetadata)`` API for storage plugin interface (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
-* Reverse read order API and sqlite storage implementation (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
+* 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
+* 为存储插件接口添加 ``update_metadata(BagMetadata)`` API (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
+* 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
 * Add option to prevent message loss while converting (`#1058 <https://github.com/ros2/rosbag2/issues/1058>`__)
 * set default metadata of compressed message (in case compressor does not set it) (`#1060 <https://github.com/ros2/rosbag2/issues/1060>`__)
-* Speed optimization: Preparing copyless publish/subscribing by using const message for writing (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
-* Add the ability to record any key/value pair in 'custom' field in metadata.yaml (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
+* 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
+* 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
 * 贡献者： Chris Lalancette, Daisuke Nishimatsu, DensoADAS, Emerson Knapp, Hunter L. Allen, Joshua Hampp, Michael Orlov, Tony Peng, james-rms, mergify[bot]
 
 
@@ -2511,7 +2511,7 @@ Iron Irwini 完整变更日志
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* Speed optimization: Preparing copyless publish/subscribing by using const message for writing (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
+* 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
 * 贡献者： Chris Lalancette, Daisuke Nishimatsu, DensoADAS, Joshua Hampp, Michael Orlov
 
 
@@ -2519,8 +2519,8 @@ Iron Irwini 完整变更日志
 `rosbag2_cpp <https://github.com/ros2/rosbag2/tree/iron/rosbag2_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add recorder stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__) (`#1334 <https://github.com/ros2/rosbag2/issues/1334>`__)
-* Add type_hash in MessageDefinition struct (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
+* 为录制器添加 stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__) (`#1334 <https://github.com/ros2/rosbag2/issues/1334>`__)
+* 在 MessageDefinition 结构体中添加 type_hash (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
 * 添加读取消息定义的 API (`#1292 <https://github.com/ros2/rosbag2/issues/1292>`__)
 * rosbag2_storage：将类型描述哈希加入话题元数据 (`#1272 <https://github.com/ros2/rosbag2/issues/1272>`__)
 * Fix for flaky ``TimeControllerClockTest::unpaused_sleep_returns_true`` test (`#1290 <https://github.com/ros2/rosbag2/issues/1290>`__)
@@ -2531,23 +2531,23 @@ Iron Irwini 完整变更日志
 * Expose more Writer methods in python interface (`#1220 <https://github.com/ros2/rosbag2/issues/1220>`__)
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
 * Parametrize all rosbag2_tests for both supported storage plugins (`#1221 <https://github.com/ros2/rosbag2/issues/1221>`__)
-* rosbag2_cpp: test more than one storage plugin (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
-* Replace language for "db3"/"db"/"database" (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
-* set_read_order: return success (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
-* Remove explicit sqlite3 from code (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
-* Add ``update_metadata(BagMetadata)`` API for storage plugin interface (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
+* rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
+* 调整 db3、db 和 database 相关表述 (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
+* 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
+* 移除代码中对 sqlite3 的显式引用 (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
+* 为存储插件接口添加 ``update_metadata(BagMetadata)`` API (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
 * Reader and writer can use default storage by not specifying (`#1167 <https://github.com/ros2/rosbag2/issues/1167>`__)
-* rosbag2_storage: expose default storage ID as method (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
+* rosbag2_storage：通过方法公开默认存储 ID (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
 * Don't reopen file for every seek if we don't have to. Search directionally for the correct file (`#1117 <https://github.com/ros2/rosbag2/issues/1117>`__)
 * Add SplitBagfile recording service. (`#1115 <https://github.com/ros2/rosbag2/issues/1115>`__)
-* Reverse read order API and sqlite storage implementation (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
+* 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
 * Replace ``std::filesystem::path(..)`` with ``rcpputils::fs::path(..)`` (`#1104 <https://github.com/ros2/rosbag2/issues/1104>`__)
 * Fix issue where sequentialwriter only sets metadata duration to the duration of the final file (`#1098 <https://github.com/ros2/rosbag2/issues/1098>`__)
 * Delete obsolete compression_options.cpp from rosbag2_cpp (`#1078 <https://github.com/ros2/rosbag2/issues/1078>`__)
-* Readers/info can accept a single bag storage file, and detect its storage id automatically (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
+* 读取器和 info 命令支持直接接收单个 bag 存储文件，并自动识别其存储 ID (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
 * Remove deprecated rosbag2_cpp/storage_options.hpp, for post-Humble releases (`#1064 <https://github.com/ros2/rosbag2/issues/1064>`__)
-* Speed optimization: Preparing copyless publish/subscribing by using const message for writing (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
-* Add the ability to record any key/value pair in 'custom' field in metadata.yaml (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
+* 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
+* 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
 * Notification of significant events during bag recording and playback (`#908 <https://github.com/ros2/rosbag2/issues/908>`__)
 * Bugfix for "Playing the bags recorded with split by duration/size is playing only the last recorded .db3." (`#1022 <https://github.com/ros2/rosbag2/issues/1022>`__)
 * Improve test_time_controller test (`#1012 <https://github.com/ros2/rosbag2/issues/1012>`__)
@@ -2584,9 +2584,9 @@ Iron Irwini 完整变更日志
 * Add SplitBagfile recording service. (`#1115 <https://github.com/ros2/rosbag2/issues/1115>`__)
 * Adds stop operation for rosbag2::Player (`#1007 <https://github.com/ros2/rosbag2/issues/1007>`__)
 * Notification of significant events during bag recording and playback (`#908 <https://github.com/ros2/rosbag2/issues/908>`__)
-* Adds play until timestamp functionality (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
-* Add CLI verb for burst mode of playback (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
-* Add play-for specified number of seconds functionality (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
+* 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
+* 为突发回放模式添加命令行子命令 (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
+* 支持按指定秒数回放 (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
 * 贡献者： Agustin Alba Chicar, Chris Lalancette, Geoffrey Biggs, Michael Orlov, Misha Shalem, rshanor
 
 
@@ -2602,8 +2602,8 @@ Iron Irwini 完整变更日志
 * Skip ament_package() call when not building rosbag2_performance_benchmarking (`#1242 <https://github.com/ros2/rosbag2/issues/1242>`__)
 * Add option to specify a message type (`#1153 <https://github.com/ros2/rosbag2/issues/1153>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* Replace language for "db3"/"db"/"database" (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
-* Remove explicit sqlite3 from code (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
+* 调整 db3、db 和 database 相关表述 (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
+* 移除代码中对 sqlite3 的显式引用 (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
 * 贡献者： Chris Lalancette, Daisuke Nishimatsu, Emerson Knapp, Michael Orlov, Shane Loretz, carlossvg
 
 
@@ -2623,7 +2623,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add binding to close the writer (`#1339 <https://github.com/ros2/rosbag2/issues/1339>`__) (`#1340 <https://github.com/ros2/rosbag2/issues/1340>`__)
-* Add type_hash in MessageDefinition struct (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
+* 在 MessageDefinition 结构体中添加 type_hash (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
 * Store message definitions in SQLite3 storage plugin (`#1293 <https://github.com/ros2/rosbag2/issues/1293>`__)
 * 添加读取消息定义的 API (`#1292 <https://github.com/ros2/rosbag2/issues/1292>`__)
 * rosbag2_storage：将类型描述哈希加入话题元数据 (`#1272 <https://github.com/ros2/rosbag2/issues/1272>`__)
@@ -2635,22 +2635,22 @@ Iron Irwini 完整变更日志
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
 * rosbag2_py: parametrize tests across storage plugins (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
 * Added option to change node name for the recorder from the Python API (`#1180 <https://github.com/ros2/rosbag2/issues/1180>`__)
-* Replace language for "db3"/"db"/"database" (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
-* Remove explicit sqlite3 from code (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
+* 调整 db3、db 和 database 相关表述 (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
+* 移除代码中对 sqlite3 的显式引用 (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
 * Move python get_default_storage_id to storage module instead of writer (`#1165 <https://github.com/ros2/rosbag2/issues/1165>`__)
-* rosbag2_storage: expose default storage ID as method (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
+* rosbag2_storage：通过方法公开默认存储 ID (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
 * rosbag2_py: set defaults for config when bag rewriting (`#1121 <https://github.com/ros2/rosbag2/issues/1121>`__)
-* Reverse read order API and sqlite storage implementation (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
+* 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
 * expose py Reader metadata, improve ``rosbag2_py.BagMetadata`` usability (`#1082 <https://github.com/ros2/rosbag2/issues/1082>`__)
-* Added support for excluding topics via regular expressions (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
-* Use a single variable for evaluating the filter regex (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
+* 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
+* 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
 * Add additional mode of publishing sim time updates triggered by replayed messages (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
-* Renamed --topics-regex to --regex and -e in Player class to be consistent with Recorder (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
-* Add the ability to record any key/value pair in 'custom' field in metadata.yaml (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
-* Added support for filtering topics via regular expressions on Playback (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
-* Adds play until timestamp functionality (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
-* Add CLI verb for burst mode of playback (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
-* Add play-for specified number of seconds functionality (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
+* 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
+* 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
+* 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
+* 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
+* 为突发回放模式添加命令行子命令 (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
+* 支持按指定秒数回放 (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
 * Make unpublished topics unrecorded by default (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
 * Fix test rosbag2_py test compatibility with Python < 3.8 (`#987 <https://github.com/ros2/rosbag2/issues/987>`__)
 * 贡献者： Agustin Alba Chicar, Chris Lalancette, Daisuke Nishimatsu, Emerson Knapp, Esteve Fernandez, Geoffrey Biggs, Hunter L. Allen, Michael Orlov, Scott K Logan, Sean Kelly, Tony Peng, james-rms, kylemarcey, mergify[bot], ricardo-manriquez
@@ -2660,7 +2660,7 @@ Iron Irwini 完整变更日志
 `rosbag2_storage <https://github.com/ros2/rosbag2/tree/iron/rosbag2_storage/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add type_hash in MessageDefinition struct (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
+* 在 MessageDefinition 结构体中添加 type_hash (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
 * 添加读取消息定义的 API (`#1292 <https://github.com/ros2/rosbag2/issues/1292>`__)
 * rosbag2_storage：将类型描述哈希加入话题元数据 (`#1272 <https://github.com/ros2/rosbag2/issues/1272>`__)
 * rosbag2_cpp：将本地消息定义的数据源移出 MCAP 插件 (`#1265 <https://github.com/ros2/rosbag2/issues/1265>`__)
@@ -2668,20 +2668,20 @@ Iron Irwini 完整变更日志
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* set_read_order: return success (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
-* Remove explicit sqlite3 from code (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
-* Add ``update_metadata(BagMetadata)`` API for storage plugin interface (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
-* rosbag2_storage: expose default storage ID as method (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
+* 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
+* 移除代码中对 sqlite3 的显式引用 (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
+* 为存储插件接口添加 ``update_metadata(BagMetadata)`` API (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
+* rosbag2_storage：通过方法公开默认存储 ID (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
 * Don't reopen file for every seek if we don't have to. Search directionally for the correct file (`#1117 <https://github.com/ros2/rosbag2/issues/1117>`__)
-* Reverse read order API and sqlite storage implementation (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
+* 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
 * Remove YAML_CPP_DLL define (`#964 <https://github.com/ros2/rosbag2/issues/964>`__)
-* Added support for excluding topics via regular expressions (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
-* Readers/info can accept a single bag storage file, and detect its storage id automatically (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
-* Use a single variable for evaluating the filter regex (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
-* Speed optimization: Preparing copyless publish/subscribing by using const message for writing (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
-* Renamed --topics-regex to --regex and -e in Player class to be consistent with Recorder (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
-* Add the ability to record any key/value pair in 'custom' field in metadata.yaml (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
-* Added support for filtering topics via regular expressions on Playback (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
+* 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
+* 读取器和 info 命令支持直接接收单个 bag 存储文件，并自动识别其存储 ID (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
+* 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
+* 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
+* 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
+* 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
+* 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
 * 贡献者： Akash, Chris Lalancette, Daisuke Nishimatsu, DensoADAS, Emerson Knapp, Esteve Fernandez, Hunter L. Allen, Joshua Hampp, Michael Orlov, Tony Peng, james-rms
 
 
@@ -2691,10 +2691,10 @@ Iron Irwini 完整变更日志
 
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* Move sqlite3 storage implementation to rosbag2_storage_sqlite3 package (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
-* Reverse read order API and sqlite storage implementation (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
+* 将 sqlite3 存储实现移入 rosbag2_storage_sqlite3 包 (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
+* 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
 * Add support for old db3 schema used on distros prior to Foxy (`#1090 <https://github.com/ros2/rosbag2/issues/1090>`__)
-* Added support for excluding topics via regular expressions (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
+* 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
 * 贡献者： Emerson Knapp, Esteve Fernandez, Michael Orlov, james-rms
 
 
@@ -2702,7 +2702,7 @@ Iron Irwini 完整变更日志
 `rosbag2_storage_mcap <https://github.com/ros2/rosbag2/tree/iron/rosbag2_storage_mcap/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add type_hash in MessageDefinition struct (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
+* 在 MessageDefinition 结构体中添加 type_hash (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
 * 添加读取消息定义的 API (`#1292 <https://github.com/ros2/rosbag2/issues/1292>`__)
 * rosbag2_storage：将类型描述哈希加入话题元数据 (`#1272 <https://github.com/ros2/rosbag2/issues/1272>`__)
 * rosbag2_cpp：将本地消息定义的数据源移出 MCAP 插件 (`#1265 <https://github.com/ros2/rosbag2/issues/1265>`__)
@@ -2710,8 +2710,8 @@ Iron Irwini 完整变更日志
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
 * CLI: Get storage-specific values from plugin (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* rosbag2_cpp: test more than one storage plugin (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
-* set_read_order: return success (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
+* rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
+* 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
 * rosbag2_storage_mcap: merge into rosbag2 repo (`#1163 <https://github.com/ros2/rosbag2/issues/1163>`__)
 * mcap_storage: 'none' is a valid storage preset profile (`#86 <https://github.com/ros-tooling/rosbag2_storage_mcap/issues/86>`__)
 * mcap_storage: handle update_metadata call (`#83 <https://github.com/ros-tooling/rosbag2_storage_mcap/issues/83>`__)
@@ -2766,7 +2766,7 @@ Iron Irwini 完整变更日志
 `rosbag2_storage_sqlite3 <https://github.com/ros2/rosbag2/tree/iron/rosbag2_storage_sqlite3/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add type_hash in MessageDefinition struct (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
+* 在 MessageDefinition 结构体中添加 type_hash (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
 * Store message definitions in SQLite3 storage plugin (`#1293 <https://github.com/ros2/rosbag2/issues/1293>`__)
 * 添加读取消息定义的 API (`#1292 <https://github.com/ros2/rosbag2/issues/1292>`__)
 * rosbag2_storage：将类型描述哈希加入话题元数据 (`#1272 <https://github.com/ros2/rosbag2/issues/1272>`__)
@@ -2776,14 +2776,14 @@ Iron Irwini 完整变更日志
 * CLI: Get storage-specific values from plugin (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
 * Remove sqlite3-specific info from main README, make it more storage agnostic and point to plugin-specific README (`#1193 <https://github.com/ros2/rosbag2/issues/1193>`__)
-* set_read_order: return success (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
-* Add ``update_metadata(BagMetadata)`` API for storage plugin interface (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
+* 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
+* 为存储插件接口添加 ``update_metadata(BagMetadata)`` API (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
 * Store db schema version and ROS_DISTRO name in db3 files (`#1156 <https://github.com/ros2/rosbag2/issues/1156>`__)
 * ros2bag: move storage preset validation to sqlite3 plugin (`#1135 <https://github.com/ros2/rosbag2/issues/1135>`__)
-* Move sqlite3 storage implementation to rosbag2_storage_sqlite3 package (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
-* Use a single variable for evaluating the filter regex (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
-* Renamed --topics-regex to --regex and -e in Player class to be consistent with Recorder (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
-* Added support for filtering topics via regular expressions on Playback (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
+* 将 sqlite3 存储实现移入 rosbag2_storage_sqlite3 包 (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
+* 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
+* 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
+* 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
 * 贡献者： Chris Lalancette, Daisuke Nishimatsu, Emerson Knapp, Esteve Fernandez, Michael Orlov, james-rms
 
 
@@ -2791,7 +2791,7 @@ Iron Irwini 完整变更日志
 `rosbag2_test_common <https://github.com/ros2/rosbag2/tree/iron/rosbag2_test_common/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Address flakiness in rosbag2_play_end_to_end tests (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__) (`#1330 <https://github.com/ros2/rosbag2/issues/1330>`__)
+* 修复 rosbag2_play_end_to_end 测试偶发失败的问题 (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__) (`#1330 <https://github.com/ros2/rosbag2/issues/1330>`__)
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
@@ -2813,8 +2813,8 @@ Iron Irwini 完整变更日志
 `rosbag2_tests <https://github.com/ros2/rosbag2/tree/iron/rosbag2_tests/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Address flakiness in rosbag2_play_end_to_end tests (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__) (`#1330 <https://github.com/ros2/rosbag2/issues/1330>`__)
-* Add type_hash in MessageDefinition struct (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
+* 修复 rosbag2_play_end_to_end 测试偶发失败的问题 (`#1297 <https://github.com/ros2/rosbag2/issues/1297>`__) (`#1330 <https://github.com/ros2/rosbag2/issues/1330>`__)
+* 在 MessageDefinition 结构体中添加 type_hash (`#1296 <https://github.com/ros2/rosbag2/issues/1296>`__)
 * rosbag2_cpp：将本地消息定义的数据源移出 MCAP 插件 (`#1265 <https://github.com/ros2/rosbag2/issues/1265>`__)
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
@@ -2824,9 +2824,9 @@ Iron Irwini 完整变更日志
 * Make rosbag2_tests agnostic to storage implementation (`#1192 <https://github.com/ros2/rosbag2/issues/1192>`__)
 * Get rid from attempt to open DB file in ``wait_for_db()`` test fixture (`#1141 <https://github.com/ros2/rosbag2/issues/1141>`__)
 * Fix for ros2 bag play exit with non-zero code on SIGINT (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
-* Move sqlite3 storage implementation to rosbag2_storage_sqlite3 package (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
-* Readers/info can accept a single bag storage file, and detect its storage id automatically (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
-* Add the ability to record any key/value pair in 'custom' field in metadata.yaml (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
+* 将 sqlite3 存储实现移入 rosbag2_storage_sqlite3 包 (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
+* 读取器和 info 命令支持直接接收单个 bag 存储文件，并自动识别其存储 ID (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
+* 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
 * 贡献者： Chris Lalancette, Daisuke Nishimatsu, Emerson Knapp, Hunter L. Allen, Michael Orlov, Tony Peng, james-rms, mergify[bot]
 
 
@@ -2835,7 +2835,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Change subscriptions from GenericSubscripton to SubscriptionBase (`#1338 <https://github.com/ros2/rosbag2/issues/1338>`__)
-* Add recorder stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__) (`#1334 <https://github.com/ros2/rosbag2/issues/1334>`__)
+* 为录制器添加 stop() API (`#1300 <https://github.com/ros2/rosbag2/issues/1300>`__) (`#1334 <https://github.com/ros2/rosbag2/issues/1334>`__)
 * Read message definitions from input files in bag_rewrite (`#1295 <https://github.com/ros2/rosbag2/issues/1295>`__)
 * 添加读取消息定义的 API (`#1292 <https://github.com/ros2/rosbag2/issues/1292>`__)
 * Move rosbag2_transport::Recorder implementation to pimpl (`#1291 <https://github.com/ros2/rosbag2/issues/1291>`__)
@@ -2848,33 +2848,33 @@ Iron Irwini 完整变更日志
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
 * rosbag2_transport: parametrize test_rewrite (`#1206 <https://github.com/ros2/rosbag2/issues/1206>`__)
-* rosbag2_cpp: test more than one storage plugin (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
-* Replace language for "db3"/"db"/"database" (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
-* set_read_order: return success (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
-* Remove explicit sqlite3 from code (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
+* rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
+* 调整 db3、db 和 database 相关表述 (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
+* 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
+* 移除代码中对 sqlite3 的显式引用 (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
 * Add pause and resume service calls for rosbag2 recorder (`#1131 <https://github.com/ros2/rosbag2/issues/1131>`__)
 * Redesign record_services tests to make them more deterministic (`#1122 <https://github.com/ros2/rosbag2/issues/1122>`__)
 * Add SplitBagfile recording service. (`#1115 <https://github.com/ros2/rosbag2/issues/1115>`__)
-* Reverse read order API and sqlite storage implementation (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
+* 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
 * make recorder node composable by inheritance (`#1093 <https://github.com/ros2/rosbag2/issues/1093>`__)
 * Mark ``test_play_services`` as xfail for FastRTPS and CycloneDDS (`#1091 <https://github.com/ros2/rosbag2/issues/1091>`__)
 * fixed typo (`#1057 <https://github.com/ros2/rosbag2/issues/1057>`__)
 * Fix hangout in rosbag2 player and recorder when pressing ``CTRL+C`` (`#1081 <https://github.com/ros2/rosbag2/issues/1081>`__)
-* Added support for excluding topics via regular expressions (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
-* Use a single variable for evaluating the filter regex (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
+* 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
+* 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
 * Add additional mode of publishing sim time updates triggered by replayed messages (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
-* Speed optimization: Preparing copyless publish/subscribing by using const message for writing (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
-* Renamed --topics-regex to --regex and -e in Player class to be consistent with Recorder (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
+* 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
+* 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
 * Refactor play until and duration tests (`#1024 <https://github.com/ros2/rosbag2/issues/1024>`__)
-* Added support for filtering topics via regular expressions on Playback (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
+* 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
 * Adds stop operation for rosbag2::Player (`#1007 <https://github.com/ros2/rosbag2/issues/1007>`__)
 * Fix incorrect boundary check for ``playback_duration`` and ``play_until_timestamp`` (`#1032 <https://github.com/ros2/rosbag2/issues/1032>`__)
 * Split up the include of rclcpp.hpp (`#1027 <https://github.com/ros2/rosbag2/issues/1027>`__)
 * Notification of significant events during bag recording and playback (`#908 <https://github.com/ros2/rosbag2/issues/908>`__)
-* Adds play until timestamp functionality (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
-* Add CLI verb for burst mode of playback (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
+* 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
+* 为突发回放模式添加命令行子命令 (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
 * Add on play message callbacks to the ``rosbag2::Player`` class (`#1004 <https://github.com/ros2/rosbag2/issues/1004>`__)
-* Add play-for specified number of seconds functionality (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
+* 支持按指定秒数回放 (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
 * Reduce message spam when topics to be recorded do not exist (`#1018 <https://github.com/ros2/rosbag2/issues/1018>`__)
 * Address flakiness in record_all_with_sim_time test (`#1014 <https://github.com/ros2/rosbag2/issues/1014>`__)
 * Add debug instrumentation for ``test_play_services`` (`#1013 <https://github.com/ros2/rosbag2/issues/1013>`__)
@@ -2925,7 +2925,7 @@ Iron Irwini 完整变更日志
 * 为服务内省生成 service_event 消息 (`#700 <https://github.com/ros2/rosidl/issues/700>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
 * Skip rosidl_generate_interfaces dependency export on SKIP_INSTALL. (`#708 <https://github.com/ros2/rosidl/issues/708>`__)
-* Move rosidl_cmake Python module to a new package rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
+* 将 rosidl_cmake 的 Python 模块移入新包 rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
 * Fix comment in camel case conversion function (`#683 <https://github.com/ros2/rosidl/issues/683>`__)
 * Protect rosidl_target_interfaces from using NOTFOUND in include_directories (`#679 <https://github.com/ros2/rosidl/issues/679>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Emerson Knapp, Jacob Perron, Jose Luis Rivero, Shane Loretz
@@ -2995,13 +2995,13 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
-* Expose type hash on typesupports (rep2011) (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
+* 通过类型支持接口公开类型哈希（REP-2011） (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * 为服务内省生成 service_event 消息 (`#700 <https://github.com/ros2/rosidl/issues/700>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
 * Move rosidl_generator_c/cpp tests to a separate package (`#701 <https://github.com/ros2/rosidl/issues/701>`__)
-* Move rosidl_cmake Python module to a new package rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
-* Add namespaced ALIAS target to easily consume generated libraries via add_subdirectory (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
+* 将 rosidl_cmake 的 Python 模块移入新包 rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
+* 添加带命名空间的 ALIAS 目标，方便通过 add_subdirectory 引用生成的库 (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
 * 贡献者： Audrow Nash, Brian, Emerson Knapp, Jacob Perron, Silvio Traversaro
 
 
@@ -3010,13 +3010,13 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
-* Expose type hash on typesupports (rep2011) (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
+* 通过类型支持接口公开类型哈希（REP-2011） (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * 为服务内省生成 service_event 消息 (`#700 <https://github.com/ros2/rosidl/issues/700>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
 * Move rosidl_generator_c/cpp tests to a separate package (`#701 <https://github.com/ros2/rosidl/issues/701>`__)
-* Move rosidl_cmake Python module to a new package rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
-* Add namespaced ALIAS target to easily consume generated libraries via add_subdirectory (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
+* 将 rosidl_cmake 的 Python 模块移入新包 rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
+* 添加带命名空间的 ALIAS 目标，方便通过 add_subdirectory 引用生成的库 (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
 * 贡献者： Audrow Nash, Brian, Emerson Knapp, Jacob Perron, Silvio Traversaro
 
 
@@ -3025,7 +3025,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * [rolling] 更新维护者名单（2022-11-07） (`#60 <https://github.com/ros2/rosidl_dds/issues/60>`__)
-* Replace rosidl_cmake imports with rosidl_pycommon (`#59 <https://github.com/ros2/rosidl_dds/issues/59>`__)
+* 将 rosidl_cmake 的导入替换为 rosidl_pycommon (`#59 <https://github.com/ros2/rosidl_dds/issues/59>`__)
 * 贡献者： Audrow Nash, Jacob Perron
 
 
@@ -3039,7 +3039,7 @@ Iron Irwini 完整变更日志
 * Remove stray numpy import (`#185 <https://github.com/ros2/rosidl_python/issues/185>`__)
 * :man_farmer: Fix NaN values bound numpy windows version (`#182 <https://github.com/ros2/rosidl_python/issues/182>`__)
 * Allow NaN values to pass floating point bounds check. (`#167 <https://github.com/ros2/rosidl_python/issues/167>`__)
-* Replace rosidl_cmake imports with rosidl_pycommon (`#177 <https://github.com/ros2/rosidl_python/issues/177>`__)
+* 将 rosidl_cmake 的导入替换为 rosidl_pycommon (`#177 <https://github.com/ros2/rosidl_python/issues/177>`__)
 * Change decode error mode to replace (`#176 <https://github.com/ros2/rosidl_python/issues/176>`__)
 * Merge pull request `#173 <https://github.com/ros2/rosidl_python/issues/173>`__ from ros2/quarkytale/fix_import_order
 * fix flake
@@ -3068,7 +3068,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
-* Expose type hash on typesupports (rep2011) (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
+* 通过类型支持接口公开类型哈希（REP-2011） (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * 贡献者： Emerson Knapp
 
@@ -3090,7 +3090,7 @@ Iron Irwini 完整变更日志
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
-* Move rosidl_cmake Python module to a new package rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
+* 将 rosidl_cmake 的 Python 模块移入新包 rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
 * 贡献者： Audrow Nash, Emerson Knapp, Jacob Perron
 
 
@@ -3102,7 +3102,7 @@ Iron Irwini 完整变更日志
 * Runtime Interface Reflection: rosidl (`#728 <https://github.com/ros2/rosidl/issues/728>`__)
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
 * Copied type_description_interfaces structs (rep2011) (`#732 <https://github.com/ros2/rosidl/issues/732>`__)
-* Expose type hash on typesupports (rep2011) (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
+* 通过类型支持接口公开类型哈希（REP-2011） (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * 为服务内省生成 service_event 消息 (`#700 <https://github.com/ros2/rosidl/issues/700>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
@@ -3140,14 +3140,14 @@ Iron Irwini 完整变更日志
 `rosidl_typesupport_c <https://github.com/ros2/rosidl_typesupport/tree/iron/rosidl_typesupport_c/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Type Description Nested Support (`#141 <https://github.com/ros2/rosidl_typesupport/issues/141>`__)
+* 让类型描述支持嵌套类型 (`#141 <https://github.com/ros2/rosidl_typesupport/issues/141>`__)
 * Fix rosidl_typesupport_c/cpp exec dependencies. (`#140 <https://github.com/ros2/rosidl_typesupport/issues/140>`__)
 * Type hashes in typesupport (rep2011) (`#135 <https://github.com/ros2/rosidl_typesupport/issues/135>`__)
-* Mark benchmark _ as UNUSED. (`#134 <https://github.com/ros2/rosidl_typesupport/issues/134>`__)
+* 将基准测试中的 _ 标记为 UNUSED (`#134 <https://github.com/ros2/rosidl_typesupport/issues/134>`__)
 * 支持服务内省 (`#127 <https://github.com/ros2/rosidl_typesupport/issues/127>`__)
 * 将 rosidl_typesupport 更新到 C++17 (`#131 <https://github.com/ros2/rosidl_typesupport/issues/131>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#130 <https://github.com/ros2/rosidl_typesupport/issues/130>`__)
-* Replace rosidl_cmake imports with rosidl_pycommon (`#126 <https://github.com/ros2/rosidl_typesupport/issues/126>`__)
+* 将 rosidl_cmake 的导入替换为 rosidl_pycommon (`#126 <https://github.com/ros2/rosidl_typesupport/issues/126>`__)
 * [service introspection] Use stddef.h instead of cstddef (`#125 <https://github.com/ros2/rosidl_typesupport/issues/125>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Emerson Knapp, Jacob Perron
 
@@ -3156,14 +3156,14 @@ Iron Irwini 完整变更日志
 `rosidl_typesupport_cpp <https://github.com/ros2/rosidl_typesupport/tree/iron/rosidl_typesupport_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Type Description Nested Support (`#141 <https://github.com/ros2/rosidl_typesupport/issues/141>`__)
+* 让类型描述支持嵌套类型 (`#141 <https://github.com/ros2/rosidl_typesupport/issues/141>`__)
 * Fix rosidl_typesupport_c/cpp exec dependencies. (`#140 <https://github.com/ros2/rosidl_typesupport/issues/140>`__)
 * Type hashes in typesupport (rep2011) (`#135 <https://github.com/ros2/rosidl_typesupport/issues/135>`__)
-* Mark benchmark _ as UNUSED. (`#134 <https://github.com/ros2/rosidl_typesupport/issues/134>`__)
+* 将基准测试中的 _ 标记为 UNUSED (`#134 <https://github.com/ros2/rosidl_typesupport/issues/134>`__)
 * 支持服务内省 (`#127 <https://github.com/ros2/rosidl_typesupport/issues/127>`__)
 * 将 rosidl_typesupport 更新到 C++17 (`#131 <https://github.com/ros2/rosidl_typesupport/issues/131>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#130 <https://github.com/ros2/rosidl_typesupport/issues/130>`__)
-* Replace rosidl_cmake imports with rosidl_pycommon (`#126 <https://github.com/ros2/rosidl_typesupport/issues/126>`__)
+* 将 rosidl_cmake 的导入替换为 rosidl_pycommon (`#126 <https://github.com/ros2/rosidl_typesupport/issues/126>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Emerson Knapp, Jacob Perron
 
 
@@ -3171,14 +3171,14 @@ Iron Irwini 完整变更日志
 `rosidl_typesupport_fastrtps_c <https://github.com/ros2/rosidl_typesupport_fastrtps/tree/iron/rosidl_typesupport_fastrtps_c/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Type Description Nested Support (`#101 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/101>`__)
+* 让类型描述支持嵌套类型 (`#101 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/101>`__)
 * Type hashes on typesupport (rep2011) (`#98 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/98>`__)
 * Expose type hash to typesupport structs (rep2011) (`#95 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/95>`__)
-* Mark benchmark _ as UNUSED. (`#96 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/96>`__)
+* 将基准测试中的 _ 标记为 UNUSED (`#96 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/96>`__)
 * 支持服务内省 (`#92 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/92>`__)
 * 将 rosidl_typesupport_fastrtps 更新到 C++17 (`#94 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/94>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#93 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/93>`__)
-* Replace rosidl_cmake imports with rosidl_pycommon (`#91 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/91>`__)
+* 将 rosidl_cmake 的导入替换为 rosidl_pycommon (`#91 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/91>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Emerson Knapp, Jacob Perron
 
 
@@ -3186,15 +3186,15 @@ Iron Irwini 完整变更日志
 `rosidl_typesupport_fastrtps_cpp <https://github.com/ros2/rosidl_typesupport_fastrtps/tree/iron/rosidl_typesupport_fastrtps_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Type Description Nested Support (`#101 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/101>`__)
+* 让类型描述支持嵌套类型 (`#101 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/101>`__)
 * Type hashes on typesupport (rep2011) (`#98 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/98>`__)
 * Depend on ament_cmake_ros to default SHARED to ON (`#99 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/99>`__)
 * Expose type hash to typesupport structs (rep2011) (`#95 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/95>`__)
-* Mark benchmark _ as UNUSED. (`#96 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/96>`__)
+* 将基准测试中的 _ 标记为 UNUSED (`#96 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/96>`__)
 * 支持服务内省 (`#92 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/92>`__)
 * 将 rosidl_typesupport_fastrtps 更新到 C++17 (`#94 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/94>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#93 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/93>`__)
-* Replace rosidl_cmake imports with rosidl_pycommon (`#91 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/91>`__)
+* 将 rosidl_cmake 的导入替换为 rosidl_pycommon (`#91 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/91>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Emerson Knapp, Jacob Perron, Tyler Weaver
 
 
@@ -3212,13 +3212,13 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
-* Expose type hash on typesupports (rep2011) (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
+* 通过类型支持接口公开类型哈希（REP-2011） (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * 为服务内省生成 service_event 消息 (`#700 <https://github.com/ros2/rosidl/issues/700>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
-* Move rosidl_cmake Python module to a new package rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
+* 将 rosidl_cmake 的 Python 模块移入新包 rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
 * Fix build export dependencies in C introspection package (`#695 <https://github.com/ros2/rosidl/issues/695>`__)
-* Add namespaced ALIAS target to easily consume generated libraries via add_subdirectory (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
+* 添加带命名空间的 ALIAS 目标，方便通过 add_subdirectory 引用生成的库 (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
 * 贡献者： Audrow Nash, Brian, Emerson Knapp, Jacob Perron, Silvio Traversaro
 
 
@@ -3227,13 +3227,13 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为类型描述生成代码并提供类型支持（REP-2011） (`#727 <https://github.com/ros2/rosidl/issues/727>`__)
-* Expose type hash on typesupports (rep2011) (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
+* 通过类型支持接口公开类型哈希（REP-2011） (`#729 <https://github.com/ros2/rosidl/issues/729>`__)
 * 为接口代码生成添加类型哈希（REP-2011） (`#722 <https://github.com/ros2/rosidl/issues/722>`__)
 * Make sure to add the event message to typesupport introspection cpp. (`#724 <https://github.com/ros2/rosidl/issues/724>`__)
 * 为服务内省生成 service_event 消息 (`#700 <https://github.com/ros2/rosidl/issues/700>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#717 <https://github.com/ros2/rosidl/issues/717>`__)
-* Move rosidl_cmake Python module to a new package rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
-* Add namespaced ALIAS target to easily consume generated libraries via add_subdirectory (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
+* 将 rosidl_cmake 的 Python 模块移入新包 rosidl_pycommon (`#696 <https://github.com/ros2/rosidl/issues/696>`__) Deprecate the Python module in rosidl_cmake and move the implementation to the new package rosidl_pycommon.
+* 添加带命名空间的 ALIAS 目标，方便通过 add_subdirectory 引用生成的库 (`#605 <https://github.com/ros2/rosidl/issues/605>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Emerson Knapp, Jacob Perron, Silvio Traversaro
 
 
@@ -3318,7 +3318,7 @@ Iron Irwini 完整变更日志
 `rqt_bag_plugins <https://github.com/ros-visualization/rqt_bag/tree/iron/rqt_bag_plugins/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Changes the use of __slots_\_ for the field and field type getter (`#138 <https://github.com/ros-visualization/rqt_bag/issues/138>`__)
+* 调整字段及字段类型访问器使用 __slots__ 的方式 (`#138 <https://github.com/ros-visualization/rqt_bag/issues/138>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#132 <https://github.com/ros-visualization/rqt_bag/issues/132>`__)
 * 贡献者： Audrow Nash, Eloy Briceno
 
@@ -3385,7 +3385,7 @@ Iron Irwini 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix regression from #87 (`#91 <https://github.com/ros-visualization/rqt_plot/issues/91>`__)
-* Changes the use of __slots_\_ for the field and field type getter (`#87 <https://github.com/ros-visualization/rqt_plot/issues/87>`__)
+* 调整字段及字段类型访问器使用 __slots__ 的方式 (`#87 <https://github.com/ros-visualization/rqt_plot/issues/87>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#83 <https://github.com/ros-visualization/rqt_plot/issues/83>`__)
 * Fix fixed-size Array visualization (`#81 <https://github.com/ros-visualization/rqt_plot/issues/81>`__)
 * 贡献者： Audrow Nash, Eloy Briceno, Jacob Perron, Michael Jeronimo, Yadunund
@@ -3395,7 +3395,7 @@ Iron Irwini 完整变更日志
 `rqt_publisher <https://github.com/ros-visualization/rqt_publisher/tree/iron/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Changes the use of __slots_\_ for the field and field type getter
+* 调整字段及字段类型访问器使用 __slots__ 的方式
 * [rolling] 更新维护者名单（2022-11-07） (`#36 <https://github.com/ros-visualization/rqt_publisher/issues/36>`__)
 * Minor cleanups in rqt_publisher for ROS 2 (`#35 <https://github.com/ros-visualization/rqt_publisher/issues/35>`__)
 * Delete sync to foxy-devel workflow
@@ -3410,7 +3410,7 @@ Iron Irwini 完整变更日志
 `rqt_py_common <https://github.com/ros-visualization/rqt/tree/iron/rqt_py_common/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Changes the use of __slots_\_ for the field and field type getter (`#289 <https://github.com/ros-visualization/rqt/issues/289>`__)
+* 调整字段及字段类型访问器使用 __slots__ 的方式 (`#289 <https://github.com/ros-visualization/rqt/issues/289>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#283 <https://github.com/ros-visualization/rqt/issues/283>`__)
 * 贡献者： Audrow Nash, Dharini Dutia, Eloy Briceno, quarkytale
 
@@ -3434,7 +3434,7 @@ Iron Irwini 完整变更日志
 * 纠正标注错误的 BSD 许可证 (`#66 <https://github.com/ros-visualization/rqt_reconfigure/issues/66>`__)
 * Add support for array types (`#108 <https://github.com/ros-visualization/rqt_reconfigure/issues/108>`__)
 * Fix float slider step size (`#117 <https://github.com/ros-visualization/rqt_reconfigure/issues/117>`__)
-* update maintainer
+* 更新维护者信息
 * Fixed package to run with ros2 run (`#81 <https://github.com/ros-visualization/rqt_reconfigure/issues/81>`__)
 * fix updating range limits (`#108 <https://github.com/ros-visualization/rqt_common_plugins/issues/108>`__)
 * Improvement; "GUI hangs for awhile or completely, when any one of nodes doesn't return any value" (`#81 <https://github.com/ros-visualization/rqt_common_plugins/issues/81>`__)
@@ -3523,7 +3523,7 @@ Iron Irwini 完整变更日志
 * [rolling] 更新维护者名单（2022-11-07） (`#923 <https://github.com/ros2/rviz/issues/923>`__)
 * Remove YAML_CPP_DLL define (`#831 <https://github.com/ros2/rviz/issues/831>`__)
 * Document getTransform() time behavior (`#893 <https://github.com/ros2/rviz/issues/893>`__)
-* Ogre 1.12.10 upgrade (`#878 <https://github.com/ros2/rviz/issues/878>`__)
+* 将 Ogre 升级到 1.12.10 (`#878 <https://github.com/ros2/rviz/issues/878>`__)
 * Add RVIZ_COMMON_PUBLIC macro (`#865 <https://github.com/ros2/rviz/issues/865>`__)
 * Add time jump handler (`#752 <https://github.com/ros2/rviz/issues/752>`__) (`#791 <https://github.com/ros2/rviz/issues/791>`__)
 * Make sure not to dereference a null Renderable pointer. (`#850 <https://github.com/ros2/rviz/issues/850>`__)
@@ -3548,7 +3548,7 @@ Iron Irwini 完整变更日志
 * Set error status when duplicate markers are in the same MarkerArray (`#891 <https://github.com/ros2/rviz/issues/891>`__)
 * Make Axes display use latest transform (`#892 <https://github.com/ros2/rviz/issues/892>`__)
 * Show link names in inertia error message (`#874 <https://github.com/ros2/rviz/issues/874>`__)
-* Ogre 1.12.10 upgrade (`#878 <https://github.com/ros2/rviz/issues/878>`__)
+* 将 Ogre 升级到 1.12.10 (`#878 <https://github.com/ros2/rviz/issues/878>`__)
 * Use make_shared to construct PointCloud2 (`#869 <https://github.com/ros2/rviz/issues/869>`__)
 * Fix include order (`#858 <https://github.com/ros2/rviz/issues/858>`__)
 * 贡献者： AndreasR30, Audrow Nash, Chris Lalancette, David V. Lu!!, Eric, Hunter L. Allen, Jacob Perron, Kenji Brameld, Patrick Roncagliolo, Shane Loretz, Timon Engelke, Xavier BROQUERE, Xenofon Karamanos, methylDragon
@@ -3562,7 +3562,7 @@ Iron Irwini 完整变更日志
 * [rolling] 更新维护者名单（2022-11-07） (`#923 <https://github.com/ros2/rviz/issues/923>`__)
 * Remove broken rviz_ogre_vendor::RenderSystem_GL target (`#920 <https://github.com/ros2/rviz/issues/920>`__)
 * 修复 CMake 3.24 及更高版本的 CMP0135 策略警告 (`#898 <https://github.com/ros2/rviz/issues/898>`__)
-* Ogre 1.12.10 upgrade (`#878 <https://github.com/ros2/rviz/issues/878>`__)
+* 将 Ogre 升级到 1.12.10 (`#878 <https://github.com/ros2/rviz/issues/878>`__)
 * Make resource file paths relative (`#862 <https://github.com/ros2/rviz/issues/862>`__)
 * Use CMAKE_STAGING_PREFIX for staging OGRE installation (`#861 <https://github.com/ros2/rviz/issues/861>`__)
 * 贡献者： Audrow Nash, Cristóbal Arroyo, Kenji Brameld, Scott K Logan, Shane Loretz, Yadu
@@ -3574,7 +3574,7 @@ Iron Irwini 完整变更日志
 
 * [rolling] 更新维护者名单（2022-11-07） (`#923 <https://github.com/ros2/rviz/issues/923>`__)
 * add test to ensure binary STL files from SOLIDWORKS get imported without a warning (`#917 <https://github.com/ros2/rviz/issues/917>`__)
-* Ogre 1.12.10 upgrade (`#878 <https://github.com/ros2/rviz/issues/878>`__)
+* 将 Ogre 升级到 1.12.10 (`#878 <https://github.com/ros2/rviz/issues/878>`__)
 * Stop using glsl150 resources for now. (`#851 <https://github.com/ros2/rviz/issues/851>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Kenji Brameld
 
@@ -3594,7 +3594,7 @@ Iron Irwini 完整变更日志
 
 * 将 rviz 更新到 C++17 (`#939 <https://github.com/ros2/rviz/issues/939>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#923 <https://github.com/ros2/rviz/issues/923>`__)
-* Ogre 1.12.10 upgrade (`#878 <https://github.com/ros2/rviz/issues/878>`__)
+* 将 Ogre 升级到 1.12.10 (`#878 <https://github.com/ros2/rviz/issues/878>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Kenji Brameld
 
 
@@ -3738,7 +3738,7 @@ Iron Irwini 完整变更日志
 `test_cli <https://github.com/ros2/system_tests/tree/iron/test_cli/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update the system tests to C++17. (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
+* 将系统测试更新到 C++17 (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#509 <https://github.com/ros2/system_tests/issues/509>`__)
 * 贡献者： Audrow Nash, Chris Lalancette
 
@@ -3747,7 +3747,7 @@ Iron Irwini 完整变更日志
 `test_cli_remapping <https://github.com/ros2/system_tests/tree/iron/test_cli_remapping/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update the system tests to C++17. (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
+* 将系统测试更新到 C++17 (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#509 <https://github.com/ros2/system_tests/issues/509>`__)
 * 贡献者： Audrow Nash, Chris Lalancette
 
@@ -3756,7 +3756,7 @@ Iron Irwini 完整变更日志
 `test_communication <https://github.com/ros2/system_tests/tree/iron/test_communication/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update the system tests to C++17. (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
+* 将系统测试更新到 C++17 (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#509 <https://github.com/ros2/system_tests/issues/509>`__)
 * Revert "Replace deprecated spin_until_future_complete with spin_until_complete (`#499 <https://github.com/ros2/system_tests/issues/499>`__)" (`#504 <https://github.com/ros2/system_tests/issues/504>`__)
 * Replace deprecated spin_until_future_complete with spin_until_complete (`#499 <https://github.com/ros2/system_tests/issues/499>`__)
@@ -3824,7 +3824,7 @@ Iron Irwini 完整变更日志
 
 * Fix ODR errors with gtest (`#514 <https://github.com/ros2/system_tests/issues/514>`__)
 * Avoid flaky test (`#513 <https://github.com/ros2/system_tests/issues/513>`__)
-* Update the system tests to C++17. (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
+* 将系统测试更新到 C++17 (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#509 <https://github.com/ros2/system_tests/issues/509>`__)
 * Pass rclcpp::QoS to create_service (`#507 <https://github.com/ros2/system_tests/issues/507>`__)
 * Pass rclcpp::QoS to create_client (`#506 <https://github.com/ros2/system_tests/issues/506>`__)
@@ -3839,7 +3839,7 @@ Iron Irwini 完整变更日志
 `test_rclcpp <https://github.com/ros2/system_tests/tree/iron/test_rclcpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update the system tests to C++17. (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
+* 将系统测试更新到 C++17 (`#510 <https://github.com/ros2/system_tests/issues/510>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#509 <https://github.com/ros2/system_tests/issues/509>`__)
 * Pass rclcpp::QoS to create_service (`#507 <https://github.com/ros2/system_tests/issues/507>`__)
 * Pass rclcpp::QoS to create_client (`#506 <https://github.com/ros2/system_tests/issues/506>`__)
@@ -3888,7 +3888,7 @@ Iron Irwini 完整变更日志
 `test_tracetools <https://github.com/ros2/ros2_tracing/tree/iron/test_tracetools/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Disable tracing on Android (`#72 <https://github.com/ros2/ros2_tracing/issues/72>`__)
+* 在 Android 上禁用跟踪 (`#72 <https://github.com/ros2/ros2_tracing/issues/72>`__)
 * Add intra-process tracepoints (`#30 <https://github.com/ros2/ros2_tracing/issues/30>`__)
 * Allow requiring minimum lttng package version for is_lttng_installed (`#59 <https://github.com/ros2/ros2_tracing/issues/59>`__)
 * Disable tracing on macOS (`#53 <https://github.com/ros2/ros2_tracing/issues/53>`__)
@@ -3902,7 +3902,7 @@ Iron Irwini 完整变更日志
 `test_tracetools_launch <https://github.com/ros2/ros2_tracing/tree/iron/test_tracetools_launch/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Error out if trace already exists unless 'append' option is used (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
+* 跟踪记录已存在时报告错误，除非启用 append 选项 (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
 * Make subbuffer size configurable with Trace action (`#51 <https://github.com/ros2/ros2_tracing/issues/51>`__)
 * Allow requiring minimum lttng package version for is_lttng_installed (`#59 <https://github.com/ros2/ros2_tracing/issues/59>`__)
 * 支持使用 rosdoc2 为 ament_python 功能包生成文档 (`#50 <https://github.com/ros2/ros2_tracing/issues/50>`__)
@@ -3947,7 +3947,7 @@ Iron Irwini 完整变更日志
 
 * 将 geometry2 更新到 C++17 (`#584 <https://github.com/ros2/geometry2/issues/584>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* Use orocos_kdl_vendor and orocos-kdl target (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
+* 使用 orocos_kdl_vendor 和 orocos-kdl 目标 (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Scott K Logan
 
 
@@ -3959,7 +3959,7 @@ Iron Irwini 完整变更日志
 * 将演示程序更新到 C++17 (`#578 <https://github.com/ros2/geometry2/issues/578>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
 * Add torque due to force offset (`#538 <https://github.com/ros2/geometry2/issues/538>`__)
-* Use orocos_kdl_vendor and orocos-kdl target (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
+* 使用 orocos_kdl_vendor 和 orocos-kdl 目标 (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Paul Gesel, Scott K Logan, Tony Najjar
 
 
@@ -3969,7 +3969,7 @@ Iron Irwini 完整变更日志
 
 * 将演示程序更新到 C++17 (`#578 <https://github.com/ros2/geometry2/issues/578>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* Use orocos_kdl_vendor and orocos-kdl target (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
+* 使用 orocos_kdl_vendor 和 orocos-kdl 目标 (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Scott K Logan
 
 
@@ -3979,7 +3979,7 @@ Iron Irwini 完整变更日志
 
 * 将 geometry2 更新到 C++17 (`#584 <https://github.com/ros2/geometry2/issues/584>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* Remove action_msgs dependency (`#547 <https://github.com/ros2/geometry2/issues/547>`__)
+* 移除对 action_msgs 的依赖 (`#547 <https://github.com/ros2/geometry2/issues/547>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Jacob Perron
 
 
@@ -4065,7 +4065,7 @@ Iron Irwini 完整变更日志
 `topic_monitor <https://github.com/ros2/demos/tree/iron/topic_monitor/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* update launch file name format to match documentation (`#588 <https://github.com/ros2/demos/issues/588>`__)
+* 调整 launch 文件命名格式，使其与文档一致 (`#588 <https://github.com/ros2/demos/issues/588>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#589 <https://github.com/ros2/demos/issues/589>`__)
 * 贡献者： Audrow Nash, Patrick Wspanialy
 
@@ -4083,7 +4083,7 @@ Iron Irwini 完整变更日志
 `tracetools <https://github.com/ros2/ros2_tracing/tree/iron/tracetools/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Disable tracing on Android (`#72 <https://github.com/ros2/ros2_tracing/issues/72>`__)
+* 在 Android 上禁用跟踪 (`#72 <https://github.com/ros2/ros2_tracing/issues/72>`__)
 * Add intra-process tracepoints (`#30 <https://github.com/ros2/ros2_tracing/issues/30>`__)
 * Improve tracetools rosdoc2/doxygen output (`#57 <https://github.com/ros2/ros2_tracing/issues/57>`__)
 * Update README and other documentation (`#55 <https://github.com/ros2/ros2_tracing/issues/55>`__)
@@ -4101,7 +4101,7 @@ Iron Irwini 完整变更日志
 `tracetools_launch <https://github.com/ros2/ros2_tracing/tree/iron/tracetools_launch/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Error out if trace already exists unless 'append' option is used (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
+* 跟踪记录已存在时报告错误，除非启用 append 选项 (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
 * Improve 'ros2 trace' command error handling & add end-to-end tests (`#54 <https://github.com/ros2/ros2_tracing/issues/54>`__)
 * Make subbuffer size configurable with Trace action (`#51 <https://github.com/ros2/ros2_tracing/issues/51>`__)
 * 支持使用 rosdoc2 为 ament_python 功能包生成文档 (`#50 <https://github.com/ros2/ros2_tracing/issues/50>`__)
@@ -4113,7 +4113,7 @@ Iron Irwini 完整变更日志
 `tracetools_trace <https://github.com/ros2/ros2_tracing/tree/iron/tracetools_trace/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Error out if trace already exists unless 'append' option is used (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
+* 跟踪记录已存在时报告错误，除非启用 append 选项 (`#58 <https://github.com/ros2/ros2_tracing/issues/58>`__)
 * Improve 'ros2 trace' command error handling & add end-to-end tests (`#54 <https://github.com/ros2/ros2_tracing/issues/54>`__)
 * Make subbuffer size configurable with Trace action (`#51 <https://github.com/ros2/ros2_tracing/issues/51>`__)
 * Add intra-process tracepoints (`#30 <https://github.com/ros2/ros2_tracing/issues/30>`__)
@@ -4174,7 +4174,7 @@ Iron Irwini 完整变更日志
 * [rolling] 更新维护者名单（2022-11-07） (`#35 <https://github.com/ros2/urdf/issues/35>`__)
 * [urdf] package.xml: add missing exec_depend to urdf_parser_plugin (`#34 <https://github.com/ros2/urdf/issues/34>`__)
 * Provide copy and move constructors for ``model`` (`#33 <https://github.com/ros2/urdf/issues/33>`__)
-* Add linter tests and fix errors (`#30 <https://github.com/ros2/urdf/issues/30>`__)
+* 添加代码检查测试并修复错误（`#30 <https://github.com/ros2/urdf/issues/30>`__）
 * fix `#30 <https://github.com/ros/robot_model/issues/30>`__
 * 贡献者： Audrow Nash, Daniel Reuter, Tobias Neumann
 

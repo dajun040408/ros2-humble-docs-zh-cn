@@ -11,12 +11,12 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#122 <https://github.com/ros2/rcl_interfaces/issues/122>`__)
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Michel Hidalgo, Stephen Brawner, brawner, shonigmann
 
 
@@ -24,9 +24,9 @@ Galactic Geochelone 完整变更日志
 `action_tutorials_cpp <https://github.com/ros2/demos/tree/galactic/action_tutorials/action_tutorials_cpp/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update logging macros (`#476 <https://github.com/ros2/demos/issues/476>`__)
+* 更新日志宏 (`#476 <https://github.com/ros2/demos/issues/476>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
-* Update goal response callback signature (`#463 <https://github.com/ros2/demos/issues/463>`__)
+* 更新目标响应回调的函数签名 (`#463 <https://github.com/ros2/demos/issues/463>`__)
 * 贡献者： Audrow Nash, Jacob Perron, Michael Jeronimo
 
 
@@ -533,7 +533,7 @@ Galactic Geochelone 完整变更日志
 * Remove Claire as the maintainer. (`#71 <https://github.com/ament/ament_index/issues/71>`__)
 * Change links from index.ros.org -> docs.ros.org (`#70 <https://github.com/ament/ament_index/issues/70>`__)
 * 将 Audrow 加入维护者名单 (`#68 <https://github.com/ament/ament_index/issues/68>`__)
-* update maintainers (`#67 <https://github.com/ament/ament_index/issues/67>`__)
+* 更新维护者名单 (`#67 <https://github.com/ament/ament_index/issues/67>`__)
 * Update QD to Quality Level 1 (`#66 <https://github.com/ament/ament_index/issues/66>`__)
 * add rational why ament_index pkgs don't have explicit performance tests (`#65 <https://github.com/ament/ament_index/issues/65>`__)
 * Fixed Doxygen warnings (`#63 <https://github.com/ament/ament_index/issues/63>`__)
@@ -551,7 +551,7 @@ Galactic Geochelone 完整变更日志
 * Remove Claire as the maintainer. (`#71 <https://github.com/ament/ament_index/issues/71>`__)
 * Change links from index.ros.org -> docs.ros.org (`#70 <https://github.com/ament/ament_index/issues/70>`__)
 * 将 Audrow 加入维护者名单 (`#68 <https://github.com/ament/ament_index/issues/68>`__)
-* update maintainers (`#67 <https://github.com/ament/ament_index/issues/67>`__)
+* 更新维护者名单 (`#67 <https://github.com/ament/ament_index/issues/67>`__)
 * add rational why ament_index pkgs don't have explicit performance tests (`#65 <https://github.com/ament/ament_index/issues/65>`__)
 * Remove the Quality Level from the README.md. (`#62 <https://github.com/ament/ament_index/issues/62>`__)
 * Fix document link (`#61 <https://github.com/ament/ament_index/issues/61>`__)
@@ -635,7 +635,7 @@ Galactic Geochelone 完整变更日志
 * Support Python 3.8-provided importlib.metadata (`#124 <https://github.com/ament/ament_package/issues/124>`__)
 * Declare missing dependency on python3-importlib-resources (`#123 <https://github.com/ament/ament_package/issues/123>`__)
 * make AMENT_TRACE_SETUP_FILES output sourceable (`#120 <https://github.com/ament/ament_package/issues/120>`__)
-* update maintainers
+* 更新维护者名单
 * Switch ament_package to using importlib. (`#118 <https://github.com/ament/ament_package/issues/118>`__)
 * 添加 pytest.ini，消除本地测试中的警告 (`#117 <https://github.com/ament/ament_package/issues/117>`__)
 * add configure-time flag to skip parent_prefix_path (`#115 <https://github.com/ament/ament_package/issues/115>`__)
@@ -731,13 +731,13 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#122 <https://github.com/ros2/rcl_interfaces/issues/122>`__)
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * Document that Time and Duration are explictly ROS Time (`#103 <https://github.com/ros2/rcl_interfaces/issues/103>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Michel Hidalgo, Stephen Brawner, Tully Foote, brawner, shonigmann
 
 
@@ -753,7 +753,7 @@ Galactic Geochelone 完整变更日志
 * Use Boost_LIBRARIES instead of Boost_PYTHON_LIBRARY This was causing issues when building with python3 since then ``Boost_PYTHON_LIBRARY`` is not set, instead cmake sets ``Boost_PYTHON3_LIBRARY``. So instead of adding each library separately, using ``Boost_LIBRARIES`` seems to be better. For reference, from the cmake docs: ``` Boost_LIBRARIES        - Boost component libraries to be linked Boost\_<C>_LIBRARY      - Libraries to link for component <C> ```
 * Properly detect Boost Python 2 or 3 This fixes `#59 <https://github.com/ros-perception/image_common/issues/59>`__
 * 1.11.11
-* update changelogs
+* 更新变更日志
 * Add install target for python wrapper library
 * Only link against needed Boost libraries 9829b02 introduced a python dependency into find_package(Boost..) which results in ${Boost_LIBRARIES} containing boost_python and such a dependency to libpython at link time. With this patch we only link against the needed libraries.
 * Add python wrapper for readCalibration. Reads .ini or .yaml calibration file and returns camera name and sensor_msgs/cameraInfo.
@@ -788,7 +788,7 @@ Galactic Geochelone 完整变更日志
 * Add a dependency between the test and the test executable
 * Add camera_calibration_parsers dependency to camera_info_manager
 * 1.11.11
-* update changelogs
+* 更新变更日志
 * Return empty CameraInfo when !ros::ok()
 * Return empty CameraInfo when !ros::ok()
 * fix compilation on Fedora, fixes `#42 <https://github.com/ros-perception/image_common/issues/42>`__
@@ -873,12 +873,12 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#122 <https://github.com/ros2/rcl_interfaces/issues/122>`__)
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Michel Hidalgo, Stephen Brawner, brawner, shonigmann
 
 
@@ -908,7 +908,7 @@ Galactic Geochelone 完整变更日志
 * Add a demo for the new ParameterEventHandler class (`#486 <https://github.com/ros2/demos/issues/486>`__)
 * Filter qos overrides in paramter events demos (`#491 <https://github.com/ros2/demos/issues/491>`__)
 * Update code now that parameter types are static by default (`#487 <https://github.com/ros2/demos/issues/487>`__)
-* Update logging macros (`#476 <https://github.com/ros2/demos/issues/476>`__)
+* 更新日志宏 (`#476 <https://github.com/ros2/demos/issues/476>`__)
 * Make sure to wait for the service before declaring events. (`#473 <https://github.com/ros2/demos/issues/473>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Ivan Santiago Paunovic, Michael Jeronimo, William Woodall
@@ -928,7 +928,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 在 setup.cfg 中使用下划线替换连字符 (`#502 <https://github.com/ros2/demos/issues/502>`__)
-* Update deprecated qos policy value names (`#468 <https://github.com/ros2/demos/issues/468>`__)
+* 更新已弃用的 QoS 策略值名称 (`#468 <https://github.com/ros2/demos/issues/468>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
 * 贡献者： Ivan Santiago Paunovic, Michael Jeronimo
 
@@ -985,7 +985,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Change links from index.ros.org -> docs.ros.org. (`#13 <https://github.com/ros2/example_interfaces/issues/13>`__)
-* Update maintainer. (`#12 <https://github.com/ros2/example_interfaces/issues/12>`__)
+* 更新维护者信息 (`#12 <https://github.com/ros2/example_interfaces/issues/12>`__)
 * 贡献者： Chris Lalancette, Jacob Perron
 
 
@@ -1004,8 +1004,8 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新维护者名单 (`#292 <https://github.com/ros2/examples/issues/292>`__)
-* Update goal response callback signature (`#291 <https://github.com/ros2/examples/issues/291>`__)
-* Make sure to include what you use in all examples. (`#284 <https://github.com/ros2/examples/issues/284>`__)
+* 更新目标响应回调的函数签名 (`#291 <https://github.com/ros2/examples/issues/291>`__)
+* 在所有示例中显式包含使用的头文件 (`#284 <https://github.com/ros2/examples/issues/284>`__)
 * 添加通用静态检查工具 (`#265 <https://github.com/ros2/examples/issues/265>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Jacob Perron, Shane Loretz
 
@@ -1015,7 +1015,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新维护者名单 (`#292 <https://github.com/ros2/examples/issues/292>`__)
-* Make sure to include what you use in all examples. (`#284 <https://github.com/ros2/examples/issues/284>`__)
+* 在所有示例中显式包含使用的头文件 (`#284 <https://github.com/ros2/examples/issues/284>`__)
 * 添加通用静态检查工具 (`#265 <https://github.com/ros2/examples/issues/265>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Shane Loretz
 
@@ -1025,7 +1025,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新维护者名单 (`#292 <https://github.com/ros2/examples/issues/292>`__)
-* Make sure to include what you use in all examples. (`#284 <https://github.com/ros2/examples/issues/284>`__)
+* 在所有示例中显式包含使用的头文件 (`#284 <https://github.com/ros2/examples/issues/284>`__)
 * 添加通用静态检查工具 (`#265 <https://github.com/ros2/examples/issues/265>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Shane Loretz
 
@@ -1045,7 +1045,7 @@ Galactic Geochelone 完整变更日志
 
 * 支持独立网络流 (`#296 <https://github.com/ros2/examples/issues/296>`__)
 * 更新维护者名单 (`#292 <https://github.com/ros2/examples/issues/292>`__)
-* Make sure to include what you use in all examples. (`#284 <https://github.com/ros2/examples/issues/284>`__)
+* 在所有示例中显式包含使用的头文件 (`#284 <https://github.com/ros2/examples/issues/284>`__)
 * 添加通用静态检查工具 (`#265 <https://github.com/ros2/examples/issues/265>`__)
 * 贡献者： Alejandro Hernández Cordero, Ananya Muddukrishna, Chris Lalancette, Shane Loretz
 
@@ -1055,7 +1055,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新维护者名单 (`#292 <https://github.com/ros2/examples/issues/292>`__)
-* Make sure to include what you use in all examples. (`#284 <https://github.com/ros2/examples/issues/284>`__)
+* 在所有示例中显式包含使用的头文件 (`#284 <https://github.com/ros2/examples/issues/284>`__)
 * 添加通用静态检查工具 (`#265 <https://github.com/ros2/examples/issues/265>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Shane Loretz
 
@@ -1066,7 +1066,7 @@ Galactic Geochelone 完整变更日志
 
 * 支持独立网络流 (`#296 <https://github.com/ros2/examples/issues/296>`__)
 * 更新维护者名单 (`#292 <https://github.com/ros2/examples/issues/292>`__)
-* Make sure to include what you use in all examples. (`#284 <https://github.com/ros2/examples/issues/284>`__)
+* 在所有示例中显式包含使用的头文件 (`#284 <https://github.com/ros2/examples/issues/284>`__)
 * Remove a TODO in the not_composable demo. (`#285 <https://github.com/ros2/examples/issues/285>`__)
 * Add Topic Statistics Example (`#281 <https://github.com/ros2/examples/issues/281>`__)
 * 添加通用静态检查工具 (`#265 <https://github.com/ros2/examples/issues/265>`__)
@@ -1182,7 +1182,7 @@ Galactic Geochelone 完整变更日志
 `examples_tf2_py <https://github.com/ros2/geometry2/tree/galactic/examples_tf2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Use underscores instead of dashes in setup.cfg. (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
+* 在 setup.cfg 中使用下划线替换连字符 (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 添加 pytest.ini，消除本地测试中的警告 (`#276 <https://github.com/ros2/geometry2/issues/276>`__)
 * 将 tf2_ros 拆分为 tf2_ros 和 tf2_ros_py (`#210 <https://github.com/ros2/geometry2/issues/210>`__)
@@ -1228,15 +1228,15 @@ Galactic Geochelone 完整变更日志
 `google_benchmark_vendor <https://github.com/ament/google_benchmark_vendor/tree/main/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Shrink the size of the tz_offset variable. (`#13 <https://github.com/ament/google_benchmark_vendor/issues/13>`__)
-* Update the patching to work on Windows without admin. (`#11 <https://github.com/ament/google_benchmark_vendor/issues/11>`__)
-* Always preserve source permissions in vendor packages. (`#12 <https://github.com/ament/google_benchmark_vendor/issues/12>`__)
+* 缩小 tz_offset 变量的大小（`#13 <https://github.com/ament/google_benchmark_vendor/issues/13>`__）
+* 更新补丁应用方式，使其在 Windows 上无需管理员权限即可工作（`#11 <https://github.com/ament/google_benchmark_vendor/issues/11>`__）
+* 让外部依赖包始终保留源文件权限 (`#12 <https://github.com/ament/google_benchmark_vendor/issues/12>`__)
 * 更新功能包维护者名单 (`#10 <https://github.com/ament/google_benchmark_vendor/issues/10>`__)
-* Upgrade google benchmark from v1.5.1 to v1.5.2 to include QNX patch. (`#9 <https://github.com/ament/google_benchmark_vendor/issues/9>`__)
-* Set the SOVERSION on benchmark libraries. (`#8 <https://github.com/ament/google_benchmark_vendor/issues/8>`__)
-* Set minimum criteria for system package. (`#3 <https://github.com/ament/google_benchmark_vendor/issues/3>`__)
-* Work around warnings building Google Benchmark w/Clang. (`#2 <https://github.com/ament/google_benchmark_vendor/issues/2>`__)
-* Initial google_benchmark_vendor package. (`#1 <https://github.com/ament/google_benchmark_vendor/issues/1>`__)
+* 将 google benchmark 从 v1.5.1 升级到 v1.5.2，以包含 QNX 补丁（`#9 <https://github.com/ament/google_benchmark_vendor/issues/9>`__）
+* 为 benchmark 库设置 SOVERSION（`#8 <https://github.com/ament/google_benchmark_vendor/issues/8>`__）
+* 为系统软件包设置最低标准（`#3 <https://github.com/ament/google_benchmark_vendor/issues/3>`__）
+* 规避使用 Clang 构建 Google Benchmark 时产生的警告（`#2 <https://github.com/ament/google_benchmark_vendor/issues/2>`__）
+* 初始 google_benchmark_vendor 功能包（`#1 <https://github.com/ament/google_benchmark_vendor/issues/1>`__）
 * Initial commit.
 * 贡献者： Ahmed Sobhy, Chris Lalancette, Michel Hidalgo, Scott K Logan
 
@@ -1247,7 +1247,7 @@ Galactic Geochelone 完整变更日志
 
 * [ros2] image_common metapackage (`#129 <https://github.com/ros-perception/image_common/issues/129>`__)
 * 1.11.11
-* update changelogs
+* 更新变更日志
 * add Jack as maintainer
 * comply to REP 0127
 * add missing description
@@ -1289,7 +1289,7 @@ Galactic Geochelone 完整变更日志
 * image_transport/tutorial: Add dependency on generated msg Without this, build fails on Kinetic because ResizedImage.h has not been generated yet.
 * image_transport/tutorial: Add missing catkin_INCLUDE_DIRS Without this, compilation files on Kinetic because ros.h cannot be found.
 * 1.11.11
-* update changelogs
+* 更新变更日志
 * fix linkage in tutorials
 * Use $catkin_EXPORTED_TARGETS
 * image_transport: fix CameraSubscriber shutdown (circular shared_ptr ref) CameraSubscriber uses a private boost::shared_ptr to share an impl object between copied instances. In CameraSubscriber::CameraSubscriber(), it handed this shared_ptr to boost::bind() and saved the created wall timer in the impl object, thus creating a circular reference. The impl object was therefore never freed. Fix that by passing a plain pointer to boost::bind().
@@ -1358,7 +1358,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Use rclcpp::Duration::from_seconds (`#72 <https://github.com/ros-perception/laser_geometry/issues/72>`__)
-* update maintainers
+* 更新维护者名单
 * increase test timeout
 * 贡献者： Dirk Thomas, Ivan Santiago Paunovic, Jonathan Binney, Mabel Zhang
 
@@ -1380,7 +1380,7 @@ Galactic Geochelone 完整变更日志
 * Add frontend support for LogInfo action (`#467 <https://github.com/ros2/launch/issues/467>`__)
 * Validate unparsed attributes and subentities in launch_xml and launch_yaml (`#468 <https://github.com/ros2/launch/issues/468>`__)
 * Fix bug in launch.actions.TimerAction.parse() (`#470 <https://github.com/ros2/launch/issues/470>`__)
-* Allow configuring logging directory through environment variables (`#460 <https://github.com/ros2/launch/issues/460>`__)
+* 支持通过环境变量设置日志目录 (`#460 <https://github.com/ros2/launch/issues/460>`__)
 * 更新功能包维护者名单 (`#465 <https://github.com/ros2/launch/issues/465>`__)
 * Expose Timer action in launch xml (`#462 <https://github.com/ros2/launch/issues/462>`__)
 * Fix dollar symbols in substitution grammar (`#461 <https://github.com/ros2/launch/issues/461>`__)
@@ -1567,12 +1567,12 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#122 <https://github.com/ros2/rcl_interfaces/issues/122>`__)
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Michel Hidalgo, Stephen Brawner, brawner, shonigmann
 
 
@@ -1580,7 +1580,7 @@ Galactic Geochelone 完整变更日志
 `logging_demo <https://github.com/ros2/demos/tree/galactic/logging_demo/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update logging macros (`#476 <https://github.com/ros2/demos/issues/476>`__)
+* 更新日志宏 (`#476 <https://github.com/ros2/demos/issues/476>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
 * 贡献者： Audrow Nash, Michael Jeronimo
 
@@ -1589,7 +1589,7 @@ Galactic Geochelone 完整变更日志
 `map_msgs <https://github.com/ros-planning/navigation_msgs/tree/galactic/map_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* update maintainers
+* 更新维护者名单
 * 贡献者： Mabel Zhang, Steve Macenski
 
 
@@ -1810,7 +1810,7 @@ Galactic Geochelone 完整变更日志
 
 * 在 setup.cfg 中使用下划线替换连字符 (`#502 <https://github.com/ros2/demos/issues/502>`__)
 * QoS overrides demo in python (`#479 <https://github.com/ros2/demos/issues/479>`__)
-* Update deprecated qos policy value names (`#468 <https://github.com/ros2/demos/issues/468>`__)
+* 更新已弃用的 QoS 策略值名称 (`#468 <https://github.com/ros2/demos/issues/468>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
 * Add rclpy message lost status event demo (`#457 <https://github.com/ros2/demos/issues/457>`__)
 * 贡献者： Ivan Santiago Paunovic, Michael Jeronimo
@@ -1844,7 +1844,7 @@ Galactic Geochelone 完整变更日志
 * 更新质量声明，将质量等级调整为 1 级 (`#866 <https://github.com/ros2/rcl/issues/866>`__)
 * Address clang static analysis issues (`#865 <https://github.com/ros2/rcl/issues/865>`__)
 * Fix flaky test_info_by_topic (`#859 <https://github.com/ros2/rcl/issues/859>`__)
-* Update QL (`#858 <https://github.com/ros2/rcl/issues/858>`__)
+* 更新质量等级 (`#858 <https://github.com/ros2/rcl/issues/858>`__)
 * Refactor for removing unnecessary source code (`#857 <https://github.com/ros2/rcl/issues/857>`__)
 * Clarify storing of current_time (`#850 <https://github.com/ros2/rcl/issues/850>`__)
 * Make tests in test_graph.cpp more reliable (`#854 <https://github.com/ros2/rcl/issues/854>`__)
@@ -1914,7 +1914,7 @@ Galactic Geochelone 完整变更日志
 * Add coverage tests (`#703 <https://github.com/ros2/rcl/issues/703>`__)
 * Add bad arguments tests for coverage (`#698 <https://github.com/ros2/rcl/issues/698>`__)
 * Remove unused internal prototypes (`#699 <https://github.com/ros2/rcl/issues/699>`__)
-* Update quality declaration and coverage (`#674 <https://github.com/ros2/rcl/issues/674>`__)
+* 更新质量声明和覆盖率信息 (`#674 <https://github.com/ros2/rcl/issues/674>`__)
 * Add setter and getter for domain_id in rcl_init_options_t (`#678 <https://github.com/ros2/rcl/issues/678>`__)
 * Remove unused pytest dependency from rcl. (`#695 <https://github.com/ros2/rcl/issues/695>`__)
 * Fix link to latest API docs (`#692 <https://github.com/ros2/rcl/issues/692>`__)
@@ -1948,7 +1948,7 @@ Galactic Geochelone 完整变更日志
 * Avoid setting error message twice. (`#887 <https://github.com/ros2/rcl/issues/887>`__)
 * Address various clang static analysis fixes (`#864 <https://github.com/ros2/rcl/issues/864>`__)
 * 更新质量声明，将质量等级调整为 1 级 (`#866 <https://github.com/ros2/rcl/issues/866>`__)
-* Update QL (`#858 <https://github.com/ros2/rcl/issues/858>`__)
+* 更新质量等级 (`#858 <https://github.com/ros2/rcl/issues/858>`__)
 * Make sure to always check return values (`#840 <https://github.com/ros2/rcl/issues/840>`__)
 * Update deprecated gtest macros (`#818 <https://github.com/ros2/rcl/issues/818>`__)
 * Make sure to check the return value of rcl APIs. (`#838 <https://github.com/ros2/rcl/issues/838>`__)
@@ -1959,7 +1959,7 @@ Galactic Geochelone 完整变更日志
 * Change some EXPECT_EQ to ASSERT_EQ in test_action_server. (`#759 <https://github.com/ros2/rcl/issues/759>`__)
 * 消除 Doxygen 警告 (`#712 <https://github.com/ros2/rcl/issues/712>`__)
 * Address issue 716 by zero initializing pointers and freeing memory (`#717 <https://github.com/ros2/rcl/issues/717>`__)
-* Update quality declaration and coverage (`#674 <https://github.com/ros2/rcl/issues/674>`__)
+* 更新质量声明和覆盖率信息 (`#674 <https://github.com/ros2/rcl/issues/674>`__)
 * Fixed doxygen warnings (`#677 <https://github.com/ros2/rcl/issues/677>`__)
 * 贡献者： Alejandro Hernández Cordero, Andrea Sorbini, Audrow Nash, Chen Lihui, Chris Lalancette, Ivan Santiago Paunovic, Shane Loretz, Stephen Brawner, brawner, shonigmann
 
@@ -1969,13 +1969,13 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#122 <https://github.com/ros2/rcl_interfaces/issues/122>`__)
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
 * Add field to the parameter description to specify dynamic/static typing. (`#118 <https://github.com/ros2/rcl_interfaces/issues/118>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Ivan Santiago Paunovic, Michel Hidalgo, Stephen Brawner, brawner, shonigmann
 
 
@@ -1986,7 +1986,7 @@ Galactic Geochelone 完整变更日志
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#909 <https://github.com/ros2/rcl/issues/909>`__)
 * make rcl_lifecycle_com_interface optional in lifecycle nodes (`#882 <https://github.com/ros2/rcl/issues/882>`__)
 * 更新质量声明，将质量等级调整为 1 级 (`#866 <https://github.com/ros2/rcl/issues/866>`__)
-* Update QL (`#858 <https://github.com/ros2/rcl/issues/858>`__)
+* 更新质量等级 (`#858 <https://github.com/ros2/rcl/issues/858>`__)
 * Make sure to always check return values (`#840 <https://github.com/ros2/rcl/issues/840>`__)
 * Update tracetools QL and add to rcl_lifecycle's QD (`#845 <https://github.com/ros2/rcl/issues/845>`__)
 * Add compiler warnings (`#830 <https://github.com/ros2/rcl/issues/830>`__)
@@ -2000,7 +2000,7 @@ Galactic Geochelone 完整变更日志
 * Set transition_map->states/transition size to 0 on fini (`#729 <https://github.com/ros2/rcl/issues/729>`__)
 * Topic fix rcl lifecycle test issue (`#715 <https://github.com/ros2/rcl/issues/715>`__)
 * 消除 Doxygen 警告 (`#712 <https://github.com/ros2/rcl/issues/712>`__)
-* Update quality declaration and coverage (`#674 <https://github.com/ros2/rcl/issues/674>`__)
+* 更新质量声明和覆盖率信息 (`#674 <https://github.com/ros2/rcl/issues/674>`__)
 * 贡献者： Alejandro Hernández Cordero, Audrow Nash, Barry Xu, Chris Lalancette, Christophe Bedard, Ivan Santiago Paunovic, Karsten Knese, Lei Liu, Stephen Brawner, brawner, shonigmann
 
 
@@ -2010,8 +2010,8 @@ Galactic Geochelone 完整变更日志
 
 * 更新质量声明，将质量等级调整为 1 级 (`#66 <https://github.com/ros2/rcl_logging/issues/66>`__)
 * Use rcutils_expand_user in rcl_logging_get_logging_directory (`#59 <https://github.com/ros2/rcl_logging/issues/59>`__)
-* Allow configuring logging directory through environment variables (`#53 <https://github.com/ros2/rcl_logging/issues/53>`__)
-* Update the maintainers. (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
+* 支持通过环境变量设置日志目录 (`#53 <https://github.com/ros2/rcl_logging/issues/53>`__)
+* 更新维护者名单 (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
 * Add new package with rcl logging interface (`#41 <https://github.com/ros2/rcl_logging/issues/41>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, Stephen Brawner
 
@@ -2020,8 +2020,8 @@ Galactic Geochelone 完整变更日志
 `rcl_logging_log4cxx <https://github.com/ros2/rcl_logging/tree/galactic/rcl_logging_log4cxx/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Allow configuring logging directory through environment variables (`#53 <https://github.com/ros2/rcl_logging/issues/53>`__)
-* Update the maintainers. (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
+* 支持通过环境变量设置日志目录 (`#53 <https://github.com/ros2/rcl_logging/issues/53>`__)
+* 更新维护者名单 (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
 * Remove unused pytest dependency. (`#43 <https://github.com/ros2/rcl_logging/issues/43>`__)
 * Use new package with rcl logging interface (`#41 <https://github.com/ros2/rcl_logging/issues/41>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard
@@ -2032,7 +2032,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Make internal dependencies private (`#60 <https://github.com/ros2/rcl_logging/issues/60>`__)
-* Update the maintainers. (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
+* 更新维护者名单 (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
 * Remove unused pytest dependency. (`#43 <https://github.com/ros2/rcl_logging/issues/43>`__)
 * Use new package with rcl logging interface (`#41 <https://github.com/ros2/rcl_logging/issues/41>`__)
 * 贡献者： Chris Lalancette, Shane Loretz
@@ -2051,8 +2051,8 @@ Galactic Geochelone 完整变更日志
 * Updated spdlog QL in QD
 * Make internal dependencies private (`#60 <https://github.com/ros2/rcl_logging/issues/60>`__)
 * [rcl_logging_spdlog] Add warnings (`#54 <https://github.com/ros2/rcl_logging/issues/54>`__)
-* Allow configuring logging directory through environment variables (`#53 <https://github.com/ros2/rcl_logging/issues/53>`__)
-* Update the maintainers. (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
+* 支持通过环境变量设置日志目录 (`#53 <https://github.com/ros2/rcl_logging/issues/53>`__)
+* 更新维护者名单 (`#55 <https://github.com/ros2/rcl_logging/issues/55>`__)
 * Added benchmark test to rcl_logging_spdlog (`#52 <https://github.com/ros2/rcl_logging/issues/52>`__)
 * Used current_path() function from rcpputils (`#51 <https://github.com/ros2/rcl_logging/issues/51>`__)
 * Add fault injection unittest to increase coverage (`#49 <https://github.com/ros2/rcl_logging/issues/49>`__)
@@ -2073,7 +2073,7 @@ Galactic Geochelone 完整变更日志
 * Enable compiler warnings (`#831 <https://github.com/ros2/rcl/issues/831>`__)
 * 更新质量声明，将质量等级调整为 1 级 (`#866 <https://github.com/ros2/rcl/issues/866>`__)
 * Rearrange test logic to avoid reference to null (`#862 <https://github.com/ros2/rcl/issues/862>`__)
-* Update QL (`#858 <https://github.com/ros2/rcl/issues/858>`__)
+* 更新质量等级 (`#858 <https://github.com/ros2/rcl/issues/858>`__)
 * Make sure to initialize the end_mark for yaml_event_t (`#849 <https://github.com/ros2/rcl/issues/849>`__)
 * Check for valid node names in parameters files (`#809 <https://github.com/ros2/rcl/issues/809>`__)
 * 更新维护者名单 (`#825 <https://github.com/ros2/rcl/issues/825>`__)
@@ -2094,7 +2094,7 @@ Galactic Geochelone 完整变更日志
 * Set yaml_variant values to NULL on finalization (`#765 <https://github.com/ros2/rcl/issues/765>`__)
 * Remove debugging statements. (`#755 <https://github.com/ros2/rcl/issues/755>`__)
 * 消除 Doxygen 警告 (`#712 <https://github.com/ros2/rcl/issues/712>`__)
-* Update quality declaration and coverage (`#674 <https://github.com/ros2/rcl/issues/674>`__)
+* 更新质量声明和覆盖率信息 (`#674 <https://github.com/ros2/rcl/issues/674>`__)
 * 贡献者： Alejandro Hernández Cordero, Audrow Nash, Chen Lihui, Chris Lalancette, Ivan Santiago Paunovic, Michel Hidalgo, Scott K Logan, Stephen Brawner, brawner, shonigmann, tomoya
 
 
@@ -2190,7 +2190,7 @@ Galactic Geochelone 完整变更日志
 * Add benchmarks for node parameters interface (`#1444 <https://github.com/ros2/rclcpp/issues/1444>`__)
 * Remove allocation from executor::remove_node() (`#1448 <https://github.com/ros2/rclcpp/issues/1448>`__)
 * Fix test crashes on CentOS 7 (`#1449 <https://github.com/ros2/rclcpp/issues/1449>`__)
-* Bump rclcpp packages to Quality Level 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
+* 将 rclcpp 各包提升至质量等级 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
 * Added executor benchmark tests (`#1413 <https://github.com/ros2/rclcpp/issues/1413>`__)
 * Add fully-qualified namespace to WeakCallbackGroupsToNodesMap (`#1435 <https://github.com/ros2/rclcpp/issues/1435>`__)
 * Deprecate Duration(rcl_duration_value_t) in favor of static Duration::from_nanoseconds(rcl_duration_value_t) (`#1432 <https://github.com/ros2/rclcpp/issues/1432>`__)
@@ -2302,7 +2302,7 @@ Galactic Geochelone 完整变更日志
 * Remove deprecated set_on_parameters_set_callback function (`#1199 <https://github.com/ros2/rclcpp/issues/1199>`__)
 * Fix conversion of negative durations to messages (`#1188 <https://github.com/ros2/rclcpp/issues/1188>`__)
 * Fix implementation of NodeOptions::use_global_arguments() (`#1176 <https://github.com/ros2/rclcpp/issues/1176>`__)
-* Bump to QD to level 3 and fixed links (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
+* 更新质量声明至 3 级，并修复链接 (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
 * Fix pub/sub count API tests (`#1203 <https://github.com/ros2/rclcpp/issues/1203>`__)
 * Update tracetools' QL to 2 in rclcpp's QD (`#1187 <https://github.com/ros2/rclcpp/issues/1187>`__)
 * Fix exception message on rcl_clock_init (`#1182 <https://github.com/ros2/rclcpp/issues/1182>`__)
@@ -2342,7 +2342,7 @@ Galactic Geochelone 完整变更日志
 * 更新质量声明，将质量等级调整为 1 级 (`#1477 <https://github.com/ros2/rclcpp/issues/1477>`__)
 * Add ``take_data`` to ``Waitable`` and ``data`` to ``AnyExecutable`` (`#1241 <https://github.com/ros2/rclcpp/issues/1241>`__)
 * Fix test crashes on CentOS 7 (`#1449 <https://github.com/ros2/rclcpp/issues/1449>`__)
-* Bump rclcpp packages to Quality Level 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
+* 将 rclcpp 各包提升至质量等级 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
 * Add rclcpp_action action_server benchmarks (`#1433 <https://github.com/ros2/rclcpp/issues/1433>`__)
 * Benchmark rclcpp_action action_client (`#1429 <https://github.com/ros2/rclcpp/issues/1429>`__)
 * Add missing locking to the rclcpp_action::ServerBase. (`#1421 <https://github.com/ros2/rclcpp/issues/1421>`__)
@@ -2352,7 +2352,7 @@ Galactic Geochelone 完整变更日志
 * Pass goal handle to goal response callback instead of a future (`#1311 <https://github.com/ros2/rclcpp/issues/1311>`__)
 * Remove deprecated client goal handle method for getting result (`#1309 <https://github.com/ros2/rclcpp/issues/1309>`__)
 * Increase test timeout necessary for Connext (`#1256 <https://github.com/ros2/rclcpp/issues/1256>`__)
-* Bump to QD to level 3 and fixed links (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
+* 更新质量声明至 3 级，并修复链接 (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
 * Add rcl_action_client_options when creating action client. (`#1133 <https://github.com/ros2/rclcpp/issues/1133>`__)
 * Fix doxygen warnings (`#1163 <https://github.com/ros2/rclcpp/issues/1163>`__)
 * Increase rclcpp_action test coverage (`#1153 <https://github.com/ros2/rclcpp/issues/1153>`__)
@@ -2368,10 +2368,10 @@ Galactic Geochelone 完整变更日志
 * Fix string literal warnings (`#1442 <https://github.com/ros2/rclcpp/issues/1442>`__)
 * 更新质量声明，将质量等级调整为 1 级 (`#1477 <https://github.com/ros2/rclcpp/issues/1477>`__)
 * Add benchmarks for components (`#1476 <https://github.com/ros2/rclcpp/issues/1476>`__)
-* Bump rclcpp packages to Quality Level 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
+* 将 rclcpp 各包提升至质量等级 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
 * 更新维护者名单 (`#1384 <https://github.com/ros2/rclcpp/issues/1384>`__)
 * ComponentManager: switch off parameter services and event publisher (`#1333 <https://github.com/ros2/rclcpp/issues/1333>`__)
-* Bump to QD to level 3 and fixed links (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
+* 更新质量声明至 3 级，并修复链接 (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
 * Include original exception in ComponentManagerException (`#1157 <https://github.com/ros2/rclcpp/issues/1157>`__)
 * 贡献者： Alejandro Hernández Cordero, Audrow Nash, Ivan Santiago Paunovic, Josh Langsfeld, Louise Poubel, Martijn Buijs, Scott K Logan, Stephen Brawner, Tomoya Fujita, shonigmann
 
@@ -2395,7 +2395,7 @@ Galactic Geochelone 完整变更日志
 * Benchmark lifecycle features (`#1462 <https://github.com/ros2/rclcpp/issues/1462>`__)
 * Reserve vector capacities and use emplace_back for constructing vectors (`#1464 <https://github.com/ros2/rclcpp/issues/1464>`__)
 * [rclcpp_lifecycle] Change uint8_t iterator variables to size_t (`#1461 <https://github.com/ros2/rclcpp/issues/1461>`__)
-* Bump rclcpp packages to Quality Level 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
+* 将 rclcpp 各包提升至质量等级 2 (`#1445 <https://github.com/ros2/rclcpp/issues/1445>`__)
 * Increase test timeouts of slow running tests with rmw_connext_cpp (`#1400 <https://github.com/ros2/rclcpp/issues/1400>`__)
 * 更新维护者名单 (`#1384 <https://github.com/ros2/rclcpp/issues/1384>`__)
 * Add clock qos to node options (`#1375 <https://github.com/ros2/rclcpp/issues/1375>`__)
@@ -2406,7 +2406,7 @@ Galactic Geochelone 完整变更日志
 * Added missing tests for rclcpp lifecycle (`#1240 <https://github.com/ros2/rclcpp/issues/1240>`__)
 * Warn about unused result of add_on_set_parameters_callback (`#1238 <https://github.com/ros2/rclcpp/issues/1238>`__)
 * Remove deprecated set_on_parameters_set_callback function (`#1199 <https://github.com/ros2/rclcpp/issues/1199>`__)
-* Bump to QD to level 3 and fixed links (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
+* 更新质量声明至 3 级，并修复链接 (`#1158 <https://github.com/ros2/rclcpp/issues/1158>`__)
 * Fix race in test_lifecycle_service_client (`#1204 <https://github.com/ros2/rclcpp/issues/1204>`__)
 * Fix doxygen warnings (`#1163 <https://github.com/ros2/rclcpp/issues/1163>`__)
 * 贡献者： Alejandro Hernández Cordero, Andrea Sorbini, BriceRenaudeau, Claire Wang, Colin MacKenzie, Dirk Thomas, Ivan Santiago Paunovic, Jacob Perron, Karsten Knese, Louise Poubel, Nikolai Morin, Stephen Brawner, anaelle-sw, brawner, shonigmann, tomoya
@@ -2417,7 +2417,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Break log function execution ASAP if configured severity is too high (`#776 <https://github.com/ros2/rclpy/issues/776>`__) (`#783 <https://github.com/ros2/rclpy/issues/783>`__)
-* typo fix. (`#768 <https://github.com/ros2/rclpy/issues/768>`__)
+* 修正拼写错误 (`#768 <https://github.com/ros2/rclpy/issues/768>`__)
 * Restore exceptions for Connext and message timestamps on Windows (`#765 <https://github.com/ros2/rclpy/issues/765>`__)
 * Use correct type when creating test publisher (`#764 <https://github.com/ros2/rclpy/issues/764>`__)
 * Add a test for destroy_node while spinning (`#663 <https://github.com/ros2/rclpy/issues/663>`__)
@@ -2455,7 +2455,7 @@ Galactic Geochelone 完整变更日志
 * Migrate qos event APIs to pybind11 (`#723 <https://github.com/ros2/rclpy/issues/723>`__)
 * Remove pybind11 from rclpy common (`#727 <https://github.com/ros2/rclpy/issues/727>`__)
 * Look up pybind11 package once (`#726 <https://github.com/ros2/rclpy/issues/726>`__)
-* typo fix. (`#729 <https://github.com/ros2/rclpy/issues/729>`__)
+* 修正拼写错误 (`#729 <https://github.com/ros2/rclpy/issues/729>`__)
 * [pybind11] Node Accessors (`#719 <https://github.com/ros2/rclpy/issues/719>`__)
 * Convert serialize/deserialize to pybind11 (`#712 <https://github.com/ros2/rclpy/issues/712>`__)
 * Convert names_and_types graph APIs to pybind11 (`#717 <https://github.com/ros2/rclpy/issues/717>`__)
@@ -2487,7 +2487,7 @@ Galactic Geochelone 完整变更日志
 * Copy windows debug fixes for pybind11 (`#681 <https://github.com/ros2/rclpy/issues/681>`__)
 * Use pybind11 for _rclpy_action (`#678 <https://github.com/ros2/rclpy/issues/678>`__)
 * Update just pycapsule lib to use pybind11 (`#652 <https://github.com/ros2/rclpy/issues/652>`__)
-* remove maintainer (`#682 <https://github.com/ros2/rclpy/issues/682>`__)
+* 移除维护者 (`#682 <https://github.com/ros2/rclpy/issues/682>`__)
 * Use Pybind11's CMake code (`#667 <https://github.com/ros2/rclpy/issues/667>`__)
 * Don't call destroy_node while spinning (`#674 <https://github.com/ros2/rclpy/issues/674>`__)
 * Check the rcl_action return value on cleanup. (`#672 <https://github.com/ros2/rclpy/issues/672>`__)
@@ -2597,7 +2597,7 @@ Galactic Geochelone 完整变更日志
 * Performance tests demo (`#288 <https://github.com/ros2/rcutils/issues/288>`__)
 * Remove references of __xstat (`#330 <https://github.com/ros2/rcutils/issues/330>`__)
 * Update the documentation to be more consistent. (`#331 <https://github.com/ros2/rcutils/issues/331>`__)
-* Shorten some excessively long lines of CMake (`#328 <https://github.com/ros2/rcutils/issues/328>`__)
+* 拆分过长的 CMake 代码行 (`#328 <https://github.com/ros2/rcutils/issues/328>`__)
 * qnx-support: include sys/link.h & avoid using dlinfo (`#327 <https://github.com/ros2/rcutils/issues/327>`__)
 * QNX uses XSI-compliant (`#326 <https://github.com/ros2/rcutils/issues/326>`__)
 * Add an API for directory iteration (`#323 <https://github.com/ros2/rcutils/issues/323>`__)
@@ -2615,7 +2615,7 @@ Galactic Geochelone 完整变更日志
 * Fix format of code description on document (`#313 <https://github.com/ros2/rcutils/issues/313>`__)
 * Make sure to check the return values of rcutils APIs. (`#302 <https://github.com/ros2/rcutils/issues/302>`__)
 * Add rcutils_expand_user() to expand user directory in path (`#298 <https://github.com/ros2/rcutils/issues/298>`__)
-* Update the maintainers. (`#299 <https://github.com/ros2/rcutils/issues/299>`__)
+* 更新维护者名单 (`#299 <https://github.com/ros2/rcutils/issues/299>`__)
 * Remove the temporary variable in RCUTILS_LOGGING_AUTOINIT (`#290 <https://github.com/ros2/rcutils/issues/290>`__)
 * Add RCUTILS_NO_FAULT_INJECTION() macro. (`#295 <https://github.com/ros2/rcutils/issues/295>`__)
 * Inject faults on rcutils_get_env() and rcutils_set_env() call. (`#292 <https://github.com/ros2/rcutils/issues/292>`__)
@@ -2695,7 +2695,7 @@ Galactic Geochelone 完整变更日志
 * Add actual domain id to rmw_context_t (`#251 <https://github.com/ros2/rmw/issues/251>`__)
 * Update node creation/destruction API documentation. (`#249 <https://github.com/ros2/rmw/issues/249>`__)
 * Correct parameter names to match documentation (`#250 <https://github.com/ros2/rmw/issues/250>`__)
-* Remove domain_id and localhost_only from node API (`#248 <https://github.com/ros2/rmw/issues/248>`__)
+* 从节点 API 中移除 domain_id 和 localhost_only (`#248 <https://github.com/ros2/rmw/issues/248>`__)
 * Require enclave upon rmw_init() call. (`#247 <https://github.com/ros2/rmw/issues/247>`__)
 * Update init/shutdown API documentation. (`#243 <https://github.com/ros2/rmw/issues/243>`__)
 * Update init options API documentation. (`#244 <https://github.com/ros2/rmw/issues/244>`__)
@@ -2731,11 +2731,11 @@ Galactic Geochelone 完整变更日志
 * Optimize QoS for reliable large data.
 * Only trigger data condition if samples were loaned from reader.
 * Alternative WaitSet implementation based on C++ std, selectable at compile-time.
-* Add ``<buildtool_export_depend>`` for ``ament_cmake``.
+* 为 ``ament_cmake`` 添加 ``<buildtool_export_depend>`` 声明
 * Use default ``dds.transport.UDPv4.builtin.ignore_loopback_interface``.
 * Renamed environment variables (``RMW_CONNEXT_USE_DEFAULT_PUBLISH_MODE``, ``RMW_CONNEXT_LEGACY_RMW_COMPATIBILITY_MODE``).
 * Support a list of initial peers via ``RMW_CONNEXT_INITIAL_PEERS``.
-* Initial release.
+* 首次发布
 * 贡献者： Ananya Muddukrishna, Andrea Sorbini, Ivan Santiago Paunovic, William Woodall
 
 
@@ -2772,10 +2772,10 @@ Galactic Geochelone 完整变更日志
 * Optimize QoS for reliable large data (Pro).
 * Only trigger data condition if samples were loaned from reader.
 * Alternative WaitSet implementation based on C++ std, selectable at compile-time.
-* Add ``<buildtool_export_depend>`` for ``ament_cmake``.
+* 为 ``ament_cmake`` 添加 ``<buildtool_export_depend>`` 声明
 * Use default ``dds.transport.UDPv4.builtin.ignore_loopback_interface``.
 * Don't log an error on WaitSet::wait() timeout.
-* Initial release.
+* 首次发布
 * 贡献者： Ananya Muddukrishna, Andrea Sorbini, Ivan Santiago Paunovic, William Woodall
 
 
@@ -2796,8 +2796,8 @@ Galactic Geochelone 完整变更日志
 * Update branch ``master`` to support Rolling only (`#15 <https://github.com/rticommunity/rmw_connextdds/issues/15>`__)
 * Only trigger data condition if samples were loaned from reader.
 * Alternative WaitSet implementation based on C++ std, selectable at compile-time.
-* Add ``<buildtool_export_depend>`` for ``ament_cmake``.
-* Initial release.
+* 为 ``ament_cmake`` 添加 ``<buildtool_export_depend>`` 声明
+* 首次发布
 * 贡献者： Ananya Muddukrishna, Andrea Sorbini, Ivan Santiago Paunovic, William Woodall
 
 
@@ -2810,7 +2810,7 @@ Galactic Geochelone 完整变更日志
 * Add loaned sample zero-copy API support (`#297 <https://github.com/ros2/rmw_cyclonedds/issues/297>`__)
 * Indicate missing support for unique network flows (`#282 <https://github.com/ros2/rmw_cyclonedds/issues/282>`__)
 * Take and return new RMW_DURATION_INFINITE correctly (`#288 <https://github.com/ros2/rmw_cyclonedds/issues/288>`__)
-* Add RMW function to check QoS compatibility (`#286 <https://github.com/ros2/rmw_cyclonedds/issues/286>`__)
+* 添加用于检查 QoS 兼容性的 RMW 函数 (`#286 <https://github.com/ros2/rmw_cyclonedds/issues/286>`__)
 * Fix use-after-free in error handling bug
 * Drop compatibility with ancient cyclone versions
 * Update to use Cyclone's renamed ddsi_sertype
@@ -2824,7 +2824,7 @@ Galactic Geochelone 完整变更日志
 * Change wrong use of %ld to print std::size_t to %zu
 * Return RMW_RET_UNSUPPORTED in rmw_get_serialized_message_size (`#250 <https://github.com/ros2/rmw_cyclonedds/issues/250>`__)
 * Update service/client request/response API error returns (`#249 <https://github.com/ros2/rmw_cyclonedds/issues/249>`__)
-* Updated publisher/subscription allocation and wait set API return codes (`#246 <https://github.com/ros2/rmw_cyclonedds/issues/246>`__)
+* 更新发布者和订阅者内存分配 API 以及等待集 API 的返回码 (`#246 <https://github.com/ros2/rmw_cyclonedds/issues/246>`__)
 * Fix array ``get_function`` semantics (`#248 <https://github.com/ros2/rmw_cyclonedds/issues/248>`__)
 * Update service/client construction/destruction API return codes. (`#247 <https://github.com/ros2/rmw_cyclonedds/issues/247>`__)
 * Update gid API return codes. (`#244 <https://github.com/ros2/rmw_cyclonedds/issues/244>`__)
@@ -2841,21 +2841,21 @@ Galactic Geochelone 完整变更日志
 * Use correct functions to resize and get an item, avoiding memory leaks in typesupport code (`#228 <https://github.com/ros2/rmw_cyclonedds/issues/228>`__)
 * Fix context cleanup. (`#227 <https://github.com/ros2/rmw_cyclonedds/issues/227>`__)
 * Fix memory leak that type support not deleted. (`#225 <https://github.com/ros2/rmw_cyclonedds/issues/225>`__)
-* Ensure compliant matched pub/sub count API. (`#223 <https://github.com/ros2/rmw_cyclonedds/issues/223>`__)
+* 使已匹配发布者和订阅者的计数 API 符合规范 (`#223 <https://github.com/ros2/rmw_cyclonedds/issues/223>`__)
 * Fix memory leak that string not deleted. (`#224 <https://github.com/ros2/rmw_cyclonedds/issues/224>`__)
 * Change RET_WRONG_IMPLID() to return RMW_RET_INCORRECT_IMPLEMENTATION (`#226 <https://github.com/ros2/rmw_cyclonedds/issues/226>`__)
 * Fix bad conditional in rmw_serialize(). (`#217 <https://github.com/ros2/rmw_cyclonedds/issues/217>`__)
-* Ensure compliant subscription API. (`#214 <https://github.com/ros2/rmw_cyclonedds/issues/214>`__)
+* 使订阅 API 符合规范 (`#214 <https://github.com/ros2/rmw_cyclonedds/issues/214>`__)
 * Ensure compliant publisher API (`#210 <https://github.com/ros2/rmw_cyclonedds/issues/210>`__)
 * rmw_destroy_node must remove node from graph cache (`#213 <https://github.com/ros2/rmw_cyclonedds/issues/213>`__)
 * Add space between 'ROS' and '2' (`#195 <https://github.com/ros2/rmw_cyclonedds/issues/195>`__)
-* Set context actual domain id (`#208 <https://github.com/ros2/rmw_cyclonedds/issues/208>`__)
+* 设置上下文实际使用的域 ID (`#208 <https://github.com/ros2/rmw_cyclonedds/issues/208>`__)
 * Ensure compliant node construction/destruction API (`#206 <https://github.com/ros2/rmw_cyclonedds/issues/206>`__)
-* Remove domain_id and localhost_only from node API (`#205 <https://github.com/ros2/rmw_cyclonedds/issues/205>`__)
+* 从节点 API 中移除 domain_id 和 localhost_only (`#205 <https://github.com/ros2/rmw_cyclonedds/issues/205>`__)
 * Amend rmw_init() implementation: require enclave. (`#204 <https://github.com/ros2/rmw_cyclonedds/issues/204>`__)
 * Ensure compliant init/shutdown API implementations. (`#202 <https://github.com/ros2/rmw_cyclonedds/issues/202>`__)
 * Ensure compliant init options API implementations. (`#200 <https://github.com/ros2/rmw_cyclonedds/issues/200>`__)
-* Finalize context iff shutdown. (`#196 <https://github.com/ros2/rmw_cyclonedds/issues/196>`__)
+* 仅在上下文已经关闭时执行清理 (`#196 <https://github.com/ros2/rmw_cyclonedds/issues/196>`__)
 * Handle RMW_DEFAULT_DOMAIN_ID. (`#194 <https://github.com/ros2/rmw_cyclonedds/issues/194>`__)
 * Add support to message lost event (`#192 <https://github.com/ros2/rmw_cyclonedds/issues/192>`__)
 * Mitigate lost service responses discovery issue (`#187 <https://github.com/ros2/rmw_cyclonedds/issues/187>`__)
@@ -2869,7 +2869,7 @@ Galactic Geochelone 完整变更日志
 * Fix one more instance of index.ros.org. (`#49 <https://github.com/ros2/rmw_dds_common/issues/49>`__)
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#46 <https://github.com/ros2/rmw_dds_common/issues/46>`__)
 * Add function for checking QoS profile compatibility (`#45 <https://github.com/ros2/rmw_dds_common/issues/45>`__)
-* Shorten some excessively long lines of CMake (`#44 <https://github.com/ros2/rmw_dds_common/issues/44>`__)
+* 拆分过长的 CMake 代码行 (`#44 <https://github.com/ros2/rmw_dds_common/issues/44>`__)
 * Fix test_graph_cache ASAN errors (`#41 <https://github.com/ros2/rmw_dds_common/issues/41>`__) (`#42 <https://github.com/ros2/rmw_dds_common/issues/42>`__)
 * 更新质量声明，将质量等级调整为 1 级 (`#38 <https://github.com/ros2/rmw_dds_common/issues/38>`__)
 * Create a utility function to limit rmw_time_t to 32-bit values (`#37 <https://github.com/ros2/rmw_dds_common/issues/37>`__)
@@ -2892,7 +2892,7 @@ Galactic Geochelone 完整变更日志
 * Refactor to use DDS standard API (`#518 <https://github.com/ros2/rmw_fastrtps/issues/518>`__)
 * 支持独立网络流 (`#502 <https://github.com/ros2/rmw_fastrtps/issues/502>`__)
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#520 <https://github.com/ros2/rmw_fastrtps/issues/520>`__)
-* Add RMW function to check QoS compatibility (`#511 <https://github.com/ros2/rmw_fastrtps/issues/511>`__)
+* 添加用于检查 QoS 兼容性的 RMW 函数 (`#511 <https://github.com/ros2/rmw_fastrtps/issues/511>`__)
 * Capture cdr exceptions (`#505 <https://github.com/ros2/rmw_fastrtps/issues/505>`__)
 * Load profiles based on topic names (`#335 <https://github.com/ros2/rmw_fastrtps/issues/335>`__)
 * Set rmw_dds_common::GraphCache callback after init succeeds. (`#496 <https://github.com/ros2/rmw_fastrtps/issues/496>`__)
@@ -2906,25 +2906,25 @@ Galactic Geochelone 完整变更日志
 * Ensure rmw_destroy_node() completes despite run-time errors. (`#458 <https://github.com/ros2/rmw_fastrtps/issues/458>`__)
 * Update rmw_fastrtps_cpp and rmw_fastrtps_shared_cpp QDs to QL2. (`#456 <https://github.com/ros2/rmw_fastrtps/issues/456>`__)
 * Return RMW_RET_UNSUPPORTED in rmw_get_serialized_message_size (`#452 <https://github.com/ros2/rmw_fastrtps/issues/452>`__)
-* Updated publisher/subscription allocation and wait set API return codes (`#443 <https://github.com/ros2/rmw_fastrtps/issues/443>`__)
+* 更新发布者和订阅者内存分配 API 以及等待集 API 的返回码 (`#443 <https://github.com/ros2/rmw_fastrtps/issues/443>`__)
 * Added rmw_logging tests (`#442 <https://github.com/ros2/rmw_fastrtps/issues/442>`__)
 * Make service/client construction/destruction implementation compliant (`#445 <https://github.com/ros2/rmw_fastrtps/issues/445>`__)
 * Make sure type can be unregistered successfully (`#437 <https://github.com/ros2/rmw_fastrtps/issues/437>`__)
 * Add tests for native entity getters. (`#439 <https://github.com/ros2/rmw_fastrtps/issues/439>`__)
 * Avoid deadlock if graph update fails. (`#438 <https://github.com/ros2/rmw_fastrtps/issues/438>`__)
 * Call Domain::removePublisher while failure occurs in create_publisher (`#434 <https://github.com/ros2/rmw_fastrtps/issues/434>`__)
-* Ensure compliant matched pub/sub count API. (`#424 <https://github.com/ros2/rmw_fastrtps/issues/424>`__)
+* 使已匹配发布者和订阅者的计数 API 符合规范 (`#424 <https://github.com/ros2/rmw_fastrtps/issues/424>`__)
 * Ensure compliant publisher QoS queries. (`#425 <https://github.com/ros2/rmw_fastrtps/issues/425>`__)
-* Ensure compliant subscription API. (`#419 <https://github.com/ros2/rmw_fastrtps/issues/419>`__)
+* 使订阅 API 符合规范 (`#419 <https://github.com/ros2/rmw_fastrtps/issues/419>`__)
 * Ensure compliant publisher API. (`#414 <https://github.com/ros2/rmw_fastrtps/issues/414>`__)
-* Set context actual domain id (`#410 <https://github.com/ros2/rmw_fastrtps/issues/410>`__)
+* 设置上下文实际使用的域 ID (`#410 <https://github.com/ros2/rmw_fastrtps/issues/410>`__)
 * Ensure compliant node construction/destruction API. (`#408 <https://github.com/ros2/rmw_fastrtps/issues/408>`__)
-* Remove domain_id and localhost_only from node API (`#407 <https://github.com/ros2/rmw_fastrtps/issues/407>`__)
+* 从节点 API 中移除 domain_id 和 localhost_only (`#407 <https://github.com/ros2/rmw_fastrtps/issues/407>`__)
 * Amend rmw_init() implementation: require enclave. (`#406 <https://github.com/ros2/rmw_fastrtps/issues/406>`__)
 * Update Quality Declarations to QL3. (`#404 <https://github.com/ros2/rmw_fastrtps/issues/404>`__)
 * Ensure compliant init/shutdown API implementation. (`#401 <https://github.com/ros2/rmw_fastrtps/issues/401>`__)
 * Update Quality Declaration to QL3. (`#403 <https://github.com/ros2/rmw_fastrtps/issues/403>`__)
-* Finalize context iff shutdown. (`#396 <https://github.com/ros2/rmw_fastrtps/issues/396>`__)
+* 仅在上下文已经关闭时执行清理 (`#396 <https://github.com/ros2/rmw_fastrtps/issues/396>`__)
 * Make service wait for response reader (`#390 <https://github.com/ros2/rmw_fastrtps/issues/390>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Eduardo Ponz Segrelles, Ignacio Montesino Valle, Ivan Santiago Paunovic, JLBuenoLopez-eProsima, Jacob Perron, Jaime Martin Losa, José Luis Bueno López, Michael Jeronimo, Michel Hidalgo, Miguel Company, shonigmann
 
@@ -2936,7 +2936,7 @@ Galactic Geochelone 完整变更日志
 * Refactor to use DDS standard API (`#518 <https://github.com/ros2/rmw_fastrtps/issues/518>`__)
 * 支持独立网络流 (`#502 <https://github.com/ros2/rmw_fastrtps/issues/502>`__)
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#520 <https://github.com/ros2/rmw_fastrtps/issues/520>`__)
-* Add RMW function to check QoS compatibility (`#511 <https://github.com/ros2/rmw_fastrtps/issues/511>`__)
+* 添加用于检查 QoS 兼容性的 RMW 函数 (`#511 <https://github.com/ros2/rmw_fastrtps/issues/511>`__)
 * Capture cdr exceptions (`#505 <https://github.com/ros2/rmw_fastrtps/issues/505>`__)
 * Load profiles based on topic names in rmw_fastrtps_dynamic_cpp (`#497 <https://github.com/ros2/rmw_fastrtps/issues/497>`__)
 * Set rmw_dds_common::GraphCache callback after init succeeds. (`#496 <https://github.com/ros2/rmw_fastrtps/issues/496>`__)
@@ -2948,7 +2948,7 @@ Galactic Geochelone 完整变更日志
 * Update Quality Declarations and READMEs (`#455 <https://github.com/ros2/rmw_fastrtps/issues/455>`__) * Add QL of external dependencies to rmw_fastrtps_dynamic_cpp QD * Add QD links for dependencies to rmw_fastrtps_dynamic_cpp QD * Provide external dependencies QD links * Add README to rmw_fastrtps_dynamic * Add QD for rmw_fastrtps_dynamic
 * Ensure rmw_destroy_node() completes despite run-time errors. (`#458 <https://github.com/ros2/rmw_fastrtps/issues/458>`__)
 * Return RMW_RET_UNSUPPORTED in rmw_get_serialized_message_size (`#452 <https://github.com/ros2/rmw_fastrtps/issues/452>`__)
-* Updated publisher/subscription allocation and wait set API return codes (`#443 <https://github.com/ros2/rmw_fastrtps/issues/443>`__)
+* 更新发布者和订阅者内存分配 API 以及等待集 API 的返回码 (`#443 <https://github.com/ros2/rmw_fastrtps/issues/443>`__)
 * Added rmw_logging tests (`#442 <https://github.com/ros2/rmw_fastrtps/issues/442>`__)
 * Fix array ``get_function`` semantics (`#448 <https://github.com/ros2/rmw_fastrtps/issues/448>`__)
 * Make service/client construction/destruction implementation compliant (`#445 <https://github.com/ros2/rmw_fastrtps/issues/445>`__)
@@ -2957,16 +2957,16 @@ Galactic Geochelone 完整变更日志
 * Avoid deadlock if graph update fails. (`#438 <https://github.com/ros2/rmw_fastrtps/issues/438>`__)
 * Call Domain::removePublisher while failure occurs in create_publisher (`#434 <https://github.com/ros2/rmw_fastrtps/issues/434>`__)
 * Avoid memory leaks and undefined behavior in rmw_fastrtps_dynamic_cpp typesupport code (`#429 <https://github.com/ros2/rmw_fastrtps/issues/429>`__)
-* Ensure compliant matched pub/sub count API. (`#424 <https://github.com/ros2/rmw_fastrtps/issues/424>`__)
+* 使已匹配发布者和订阅者的计数 API 符合规范 (`#424 <https://github.com/ros2/rmw_fastrtps/issues/424>`__)
 * Ensure compliant publisher QoS queries. (`#425 <https://github.com/ros2/rmw_fastrtps/issues/425>`__)
-* Ensure compliant subscription API. (`#419 <https://github.com/ros2/rmw_fastrtps/issues/419>`__)
+* 使订阅 API 符合规范 (`#419 <https://github.com/ros2/rmw_fastrtps/issues/419>`__)
 * Ensure compliant publisher API. (`#414 <https://github.com/ros2/rmw_fastrtps/issues/414>`__)
-* Set context actual domain id (`#410 <https://github.com/ros2/rmw_fastrtps/issues/410>`__)
+* 设置上下文实际使用的域 ID (`#410 <https://github.com/ros2/rmw_fastrtps/issues/410>`__)
 * Ensure compliant node construction/destruction API. (`#408 <https://github.com/ros2/rmw_fastrtps/issues/408>`__)
-* Remove domain_id and localhost_only from node API (`#407 <https://github.com/ros2/rmw_fastrtps/issues/407>`__)
+* 从节点 API 中移除 domain_id 和 localhost_only (`#407 <https://github.com/ros2/rmw_fastrtps/issues/407>`__)
 * Amend rmw_init() implementation: require enclave. (`#406 <https://github.com/ros2/rmw_fastrtps/issues/406>`__)
 * Ensure compliant init/shutdown API implementation. (`#401 <https://github.com/ros2/rmw_fastrtps/issues/401>`__)
-* Finalize context iff shutdown. (`#396 <https://github.com/ros2/rmw_fastrtps/issues/396>`__)
+* 仅在上下文已经关闭时执行清理 (`#396 <https://github.com/ros2/rmw_fastrtps/issues/396>`__)
 * Make service wait for response reader (`#390 <https://github.com/ros2/rmw_fastrtps/issues/390>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Eduardo Ponz Segrelles, Ignacio Montesino Valle, Ivan Santiago Paunovic, JLBuenoLopez-eProsima, Jacob Perron, Jaime Martin Losa, José Luis Bueno López, Michael Jeronimo, Michel Hidalgo, Miguel Company, shonigmann
 
@@ -2979,7 +2979,7 @@ Galactic Geochelone 完整变更日志
 * 支持独立网络流 (`#502 <https://github.com/ros2/rmw_fastrtps/issues/502>`__)
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#520 <https://github.com/ros2/rmw_fastrtps/issues/520>`__)
 * Take and return new RMW_DURATION_INFINITE correctly (`#515 <https://github.com/ros2/rmw_fastrtps/issues/515>`__)
-* Add RMW function to check QoS compatibility (`#511 <https://github.com/ros2/rmw_fastrtps/issues/511>`__)
+* 添加用于检查 QoS 兼容性的 RMW 函数 (`#511 <https://github.com/ros2/rmw_fastrtps/issues/511>`__)
 * Capture cdr exceptions (`#505 <https://github.com/ros2/rmw_fastrtps/issues/505>`__)
 * Make sure to lock the mutex protecting client_endpoints\_. (`#492 <https://github.com/ros2/rmw_fastrtps/issues/492>`__)
 * Use interface whitelist for localhost only (`#476 <https://github.com/ros2/rmw_fastrtps/issues/476>`__)
@@ -2997,7 +2997,7 @@ Galactic Geochelone 完整变更日志
 * Update rmw_fastrtps_cpp and rmw_fastrtps_shared_cpp QDs to QL2. (`#456 <https://github.com/ros2/rmw_fastrtps/issues/456>`__)
 * checked client implementation and return RMW_RET_INCORRECT_RMW_IMPLEMENTATION (`#451 <https://github.com/ros2/rmw_fastrtps/issues/451>`__)
 * Update service/client request/response API error returns (`#450 <https://github.com/ros2/rmw_fastrtps/issues/450>`__)
-* Updated publisher/subscription allocation and wait set API return codes (`#443 <https://github.com/ros2/rmw_fastrtps/issues/443>`__)
+* 更新发布者和订阅者内存分配 API 以及等待集 API 的返回码 (`#443 <https://github.com/ros2/rmw_fastrtps/issues/443>`__)
 * Added rmw_logging tests (`#442 <https://github.com/ros2/rmw_fastrtps/issues/442>`__)
 * Add tests for RMW QoS to DDS attribute conversion. (`#449 <https://github.com/ros2/rmw_fastrtps/issues/449>`__)
 * Make service/client construction/destruction implementation compliant (`#445 <https://github.com/ros2/rmw_fastrtps/issues/445>`__)
@@ -3009,21 +3009,21 @@ Galactic Geochelone 完整变更日志
 * Update rmw_publish() error returns (`#430 <https://github.com/ros2/rmw_fastrtps/issues/430>`__)
 * Update rmw_publish_serialized_message() error returns (`#431 <https://github.com/ros2/rmw_fastrtps/issues/431>`__)
 * Improve __rmw_create_wait_set() implementation. (`#427 <https://github.com/ros2/rmw_fastrtps/issues/427>`__)
-* Ensure compliant matched pub/sub count API. (`#424 <https://github.com/ros2/rmw_fastrtps/issues/424>`__)
+* 使已匹配发布者和订阅者的计数 API 符合规范 (`#424 <https://github.com/ros2/rmw_fastrtps/issues/424>`__)
 * Ensure compliant publisher QoS queries. (`#425 <https://github.com/ros2/rmw_fastrtps/issues/425>`__)
 * Fix memory leak that wait_set might be not destoryed in some case. (`#423 <https://github.com/ros2/rmw_fastrtps/issues/423>`__)
 * Avoid unused identifier variable warnings. (`#422 <https://github.com/ros2/rmw_fastrtps/issues/422>`__)
 * Fix trying to get topic data that was already removed. (`#417 <https://github.com/ros2/rmw_fastrtps/issues/417>`__)
-* Ensure compliant subscription API. (`#419 <https://github.com/ros2/rmw_fastrtps/issues/419>`__)
+* 使订阅 API 符合规范 (`#419 <https://github.com/ros2/rmw_fastrtps/issues/419>`__)
 * Use package path to TypeSupport.hpp headers in ServiceTypeSupport and MessageTypeSupport (`#415 <https://github.com/ros2/rmw_fastrtps/issues/415>`__) Use package in path to TypeSupport header for ServiceTypeSupport/MessageTypeSupport
 * Ensure compliant publisher API. (`#414 <https://github.com/ros2/rmw_fastrtps/issues/414>`__)
-* Set context actual domain id (`#410 <https://github.com/ros2/rmw_fastrtps/issues/410>`__)
+* 设置上下文实际使用的域 ID (`#410 <https://github.com/ros2/rmw_fastrtps/issues/410>`__)
 * Add missing thread-safety annotation in ServicePubListener (`#409 <https://github.com/ros2/rmw_fastrtps/issues/409>`__)
 * Ensure compliant node construction/destruction API. (`#408 <https://github.com/ros2/rmw_fastrtps/issues/408>`__)
 * Update Quality Declarations to QL3. (`#404 <https://github.com/ros2/rmw_fastrtps/issues/404>`__)
 * Do not use string literals as implementation identifiers in tests. (`#402 <https://github.com/ros2/rmw_fastrtps/issues/402>`__)
 * Ensure compliant init options API implementations. (`#399 <https://github.com/ros2/rmw_fastrtps/issues/399>`__)
-* Finalize context iff shutdown. (`#396 <https://github.com/ros2/rmw_fastrtps/issues/396>`__)
+* 仅在上下文已经关闭时执行清理 (`#396 <https://github.com/ros2/rmw_fastrtps/issues/396>`__)
 * Handle RMW_DEFAULT_DOMAIN_ID. (`#394 <https://github.com/ros2/rmw_fastrtps/issues/394>`__)
 * Make service wait for response reader (`#390 <https://github.com/ros2/rmw_fastrtps/issues/390>`__)
 * 贡献者： Alejandro Hernández Cordero, Chen Lihui, Chris Lalancette, Emerson Knapp, Ivan Santiago Paunovic, JLBuenoLopez-eProsima, Jacob Perron, Jaime Martin Losa, Jose Luis Rivero, Jose Tomas Lorente, José Luis Bueno López, Lobotuerk, Michael Jeronimo, Michel Hidalgo, Miguel Company, Stephen Brawner, shonigmann
@@ -3038,7 +3038,7 @@ Galactic Geochelone 完整变更日志
 * Remove rmw_connext_cpp. (`#183 <https://github.com/ros2/rmw_implementation/issues/183>`__)
 * 添加对 rmw_connextdds 的支持 (`#182 <https://github.com/ros2/rmw_implementation/issues/182>`__)
 * Add function for checking QoS profile compatibility (`#180 <https://github.com/ros2/rmw_implementation/issues/180>`__)
-* Shorten some excessively long lines of CMake (`#179 <https://github.com/ros2/rmw_implementation/issues/179>`__)
+* 拆分过长的 CMake 代码行 (`#179 <https://github.com/ros2/rmw_implementation/issues/179>`__)
 * Add rmw_fastrtps_dynamic_cpp to the explicit group deps (`#177 <https://github.com/ros2/rmw_implementation/issues/177>`__)
 * Accept any RMW implementation, not just the default (`#172 <https://github.com/ros2/rmw_implementation/issues/172>`__)
 * Defer path resolution of rmw implementation libraries to dynamic linker. (`#169 <https://github.com/ros2/rmw_implementation/issues/169>`__)
@@ -3051,7 +3051,7 @@ Galactic Geochelone 完整变更日志
 * Add nominal test for symbol prefetch() and unload. (`#145 <https://github.com/ros2/rmw_implementation/issues/145>`__)
 * Added benchmark test to rmw_implementation (`#127 <https://github.com/ros2/rmw_implementation/issues/127>`__)
 * Test load and lookup functionality. (`#135 <https://github.com/ros2/rmw_implementation/issues/135>`__)
-* Remove domain_id and localhost_only from node API (`#114 <https://github.com/ros2/rmw_implementation/issues/114>`__)
+* 从节点 API 中移除 domain_id 和 localhost_only (`#114 <https://github.com/ros2/rmw_implementation/issues/114>`__)
 * Move the quality declaration into the rmw_implementation subdirectory. (`#111 <https://github.com/ros2/rmw_implementation/issues/111>`__)
 * 贡献者： Alejandro Hernández Cordero, Ananya Muddukrishna, Andrea Sorbini, Chris Lalancette, Ivan Santiago Paunovic, Jacob Perron, Michel Hidalgo, Scott K Logan, Stephen Brawner, shonigmann
 
@@ -3060,7 +3060,7 @@ Galactic Geochelone 完整变更日志
 `rmw_implementation_cmake <https://github.com/ros2/rmw/tree/galactic/rmw_implementation_cmake/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Shorten some excessively long lines of CMake (`#300 <https://github.com/ros2/rmw/issues/300>`__)
+* 拆分过长的 CMake 代码行 (`#300 <https://github.com/ros2/rmw/issues/300>`__)
 * Change default RMW vendor to CycloneDDS. (`#293 <https://github.com/ros2/rmw/issues/293>`__)
 * Update rmw QD to QL 1 (`#289 <https://github.com/ros2/rmw/issues/289>`__)
 * 更新维护者名单 (`#282 <https://github.com/ros2/rmw/issues/282>`__)
@@ -3073,7 +3073,7 @@ Galactic Geochelone 完整变更日志
 
 * Stop rejecting unknown parameters. (`#161 <https://github.com/ros/robot_state_publisher/issues/161>`__)
 * clean up license to be standard bsd 3 clause (`#130 <https://github.com/ros/robot_state_publisher/issues/130>`__)
-* Update the maintainers. (`#151 <https://github.com/ros/robot_state_publisher/issues/151>`__)
+* 更新维护者名单 (`#151 <https://github.com/ros/robot_state_publisher/issues/151>`__)
 * fix types in range loops to avoid copy due to different type (`#143 <https://github.com/ros/robot_state_publisher/issues/143>`__)
 * Make sure not to crash on an invalid URDF. (`#141 <https://github.com/ros/robot_state_publisher/issues/141>`__)
 * Don't export exe as library (`#25 <https://github.com/ros2/robot_state_publisher/issues/25>`__) (`ros2 #28 <https://github.com/ros2/robot_state_publisher/issues/28>`__)
@@ -3115,7 +3115,7 @@ Galactic Geochelone 完整变更日志
 * Add rosbag2_py::Player::play to replace rosbag2_transport_python version (`#693 <https://github.com/ros2/rosbag2/issues/693>`__)
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
 * use rosbag2_py for ros2 bag info (`#673 <https://github.com/ros2/rosbag2/issues/673>`__)
-* CLI query rosbag2_py for available storage implementations (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
+* 在命令行中通过 rosbag2_py 查询可用的存储实现 (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
 * Recorder --regex and --exclude options (`#604 <https://github.com/ros2/rosbag2/issues/604>`__)
 * Fix the tests on cyclonedds by translating qos duration values (`#606 <https://github.com/ros2/rosbag2/issues/606>`__)
 * SQLite storage optimized by default (`#568 <https://github.com/ros2/rosbag2/issues/568>`__)
@@ -3125,7 +3125,7 @@ Galactic Geochelone 完整变更日志
 * read yaml config file (`#497 <https://github.com/ros2/rosbag2/issues/497>`__)
 * List all storage plugins in plugin xml file (`#554 <https://github.com/ros2/rosbag2/issues/554>`__)
 * 添加 storage_config_uri (`#493 <https://github.com/ros2/rosbag2/issues/493>`__)
-* Update deprecated qos policy value names (`#548 <https://github.com/ros2/rosbag2/issues/548>`__)
+* 更新已弃用的 QoS 策略值名称 (`#548 <https://github.com/ros2/rosbag2/issues/548>`__)
 * Add record test for ros2bag (`#523 <https://github.com/ros2/rosbag2/issues/523>`__)
 * Removed duplicated code in record (`#534 <https://github.com/ros2/rosbag2/issues/534>`__)
 * Change default cache size for sequential_writer to a non zero value (`#533 <https://github.com/ros2/rosbag2/issues/533>`__)
@@ -3141,7 +3141,7 @@ Galactic Geochelone 完整变更日志
 * Adding db directory creation to rosbag2_cpp (`#450 <https://github.com/ros2/rosbag2/issues/450>`__)
 * use a single temp dir for the test class (`#462 <https://github.com/ros2/rosbag2/issues/462>`__)
 * Add per-message ZSTD compression (`#418 <https://github.com/ros2/rosbag2/issues/418>`__)
-* Add split by time to recording (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
+* 支持在录制期间按时长分片 (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
 * 添加 pytest.ini，消除本地测试中的警告 (`#446 <https://github.com/ros2/rosbag2/issues/446>`__)
 * 贡献者： Adam Dąbrowski, Barry Xu, Chris Lalancette, Dirk Thomas, Emerson Knapp, Ivan Santiago Paunovic, Jacob Perron, Jaison Titus, Jesse Ikawa, Karsten Knese, Marwan Taher, Michael Jeronimo, P. J. Reed, jhdcs
 
@@ -3167,8 +3167,8 @@ Galactic Geochelone 完整变更日志
 `ros2cli_common_extensions <https://github.com/ros2/ros2cli_common_extensions/tree/galactic/ros2cli_common_extensions/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* remove maintainer (`#5 <https://github.com/ros2/ros2cli_common_extensions/issues/5>`__)
-* update maintainer (`#4 <https://github.com/ros2/ros2cli_common_extensions/issues/4>`__)
+* 移除维护者 (`#5 <https://github.com/ros2/ros2cli_common_extensions/issues/5>`__)
+* 更新维护者信息 (`#4 <https://github.com/ros2/ros2cli_common_extensions/issues/4>`__)
 * First implementation (`#2 <https://github.com/ros2/ros2cli_common_extensions/issues/2>`__)
 * 贡献者： Bo Sun, Claire Wang
 
@@ -3363,7 +3363,7 @@ Galactic Geochelone 完整变更日志
 * Add option to support use_sim_time. (`#581 <https://github.com/ros2/ros2cli/issues/581>`__)
 * 将 Audrow 加入维护者名单 (`#591 <https://github.com/ros2/ros2cli/issues/591>`__)
 * Add filter option to ros2topic . (`#575 <https://github.com/ros2/ros2cli/issues/575>`__)
-* Update deprecated qos policy value names. (`#571 <https://github.com/ros2/ros2cli/issues/571>`__)
+* 更新已弃用的 QoS 策略值名称 (`#571 <https://github.com/ros2/ros2cli/issues/571>`__)
 * 更新维护者名单 (`#568 <https://github.com/ros2/ros2cli/issues/568>`__)
 * Fix the test to use the topic name. (`#566 <https://github.com/ros2/ros2cli/issues/566>`__)
 * Improve the error message for invalid message types. (`#558 <https://github.com/ros2/ros2cli/issues/558>`__)
@@ -3404,13 +3404,13 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
-* Reindexer core (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
-* CLI query rosbag2_py for available storage implementations (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
+* 实现重建索引的核心功能 (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
+* 在命令行中通过 rosbag2_py 查询可用的存储实现 (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
 * Move zstd compressor to its own package (`#636 <https://github.com/ros2/rosbag2/issues/636>`__)
 * Remove rosbag2_compression test dependencies on zstd implementation in prep for moving it into a separate package (`#637 <https://github.com/ros2/rosbag2/issues/637>`__)
 * Make compressor implementations into a plugin via pluginlib (`#624 <https://github.com/ros2/rosbag2/issues/624>`__)
 * Use ZSTD's streaming interface for [de]compressing files (`#543 <https://github.com/ros2/rosbag2/issues/543>`__)
-* Fix build issues when rosbag2_storage is binary installed (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
+* 修复通过二进制包安装 rosbag2_storage 时的构建问题 (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
 * Fix relative metadata paths in SequentialCompressionWriter (`#613 <https://github.com/ros2/rosbag2/issues/613>`__)
 * Fix deadlock race condition on compression shutdown (`#616 <https://github.com/ros2/rosbag2/issues/616>`__)
 * Deduplicate SequentialCompressionReader business logic, add fallback to find bagfiles in incorrectly-written metadata (`#612 <https://github.com/ros2/rosbag2/issues/612>`__)
@@ -3444,18 +3444,18 @@ Galactic Geochelone 完整变更日志
 * Enforce non-null now_fn in TimeControllerClock (`#731 <https://github.com/ros2/rosbag2/issues/731>`__)
 * Fix pause snapshot behavior and add regression test (`#730 <https://github.com/ros2/rosbag2/issues/730>`__)
 * Pause/resume PlayerClock (`#704 <https://github.com/ros2/rosbag2/issues/704>`__)
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * Enable thread safety analysis for rosbag2_cpp and add annotations in TimeControllerClock (`#710 <https://github.com/ros2/rosbag2/issues/710>`__)
 * PlayerClock initial implementation - Player functionally unchanged (`#689 <https://github.com/ros2/rosbag2/issues/689>`__)
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
-* Reindexer core (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
+* 实现重建索引的核心功能 (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
 * use rclcpp serialized messages to write data (`#457 <https://github.com/ros2/rosbag2/issues/457>`__)
 * alternative write api (`#676 <https://github.com/ros2/rosbag2/issues/676>`__)
 * RMW-implementation-searcher converter in rosbag2_cpp (`#670 <https://github.com/ros2/rosbag2/issues/670>`__)
-* CLI query rosbag2_py for available storage implementations (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
+* 在命令行中通过 rosbag2_py 查询可用的存储实现 (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
 * Fix --topics flag for ros2 bag play being ignored for all bags after the first one. (`#619 <https://github.com/ros2/rosbag2/issues/619>`__)
 * Fix a crash in test_message_cache. (`#635 <https://github.com/ros2/rosbag2/issues/635>`__)
-* Fix build issues when rosbag2_storage is binary installed (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
+* 修复通过二进制包安装 rosbag2_storage 时的构建问题 (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
 * Deduplicate SequentialCompressionReader business logic, add fallback to find bagfiles in incorrectly-written metadata (`#612 <https://github.com/ros2/rosbag2/issues/612>`__)
 * include what you use (`#600 <https://github.com/ros2/rosbag2/issues/600>`__)
 * Only dereference the data pointer if it is valid. (`#581 <https://github.com/ros2/rosbag2/issues/581>`__)
@@ -3475,7 +3475,7 @@ Galactic Geochelone 完整变更日志
 * Adding db directory creation to rosbag2_cpp (`#450 <https://github.com/ros2/rosbag2/issues/450>`__)
 * comment out unused variable (`#460 <https://github.com/ros2/rosbag2/issues/460>`__)
 * minimal c++ API test (`#451 <https://github.com/ros2/rosbag2/issues/451>`__)
-* Add split by time to recording (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
+* 支持在录制期间按时长分片 (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
 * 贡献者： Adam Dąbrowski, Alexander, Chris Lalancette, Dirk Thomas, Emerson Knapp, Ivan Santiago Paunovic, Jacob Perron, Jaison Titus, Karsten Knese, Marwan Taher, Michael Jeronimo, P. J. Reed, Patrick Spieler, Tomoya Fujita, jhdcs
 
 
@@ -3507,7 +3507,7 @@ Galactic Geochelone 完整变更日志
 `rosbag2_py <https://github.com/ros2/rosbag2/tree/galactic/rosbag2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * Split Rosbag2Transport into Player and Recorder classes - first pass to enable further progress (`#721 <https://github.com/ros2/rosbag2/issues/721>`__)
 * /clock publisher in Player (`#695 <https://github.com/ros2/rosbag2/issues/695>`__)
 * Introducing Reindexer CLI (`#699 <https://github.com/ros2/rosbag2/issues/699>`__)
@@ -3517,8 +3517,8 @@ Galactic Geochelone 完整变更日志
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
 * RMW-implementation-searcher converter in rosbag2_cpp (`#670 <https://github.com/ros2/rosbag2/issues/670>`__)
 * use rosbag2_py for ros2 bag info (`#673 <https://github.com/ros2/rosbag2/issues/673>`__)
-* CLI query rosbag2_py for available storage implementations (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
-* Fix build issues when rosbag2_storage is binary installed (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
+* 在命令行中通过 rosbag2_py 查询可用的存储实现 (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
+* 修复通过二进制包安装 rosbag2_storage 时的构建问题 (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
 * Fix the tests on cyclonedds by translating qos duration values (`#606 <https://github.com/ros2/rosbag2/issues/606>`__)
 * 添加 storage_config_uri (`#493 <https://github.com/ros2/rosbag2/issues/493>`__)
 * Workaround pybind11 bug on Windows when CMAKE_BUILD_TYPE=RelWithDebInfo (`#538 <https://github.com/ros2/rosbag2/issues/538>`__)
@@ -3534,19 +3534,19 @@ Galactic Geochelone 完整变更日志
 `rosbag2_storage <https://github.com/ros2/rosbag2/tree/galactic/rosbag2_storage/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * PlayerClock initial implementation - Player functionally unchanged (`#689 <https://github.com/ros2/rosbag2/issues/689>`__)
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
-* Reindexer core (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
+* 实现重建索引的核心功能 (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
 * Remove outdated pluginlib cmake script from rosbag2_storage (`#661 <https://github.com/ros2/rosbag2/issues/661>`__)
-* CLI query rosbag2_py for available storage implementations (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
-* Shorten some excessively long lines of CMake (`#648 <https://github.com/ros2/rosbag2/issues/648>`__)
+* 在命令行中通过 rosbag2_py 查询可用的存储实现 (`#659 <https://github.com/ros2/rosbag2/issues/659>`__)
+* 拆分过长的 CMake 代码行 (`#648 <https://github.com/ros2/rosbag2/issues/648>`__)
 * SQLite storage optimized by default (`#568 <https://github.com/ros2/rosbag2/issues/568>`__) * Use optimized pragmas by default in sqlite storage. Added option to use former behavior
 * Use std::filesystem compliant non-member ``exists`` function for path object (`#593 <https://github.com/ros2/rosbag2/issues/593>`__)
 * Update codes since rcutils_calculate_directory_size() is changed (`#567 <https://github.com/ros2/rosbag2/issues/567>`__)
 * 添加 storage_config_uri (`#493 <https://github.com/ros2/rosbag2/issues/493>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#535 <https://github.com/ros2/rosbag2/issues/535>`__)
-* Add split by time to recording (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
+* 支持在录制期间按时长分片 (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
 * 贡献者： Adam Dąbrowski, Barry Xu, Emerson Knapp, Josh Langsfeld, Karsten Knese, Michael Jeronimo, Scott K Logan, jhdcs
 
 
@@ -3554,10 +3554,10 @@ Galactic Geochelone 完整变更日志
 `rosbag2_storage_default_plugins <https://github.com/ros2/rosbag2/tree/galactic/rosbag2_storage_default_plugins/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
-* Reindexer core (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
-* Fix build issues when rosbag2_storage is binary installed (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
+* 实现重建索引的核心功能 (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
+* 修复通过二进制包安装 rosbag2_storage 时的构建问题 (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
 * Mutex protection for db writing and stl collections in writer & storage (`#603 <https://github.com/ros2/rosbag2/issues/603>`__)
 * SQLite storage optimized by default (`#568 <https://github.com/ros2/rosbag2/issues/568>`__)
 * read yaml config file (`#497 <https://github.com/ros2/rosbag2/issues/497>`__)
@@ -3570,7 +3570,7 @@ Galactic Geochelone 完整变更日志
 `rosbag2_test_common <https://github.com/ros2/rosbag2/tree/galactic/rosbag2_test_common/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * Fix bad_function_call by replacing rclcpp::spin_some with SingleThreadedExecutor (`#705 <https://github.com/ros2/rosbag2/issues/705>`__)
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
 * Remove temporary directory platform-specific logic from test fixture (`#660 <https://github.com/ros2/rosbag2/issues/660>`__)
@@ -3583,9 +3583,9 @@ Galactic Geochelone 完整变更日志
 `rosbag2_tests <https://github.com/ros2/rosbag2/tree/galactic/rosbag2_tests/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * 显式将 emersonknapp 列为维护者 (`#692 <https://github.com/ros2/rosbag2/issues/692>`__)
-* Reindexer core (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
+* 实现重建索引的核心功能 (`#641 <https://github.com/ros2/rosbag2/issues/641>`__) Add a new C++ Reindexer class for reconstructing metadata from bags that are missing it.
 * use rclcpp serialized messages to write data (`#457 <https://github.com/ros2/rosbag2/issues/457>`__)
 * Alternative write api (`#676 <https://github.com/ros2/rosbag2/issues/676>`__)
 * RMW-implementation-searcher converter in rosbag2_cpp (`#670 <https://github.com/ros2/rosbag2/issues/670>`__)
@@ -3604,7 +3604,7 @@ Galactic Geochelone 完整变更日志
 * introduce defaults for the C++ API (`#452 <https://github.com/ros2/rosbag2/issues/452>`__)
 * Adding db directory creation to rosbag2_cpp (`#450 <https://github.com/ros2/rosbag2/issues/450>`__)
 * minimal c++ API test (`#451 <https://github.com/ros2/rosbag2/issues/451>`__)
-* Add split by time to recording (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
+* 支持在录制期间按时长分片 (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
 * 贡献者： Adam Dąbrowski, Alexander, Emerson Knapp, Jaison Titus, Karsten Knese, Marwan Taher, Michael Jeronimo, jhdcs
 
 
@@ -3615,7 +3615,7 @@ Galactic Geochelone 完整变更日志
 * cleanup cmakelists (`#726 <https://github.com/ros2/rosbag2/issues/726>`__)
 * turn recorder into a node (`#724 <https://github.com/ros2/rosbag2/issues/724>`__)
 * turn player into a node (`#723 <https://github.com/ros2/rosbag2/issues/723>`__)
-* Remove -Werror from builds, enable it in Action CI (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
+* 从常规构建中移除 -Werror，在 GitHub Actions 持续集成中启用该选项 (`#722 <https://github.com/ros2/rosbag2/issues/722>`__)
 * Split Rosbag2Transport into Player and Recorder classes - first pass to enable further progress (`#721 <https://github.com/ros2/rosbag2/issues/721>`__)
 * /clock publisher in Player (`#695 <https://github.com/ros2/rosbag2/issues/695>`__)
 * use rclcpp logging macros (`#715 <https://github.com/ros2/rosbag2/issues/715>`__)
@@ -3629,7 +3629,7 @@ Galactic Geochelone 完整变更日志
 * Add QoS decoding translation for infinite durations to RMW_DURATION_INFINITE (`#684 <https://github.com/ros2/rosbag2/issues/684>`__)
 * 添加对 rmw_connextdds 的支持 (`#671 <https://github.com/ros2/rosbag2/issues/671>`__)
 * Use rosbag2_py for ros2 bag info (`#673 <https://github.com/ros2/rosbag2/issues/673>`__)
-* Fix build issues when rosbag2_storage is binary installed (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
+* 修复通过二进制包安装 rosbag2_storage 时的构建问题 (`#585 <https://github.com/ros2/rosbag2/issues/585>`__)
 * Regex and exclude fix for rosbag recorder (`#620 <https://github.com/ros2/rosbag2/issues/620>`__)
 * Recorder --regex and --exclude options (`#604 <https://github.com/ros2/rosbag2/issues/604>`__)
 * SQLite storage optimized by default (`#568 <https://github.com/ros2/rosbag2/issues/568>`__)
@@ -3643,7 +3643,7 @@ Galactic Geochelone 完整变更日志
 * fix missing target dependencies (`#479 <https://github.com/ros2/rosbag2/issues/479>`__)
 * reenable cppcheck for rosbag2_transport (`#461 <https://github.com/ros2/rosbag2/issues/461>`__)
 * More reliable topic remapping test (`#456 <https://github.com/ros2/rosbag2/issues/456>`__)
-* Add split by time to recording (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
+* 支持在录制期间按时长分片 (`#409 <https://github.com/ros2/rosbag2/issues/409>`__)
 * export shared_queues_vendor (`#434 <https://github.com/ros2/rosbag2/issues/434>`__)
 * 贡献者： Adam Dąbrowski, Andrea Sorbini, Chen Lihui, Dirk Thomas, Emerson Knapp, Karsten Knese, Michael Jeronimo, P. J. Reed, Piotr Jaroszek, jhdcs
 
@@ -3653,13 +3653,13 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#122 <https://github.com/ros2/rcl_interfaces/issues/122>`__)
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
 * Update README.md (`#119 <https://github.com/ros2/rcl_interfaces/issues/119>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Michel Hidalgo, Stephen Brawner, brawner, shonigmann
 
 
@@ -3691,7 +3691,7 @@ Galactic Geochelone 完整变更日志
 `rosidl_cmake <https://github.com/ros2/rosidl/tree/galactic/rosidl_cmake/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Shorten some excessively long lines of CMake (`#571 <https://github.com/ros2/rosidl/issues/571>`__)
+* 拆分过长的 CMake 代码行 (`#571 <https://github.com/ros2/rosidl/issues/571>`__)
 * 更新仓库维护者名单 (`#536 <https://github.com/ros2/rosidl/issues/536>`__)
 * Modifications to python generator lib to return generated files (`#511 <https://github.com/ros2/rosidl/issues/511>`__)
 * 贡献者： Alex Tyshka, Chris Lalancette, Scott K Logan
@@ -3761,7 +3761,7 @@ Galactic Geochelone 完整变更日志
 
 * Remove dependency from rosidl_typesupport_connext_c (`#127 <https://github.com/ros2/rosidl_python/issues/127>`__)
 * Expose Python code generation via rosidl generate CLI (`#123 <https://github.com/ros2/rosidl_python/issues/123>`__)
-* remove maintainer (`#126 <https://github.com/ros2/rosidl_python/issues/126>`__)
+* 移除维护者 (`#126 <https://github.com/ros2/rosidl_python/issues/126>`__)
 * 更新维护者名单 (`#119 <https://github.com/ros2/rosidl_python/issues/119>`__)
 * Fix too early decref of WString when converting from Python to C (`#117 <https://github.com/ros2/rosidl_python/issues/117>`__)
 * Add pytest.ini so tests succeed locally. (`#116 <https://github.com/ros2/rosidl_python/issues/116>`__)
@@ -3786,9 +3786,9 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#581 <https://github.com/ros2/rosidl/issues/581>`__)
-* Shorten some excessively long lines of CMake (`#571 <https://github.com/ros2/rosidl/issues/571>`__)
+* 拆分过长的 CMake 代码行 (`#571 <https://github.com/ros2/rosidl/issues/571>`__)
 * Update and add package.xml descriptions to README (`#553 <https://github.com/ros2/rosidl/issues/553>`__)
-* Fix item number in QD (`#546 <https://github.com/ros2/rosidl/issues/546>`__)
+* 修正质量声明中的条目编号 (`#546 <https://github.com/ros2/rosidl/issues/546>`__)
 * 更新仓库维护者名单 (`#536 <https://github.com/ros2/rosidl/issues/536>`__)
 * Add rcutils dependency. (`#534 <https://github.com/ros2/rosidl/issues/534>`__)
 * QD: Add links to hosted API docs (`#533 <https://github.com/ros2/rosidl/issues/533>`__)
@@ -3807,7 +3807,7 @@ Galactic Geochelone 完整变更日志
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#581 <https://github.com/ros2/rosidl/issues/581>`__)
 * Fix typo of package name in README heading (`#561 <https://github.com/ros2/rosidl/issues/561>`__)
 * Update and add package.xml descriptions to README (`#553 <https://github.com/ros2/rosidl/issues/553>`__)
-* Fix item number in QD (`#546 <https://github.com/ros2/rosidl/issues/546>`__)
+* 修正质量声明中的条目编号 (`#546 <https://github.com/ros2/rosidl/issues/546>`__)
 * 更新仓库维护者名单 (`#536 <https://github.com/ros2/rosidl/issues/536>`__)
 * QD: Add links to hosted API docs (`#533 <https://github.com/ros2/rosidl/issues/533>`__)
 * Updated Quality Level to 1 (`#532 <https://github.com/ros2/rosidl/issues/532>`__)
@@ -3839,15 +3839,15 @@ Galactic Geochelone 完整变更日志
 * Defer path resolution of rosidl typesupport libraries to dynamic linker. (`#98 <https://github.com/ros2/rosidl_typesupport/issues/98>`__)
 * Ensure typesupport handle functions do not throw. (`#99 <https://github.com/ros2/rosidl_typesupport/issues/99>`__)
 * Explicitly check lib pointer for null (`#95 <https://github.com/ros2/rosidl_typesupport/issues/95>`__)
-* Update Quality Declaration to QL 1 (`#96 <https://github.com/ros2/rosidl_typesupport/issues/96>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#96 <https://github.com/ros2/rosidl_typesupport/issues/96>`__)
 * Add mock for rcutils_get_symbol failure (`#93 <https://github.com/ros2/rosidl_typesupport/issues/93>`__)
-* Update the maintainers (`#89 <https://github.com/ros2/rosidl_typesupport/issues/89>`__)
+* 更新维护者名单 (`#89 <https://github.com/ros2/rosidl_typesupport/issues/89>`__)
 * Catch exception from has_symbol (`#86 <https://github.com/ros2/rosidl_typesupport/issues/86>`__)
 * Added benchmark test to rosidl_typesupport_c/cpp (`#84 <https://github.com/ros2/rosidl_typesupport/issues/84>`__)
 * Handle rcpputils::find_library_path() failure (`#85 <https://github.com/ros2/rosidl_typesupport/issues/85>`__)
 * Add fault injection macros and unit tests (`#80 <https://github.com/ros2/rosidl_typesupport/issues/80>`__)
 * Remove rethrow in extern c code (`#82 <https://github.com/ros2/rosidl_typesupport/issues/82>`__)
-* Add Security Vulnerability Policy pointing to REP-2006 (`#76 <https://github.com/ros2/rosidl_typesupport/issues/76>`__)
+* 添加引用 REP-2006 的安全漏洞处理政策 (`#76 <https://github.com/ros2/rosidl_typesupport/issues/76>`__)
 * 贡献者： Alejandro Hernández Cordero, Andrea Sorbini, Chris Lalancette, Jose Luis Rivero, Jose Tomas Lorente, Louise Poubel, Michel Hidalgo, Shane Loretz, Stephen Brawner, shonigmann
 
 
@@ -3862,13 +3862,13 @@ Galactic Geochelone 完整变更日志
 * Defer path resolution of rosidl typesupport libraries to dynamic linker. (`#98 <https://github.com/ros2/rosidl_typesupport/issues/98>`__)
 * Ensure typesupport handle functions do not throw. (`#99 <https://github.com/ros2/rosidl_typesupport/issues/99>`__)
 * Explicitly check lib pointer for null (`#95 <https://github.com/ros2/rosidl_typesupport/issues/95>`__)
-* Update Quality Declaration to QL 1 (`#96 <https://github.com/ros2/rosidl_typesupport/issues/96>`__)
-* Update the maintainers (`#89 <https://github.com/ros2/rosidl_typesupport/issues/89>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#96 <https://github.com/ros2/rosidl_typesupport/issues/96>`__)
+* 更新维护者名单 (`#89 <https://github.com/ros2/rosidl_typesupport/issues/89>`__)
 * Added benchmark test to rosidl_typesupport_c/cpp (`#84 <https://github.com/ros2/rosidl_typesupport/issues/84>`__)
 * Handle rcpputils::find_library_path() failure (`#85 <https://github.com/ros2/rosidl_typesupport/issues/85>`__)
 * De-duplicate type_support_map.h header (`#81 <https://github.com/ros2/rosidl_typesupport/issues/81>`__)
 * Add fault injection macros and unit tests (`#80 <https://github.com/ros2/rosidl_typesupport/issues/80>`__)
-* Add Security Vulnerability Policy pointing to REP-2006 (`#76 <https://github.com/ros2/rosidl_typesupport/issues/76>`__)
+* 添加引用 REP-2006 的安全漏洞处理政策 (`#76 <https://github.com/ros2/rosidl_typesupport/issues/76>`__)
 * 贡献者： Alejandro Hernández Cordero, Andrea Sorbini, Chris Lalancette, Jose Luis Rivero, Louise Poubel, Michel Hidalgo, Stephen Brawner, shonigmann
 
 
@@ -3879,14 +3879,14 @@ Galactic Geochelone 完整变更日志
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#69 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/69>`__)
 * Expose FastRTPS C typesupport generation via rosidl generate CLI (`#65 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/65>`__)
 * Update QDs with up-to-date content (`#64 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/64>`__)
-* Fix item number in QD (`#59 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/59>`__)
+* 修正质量声明中的条目编号 (`#59 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/59>`__)
 * Update QL to 2
 * 更新功能包维护者名单 (`#55 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/55>`__)
 * Updat QD (`#53 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/53>`__)
 * Fix invalid return on deserialize function (`#51 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/51>`__)
 * Added benchmark test to rosidl_typesupport_fastrtps_c/cpp (`#52 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/52>`__)
 * Update exec dependencies (`#50 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/50>`__)
-* Add Security Vulnerability Policy pointing to REP-2006 (`#44 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/44>`__)
+* 添加引用 REP-2006 的安全漏洞处理政策 (`#44 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/44>`__)
 * QD Update Version Stability to stable version (`#46 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/46>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Jorge Perez, Louise Poubel, Michel Hidalgo, Stephen Brawner, shonigmann, sung-goo-kim
 
@@ -3898,13 +3898,13 @@ Galactic Geochelone 完整变更日志
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#69 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/69>`__)
 * Expose FastRTPS C++ typesupport generation via rosidl generate CLI (`#66 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/66>`__)
 * Update QDs with up-to-date content (`#64 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/64>`__)
-* Fix item number in QD (`#59 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/59>`__)
+* 修正质量声明中的条目编号 (`#59 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/59>`__)
 * Update QL to 2
 * 更新功能包维护者名单 (`#55 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/55>`__)
 * Update QD (`#53 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/53>`__)
 * Add benchmark test to rosidl_typesupport_fastrtps_c/cpp (`#52 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/52>`__)
 * Update exec dependencies (`#50 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/50>`__)
-* Add Security Vulnerability Policy pointing to REP-2006 (`#44 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/44>`__)
+* 添加引用 REP-2006 的安全漏洞处理政策 (`#44 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/44>`__)
 * QD Update Version Stability to stable version (`#46 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/46>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Jorge Perez, Louise Poubel, Michel Hidalgo, Stephen Brawner, shonigmann
 
@@ -3914,7 +3914,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 更新质量声明链接（参见 `ros2/docs.ros2.org#52 <https://github.com/ros2/docs.ros2.org/issues/52>`__） (`#581 <https://github.com/ros2/rosidl/issues/581>`__)
-* Fix item number in QD (`#546 <https://github.com/ros2/rosidl/issues/546>`__)
+* 修正质量声明中的条目编号 (`#546 <https://github.com/ros2/rosidl/issues/546>`__)
 * 更新仓库维护者名单 (`#536 <https://github.com/ros2/rosidl/issues/536>`__)
 * QD: Add links to hosted API docs (`#533 <https://github.com/ros2/rosidl/issues/533>`__)
 * Update Quality Declaration to QL 1 for rosidl_typesupport_interface (`#519 <https://github.com/ros2/rosidl/issues/519>`__)
@@ -4111,7 +4111,7 @@ Galactic Geochelone 完整变更日志
 * add edge tooltip with QoS of publishers and subscribers (`#53 <https://github.com/ros-visualization/rqt_graph/issues/53>`__)
 * install executable rqt_graph (`#49 <https://github.com/ros-visualization/rqt_graph/issues/49>`__)
 * add setup.cfg with script install directories (`#42 <https://github.com/ros-visualization/rqt_graph/issues/42>`__)
-* add pytest.ini so local tests don't display warning (`#48 <https://github.com/ros-visualization/rqt_graph/issues/48>`__)
+* 添加 pytest.ini，消除本地测试中的警告 (`#48 <https://github.com/ros-visualization/rqt_graph/issues/48>`__)
 * 贡献者： Ivan Santiago Paunovic, Michael Jeronimo
 
 
@@ -4259,10 +4259,10 @@ Galactic Geochelone 完整变更日志
 
 * Pass ``-Wl,--no-as-needed`` for system dependencies of Connext 5.3.1.
 * Set ``IMPORTED_NO_SONAME true`` for Connext 5.3.1 imported library target.
-* Add ``<buildtool_export_depend>`` for ``ament_cmake``.
+* 为 ``ament_cmake`` 添加 ``<buildtool_export_depend>`` 声明
 * Add ``<depend>`` for ``rti-connext-dds-5.3.1``
 * Add dependency from rti-connext-dds-5.3.1.
-* Initial release.
+* 首次发布
 
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -4513,12 +4513,12 @@ Galactic Geochelone 完整变更日志
 `statistics_msgs <https://github.com/ros2/rcl_interfaces/tree/galactic/statistics_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Updating Quality Declaration (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
-* Update quality declaration to QL 1. (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
+* 更新质量声明 (`#120 <https://github.com/ros2/rcl_interfaces/issues/120>`__)
+* 更新质量声明，将质量等级调整为 1 级 (`#116 <https://github.com/ros2/rcl_interfaces/issues/116>`__)
 * 更新功能包维护者名单 (`#112 <https://github.com/ros2/rcl_interfaces/issues/112>`__)
-* Increase Quality level of packages to 3 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
+* 将各包的质量等级提高到 3 级 (`#108 <https://github.com/ros2/rcl_interfaces/issues/108>`__)
 * 添加引用 REP-2006 的安全漏洞处理政策 (`#106 <https://github.com/ros2/rcl_interfaces/issues/106>`__)
-* Updating QD to reflect package versions (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
+* 更新质量声明以反映当前包版本 (`#107 <https://github.com/ros2/rcl_interfaces/issues/107>`__)
 * 贡献者： Chris Lalancette, Michel Hidalgo, Stephen Brawner, brawner, shonigmann
 
 
@@ -4605,7 +4605,7 @@ Galactic Geochelone 完整变更日志
 `test_communication <https://github.com/ros2/system_tests/tree/galactic/test_communication/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add support for rmw_connextdds. (`#463 <https://github.com/ros2/system_tests/issues/463>`__)
+* 添加对 rmw_connextdds 的支持 (`#463 <https://github.com/ros2/system_tests/issues/463>`__)
 * Kill off the ros2 daemon before running tests. (`#460 <https://github.com/ros2/system_tests/pull/460>`__)
 * Remove Opensplice from test_communication. (`#460 <https://github.com/ros2/system_tests/pull/460>`__)
 * Make TestMessageSerialization robust to missed messages. (`#456 <https://github.com/ros2/system_tests/issues/456>`__)
@@ -4675,7 +4675,7 @@ Galactic Geochelone 完整变更日志
 `test_quality_of_service <https://github.com/ros2/system_tests/tree/galactic/test_quality_of_service/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add support for rmw_connextdds. (`#463 <https://github.com/ros2/system_tests/issues/463>`__)
+* 添加对 rmw_connextdds 的支持 (`#463 <https://github.com/ros2/system_tests/issues/463>`__)
 * Run QoS tests. (`#441 <https://github.com/ros2/system_tests/issues/441>`__)
 * 更新维护者名单 (`#450 <https://github.com/ros2/system_tests/issues/450>`__)
 * 贡献者： Andrea Sorbini, Jacob Perron, Michel Hidalgo
@@ -4757,7 +4757,7 @@ Galactic Geochelone 完整变更日志
 `test_security <https://github.com/ros2/system_tests/tree/galactic/test_security/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add support for rmw_connextdds. (`#463 <https://github.com/ros2/system_tests/issues/463>`__)
+* 添加对 rmw_connextdds 的支持 (`#463 <https://github.com/ros2/system_tests/issues/463>`__)
 * Update deprecated gtest macros. (`#449 <https://github.com/ros2/system_tests/issues/449>`__)
 * 更新维护者名单 (`#450 <https://github.com/ros2/system_tests/issues/450>`__)
 * Run test_security on CycloneDDS as well. (`#408 <https://github.com/ros2/system_tests/issues/408>`__)
@@ -4889,7 +4889,7 @@ Galactic Geochelone 完整变更日志
 * Remove messages_count member from tf2_ros::MessageFilter. (`#335 <https://github.com/ros2/geometry2/issues/335>`__)
 * Style fixup in tf2_ros. (`#325 <https://github.com/ros2/geometry2/issues/325>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
-* Update goal response callback signature (`#323 <https://github.com/ros2/geometry2/issues/323>`__)
+* 更新目标响应回调的函数签名 (`#323 <https://github.com/ros2/geometry2/issues/323>`__)
 * 启用常用编译器警告并修复错误 (`#270 <https://github.com/ros2/geometry2/issues/270>`__)
 * Fixed memory leak in Buffer::waitForTransform (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
 * fix time-reset test with Connext (`#306 <https://github.com/ros2/geometry2/issues/306>`__)
@@ -4908,7 +4908,7 @@ Galactic Geochelone 完整变更日志
 `tf2_ros_py <https://github.com/ros2/geometry2/tree/galactic/tf2_ros_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Use underscores instead of dashes in setup.cfg. (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
+* 在 setup.cfg 中使用下划线替换连字符 (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
 * Use global namespace for TransformListener topics (`#390 <https://github.com/ros2/geometry2/issues/390>`__)
 * Fix indentation of a comment in buffer.py (`#371 <https://github.com/ros2/geometry2/issues/371>`__)
 * Update rclpy.Rate TODO with url to issue (`#324 <https://github.com/ros2/geometry2/issues/324>`__)
@@ -4937,7 +4937,7 @@ Galactic Geochelone 完整变更日志
 `tf2_tools <https://github.com/ros2/geometry2/tree/galactic/tf2_tools/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Use underscores instead of dashes in setup.cfg. (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
+* 在 setup.cfg 中使用下划线替换连字符 (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
 * Add wait time option to view_frames (`#374 <https://github.com/ros2/geometry2/issues/374>`__)
 * Cleanup tf2_tools to be more modern. (`#351 <https://github.com/ros2/geometry2/issues/351>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
@@ -4970,7 +4970,7 @@ Galactic Geochelone 完整变更日志
 * Use is_alive for threads. (`#510 <https://github.com/ros2/demos/issues/510>`__) (`#513 <https://github.com/ros2/demos/issues/513>`__)
 * 在 setup.cfg 中使用下划线替换连字符 (`#502 <https://github.com/ros2/demos/issues/502>`__)
 * 将 index.ros.org 链接更新为 docs.ros.org (`#496 <https://github.com/ros2/demos/issues/496>`__)
-* Update deprecated qos policy value names (`#468 <https://github.com/ros2/demos/issues/468>`__)
+* 更新已弃用的 QoS 策略值名称 (`#468 <https://github.com/ros2/demos/issues/468>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
 * 贡献者： Chris Lalancette, Ivan Santiago Paunovic, Michael Jeronimo
 
@@ -4980,7 +4980,7 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#496 <https://github.com/ros2/demos/issues/496>`__)
-* Update logging macros (`#476 <https://github.com/ros2/demos/issues/476>`__)
+* 更新日志宏 (`#476 <https://github.com/ros2/demos/issues/476>`__)
 * 在 package.xml 中更新 Open Robotics 维护者名单 (`#466 <https://github.com/ros2/demos/issues/466>`__)
 * Create new topic statistics demo package (`#454 <https://github.com/ros2/demos/issues/454>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Michael Jeronimo, Prajakta Gokhale
@@ -5057,7 +5057,7 @@ Galactic Geochelone 完整变更日志
 
 * Ignore key up events in teleop_turtle_key on Windows (`#118 <https://github.com/ros/ros_tutorials/issues/118>`__)
 * 更新维护者名单 (`#106 <https://github.com/ros/ros_tutorials/issues/106>`__)
-* Update goal response callback signature (`#100 <https://github.com/ros/ros_tutorials/issues/100>`__)
+* 更新目标响应回调的函数签名 (`#100 <https://github.com/ros/ros_tutorials/issues/100>`__)
 * add holonomic motion for turtlesim (`#98 <https://github.com/ros/ros_tutorials/issues/98>`__)
 * add step value to turtlesim color parameters (`#91 <https://github.com/ros/ros_tutorials/issues/91>`__)
 * update Foxy turtle (`#90 <https://github.com/ros/ros_tutorials/issues/90>`__)
@@ -5068,7 +5068,7 @@ Galactic Geochelone 完整变更日志
 `unique_identifier_msgs <https://github.com/ros2/unique_identifier_msgs/tree/galactic/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Change index.ros.org -> docs.ros.org (`#21 <https://github.com/ros2/unique_identifier_msgs/issues/21>`__)
+* 将 index.ros.org 链接更新为 docs.ros.org (`#21 <https://github.com/ros2/unique_identifier_msgs/issues/21>`__)
 * 更新质量声明，将质量等级调整为 1 级 (`#17 <https://github.com/ros2/unique_identifier_msgs/issues/17>`__)
 * Update Quality Declaration to QL2. (`#15 <https://github.com/ros2/unique_identifier_msgs/issues/15>`__)
 * Update Quality level to level 3 (`#13 <https://github.com/ros2/unique_identifier_msgs/issues/13>`__)

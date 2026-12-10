@@ -10,7 +10,7 @@ Kilted Kaiju 完整变更日志
 `action_msgs <https://github.com/ros2/rcl_interfaces/tree/kilted/action_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add missing build_export_depend on rosidl_core_runtime (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
+* 补充对 rosidl_core_runtime 的 build_export_depend 声明 (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
 * 贡献者： Scott K Logan
 
 
@@ -21,7 +21,7 @@ Kilted Kaiju 完整变更日志
 * 统一最低 CMake 版本要求 (`#714 <https://github.com/ros2/demos/issues/714>`__) demo_nodes_cpp/CMakeLists.txt require cmake min version 3.12 other modules cmake 3.5. It is proposed to standardize with version 3.12. This also fixes cmake <3.10 deprecation warnings
 * Update action cpp demos to support setting introspection (`#709 <https://github.com/ros2/demos/issues/709>`__) * Update action cpp demos to support setting introspection * Add the missing header file declaration ---------
 * Remove action_tutorials_interfaces. (`#701 <https://github.com/ros2/demos/issues/701>`__)
-* Removed outdated comment (`#699 <https://github.com/ros2/demos/issues/699>`__)
+* 移除过时的注释 (`#699 <https://github.com/ros2/demos/issues/699>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, mosfet80
 
 
@@ -30,9 +30,9 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Update action python demos to support setting introspection (`#708 <https://github.com/ros2/demos/issues/708>`__) * Update action python demos to support setting introspection * Correct the errors in the document ---------
-* Add test_xmllint.py to all of the ament_python packages. (`#704 <https://github.com/ros2/demos/issues/704>`__)
+* 为所有 ament_python 功能包添加 test_xmllint.py (`#704 <https://github.com/ros2/demos/issues/704>`__)
 * Remove action_tutorials_interfaces. (`#701 <https://github.com/ros2/demos/issues/701>`__)
-* Change all of the demos to use the new rclpy context manager. (`#694 <https://github.com/ros2/demos/issues/694>`__)
+* 让所有演示程序使用新的 rclpy 上下文管理器 (`#694 <https://github.com/ros2/demos/issues/694>`__)
 * 贡献者： Barry Xu, Chris Lalancette
 
 
@@ -200,7 +200,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix Windows Regression by removing removesuffix() (`#530 <https://github.com/ament/ament_lint/issues/530>`__)
-* Export typing information (`#487 <https://github.com/ament/ament_lint/issues/487>`__)
+* 导出类型信息 (`#487 <https://github.com/ament/ament_lint/issues/487>`__)
 * Add support for type stubs (`#516 <https://github.com/ament/ament_lint/issues/516>`__)
 * 为适用的功能包添加 ament_xmllint 测试 (`#508 <https://github.com/ament/ament_lint/issues/508>`__)
 * 贡献者： Chris Lalancette, Michael Carlstrom
@@ -260,7 +260,7 @@ Kilted Kaiju 完整变更日志
 `builtin_interfaces <https://github.com/ros2/rcl_interfaces/tree/kilted/builtin_interfaces/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add missing build_export_depend on rosidl_core_runtime (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
+* 补充对 rosidl_core_runtime 的 build_export_depend 声明 (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
 * 贡献者： Scott K Logan
 
 
@@ -345,8 +345,8 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Revert "Revert "fix loading parameter behavior from yaml file. (`#656 <https://github.com/ros2/demos/issues/656>`__)" (`#660 <https://github.com/ros2/demos/issues/660>`__)" (`#661 <https://github.com/ros2/demos/issues/661>`__)
-* Add test_xmllint.py to all of the ament_python packages. (`#704 <https://github.com/ros2/demos/issues/704>`__)
-* Change all of the demos to use the new rclpy context manager. (`#694 <https://github.com/ros2/demos/issues/694>`__)
+* 为所有 ament_python 功能包添加 test_xmllint.py (`#704 <https://github.com/ros2/demos/issues/704>`__)
+* 让所有演示程序使用新的 rclpy 上下文管理器 (`#694 <https://github.com/ros2/demos/issues/694>`__)
 * 贡献者： Chris Lalancette, Tomoya Fujita
 
 
@@ -406,7 +406,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#404 <https://github.com/ros2/examples/issues/404>`__)
-* Removed outdated comment (`#388 <https://github.com/ros2/examples/issues/388>`__)
+* 移除过时的注释 (`#388 <https://github.com/ros2/examples/issues/388>`__)
 * 贡献者： Alejandro Hernández Cordero, Shane Loretz
 
 
@@ -415,7 +415,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#404 <https://github.com/ros2/examples/issues/404>`__)
-* Removed outdated comment (`#388 <https://github.com/ros2/examples/issues/388>`__)
+* 移除过时的注释 (`#388 <https://github.com/ros2/examples/issues/388>`__)
 * 贡献者： Alejandro Hernández Cordero, Shane Loretz
 
 
@@ -624,7 +624,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Bump minimum CMake version to 3.10 (`#35 <https://github.com/ament/google_benchmark_vendor/issues/35>`__)
-* Remove CODEOWNERS and mirror-rolling-to-main workflow. (`#31 <https://github.com/ament/google_benchmark_vendor/issues/31>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-main 工作流 (`#31 <https://github.com/ament/google_benchmark_vendor/issues/31>`__)
 * 贡献者： Chris Lalancette, mosfet80
 
 
@@ -699,10 +699,10 @@ Kilted Kaiju 完整变更日志
 * Apply remappings to base topic before creating transport-specific topics (`#326 <https://github.com/ros-perception/image_common/issues/326>`__)
 * Add lazy subscription to republisher (`#325 <https://github.com/ros-perception/image_common/issues/325>`__)
 * Fix node name (`#321 <https://github.com/ros-perception/image_common/issues/321>`__)
-* Updated deprecated message filter headers (`#320 <https://github.com/ros-perception/image_common/issues/320>`__)
-* Removed outdated comment (`#319 <https://github.com/ros-perception/image_common/issues/319>`__)
+* 更新已弃用的消息过滤器头文件 (`#320 <https://github.com/ros-perception/image_common/issues/320>`__)
+* 移除过时的注释 (`#319 <https://github.com/ros-perception/image_common/issues/319>`__)
 * Preparing for qos deprecation (`#315 <https://github.com/ros-perception/image_common/issues/315>`__)
-* Removed warning (`#312 <https://github.com/ros-perception/image_common/issues/312>`__)
+* 消除警告 (`#312 <https://github.com/ros-perception/image_common/issues/312>`__)
 * Support zero-copy intra-process publishing (`#306 <https://github.com/ros-perception/image_common/issues/306>`__)
 * Add missing sub and pub options (`#308 <https://github.com/ros-perception/image_common/issues/308>`__) Co-authored-by: Angsa Deployment Team <team@angsa-robotics.com>
 * 贡献者： Alejandro Hernández Cordero, Błażej Sowa, Földi Tamás, Lucas Wendland, Michal Sojka, Shane Loretz, Tony Najjar, Yuyuan Yuan
@@ -722,7 +722,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Deprecating tf2 C Headers (`#109 <https://github.com/ros-visualization/interactive_markers/issues/109>`__)
-* Remove CODEOWNERS and mirror-rolling-to-main workflow (`#110 <https://github.com/ros-visualization/interactive_markers/issues/110>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-main 工作流 (`#110 <https://github.com/ros-visualization/interactive_markers/issues/110>`__)
 * Use non deprecated API (`#108 <https://github.com/ros-visualization/interactive_markers/issues/108>`__)
 * 贡献者： Alejandro Hernández Cordero, Lucas Wendland
 
@@ -751,7 +751,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Deprecating tf2 C Headers (`#98 <https://github.com/ros-perception/laser_geometry/issues/98>`__)
-* Remove CODEOWNERS and mirror-rolling-to-main workflow (`#100 <https://github.com/ros-perception/laser_geometry/issues/100>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-main 工作流 (`#100 <https://github.com/ros-perception/laser_geometry/issues/100>`__)
 * 停止使用 python_cmake_module (`#93 <https://github.com/ros-perception/laser_geometry/issues/93>`__)
 * 添加通用静态检查工具 (`#96 <https://github.com/ros-perception/laser_geometry/issues/96>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Lucas Wendland
@@ -767,14 +767,14 @@ Kilted Kaiju 完整变更日志
 * Add missing test_depend for launch (`#850 <https://github.com/ros2/launch/issues/850>`__)
 * Document substitutions concatenation in architecture doc (`#845 <https://github.com/ros2/launch/issues/845>`__)
 * Update docs to use proper RST literals (`#837 <https://github.com/ros2/launch/issues/837>`__)
-* Fix function params indentation (`#833 <https://github.com/ros2/launch/issues/833>`__)
+* 修正函数参数的缩进 (`#833 <https://github.com/ros2/launch/issues/833>`__)
 * Add ForEach action to repeat entities using iteration-specific values (`#802 <https://github.com/ros2/launch/issues/802>`__)
 * Create py.typed (`#828 <https://github.com/ros2/launch/issues/828>`__)
 * Improve error reporting by adding file locations to exceptions (`#823 <https://github.com/ros2/launch/issues/823>`__)
 * add test coverage for substitution edgecases involving E notation (`#824 <https://github.com/ros2/launch/issues/824>`__)
-* Cleanup the launch dependencies. (`#819 <https://github.com/ros2/launch/issues/819>`__)
+* 整理 launch 依赖 (`#819 <https://github.com/ros2/launch/issues/819>`__)
 * Fix 'set up' typo (`#813 <https://github.com/ros2/launch/issues/813>`__)
-* Add test_xmllint to all of the ament_python packages. (`#804 <https://github.com/ros2/launch/issues/804>`__)
+* 为所有 ament_python 功能包添加 test_xmllint (`#804 <https://github.com/ros2/launch/issues/804>`__)
 * Fix typo in comment (`#783 <https://github.com/ros2/launch/issues/783>`__)
 * 贡献者： Chris Lalancette, Christian Ruf, Christophe Bedard, Michael Carlstrom, Roland Arsenault, danielcranston
 
@@ -783,8 +783,8 @@ Kilted Kaiju 完整变更日志
 `launch_pytest <https://github.com/ros2/launch/tree/kilted/launch_pytest/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Cleanup the launch dependencies. (`#819 <https://github.com/ros2/launch/issues/819>`__)
-* Add test_xmllint to all of the ament_python packages. (`#804 <https://github.com/ros2/launch/issues/804>`__)
+* 整理 launch 依赖 (`#819 <https://github.com/ros2/launch/issues/819>`__)
+* 为所有 ament_python 功能包添加 test_xmllint (`#804 <https://github.com/ros2/launch/issues/804>`__)
 * Switch to using an rclpy context manager. (`#787 <https://github.com/ros2/launch/issues/787>`__)
 * 贡献者： Chris Lalancette
 
@@ -799,7 +799,7 @@ Kilted Kaiju 完整变更日志
 * Autostarting lifecycle nodes and example launch file demo (`#430 <https://github.com/ros2/launch_ros/issues/430>`__)
 * Add YAML dumper representator for str type to keep quotes always. (`#436 <https://github.com/ros2/launch_ros/issues/436>`__)
 * Mock launch components causing rosdoc2 to fail Python API (`#425 <https://github.com/ros2/launch_ros/issues/425>`__)
-* Add ament_xmllint to the ament_python packages. (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
+* 为 ament_python 功能包添加 ament_xmllint 检查 (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
 * Fix url in setup.py (`#413 <https://github.com/ros2/launch_ros/issues/413>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, Olivia/F.F., R Kent James, Steve Macenski, Tomoya Fujita, Wei HU
 
@@ -808,9 +808,9 @@ Kilted Kaiju 完整变更日志
 `launch_testing <https://github.com/ros2/launch/tree/kilted/launch_testing/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix function params indentation (`#833 <https://github.com/ros2/launch/issues/833>`__)
-* Cleanup the launch dependencies. (`#819 <https://github.com/ros2/launch/issues/819>`__)
-* Add test_xmllint to all of the ament_python packages. (`#804 <https://github.com/ros2/launch/issues/804>`__)
+* 修正函数参数的缩进 (`#833 <https://github.com/ros2/launch/issues/833>`__)
+* 整理 launch 依赖 (`#819 <https://github.com/ros2/launch/issues/819>`__)
+* 为所有 ament_python 功能包添加 test_xmllint (`#804 <https://github.com/ros2/launch/issues/804>`__)
 * 添加开关，允许禁用依赖组的兼容措施 (`#775 <https://github.com/ros2/launch/issues/775>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, Scott K Logan
 
@@ -839,8 +839,8 @@ Kilted Kaiju 完整变更日志
 
 * ``WaitForTopics``: let the user inject a trigger function to be executed after starting the subscribers (`#356 <https://github.com/ros2/launch_ros/issues/356>`__)
 * Add EnableRmwIsolation action for starting rmw_test_fixture (`#459 <https://github.com/ros2/launch_ros/issues/459>`__)
-* Fix function params indentation (`#446 <https://github.com/ros2/launch_ros/issues/446>`__)
-* Add ament_xmllint to the ament_python packages. (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
+* 修正函数参数的缩进 (`#446 <https://github.com/ros2/launch_ros/issues/446>`__)
+* 为 ament_python 功能包添加 ament_xmllint 检查 (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
 * Switch to use rclpy.init context manager. (`#402 <https://github.com/ros2/launch_ros/issues/402>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, Giorgio Pintaudi, Scott K Logan
 
@@ -851,8 +851,8 @@ Kilted Kaiju 完整变更日志
 
 * Add ForEach action to repeat entities using iteration-specific values (`#802 <https://github.com/ros2/launch/issues/802>`__)
 * Stop loading extensions during launch\_{xml,yaml} tests. (`#820 <https://github.com/ros2/launch/issues/820>`__)
-* Cleanup the launch dependencies. (`#819 <https://github.com/ros2/launch/issues/819>`__)
-* Add test_xmllint to all of the ament_python packages. (`#804 <https://github.com/ros2/launch/issues/804>`__)
+* 整理 launch 依赖 (`#819 <https://github.com/ros2/launch/issues/819>`__)
+* 为所有 ament_python 功能包添加 test_xmllint (`#804 <https://github.com/ros2/launch/issues/804>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard
 
 
@@ -862,8 +862,8 @@ Kilted Kaiju 完整变更日志
 
 * Add ForEach action to repeat entities using iteration-specific values (`#802 <https://github.com/ros2/launch/issues/802>`__)
 * Stop loading extensions during launch\_{xml,yaml} tests. (`#820 <https://github.com/ros2/launch/issues/820>`__)
-* Cleanup the launch dependencies. (`#819 <https://github.com/ros2/launch/issues/819>`__)
-* Add test_xmllint to all of the ament_python packages. (`#804 <https://github.com/ros2/launch/issues/804>`__)
+* 整理 launch 依赖 (`#819 <https://github.com/ros2/launch/issues/819>`__)
+* 为所有 ament_python 功能包添加 test_xmllint (`#804 <https://github.com/ros2/launch/issues/804>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard
 
 
@@ -916,8 +916,8 @@ Kilted Kaiju 完整变更日志
 `lifecycle_py <https://github.com/ros2/demos/tree/kilted/lifecycle_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add test_xmllint.py to all of the ament_python packages. (`#704 <https://github.com/ros2/demos/issues/704>`__)
-* Change all of the demos to use the new rclpy context manager. (`#694 <https://github.com/ros2/demos/issues/694>`__)
+* 为所有 ament_python 功能包添加 test_xmllint.py (`#704 <https://github.com/ros2/demos/issues/704>`__)
+* 让所有演示程序使用新的 rclpy 上下文管理器 (`#694 <https://github.com/ros2/demos/issues/694>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -937,8 +937,8 @@ Kilted Kaiju 完整变更日志
 
 * Remove SHARED from pybind11_add_module (`#154 <https://github.com/ros2/ros2_tracing/issues/154>`__)
 * Add python3-dev build_depend to lttngpy. (`#146 <https://github.com/ros2/ros2_tracing/issues/146>`__)
-* Don't try to build on BSD (`#142 <https://github.com/ros2/ros2_tracing/issues/142>`__)
-* Allow enabling syscalls through ``ros2 trace`` or the Trace action (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
+* 在 BSD 上跳过构建 (`#142 <https://github.com/ros2/ros2_tracing/issues/142>`__)
+* 支持通过 ``ros2 trace`` 或 Trace 动作启用系统调用跟踪 (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
 * Remove python_cmake_module use. (`#91 <https://github.com/ros2/ros2_tracing/issues/91>`__)
 * Add missing dependency on pkg-config to lttngpy (`#130 <https://github.com/ros2/ros2_tracing/issues/130>`__)
 * 贡献者： Chris Lalancette, Christophe Bedard, Nathan Wiebe Neufeldt, Scott K Logan, Silvio Traversaro
@@ -1031,7 +1031,7 @@ Kilted Kaiju 完整变更日志
 * Updated python version (`#97 <https://github.com/osrf/osrf_pycommon/issues/97>`__) Python version 3.7 is no longer supported as of June 27, 2023 Co-authored-by: Scott K Logan <logans@cottsay.net>
 * Resolve outstanding resource warnings when running tests (`#99 <https://github.com/osrf/osrf_pycommon/issues/99>`__)
 * Update deb platforms for release (`#95 <https://github.com/osrf/osrf_pycommon/issues/95>`__) Added: * Ubuntu Noble (24.04 LTS pre-release) * Debian Trixie (testing) Dropped: * Debian Bullseye (oldstable) Retained: * Debian Bookworm (stable) * Ubuntu Focal (20.04 LTS) * Ubuntu Jammy (22.04 LTS)
-* Remove CODEOWNERS. (`#98 <https://github.com/osrf/osrf_pycommon/issues/98>`__) It is out of date and no longer serving its intended purpose.
+* 移除 CODEOWNERS 文件 (`#98 <https://github.com/osrf/osrf_pycommon/issues/98>`__) It is out of date and no longer serving its intended purpose.
 * 贡献者： Chris Lalancette, Christophe Bedard, Scott K Logan, Steven! Ragnarök, mosfet80
 
 
@@ -1074,7 +1074,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Heavily cleanup pluginlib. (`#265 <https://github.com/ros/pluginlib/issues/265>`__)
-* Remove CODEOWNERS and mirror-rolling-to-main workflow (`#268 <https://github.com/ros/pluginlib/issues/268>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-main 工作流 (`#268 <https://github.com/ros/pluginlib/issues/268>`__)
 * Fix Minor Spelling Mistakes (`#260 <https://github.com/ros/pluginlib/issues/260>`__)
 * Removed deprecated method (`#256 <https://github.com/ros/pluginlib/issues/256>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, David V. Lu!!
@@ -1085,8 +1085,8 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 添加 ``rclcpp::shutdown`` (`#110 <https://github.com/ros-perception/point_cloud_transport/issues/110>`__)
-* Updated deprecated message filter headers (`#94 <https://github.com/ros-perception/point_cloud_transport/issues/94>`__)
-* Removed warning (`#89 <https://github.com/ros-perception/point_cloud_transport/issues/89>`__)
+* 更新已弃用的消息过滤器头文件 (`#94 <https://github.com/ros-perception/point_cloud_transport/issues/94>`__)
+* 消除警告 (`#89 <https://github.com/ros-perception/point_cloud_transport/issues/89>`__)
 * republisher: qos override pub and sub (`#88 <https://github.com/ros-perception/point_cloud_transport/issues/88>`__)
 * Stop using ament_target_dependencies. (`#86 <https://github.com/ros-perception/point_cloud_transport/issues/86>`__) We are slowly moving away from its use, so stop using it here.  While we are in here, notice some things that makes this easier: 1. pluginlib is absolutely a public dependency of this package. Because of that, we can just rely on the PUBLIC export of it, and we don't need to link it into every test.  But that also means we don't need some of the forward-declarations that were in loader_fwds.hpp, as we can just get those through the header file. 2. republish.hpp doesn't really need to exist at all.  That's because it is only a header file, but the implementation is in an executable.  Thus, no downstream could ever use it.  So just remove the file and put the declaration straight into the cpp file.
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Yuyuan Yuan
@@ -1097,7 +1097,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add in dependency on python3-dev. (`#103 <https://github.com/ros-perception/point_cloud_transport/issues/103>`__)
-* Remove use of python_cmake_module. (`#63 <https://github.com/ros-perception/point_cloud_transport/issues/63>`__)
+* 停止使用 python_cmake_module (`#63 <https://github.com/ros-perception/point_cloud_transport/issues/63>`__)
 * remove extra semicolon (`#98 <https://github.com/ros-perception/point_cloud_transport/issues/98>`__)
 * 贡献者： Chris Lalancette, Manu
 
@@ -1151,8 +1151,8 @@ Kilted Kaiju 完整变更日志
 `quality_of_service_demo_py <https://github.com/ros2/demos/tree/kilted/quality_of_service_demo/rclpy/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add test_xmllint.py to all of the ament_python packages. (`#704 <https://github.com/ros2/demos/issues/704>`__)
-* Change all of the demos to use the new rclpy context manager. (`#694 <https://github.com/ros2/demos/issues/694>`__)
+* 为所有 ament_python 功能包添加 test_xmllint.py (`#704 <https://github.com/ros2/demos/issues/704>`__)
+* 让所有演示程序使用新的 rclpy 上下文管理器 (`#694 <https://github.com/ros2/demos/issues/694>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -1190,7 +1190,7 @@ Kilted Kaiju 完整变更日志
 * 添加开关，允许禁用依赖组的兼容措施 (`#1151 <https://github.com/ros2/rcl/issues/1151>`__)
 * remap_impl: minor typo (`#1158 <https://github.com/ros2/rcl/issues/1158>`__)
 * Fix up rmw_cyclonedds timestamp testing. (`#1156 <https://github.com/ros2/rcl/issues/1156>`__)
-* Add 'mimick' label to tests which use Mimick (`#1152 <https://github.com/ros2/rcl/issues/1152>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#1152 <https://github.com/ros2/rcl/issues/1152>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Christophe Bedard, Felix Penzlin, G.A. vd. Hoorn, Janosch Machowinski, Scott K Logan, Tomoya Fujita, Yadu, yadunund
 
 
@@ -1253,7 +1253,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Cleanup errors after error paths in rcl_yaml_param_parser tests. (`#1203 <https://github.com/ros2/rcl/issues/1203>`__) This gets rid of ugly "overwritten" warnings in the tests.
-* Add 'mimick' label to tests which use Mimick (`#1152 <https://github.com/ros2/rcl/issues/1152>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#1152 <https://github.com/ros2/rcl/issues/1152>`__)
 * 贡献者： Chris Lalancette, Scott K Logan
 
 
@@ -1276,7 +1276,7 @@ Kilted Kaiju 完整变更日志
 * doc: Added warning to not instantiate Clock directly with RCL_ROS_TIME (`#2768 <https://github.com/ros2/rclcpp/issues/2768>`__)
 * Use rmw_event_type_is_supported in test_qos_event (`#2761 <https://github.com/ros2/rclcpp/issues/2761>`__)
 * Support action typesupport helper (`#2750 <https://github.com/ros2/rclcpp/issues/2750>`__)
-* use maybe_unused attribute for the portability. (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
+* 使用 maybe_unused 属性以提升可移植性 (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
 * Executor strong reference fix (`#2745 <https://github.com/ros2/rclcpp/issues/2745>`__)
 * Cleanup of https://github.com/ros2/rclcpp/pull/2683 (`#2714 <https://github.com/ros2/rclcpp/issues/2714>`__)
 * Fix typo in doc section for get_service_typesupport_handle (`#2751 <https://github.com/ros2/rclcpp/issues/2751>`__)
@@ -1342,7 +1342,7 @@ Kilted Kaiju 完整变更日志
 * Add test creating two content filter topics with the same topic name (`#2546 <https://github.com/ros2/rclcpp/issues/2546>`__) (`#2549 <https://github.com/ros2/rclcpp/issues/2549>`__)
 * add impl pointer for ExecutorOptions (`#2523 <https://github.com/ros2/rclcpp/issues/2523>`__)
 * Fixup Executor::spin_all() regression fix (`#2517 <https://github.com/ros2/rclcpp/issues/2517>`__)
-* Add 'mimick' label to tests which use Mimick (`#2516 <https://github.com/ros2/rclcpp/issues/2516>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#2516 <https://github.com/ros2/rclcpp/issues/2516>`__)
 * 贡献者： Abhishek Kashyap, Alberto Soragna, Alejandro Hernández Cordero, Alexis Pojomovsky, Barry Xu, Chris Lalancette, Christophe Bedard, Hsin-Yi, Janosch Machowinski, Jeffery Hsu, Kang, Leander Stephen D'Souza, Patrick Roncagliolo, Pedro de Azeredo, Romain DESILLE, Scott K Logan, Steve Macenski, Tanishq Chaudhary, Tomoya Fujita, William Woodall, Yuyuan Yuan, jmachowinski
 
 
@@ -1354,7 +1354,7 @@ Kilted Kaiju 完整变更日志
 * Remove warning (`#2790 <https://github.com/ros2/rclcpp/issues/2790>`__)
 * Harden rclcpp_action::convert(). (`#2786 <https://github.com/ros2/rclcpp/issues/2786>`__)
 * Add new interfaces to enable introspection for action (`#2743 <https://github.com/ros2/rclcpp/issues/2743>`__)
-* use maybe_unused attribute for the portability. (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
+* 使用 maybe_unused 属性以提升可移植性 (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
 * fix: Expose timers used by rclcpp::Waitables (`#2699 <https://github.com/ros2/rclcpp/issues/2699>`__)
 * Collect log messages from rcl, and reset. (`#2720 <https://github.com/ros2/rclcpp/issues/2720>`__)
 * Make ament_cmake a buildtool dependency (`#2689 <https://github.com/ros2/rclcpp/issues/2689>`__)
@@ -1362,7 +1362,7 @@ Kilted Kaiju 完整变更日志
 * Increase the timeout for the cppcheck on rclcpp_action. (`#2640 <https://github.com/ros2/rclcpp/issues/2640>`__)
 * add smart pointer macros definitions to action server and client base classes (`#2631 <https://github.com/ros2/rclcpp/issues/2631>`__)
 * Fix typo in function doc (`#2563 <https://github.com/ros2/rclcpp/issues/2563>`__)
-* Add 'mimick' label to tests which use Mimick (`#2516 <https://github.com/ros2/rclcpp/issues/2516>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#2516 <https://github.com/ros2/rclcpp/issues/2516>`__)
 * 贡献者： Alberto Soragna, Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Christophe Bedard, Janosch Machowinski, Nathan Wiebe Neufeldt, Scott K Logan, Tomoya Fujita, YR
 
 
@@ -1372,7 +1372,7 @@ Kilted Kaiju 完整变更日志
 
 * Removed trailing whitespace from the codebase. (`#2791 <https://github.com/ros2/rclcpp/issues/2791>`__)
 * add NO_UNDEFINED_SYMBOLS to rclcpp_components_register_node cmake macro (`#2746 <https://github.com/ros2/rclcpp/issues/2746>`__) (`#2764 <https://github.com/ros2/rclcpp/issues/2764>`__)
-* use maybe_unused attribute for the portability. (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
+* 使用 maybe_unused 属性以提升可移植性 (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
 * ComponentManager should just ignore unknown extra argument in the bas… (`#2723 <https://github.com/ros2/rclcpp/issues/2723>`__)
 * Add parsing for rest of obvious boolean extra arguments and throw for unsupported ones (`#2685 <https://github.com/ros2/rclcpp/issues/2685>`__)
 * Shutdown the context before context's destructor is invoked in tests (`#2633 <https://github.com/ros2/rclcpp/issues/2633>`__)
@@ -1387,7 +1387,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * should pull valid transition before trying to change the state. (`#2774 <https://github.com/ros2/rclcpp/issues/2774>`__)
-* use maybe_unused attribute for the portability. (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
+* 使用 maybe_unused 属性以提升可移植性 (`#2758 <https://github.com/ros2/rclcpp/issues/2758>`__)
 * Collect log messages from rcl, and reset. (`#2720 <https://github.com/ros2/rclcpp/issues/2720>`__)
 * Update docstring for ``rclcpp::Node::now()`` (`#2696 <https://github.com/ros2/rclcpp/issues/2696>`__)
 * Fix error message in rclcpp_lifecycle::State::reset() (`#2647 <https://github.com/ros2/rclcpp/issues/2647>`__)
@@ -1401,7 +1401,7 @@ Kilted Kaiju 完整变更日志
 * call shutdown in LifecycleNode dtor to avoid leaving the device in unknown state (2nd) (`#2528 <https://github.com/ros2/rclcpp/issues/2528>`__)
 * rclcpp::shutdown should not be called before LifecycleNode dtor. (`#2527 <https://github.com/ros2/rclcpp/issues/2527>`__)
 * Revert "call shutdown in LifecycleNode dtor to avoid leaving the device in un… (`#2450 <https://github.com/ros2/rclcpp/issues/2450>`__)" (`#2522 <https://github.com/ros2/rclcpp/issues/2522>`__)
-* Add 'mimick' label to tests which use Mimick (`#2516 <https://github.com/ros2/rclcpp/issues/2516>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#2516 <https://github.com/ros2/rclcpp/issues/2516>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Christophe Bedard, Patrick Roncagliolo, Scott K Logan, Tomoya Fujita
 
 
@@ -1421,7 +1421,7 @@ Kilted Kaiju 完整变更日志
 * Fix Task constructor type bug (`#1431 <https://github.com/ros2/rclpy/issues/1431>`__)
 * Add new interfaces to enable intropsection for action (`#1413 <https://github.com/ros2/rclpy/issues/1413>`__)
 * Check parameter callback signature during registration. (`#1425 <https://github.com/ros2/rclpy/issues/1425>`__)
-* Fix function params indentation (`#1426 <https://github.com/ros2/rclpy/issues/1426>`__)
+* 修正函数参数的缩进 (`#1426 <https://github.com/ros2/rclpy/issues/1426>`__)
 * Update Service and Action Protocols (`#1409 <https://github.com/ros2/rclpy/issues/1409>`__)
 * Remove ``SHARED`` from ``pybind11_add_module`` (`#1305 <https://github.com/ros2/rclpy/issues/1305>`__)
 * Publish action goal status once accepted before execution. (`#1228 <https://github.com/ros2/rclpy/issues/1228>`__)
@@ -1533,7 +1533,7 @@ Kilted Kaiju 完整变更日志
 * load dll built by MINGW with lib prefix (`#470 <https://github.com/ros2/rcutils/issues/470>`__)
 * add mingw support (`#468 <https://github.com/ros2/rcutils/issues/468>`__)
 * Fix filesystem iteration on Windows (`#469 <https://github.com/ros2/rcutils/issues/469>`__)
-* Add 'mimick' label to tests which use Mimick (`#466 <https://github.com/ros2/rcutils/issues/466>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#466 <https://github.com/ros2/rcutils/issues/466>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Felix F Xu, Michael Carroll, Scott K Logan, Yadu
 
 
@@ -1565,7 +1565,7 @@ Kilted Kaiju 完整变更日志
 * Fix rmw_validate_namespace{_with_size} error handling. (`#386 <https://github.com/ros2/rmw/issues/386>`__) * Fix rmw_validate_namespace{_with_size} error handling. It should always set an error, even on invalid arguments.
 * Fix arg name in rmw_take_response() doc (`#384 <https://github.com/ros2/rmw/issues/384>`__)
 * Initialize the NULL strucutre with static value. (`#378 <https://github.com/ros2/rmw/issues/378>`__)
-* remove rmw_localhost_only_t. (`#376 <https://github.com/ros2/rmw/issues/376>`__)
+* 移除 rmw_localhost_only_t (`#376 <https://github.com/ros2/rmw/issues/376>`__)
 * Fix typo with RMW_DURATION_UNSPECIFIED (`#375 <https://github.com/ros2/rmw/issues/375>`__)
 * Fix typo in rmw_validate\_*_with_size() doc (`#374 <https://github.com/ros2/rmw/issues/374>`__)
 * removed deprecated rmw_node_assert_liveliness() (`#373 <https://github.com/ros2/rmw/issues/373>`__)
@@ -1589,18 +1589,18 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Address cpplit and gcc warnings. (`#184 <https://github.com/ros2/rmw_connextdds/issues/184>`__)
-* Support topic instances (`#178 <https://github.com/ros2/rmw_connextdds/issues/178>`__)
+* 支持话题实例 (`#178 <https://github.com/ros2/rmw_connextdds/issues/178>`__)
 * Switch buildtool to ament_cmake package (`#183 <https://github.com/ros2/rmw_connextdds/issues/183>`__)
 * Discovery race condition mitigation (`#174 <https://github.com/ros2/rmw_connextdds/issues/174>`__)
 * 添加 rmw_event_type_is_supported (`#173 <https://github.com/ros2/rmw_connextdds/issues/173>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#172 <https://github.com/ros2/rmw_connextdds/issues/172>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#172 <https://github.com/ros2/rmw_connextdds/issues/172>`__)
 * fix security certificate error message format. (`#171 <https://github.com/ros2/rmw_connextdds/issues/171>`__)
 * Use rmw_security_common (`#167 <https://github.com/ros2/rmw_connextdds/issues/167>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#169 <https://github.com/ros2/rmw_connextdds/issues/169>`__)
 * introduce RMW_EVENT_TYPE_MAX in rmw_event_type_t. (`#162 <https://github.com/ros2/rmw_connextdds/issues/162>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#163 <https://github.com/ros2/rmw_connextdds/issues/163>`__)
 * fix: "Failed to parse type hash" message was overly spammy (ros2-50) (`#149 <https://github.com/ros2/rmw_connextdds/issues/149>`__)
-* remove rmw_localhost_only_t. (`#156 <https://github.com/ros2/rmw_connextdds/issues/156>`__)
+* 移除 rmw_localhost_only_t (`#156 <https://github.com/ros2/rmw_connextdds/issues/156>`__)
 * Make rmw_service_server_is_available return RMW_RET_INVALID_ARGUMENT (`#150 <https://github.com/ros2/rmw_connextdds/issues/150>`__)
 * Use rmw_namespace_validation_result_string() in rmw_create_node (`#151 <https://github.com/ros2/rmw_connextdds/issues/151>`__)
 * Make rmw_destroy_wait_set return RMW_RET_INVALID_ARGUMENT (`#152 <https://github.com/ros2/rmw_connextdds/issues/152>`__)
@@ -1623,14 +1623,14 @@ Kilted Kaiju 完整变更日志
 
 * 改用 ament_cmake_ros_core 功能包 (`#538 <https://github.com/ros2/rmw_cyclonedds/issues/538>`__)
 * 添加 rmw_event_type_is_supported (`#532 <https://github.com/ros2/rmw_cyclonedds/issues/532>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#531 <https://github.com/ros2/rmw_cyclonedds/issues/531>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#531 <https://github.com/ros2/rmw_cyclonedds/issues/531>`__)
 * use rmw_security_common (`#529 <https://github.com/ros2/rmw_cyclonedds/issues/529>`__)
 * introduce RMW_EVENT_TYPE_MAX in rmw_event_type_t. (`#518 <https://github.com/ros2/rmw_cyclonedds/issues/518>`__)
 * Reset the error before setting a new one. (`#526 <https://github.com/ros2/rmw_cyclonedds/issues/526>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#521 <https://github.com/ros2/rmw_cyclonedds/issues/521>`__)
 * Drop support for float128. (`#522 <https://github.com/ros2/rmw_cyclonedds/issues/522>`__)
 * use RMW_GID_STORAGE_SIZE to client_service_id_t. (`#515 <https://github.com/ros2/rmw_cyclonedds/issues/515>`__)
-* remove rmw_localhost_only_t. (`#508 <https://github.com/ros2/rmw_cyclonedds/issues/508>`__)
+* 移除 rmw_localhost_only_t (`#508 <https://github.com/ros2/rmw_cyclonedds/issues/508>`__)
 * Fix the triggering of guard conditions. (`#504 <https://github.com/ros2/rmw_cyclonedds/issues/504>`__) When a guard condition goes active, we have to remember to increase the trig_idx so we look at the next trigger. Otherwise, we can get into situations where we skip a triggered member.
 * Make rmw_service_server_is_available return RMW_RET_INVALID_ARGUMENT (`#496 <https://github.com/ros2/rmw_cyclonedds/issues/496>`__)
 * Use rmw_namespace_validation_result_string() in rmw_create_node (`#497 <https://github.com/ros2/rmw_cyclonedds/issues/497>`__)
@@ -1652,13 +1652,13 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Address RHEL warnings and missing includes. (`#819 <https://github.com/ros2/rmw_fastrtps/issues/819>`__)
-* Support topic instances (`#753 <https://github.com/ros2/rmw_fastrtps/issues/753>`__)
+* 支持话题实例 (`#753 <https://github.com/ros2/rmw_fastrtps/issues/753>`__)
 * 改用 ament_cmake_ros_core 功能包 (`#818 <https://github.com/ros2/rmw_fastrtps/issues/818>`__)
 * 添加 rmw_event_type_is_supported (`#809 <https://github.com/ros2/rmw_fastrtps/issues/809>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#808 <https://github.com/ros2/rmw_fastrtps/issues/808>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#808 <https://github.com/ros2/rmw_fastrtps/issues/808>`__)
 * Add deprecation warning for FASTRTPS_DEFAULT_PROFILES_FILE (`#806 <https://github.com/ros2/rmw_fastrtps/issues/806>`__)
 * Export a modern CMake target (`#805 <https://github.com/ros2/rmw_fastrtps/issues/805>`__)
-* Changes to build against Fast DDS 3.0 (`#776 <https://github.com/ros2/rmw_fastrtps/issues/776>`__)
+* 调整构建以支持 Fast DDS 3.0 (`#776 <https://github.com/ros2/rmw_fastrtps/issues/776>`__)
 * Fix some overwritten errors in rmw_fastrtps. (`#799 <https://github.com/ros2/rmw_fastrtps/issues/799>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#787 <https://github.com/ros2/rmw_fastrtps/issues/787>`__)
 * 贡献者： Alejandro Hernández Cordero, Carlos Espinoza Curto, Chris Lalancette, Christophe Bedard, Miguel Company, Scott K Logan, Shane Loretz, Tomoya Fujita
@@ -1669,13 +1669,13 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Address RHEL warnings and missing includes. (`#819 <https://github.com/ros2/rmw_fastrtps/issues/819>`__)
-* Support topic instances (`#753 <https://github.com/ros2/rmw_fastrtps/issues/753>`__)
+* 支持话题实例 (`#753 <https://github.com/ros2/rmw_fastrtps/issues/753>`__)
 * 改用 ament_cmake_ros_core 功能包 (`#818 <https://github.com/ros2/rmw_fastrtps/issues/818>`__)
 * Make rmw_fastrtps_dynamic_cpp export a modern CMake target (`#814 <https://github.com/ros2/rmw_fastrtps/issues/814>`__)
 * 添加 rmw_event_type_is_supported (`#809 <https://github.com/ros2/rmw_fastrtps/issues/809>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#808 <https://github.com/ros2/rmw_fastrtps/issues/808>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#808 <https://github.com/ros2/rmw_fastrtps/issues/808>`__)
 * Add deprecation warning for FASTRTPS_DEFAULT_PROFILES_FILE (`#806 <https://github.com/ros2/rmw_fastrtps/issues/806>`__)
-* Changes to build against Fast DDS 3.0 (`#776 <https://github.com/ros2/rmw_fastrtps/issues/776>`__)
+* 调整构建以支持 Fast DDS 3.0 (`#776 <https://github.com/ros2/rmw_fastrtps/issues/776>`__)
 * Fix some overwritten errors in rmw_fastrtps. (`#799 <https://github.com/ros2/rmw_fastrtps/issues/799>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#787 <https://github.com/ros2/rmw_fastrtps/issues/787>`__)
 * Add tracing instrumentation to rmw_fastrtps_dynamic_cpp (`#772 <https://github.com/ros2/rmw_fastrtps/issues/772>`__)
@@ -1687,14 +1687,14 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Address RHEL warnings and missing includes. (`#819 <https://github.com/ros2/rmw_fastrtps/issues/819>`__)
-* Support topic instances (`#753 <https://github.com/ros2/rmw_fastrtps/issues/753>`__)
+* 支持话题实例 (`#753 <https://github.com/ros2/rmw_fastrtps/issues/753>`__)
 * 改用 ament_cmake_ros_core 功能包 (`#818 <https://github.com/ros2/rmw_fastrtps/issues/818>`__)
 * 添加 rmw_event_type_is_supported (`#809 <https://github.com/ros2/rmw_fastrtps/issues/809>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#808 <https://github.com/ros2/rmw_fastrtps/issues/808>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#808 <https://github.com/ros2/rmw_fastrtps/issues/808>`__)
 * Add deprecation warning for FASTRTPS_DEFAULT_PROFILES_FILE (`#806 <https://github.com/ros2/rmw_fastrtps/issues/806>`__)
 * Use rmw_security_common (`#803 <https://github.com/ros2/rmw_fastrtps/issues/803>`__)
 * introduce RMW_EVENT_TYPE_MAX in rmw_event_type_t. (`#785 <https://github.com/ros2/rmw_fastrtps/issues/785>`__)
-* Changes to build against Fast DDS 3.0 (`#776 <https://github.com/ros2/rmw_fastrtps/issues/776>`__)
+* 调整构建以支持 Fast DDS 3.0 (`#776 <https://github.com/ros2/rmw_fastrtps/issues/776>`__)
 * Cleanup one test in rmw_fastrtps_shared_cpp. (`#794 <https://github.com/ros2/rmw_fastrtps/issues/794>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#787 <https://github.com/ros2/rmw_fastrtps/issues/787>`__)
 * Drop support for float128. (`#788 <https://github.com/ros2/rmw_fastrtps/issues/788>`__)
@@ -1702,7 +1702,7 @@ Kilted Kaiju 完整变更日志
 * Use client's reader guid for service introspection event gid (`#781 <https://github.com/ros2/rmw_fastrtps/issues/781>`__)
 * Revert "Unique Client GID for Service Introspectino Event. (`#779 <https://github.com/ros2/rmw_fastrtps/issues/779>`__)" (`#780 <https://github.com/ros2/rmw_fastrtps/issues/780>`__)
 * Unique Client GID for Service Introspectino Event. (`#779 <https://github.com/ros2/rmw_fastrtps/issues/779>`__)
-* remove rmw_localhost_only_t. (`#773 <https://github.com/ros2/rmw_fastrtps/issues/773>`__)
+* 移除 rmw_localhost_only_t (`#773 <https://github.com/ros2/rmw_fastrtps/issues/773>`__)
 * Make rmw_service_server_is_available return RMW_RET_INVALID_ARGUMENT (`#763 <https://github.com/ros2/rmw_fastrtps/issues/763>`__)
 * Use rmw_namespace_validation_result_string() in rmw_create_node (`#765 <https://github.com/ros2/rmw_fastrtps/issues/765>`__)
 * Make rmw_destroy_wait_set return RMW_RET_INVALID_ARGUMENT (`#766 <https://github.com/ros2/rmw_fastrtps/issues/766>`__)
@@ -1790,7 +1790,7 @@ Kilted Kaiju 完整变更日志
 * Fix calculation of current_count_change when event status is updated (`#504 <https://github.com/ros2/rmw_zenoh/issues/504>`__)
 * Fix checks for invalid arguments (`#497 <https://github.com/ros2/rmw_zenoh/issues/497>`__)
 * Fail creation of entities if qos contains unknown settings (`#494 <https://github.com/ros2/rmw_zenoh/issues/494>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#491 <https://github.com/ros2/rmw_zenoh/issues/491>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#491 <https://github.com/ros2/rmw_zenoh/issues/491>`__)
 * Enable Zenoh UDP transport (`#486 <https://github.com/ros2/rmw_zenoh/issues/486>`__)
 * fix: use the default destructor that automatically drops the zenoh reply/query and hence sends the final signal (`#473 <https://github.com/ros2/rmw_zenoh/issues/473>`__)
 * Introduce the advanced publisher and subscriber (`#368 <https://github.com/ros2/rmw_zenoh/issues/368>`__)
@@ -1814,7 +1814,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Use ``emplace()`` with ``std::map`` (`#231 <https://github.com/ros/robot_state_publisher/issues/231>`__)
-* Remove CODEOWNERS and mirror-rolling-to-main workflow (`#229 <https://github.com/ros/robot_state_publisher/issues/229>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-main 工作流 (`#229 <https://github.com/ros/robot_state_publisher/issues/229>`__)
 * update urdf model header (`#223 <https://github.com/ros/robot_state_publisher/issues/223>`__)
 * 贡献者： Alejandro Hernández Cordero, Patrick Roncagliolo
 
@@ -1829,7 +1829,7 @@ Kilted Kaiju 完整变更日志
 * Maintaining consistency of automatically putting time stamps in the service and action calls similiar to publishing in rostopics. (`#961 <https://github.com/ros2/ros2cli/issues/961>`__)
 * ros2action: add SIGINT handler to manage cancel request. (`#956 <https://github.com/ros2/ros2cli/issues/956>`__)
 * node name print bug fix with ros2 action info. (`#926 <https://github.com/ros2/ros2cli/issues/926>`__)
-* Switch to using rclpy.init context manager. (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
+* 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * support 'ros2 action find'. (`#917 <https://github.com/ros2/ros2cli/issues/917>`__)
 * 贡献者： Barry Xu, Chris Lalancette, Michael Carroll, Sukhvansh Jain, Tomoya Fujita
 
@@ -1838,19 +1838,19 @@ Kilted Kaiju 完整变更日志
 `ros2bag <https://github.com/ros2/rosbag2/tree/kilted/ros2bag/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
-* Implement actions recording and displaying information about recorded actions features (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
 * Fix for failing test_record_qos_profiles on Windows (`#1949 <https://github.com/ros2/rosbag2/issues/1949>`__)
 * Progress bar for ros2 bag play (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
 * Update CLI play verb metavar (`#1906 <https://github.com/ros2/rosbag2/issues/1906>`__)
 * Add test_xmllint.py to python packages. (`#1879 <https://github.com/ros2/rosbag2/issues/1879>`__)
 * Add support for replaying based on publication timestamp (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
 * Publish clock after delay is over and disable delay on next loops (`#1861 <https://github.com/ros2/rosbag2/issues/1861>`__)
-* Support replaying multiple bags (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
+* 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
 * Rename rclpy.qos.QoS*Policy to rclpy.qos.*Policy (`#1832 <https://github.com/ros2/rosbag2/issues/1832>`__)
 * Add "--sort" CLI option to the "ros2 bag info" command (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
-* Add cli option compression-threads-priority (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
-* Add computation of size contribution to info verb (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
+* 添加 compression-threads-priority 命令行选项 (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
+* 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
 * fix(start-offset): allow specifying a start offset of 0 (`#1682 <https://github.com/ros2/rosbag2/issues/1682>`__)
 * Exclude recorded /clock topic when --clock option is specified (`#1646 <https://github.com/ros2/rosbag2/issues/1646>`__)
 * Sweep cleanup in rosbag2 recorder CLI args verification code (`#1633 <https://github.com/ros2/rosbag2/issues/1633>`__)
@@ -1880,7 +1880,7 @@ Kilted Kaiju 完整变更日志
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
 * Skip QoS compatibility test on Zenoh (`#985 <https://github.com/ros2/ros2cli/issues/985>`__)
 * New flag and code update for its use (`#942 <https://github.com/ros2/ros2cli/issues/942>`__)
-* Switch to using rclpy.init context manager. (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
+* 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * Revamp how we get network information in ros2doctor. (`#910 <https://github.com/ros2/ros2cli/issues/910>`__)
 * 贡献者： Alejandro Hernández Cordero, Angel LoGa, Chris Lalancette, Michael Carroll
 
@@ -1889,7 +1889,7 @@ Kilted Kaiju 完整变更日志
 `ros2launch <https://github.com/ros2/launch_ros/tree/kilted/ros2launch/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add ament_xmllint to the ament_python packages. (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
+* 为 ament_python 功能包添加 ament_xmllint 检查 (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
 * Fix url in setup.py (`#413 <https://github.com/ros2/launch_ros/issues/413>`__)
 * 添加开关，允许禁用依赖组的兼容措施 (`#397 <https://github.com/ros2/launch_ros/issues/397>`__)
 * 贡献者： Chris Lalancette, Scott K Logan, Wei HU
@@ -1917,7 +1917,7 @@ Kilted Kaiju 完整变更日志
 
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
 * ros2node requires fully qualified node name. (`#923 <https://github.com/ros2/ros2cli/issues/923>`__)
-* Switch to using rclpy.init context manager. (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
+* 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Chris Lalancette, Michael Carroll, Tomoya Fujita
 
 
@@ -1928,7 +1928,7 @@ Kilted Kaiju 完整变更日志
 * Fix loading parameter behavior from yaml file (`#864 <https://github.com/ros2/ros2cli/issues/864>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
 * cosmetic fixes for ros2param dump command. (`#933 <https://github.com/ros2/ros2cli/issues/933>`__)
-* Switch to using rclpy.init context manager. (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
+* 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Chris Lalancette, Michael Carroll, Tomoya Fujita
 
 
@@ -1960,10 +1960,10 @@ Kilted Kaiju 完整变更日志
 
 * Use ``get_service`` in ``ros2service call`` (`#994 <https://github.com/ros2/ros2cli/issues/994>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* Support QoS options for ``ros2 service call`` (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
+* 允许通过 ``ros2 service call`` 设置 QoS 选项 (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
 * Maintaining consistency of automatically putting time stamps in the service and action calls similiar to publishing in rostopics. (`#961 <https://github.com/ros2/ros2cli/issues/961>`__)
 * Switch to using the rclpy.init context manager. (`#920 <https://github.com/ros2/ros2cli/issues/920>`__)
-* Switch to using rclpy.init context manager. (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
+* 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Chris Lalancette, Michael Carlstrom, Michael Carroll, Sukhvansh Jain, Tomoya Fujita
 
 
@@ -1988,14 +1988,14 @@ Kilted Kaiju 完整变更日志
 * Adjust topic hz and bw command description (`#987 <https://github.com/ros2/ros2cli/issues/987>`__)
 * Add support for topic QOS for ros2topic bw, delay and hz (`#935 <https://github.com/ros2/ros2cli/issues/935>`__)
 * Start the simulation from 1 second for the test (`#975 <https://github.com/ros2/ros2cli/issues/975>`__)
-* Support QoS options for ``ros2 service call`` (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
+* 允许通过 ``ros2 service call`` 设置 QoS 选项 (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
 * Support ros2 topic pub yaml file input (`#925 <https://github.com/ros2/ros2cli/issues/925>`__)
 * support multiple fields in ros2topic echo (`#964 <https://github.com/ros2/ros2cli/issues/964>`__)
 * NodeStrategy supports node name argument. (`#941 <https://github.com/ros2/ros2cli/issues/941>`__)
 * feat(echo --clear): add --clear option to echo (`#819 <https://github.com/ros2/ros2cli/issues/819>`__)
 * Support multiple topics via ros2 topic hz. (`#929 <https://github.com/ros2/ros2cli/issues/929>`__)
 * Remove TODO for OpenSplice DDS issue. (`#928 <https://github.com/ros2/ros2cli/issues/928>`__)
-* Switch to using rclpy.init context manager. (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
+* 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Alejandro Hernández Cordero, Anthony Welte, Chris Lalancette, Fabian Thomsen, Florencia, Guillaume Beuzeboc, Kostubh Khandelwal, Leander Stephen D'Souza, Martin Pecka, Michael Carroll, SangtaekLee, Tomoya Fujita
 
 
@@ -2003,7 +2003,7 @@ Kilted Kaiju 完整变更日志
 `ros2trace <https://github.com/ros2/ros2_tracing/tree/kilted/ros2trace/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Expose types for tracing tools (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
+* 公开跟踪工具使用的类型 (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
 * 贡献者： Michael Carlstrom
 
 
@@ -2012,7 +2012,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Update ROS_DISTRO for Kilted Kaiju (`#41 <https://github.com/ros/ros_environment/issues/41>`__)
-* Remove CODEOWNERS. (`#40 <https://github.com/ros/ros_environment/issues/40>`__)
+* 移除 CODEOWNERS 文件 (`#40 <https://github.com/ros/ros_environment/issues/40>`__)
 * 贡献者： Chris Lalancette, Scott K Logan
 
 
@@ -2020,7 +2020,7 @@ Kilted Kaiju 完整变更日志
 `rosbag2 <https://github.com/ros2/rosbag2/tree/kilted/rosbag2/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Support replaying multiple bags (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
+* 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
 * 贡献者： Christophe Bedard
 
 
@@ -2030,7 +2030,7 @@ Kilted Kaiju 完整变更日志
 
 * Bugfix: Update metadata with new file_info before saving it first time (`#1843 <https://github.com/ros2/rosbag2/issues/1843>`__)
 * Make snapshot writing into a new file each time it is triggered (`#1842 <https://github.com/ros2/rosbag2/issues/1842>`__)
-* Add cli option compression-threads-priority (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
+* 添加 compression-threads-priority 命令行选项 (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
 * Bugfix for bag_split event callbacks called to early with file compression (`#1643 <https://github.com/ros2/rosbag2/issues/1643>`__)
 * Fix for regression in ``open_succeeds_twice`` and ``minimal_writer_example`` tests (`#1667 <https://github.com/ros2/rosbag2/issues/1667>`__)
 * Bugfix for writer not being able to open again after closing (`#1599 <https://github.com/ros2/rosbag2/issues/1599>`__)
@@ -2042,17 +2042,17 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add support for finding action types message definitions in the ``LocalMessageDefinitionSource`` class to be able to store actions message definitions during recording. (`#1965 <https://github.com/ros2/rosbag2/issues/1965>`__)
-* Add message sequence number to the messages write API (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
-* Implement actions recording and displaying information about recorded actions features (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
+* 为消息写入 API 添加消息序列号 (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
+* 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
 * Set environment variables to run tests with ``rmw_zenoh_cpp`` with multicast discovery (`#1946 <https://github.com/ros2/rosbag2/issues/1946>`__)
 * Add more logging info to storage and reader/writer open operations (`#1881 <https://github.com/ros2/rosbag2/issues/1881>`__)
 * Add PlayerClock::wakeup() to interrupt sleeping (`#1869 <https://github.com/ros2/rosbag2/issues/1869>`__)
-* Support replaying multiple bags (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
+* 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
 * Bugfix: Update metadata with new file_info before saving it first time (`#1843 <https://github.com/ros2/rosbag2/issues/1843>`__)
 * Make snapshot writing into a new file each time it is triggered (`#1842 <https://github.com/ros2/rosbag2/issues/1842>`__)
 * Bugfix for rosbag2_cpp serialization converter (`#1814 <https://github.com/ros2/rosbag2/issues/1814>`__)
 * Allow unknown types in bag rewrite (`#1812 <https://github.com/ros2/rosbag2/issues/1812>`__)
-* Add computation of size contribution to info verb (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
+* 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
 * [WIP] Remove rcpputils::fs dependencies in rosbag2 packages (`#1740 <https://github.com/ros2/rosbag2/issues/1740>`__)
 * Removed deprecated write method (`#1738 <https://github.com/ros2/rosbag2/issues/1738>`__)
 * Bugfix for bag_split event callbacks called to early with file compression (`#1643 <https://github.com/ros2/rosbag2/issues/1643>`__)
@@ -2086,22 +2086,22 @@ Kilted Kaiju 完整变更日志
 `rosbag2_py <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add message sequence number to the messages write API (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
-* Implement actions recording and displaying information about recorded actions features (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
+* 为消息写入 API 添加消息序列号 (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
 * Add bindings to close method in PyReader and PyCompressionReader (`#1935 <https://github.com/ros2/rosbag2/issues/1935>`__)
 * Remove SHARED from pybind11_add_module (`#1929 <https://github.com/ros2/rosbag2/issues/1929>`__)
 * Progress bar for ros2 bag play (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
-* Upstream quality changes from Apex.AI part 1 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
+* 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Add support for replaying based on publication timestamp (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
-* Support replaying multiple bags (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
+* 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
 * Add in python3-dev build dependency. (`#1863 <https://github.com/ros2/rosbag2/issues/1863>`__)
 * Add "--sort" CLI option to the "ros2 bag info" command (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
-* Remove use of python_cmake_module (`#1570 <https://github.com/ros2/rosbag2/issues/1570>`__)
+* 停止使用 python_cmake_module (`#1570 <https://github.com/ros2/rosbag2/issues/1570>`__)
 * Added method to introspect QoS in Python (`#1648 <https://github.com/ros2/rosbag2/issues/1648>`__)
 * Update CI scripts to use Ubuntu Noble distros and bump action scripts to latest versions (`#1709 <https://github.com/ros2/rosbag2/issues/1709>`__)
-* Add cli option compression-threads-priority (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
-* Add computation of size contribution to info verb (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
+* 添加 compression-threads-priority 命令行选项 (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
+* 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
 * Bugfix for wrong timestamps in ros2 bag info (`#1745 <https://github.com/ros2/rosbag2/issues/1745>`__)
 * Add bindings for LocalMessageDefinitionSource (`#1697 <https://github.com/ros2/rosbag2/issues/1697>`__)
 * Add --log-level to ros2 bag play and record (`#1625 <https://github.com/ros2/rosbag2/issues/1625>`__)
@@ -2113,8 +2113,8 @@ Kilted Kaiju 完整变更日志
 `rosbag2_storage <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_storage/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add message sequence number to the messages write API (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 为消息写入 API 添加消息序列号 (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
 * Add more logging info to storage and reader/writer open operations (`#1881 <https://github.com/ros2/rosbag2/issues/1881>`__)
 * 贡献者： Barry Xu, Michael Orlov
 
@@ -2123,9 +2123,9 @@ Kilted Kaiju 完整变更日志
 `rosbag2_storage_mcap <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_storage_mcap/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add message sequence number to the messages write API (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
-* Upstream quality changes from Apex.AI part 1 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
+* 为消息写入 API 添加消息序列号 (`#1961 <https://github.com/ros2/rosbag2/issues/1961>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Add vscode gitignore rule and remove vscode folder (`#1698 <https://github.com/ros2/rosbag2/issues/1698>`__)
 * 贡献者： Barry Xu, Michael Orlov, methylDragon
 
@@ -2134,7 +2134,7 @@ Kilted Kaiju 完整变更日志
 `rosbag2_storage_sqlite3 <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_storage_sqlite3/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
 * Fix incorrect zero size for sqlite storage (`#1759 <https://github.com/ros2/rosbag2/issues/1759>`__)
 * Fix for failing throws_on_invalid_pragma_in_config_file on Windows (`#1742 <https://github.com/ros2/rosbag2/issues/1742>`__)
 * Add topics with zero message counts to the SQLiteStorage::get_metadata(). (`#1725 <https://github.com/ros2/rosbag2/issues/1725>`__)
@@ -2145,12 +2145,12 @@ Kilted Kaiju 完整变更日志
 `rosbag2_test_common <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_test_common/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
-* Implement actions recording and displaying information about recorded actions features (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
-* Upstream quality changes from Apex.AI part 1 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
+* 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Use tmpfs in rosbag2 temporary_directory_fixture (`#1901 <https://github.com/ros2/rosbag2/issues/1901>`__)
 * Add debug information for flaky can_record_again_after_stop test (`#1871 <https://github.com/ros2/rosbag2/issues/1871>`__)
-* Remove use of python_cmake_module (`#1570 <https://github.com/ros2/rosbag2/issues/1570>`__)
+* 停止使用 python_cmake_module (`#1570 <https://github.com/ros2/rosbag2/issues/1570>`__)
 * Improve the reliability of rosbag2 tests (`#1796 <https://github.com/ros2/rosbag2/issues/1796>`__)
 * Small cleanups to the rosbag2 tests. (`#1792 <https://github.com/ros2/rosbag2/issues/1792>`__)
 * [WIP] Remove rcpputils::fs dependencies in rosbag2 packages (`#1740 <https://github.com/ros2/rosbag2/issues/1740>`__)
@@ -2169,13 +2169,13 @@ Kilted Kaiju 完整变更日志
 `rosbag2_tests <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_tests/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Implement actions recording and displaying information about recorded actions features (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
-* Upstream quality changes from Apex.AI part 1 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
+* 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
+* 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Increase timeout to 180s for test_rosbag2_record_end_to_end (`#1889 <https://github.com/ros2/rosbag2/issues/1889>`__)
 * Add "--sort" CLI option to the "ros2 bag info" command (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
 * Improve the reliability of rosbag2 tests (`#1796 <https://github.com/ros2/rosbag2/issues/1796>`__)
 * Small cleanups to the rosbag2 tests. (`#1792 <https://github.com/ros2/rosbag2/issues/1792>`__)
-* Add computation of size contribution to info verb (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
+* 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
 * Bugfix for wrong timestamps in ros2 bag info (`#1745 <https://github.com/ros2/rosbag2/issues/1745>`__)
 * Fix for a false negative integration test with bag split in recorder (`#1743 <https://github.com/ros2/rosbag2/issues/1743>`__)
 * Propagate "custom_data" and "ros_distro" in to the metadata.yaml file during re-indexing (`#1700 <https://github.com/ros2/rosbag2/issues/1700>`__)
@@ -2190,15 +2190,15 @@ Kilted Kaiju 完整变更日志
 `rosbag2_transport <https://github.com/ros2/rosbag2/tree/kilted/rosbag2_transport/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add actions replay feature (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
-* Implement actions recording and displaying information about recorded actions features (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
+* 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
+* 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
 * Set environment variables to run tests with ``rmw_zenoh_cpp`` with multicast discovery (`#1946 <https://github.com/ros2/rosbag2/issues/1946>`__)
 * Initialize filter with namespaced updated topics and services.  (rolling) (`#1944 <https://github.com/ros2/rosbag2/issues/1944>`__)
 * Fix: QoS incompatibilities are not expected with rmw_zenoh_cpp (`#1936 <https://github.com/ros2/rosbag2/issues/1936>`__)
 * Address windows warnings in the progress bar class (`#1927 <https://github.com/ros2/rosbag2/issues/1927>`__)
 * Don't delete existing subscription if failed to create a new one (`#1923 <https://github.com/ros2/rosbag2/issues/1923>`__)
 * Progress bar for ros2 bag play (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
-* Upstream quality changes from Apex.AI part 1 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
+* 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Use tmpfs in rosbag2 temporary_directory_fixture (`#1901 <https://github.com/ros2/rosbag2/issues/1901>`__)
 * Bugfix: Recorder discovery does not restart after being stopped (`#1894 <https://github.com/ros2/rosbag2/issues/1894>`__)
 * Bugfix. Event publisher not starting for second run after stop (`#1888 <https://github.com/ros2/rosbag2/issues/1888>`__)
@@ -2206,13 +2206,13 @@ Kilted Kaiju 完整变更日志
 * Publish clock after delay is over and disable delay on next loops (`#1861 <https://github.com/ros2/rosbag2/issues/1861>`__)
 * Add PlayerClock::wakeup() to interrupt sleeping (`#1869 <https://github.com/ros2/rosbag2/issues/1869>`__)
 * Add debug information for flaky can_record_again_after_stop test (`#1871 <https://github.com/ros2/rosbag2/issues/1871>`__)
-* Support replaying multiple bags (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
+* 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
 * Reintroduce ``Don't warn for unknown types if topics are not selected`` (`#1825 <https://github.com/ros2/rosbag2/issues/1825>`__)
 * Allow unknown types in bag rewrite (`#1812 <https://github.com/ros2/rosbag2/issues/1812>`__)
 * Improve the reliability of rosbag2 tests (`#1796 <https://github.com/ros2/rosbag2/issues/1796>`__)
 * Removed warnings (`#1794 <https://github.com/ros2/rosbag2/issues/1794>`__)
 * Small cleanups to the rosbag2 tests. (`#1792 <https://github.com/ros2/rosbag2/issues/1792>`__)
-* Add cli option compression-threads-priority (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
+* 添加 compression-threads-priority 命令行选项 (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
 * [WIP] Remove rcpputils::fs dependencies in rosbag2 packages (`#1740 <https://github.com/ros2/rosbag2/issues/1740>`__)
 * Bugfix for bag_split event callbacks called to early with file compression (`#1643 <https://github.com/ros2/rosbag2/issues/1643>`__)
 * Bugfix for issue where unable to create composable nodes with compression (`#1679 <https://github.com/ros2/rosbag2/issues/1679>`__)
@@ -2277,7 +2277,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 ament_cmake_ros_core 功能包 (`#8 <https://github.com/ros2/rosidl_dynamic_typesupport_fastrtps/issues/8>`__)
-* Changes to build against Fast DDS 3.0 (`#5 <https://github.com/ros2/rosidl_dynamic_typesupport_fastrtps/issues/5>`__)
+* 调整构建以支持 Fast DDS 3.0 (`#5 <https://github.com/ros2/rosidl_dynamic_typesupport_fastrtps/issues/5>`__)
 * Drop support for long double/float128. (`#6 <https://github.com/ros2/rosidl_dynamic_typesupport_fastrtps/issues/6>`__)
 * 贡献者： Chris Lalancette, Miguel Company, Scott K Logan
 
@@ -2288,7 +2288,7 @@ Kilted Kaiju 完整变更日志
 
 * 改用 ament_cmake_ros_core 功能包 (`#856 <https://github.com/ros2/rosidl/issues/856>`__)
 * Deterministic iteration order for reproducible codegen (`#846 <https://github.com/ros2/rosidl/issues/846>`__)
-* Add types ``rosidl_pycommon`` (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
+* 为 rosidl_pycommon 添加类型信息 (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
 * 贡献者： Harry Sarson, Michael Carlstrom, Michael Carroll
 
 
@@ -2297,7 +2297,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add name and data_type traits for actions (`#848 <https://github.com/ros2/rosidl/issues/848>`__)
-* Add types ``rosidl_pycommon`` (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
+* 为 rosidl_pycommon 添加类型信息 (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
 * 贡献者： Michael Carlstrom, Nathan Wiebe Neufeldt
 
 
@@ -2353,7 +2353,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add test_xmllint to rosidl_pycommon. (`#833 <https://github.com/ros2/rosidl/issues/833>`__)
-* Add types ``rosidl_pycommon`` (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
+* 为 rosidl_pycommon 添加类型信息 (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
 * Support empy3 and empy4 (`#821 <https://github.com/ros2/rosidl/issues/821>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Michael Carlstrom
 
@@ -2390,10 +2390,10 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 ament_cmake_ros_core 功能包 (`#166 <https://github.com/ros2/rosidl_typesupport/issues/166>`__)
-* Uniform cmake requirement (`#163 <https://github.com/ros2/rosidl_typesupport/issues/163>`__)
+* 统一 CMake 版本要求 (`#163 <https://github.com/ros2/rosidl_typesupport/issues/163>`__)
 * Cleanup warning message in rosidl_typesupport_c tests. (`#161 <https://github.com/ros2/rosidl_typesupport/issues/161>`__)
 * 添加开关，允许禁用依赖组的兼容措施 (`#157 <https://github.com/ros2/rosidl_typesupport/issues/157>`__)
-* Add 'mimick' label to tests which use Mimick (`#158 <https://github.com/ros2/rosidl_typesupport/issues/158>`__)
+* 为使用 Mimick 的测试添加 mimick 标签 (`#158 <https://github.com/ros2/rosidl_typesupport/issues/158>`__)
 * 贡献者： Chris Lalancette, Scott K Logan, mosfet80
 
 
@@ -2402,7 +2402,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 ament_cmake_ros_core 功能包 (`#166 <https://github.com/ros2/rosidl_typesupport/issues/166>`__)
-* Uniform cmake requirement (`#163 <https://github.com/ros2/rosidl_typesupport/issues/163>`__)
+* 统一 CMake 版本要求 (`#163 <https://github.com/ros2/rosidl_typesupport/issues/163>`__)
 * 添加开关，允许禁用依赖组的兼容措施 (`#157 <https://github.com/ros2/rosidl_typesupport/issues/157>`__)
 * 贡献者： Scott K Logan, mosfet80
 
@@ -2413,7 +2413,7 @@ Kilted Kaiju 完整变更日志
 
 * 改用 ament_cmake_ros_core 功能包 (`#127 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/127>`__)
 * Remove dependency on fastrtps_cmake_module (`#120 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/120>`__)
-* Remove CODEOWNERS and mirror-rolling-to-master workflow (`#124 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/124>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-master 工作流 (`#124 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/124>`__)
 * Remove deprecated functions benchmark tests (`#122 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/122>`__)
 * 贡献者： Chris Lalancette, Miguel Company, Scott K Logan
 
@@ -2424,7 +2424,7 @@ Kilted Kaiju 完整变更日志
 
 * 改用 ament_cmake_ros_core 功能包 (`#127 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/127>`__)
 * Remove dependency on fastrtps_cmake_module (`#120 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/120>`__)
-* Remove CODEOWNERS and mirror-rolling-to-master workflow (`#124 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/124>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-master 工作流 (`#124 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/124>`__)
 * Remove deprecated functions benchmark tests (`#122 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/122>`__)
 * 贡献者： Chris Lalancette, Miguel Company, Scott K Logan
 
@@ -2434,7 +2434,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 ament_cmake_ros_core 功能包 (`#860 <https://github.com/ros2/rosidl/issues/860>`__)
-* Add types ``rosidl_pycommon`` (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
+* 为 rosidl_pycommon 添加类型信息 (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
 * 贡献者： Michael Carlstrom, Scott K Logan
 
 
@@ -2443,7 +2443,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 改用 ament_cmake_ros_core 功能包 (`#860 <https://github.com/ros2/rosidl/issues/860>`__)
-* Add types ``rosidl_pycommon`` (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
+* 为 rosidl_pycommon 添加类型信息 (`#824 <https://github.com/ros2/rosidl/issues/824>`__)
 * 贡献者： Michael Carlstrom, Scott K Logan
 
 
@@ -2459,7 +2459,7 @@ Kilted Kaiju 完整变更日志
 `rosidl_typesupport_tests <https://github.com/ros2/rosidl_typesupport/tree/kilted/rosidl_typesupport_tests/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Uniform cmake requirement (`#163 <https://github.com/ros2/rosidl_typesupport/issues/163>`__)
+* 统一 CMake 版本要求 (`#163 <https://github.com/ros2/rosidl_typesupport/issues/163>`__)
 * 贡献者： mosfet80
 
 
@@ -2500,7 +2500,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add in standard tests. (`#48 <https://github.com/ros-visualization/rqt_console/issues/48>`__)
-* Remove CODEOWNERS and mirror-rolling-to-main workflow (`#46 <https://github.com/ros-visualization/rqt_console/issues/46>`__)
+* 移除 CODEOWNERS 文件和 mirror-rolling-to-main 工作流 (`#46 <https://github.com/ros-visualization/rqt_console/issues/46>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette
 
 
@@ -2622,7 +2622,7 @@ Kilted Kaiju 完整变更日志
 `rttest <https://github.com/ros2/realtime_support/tree/kilted/rttest/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Don't try to build on BSD (`#126 <https://github.com/ros2/realtime_support/issues/126>`__)
+* 在 BSD 上跳过构建 (`#126 <https://github.com/ros2/realtime_support/issues/126>`__)
 * 贡献者： Scott K Logan
 
 
@@ -2631,7 +2631,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Expose the possibility to create ROS node with custom ``NodeOptions`` (`#1347 <https://github.com/ros2/rviz/issues/1347>`__)
-* uniform CMAKE requirement (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
+* 统一 CMake 版本要求 (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
 * Detect wayland and make sure X rendering is used. (`#1253 <https://github.com/ros2/rviz/issues/1253>`__)
 * Fixed RViz2 linters (`#1231 <https://github.com/ros2/rviz/issues/1231>`__)
 * 贡献者： Alejandro Hernández Cordero, Matthew Elwin, Patrick Roncagliolo, mosfet80
@@ -2657,20 +2657,20 @@ Kilted Kaiju 完整变更日志
 * Fix Potential Null Pointer Dereference in VisualizerApp::getRenderWindow() to Prevent Crashes (`#1359 <https://github.com/ros2/rviz/issues/1359>`__)
 * Extend support for type adaptation (REP 2007) in rviz_common for TF-filtered displays (`#1346 <https://github.com/ros2/rviz/issues/1346>`__)
 * Expose the possibility to create ROS node with custom ``NodeOptions`` (`#1347 <https://github.com/ros2/rviz/issues/1347>`__)
-* uniform CMAKE requirement (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
+* 统一 CMake 版本要求 (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
 * Add basic support for type adaptation (REP 2007) in ``rviz_common`` for displays (`#1331 <https://github.com/ros2/rviz/issues/1331>`__)
 * Fix preferred tools loading names (`#1321 <https://github.com/ros2/rviz/issues/1321>`__)
 * Add RVIZ_COMMON_PUBLIC macro to ToolManager (`#1323 <https://github.com/ros2/rviz/issues/1323>`__)
 * Clean visualization_manager.cpp (`#1317 <https://github.com/ros2/rviz/issues/1317>`__)
 * Fix Deprecated tf2 headers (`#1289 <https://github.com/ros2/rviz/issues/1289>`__)
-* include QString (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
+* 包含 QString 头文件 (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
 * Handle time source exception (`#1285 <https://github.com/ros2/rviz/issues/1285>`__)
 * Fully handle ``Tool::processKeyEvent`` return value (`#1270 <https://github.com/ros2/rviz/issues/1270>`__)
 * Handle ``Tool::Finished`` returned by ``processKeyEvent`` (`#1257 <https://github.com/ros2/rviz/issues/1257>`__)
 * Added more time to copyright on Windwos (`#1252 <https://github.com/ros2/rviz/issues/1252>`__)
 * Added common test for rviz_common (`#1232 <https://github.com/ros2/rviz/issues/1232>`__)
 * Set ContentsMargins for RenderPanel to 0 to avoid borders in fullscreen mode. Fixes `#1024 <https://github.com/ros2/rviz/issues/1024>`__ (`#1228 <https://github.com/ros2/rviz/issues/1228>`__)
-* Updated deprecated message filter headers (`#1239 <https://github.com/ros2/rviz/issues/1239>`__)
+* 更新已弃用的消息过滤器头文件 (`#1239 <https://github.com/ros2/rviz/issues/1239>`__)
 * Correclty load icons of panels with whitespaces in their name (`#1241 <https://github.com/ros2/rviz/issues/1241>`__)
 * Prepping for qos deprecation (`#1214 <https://github.com/ros2/rviz/issues/1214>`__)
 * Replace ESC shortcut for exiting full screen with solution from https://github.com/ros-visualization/rviz/pull/1416 (`#1205 <https://github.com/ros2/rviz/issues/1205>`__)
@@ -2686,21 +2686,21 @@ Kilted Kaiju 完整变更日志
 * Include chrono (`#1353 <https://github.com/ros2/rviz/issues/1353>`__)
 * fix: add rclcpp::shutdown (`#1343 <https://github.com/ros2/rviz/issues/1343>`__)
 * Nv12 color format (`#1318 <https://github.com/ros2/rviz/issues/1318>`__) Co-authored-by: zycczy <zycczyby@gmail.com>
-* uniform CMAKE requirement (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
+* 统一 CMake 版本要求 (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
 * Initialize lookup table only once at compile time (`#1330 <https://github.com/ros2/rviz/issues/1330>`__) Co-authored-by: Alejandro Hernández Cordero <ahcorde@gmail.com>
 * Fixed the XY Orbit controller move (`#1327 <https://github.com/ros2/rviz/issues/1327>`__) Co-authored-by: Terry Scott <tscott@seegrid.com>
 * Fix Deprecated tf2 headers (`#1289 <https://github.com/ros2/rviz/issues/1289>`__)
 * Change EffortDisplay superclass from MessageFilterDisplay to RosTopicDisplay to avoid dropping messages with empty frame_id. (`#1312 <https://github.com/ros2/rviz/issues/1312>`__)
 * Fix access control for Accel, Effort and Twist displays (`#1311 <https://github.com/ros2/rviz/issues/1311>`__)
 * remove unused variable (`#1301 <https://github.com/ros2/rviz/issues/1301>`__)
-* include QString (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
+* 包含 QString 头文件 (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
 * Clean code for Image display (`#1271 <https://github.com/ros2/rviz/issues/1271>`__)
 * Handle time source exception (`#1285 <https://github.com/ros2/rviz/issues/1285>`__)
 * replace deprecated encodings 'yuv422' and 'yuv422_yuy2' (`#1276 <https://github.com/ros2/rviz/issues/1276>`__)
 * Update urdf model.h deprecation (`#1266 <https://github.com/ros2/rviz/issues/1266>`__)
 * Enabling manual space width for TextViewFacingMarker (`#1261 <https://github.com/ros2/rviz/issues/1261>`__)
 * Added more time to copyright on Windwos (`#1252 <https://github.com/ros2/rviz/issues/1252>`__)
-* Updated deprecated message filter headers (`#1239 <https://github.com/ros2/rviz/issues/1239>`__)
+* 更新已弃用的消息过滤器头文件 (`#1239 <https://github.com/ros2/rviz/issues/1239>`__)
 * Fixed RViz default plugin license linter (`#1230 <https://github.com/ros2/rviz/issues/1230>`__)
 * 贡献者： Alejandro Hernández Cordero, Christian Rauch, Lucas Wendland, Matthew Foran, Michael Carroll, Patrick Roncagliolo, Peng Wang, Stefan Fabian, Terry Scott, Tom Moore, Yuyuan Yuan, disRecord, mosfet80, quic-zhaoyuan, suchetanrs
 
@@ -2732,9 +2732,9 @@ Kilted Kaiju 完整变更日志
 * Grid Class Constructor Does Not Handle Null Pointer, Leading to Program Crash (`#1394 <https://github.com/ros2/rviz/issues/1394>`__)
 * Crash in MovableText::update() when caption is an empty string due to uninitialized resource usage (`#1393 <https://github.com/ros2/rviz/issues/1393>`__)
 * 开始迁移到新版资源检索 API (`#1262 <https://github.com/ros2/rviz/issues/1262>`__)
-* uniform CMAKE requirement (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
+* 统一 CMake 版本要求 (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
 * Clean ogre_render_window_impl.cpp (`#1334 <https://github.com/ros2/rviz/issues/1334>`__)
-* include QString (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
+* 包含 QString 头文件 (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
 * Use consistent conditionals in render_system.hpp (`#1294 <https://github.com/ros2/rviz/issues/1294>`__)
 * Avoid redefinition of default color materials (`#1281 <https://github.com/ros2/rviz/issues/1281>`__)
 * Added more time to copyright on Windwos (`#1252 <https://github.com/ros2/rviz/issues/1252>`__)
@@ -2748,7 +2748,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 开始迁移到新版资源检索 API (`#1262 <https://github.com/ros2/rviz/issues/1262>`__)
-* uniform CMAKE requirement (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
+* 统一 CMake 版本要求 (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
 * Added common test to rviz_rendering_tests (`#1234 <https://github.com/ros2/rviz/issues/1234>`__)
 * 贡献者： Alejandro Hernández Cordero, Michael Carroll, mosfet80
 
@@ -2765,9 +2765,9 @@ Kilted Kaiju 完整变更日志
 `rviz_visual_testing_framework <https://github.com/ros2/rviz/tree/kilted/rviz_visual_testing_framework/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* uniform CMAKE requirement (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
+* 统一 CMake 版本要求 (`#1335 <https://github.com/ros2/rviz/issues/1335>`__)
 * Fix Deprecated tf2 headers (`#1289 <https://github.com/ros2/rviz/issues/1289>`__)
-* include QString (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
+* 包含 QString 头文件 (`#1298 <https://github.com/ros2/rviz/issues/1298>`__)
 * Added common test to rviz_visual_testing_framework (`#1235 <https://github.com/ros2/rviz/issues/1235>`__)
 * 贡献者： Alejandro Hernández Cordero, Lucas Wendland, Matthew Foran, mosfet80
 
@@ -2793,7 +2793,7 @@ Kilted Kaiju 完整变更日志
 `service_msgs <https://github.com/ros2/rcl_interfaces/tree/kilted/service_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add missing build_export_depend on rosidl_core_runtime (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
+* 补充对 rosidl_core_runtime 的 build_export_depend 声明 (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
 * 贡献者： Scott K Logan
 
 
@@ -2844,7 +2844,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 在 launch 测试中使用 EnableRmwIsolation (`#571 <https://github.com/ros2/system_tests/issues/571>`__)
-* Switch to isolated test fixture macros (`#571 <https://github.com/ros2/system_tests/issues/571>`__)
+* 改用隔离测试环境的宏 (`#571 <https://github.com/ros2/system_tests/issues/571>`__)
 * Add tests for Keyed types (`#568 <https://github.com/ros2/system_tests/issues/568>`__)
 * Remove use of ament_target_dependencies (`#566 <https://github.com/ros2/system_tests/issues/566>`__)
 * Skip all multi-vendor pub/sub tests with zenoh (`#560 <https://github.com/ros2/system_tests/issues/560>`__)
@@ -2867,7 +2867,7 @@ Kilted Kaiju 完整变更日志
 
 * Add python3-pytest-timeout to test_launch_ros. (`#454 <https://github.com/ros2/launch_ros/issues/454>`__)
 * Autostarting lifecycle nodes and example launch file demo (`#430 <https://github.com/ros2/launch_ros/issues/430>`__)
-* Add ament_xmllint to the ament_python packages. (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
+* 为 ament_python 功能包添加 ament_xmllint 检查 (`#423 <https://github.com/ros2/launch_ros/issues/423>`__)
 * Add in a timeout for test_launch_ros. (`#417 <https://github.com/ros2/launch_ros/issues/417>`__)
 * Fix url in setup.py (`#413 <https://github.com/ros2/launch_ros/issues/413>`__)
 * Revamp the test_load_composable_nodes test. (`#403 <https://github.com/ros2/launch_ros/issues/403>`__)
@@ -2895,7 +2895,7 @@ Kilted Kaiju 完整变更日志
 `test_quality_of_service <https://github.com/ros2/system_tests/tree/kilted/test_quality_of_service/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Switch to isolated test fixture macros (`#571 <https://github.com/ros2/system_tests/issues/571>`__)
+* 改用隔离测试环境的宏 (`#571 <https://github.com/ros2/system_tests/issues/571>`__)
 * Use rmw_event_type_is_supported to skip tests (`#563 <https://github.com/ros2/system_tests/issues/563>`__)
 * Fixed some qos test related with Zenoh (`#551 <https://github.com/ros2/system_tests/issues/551>`__)
 * 贡献者： Alejandro Hernández Cordero, Scott K Logan
@@ -2919,10 +2919,10 @@ Kilted Kaiju 完整变更日志
 
 * 添加 rmw_event_type_is_supported (`#250 <https://github.com/ros2/rmw_implementation/issues/250>`__) * Added rmw_event_check_compatible * fix return typoe * updated name and use in wait_set test ---------
 * Update expectations of tests to remain compatible with non-DDS middlewares (`#248 <https://github.com/ros2/rmw_implementation/issues/248>`__)
-* use rmw_enclave_options_xxx APIs instead. (`#247 <https://github.com/ros2/rmw_implementation/issues/247>`__)
+* 改用 rmw_enclave_options_xxx 系列 API (`#247 <https://github.com/ros2/rmw_implementation/issues/247>`__)
 * Fix up some overwritten errors. (`#246 <https://github.com/ros2/rmw_implementation/issues/246>`__) That is, make sure to clear out errors where we should. We also slightly rewrite some of the testing around unsupported APIs, so that they make more sense.
 * Do not deref msg ptr for rmw\_{publish,return}_loaned_message*() (`#240 <https://github.com/ros2/rmw_implementation/issues/240>`__)
-* remove rmw_localhost_only_t. (`#239 <https://github.com/ros2/rmw_implementation/issues/239>`__)
+* 移除 rmw_localhost_only_t (`#239 <https://github.com/ros2/rmw_implementation/issues/239>`__)
 * Expect rmw_service_server_is_available to ret RMW_RET_INVALID_ARGUMENT (`#231 <https://github.com/ros2/rmw_implementation/issues/231>`__)
 * Expect rmw_destroy_wait_set to ret RMW_RET_INVALID_ARGUMENT (`#234 <https://github.com/ros2/rmw_implementation/issues/234>`__)
 * Add test creating two content filter topics with the same topic name (`#230 <https://github.com/ros2/rmw_implementation/issues/230>`__) (`#233 <https://github.com/ros2/rmw_implementation/issues/233>`__)
@@ -2934,7 +2934,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Add timeout to test_ros2trace tests that wait on stdout (`#167 <https://github.com/ros2/ros2_tracing/issues/167>`__)
-* Allow enabling syscalls through ``ros2 trace`` or the Trace action (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
+* 支持通过 ``ros2 trace`` 或 Trace 动作启用系统调用跟踪 (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
 * 贡献者： Christophe Bedard
 
 
@@ -2957,7 +2957,7 @@ Kilted Kaiju 完整变更日志
 * Run test_tracetools tests against rmw_zenoh_cpp (`#140 <https://github.com/ros2/ros2_tracing/issues/140>`__)
 * Use ament_add_ros_isolated\_* in test_tracetools (`#159 <https://github.com/ros2/ros2_tracing/issues/159>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#145 <https://github.com/ros2/ros2_tracing/issues/145>`__)
-* Don't try to build on BSD (`#142 <https://github.com/ros2/ros2_tracing/issues/142>`__) The 'BSD' variable was added in CMake 3.25. Note that variables which are not defined will evaluate to 'False', so this shouldn't regress platforms using CMake versions older than 3.25.
+* 在 BSD 上跳过构建 (`#142 <https://github.com/ros2/ros2_tracing/issues/142>`__) The 'BSD' variable was added in CMake 3.25. Note that variables which are not defined will evaluate to 'False', so this shouldn't regress platforms using CMake versions older than 3.25.
 * Refactor and split test_service into test\_{service,client} (`#144 <https://github.com/ros2/ros2_tracing/issues/144>`__)
 * Change expected rmw GID array size to 16 bytes (`#138 <https://github.com/ros2/ros2_tracing/issues/138>`__)
 * Run test_tracetools tests against rmw_fastrtps_dynamic_cpp too (`#127 <https://github.com/ros2/ros2_tracing/issues/127>`__)
@@ -2971,7 +2971,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix or ignore new mypy issues (`#161 <https://github.com/ros2/ros2_tracing/issues/161>`__)
-* Allow enabling syscalls through ``ros2 trace`` or the Trace action (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
+* 支持通过 ``ros2 trace`` 或 Trace 动作启用系统调用跟踪 (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
 * 贡献者： Christophe Bedard
 
 
@@ -2990,7 +2990,7 @@ Kilted Kaiju 完整变更日志
 * Error String Filled (`#715 <https://github.com/ros2/geometry2//issues/715>`__)
 * Removed deprecated enuns (`#699 <https://github.com/ros2/geometry2//issues/699>`__)
 * [TimeCache] Improve performance for insertData() and pruneList() (`#680 <https://github.com/ros2/geometry2/issues/680>`__) Co-authored-by: Chris Lalancette <clalancette@gmail.com>
-* Removed warning (`#682 <https://github.com/ros2/geometry2/issues/682>`__)
+* 消除警告 (`#682 <https://github.com/ros2/geometry2/issues/682>`__)
 * Add cache_benchmark (`#679 <https://github.com/ros2/geometry2/issues/679>`__) * Add cache_benchmark Co-authored-by: Chris Lalancette <clalancette@gmail.com>
 * [cache_unittest] Add direct implementation testing on ordering, pruning (`#678 <https://github.com/ros2/geometry2/issues/678>`__) * [cache_unittest] Add direct implementation testing on ordering, pruning * do getAllItems() approach * Return a reference instead. * mark getAllItems as internal * Fix warning on Windows. Co-authored-by: Chris Lalancette <clalancette@gmail.com>
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Eric Cousineau, Lucas Wendland, Michael Carlstrom, Timo Röhling, cramke, kyle-basis, mosfet80
@@ -3031,7 +3031,7 @@ Kilted Kaiju 完整变更日志
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
 * Add a python3-dev dependency to tf2_py. (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
 * Fix tf2_geometry_msgs_INCLUDE_DIRS. (`#729 <https://github.com/ros2/geometry2/issues/729>`__)
-* Remove use of python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
+* 停止使用 python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
 * 贡献者： Chris Lalancette, Lucas Wendland, kyle-basis, rkeating-planted
 
 
@@ -3040,7 +3040,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 统一最低 CMake 版本要求 (`#764 <https://github.com/ros2/geometry2/issues/764>`__)
-* Fix external docs mappings (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
+* 修复外部文档映射 (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
 * tf2_kdl: add python_orocos_kdl_vendor dependency (`#745 <https://github.com/ros2/geometry2/issues/745>`__) * tf2_kdl: add python_orocos_kdl_vendor dependency The tf2_kdl Python API depends on PyKDL, which is provided by python_orocos_kdl_vendor. * tf2_kdl: remove tf2_msgs test dependency This dependency is not needed.
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
 * 贡献者： Ben Wolsieffer, Emmanuel, Lucas Wendland, mosfet80
@@ -3060,7 +3060,7 @@ Kilted Kaiju 完整变更日志
 
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
 * Add a python3-dev dependency to tf2_py. (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
-* Remove use of python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
+* 停止使用 python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
 * 贡献者： Chris Lalancette, Lucas Wendland
 
 
@@ -3070,12 +3070,12 @@ Kilted Kaiju 完整变更日志
 
 * 统一最低 CMake 版本要求 (`#764 <https://github.com/ros2/geometry2/issues/764>`__)
 * 添加 ``rclcpp::shutdown`` (`#762 <https://github.com/ros2/geometry2/issues/762>`__)
-* Fix external docs mappings (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
+* 修复外部文档映射 (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
 * specified quaternion order to be xyzw (`#718 <https://github.com/ros2/geometry2/issues/718>`__)
 * Add configurable TF topics (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
 * Adding static transform listener (`#673 <https://github.com/ros2/geometry2/issues/673>`__)
-* Updated deprecated message filter headers (`#702 <https://github.com/ros2/geometry2/issues/702>`__)
+* 更新已弃用的消息过滤器头文件 (`#702 <https://github.com/ros2/geometry2/issues/702>`__)
 * Update qos for deprecation (`#695 <https://github.com/ros2/geometry2/issues/695>`__)
 * Cli tools documentation (`#653 <https://github.com/ros2/geometry2/issues/653>`__)
 * 贡献者： Abhishek Kashyap, Alejandro Hernández Cordero, Emmanuel, Lucas Wendland, Ryan, Tom Moore, Yuyuan Yuan, mosfet80
@@ -3085,7 +3085,7 @@ Kilted Kaiju 完整变更日志
 `tf2_ros_py <https://github.com/ros2/geometry2/tree/kilted/tf2_ros_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix external docs mappings (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
+* 修复外部文档映射 (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
 * Add in the linters for tf2_ros_py. (`#740 <https://github.com/ros2/geometry2/issues/740>`__)
 * Adding StaticTransformListener in Python (`#719 <https://github.com/ros2/geometry2/issues/719>`__)
 * Add in test_xmllint for geometry2 python packages. (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
@@ -3101,7 +3101,7 @@ Kilted Kaiju 完整变更日志
 
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
 * Add a python3-dev dependency to tf2_py. (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
-* Remove use of python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
+* 停止使用 python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
 * 贡献者： Chris Lalancette, Lucas Wendland
 
 
@@ -3136,7 +3136,7 @@ Kilted Kaiju 完整变更日志
 `topic_monitor <https://github.com/ros2/demos/tree/kilted/topic_monitor/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add test_xmllint.py to all of the ament_python packages. (`#704 <https://github.com/ros2/demos/issues/704>`__)
+* 为所有 ament_python 功能包添加 test_xmllint.py (`#704 <https://github.com/ros2/demos/issues/704>`__)
 * 贡献者： Chris Lalancette
 
 
@@ -3154,7 +3154,7 @@ Kilted Kaiju 完整变更日志
 
 * 改用 ament_cmake_ros_core 功能包 (`#162 <https://github.com/ros2/ros2_tracing/issues/162>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#145 <https://github.com/ros2/ros2_tracing/issues/145>`__)
-* Don't try to build on BSD (`#142 <https://github.com/ros2/ros2_tracing/issues/142>`__)
+* 在 BSD 上跳过构建 (`#142 <https://github.com/ros2/ros2_tracing/issues/142>`__)
 * Change expected rmw GID array size to 16 bytes (`#138 <https://github.com/ros2/ros2_tracing/issues/138>`__)
 * Fix up two different C problems. (`#129 <https://github.com/ros2/ros2_tracing/issues/129>`__)
 * Ignore zero-variadic-macro-arguments warnings from lttng-ust macros (`#126 <https://github.com/ros2/ros2_tracing/issues/126>`__)
@@ -3168,9 +3168,9 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix or ignore new mypy issues (`#161 <https://github.com/ros2/ros2_tracing/issues/161>`__)
-* Improve Python typing annotations (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
-* Expose types for tracing tools (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
-* Allow enabling syscalls through ``ros2 trace`` or the Trace action (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
+* 改进 Python 类型标注 (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
+* 公开跟踪工具使用的类型 (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
+* 支持通过 ``ros2 trace`` 或 Trace 动作启用系统调用跟踪 (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
 * 贡献者： Christophe Bedard, Michael Carlstrom
 
 
@@ -3178,8 +3178,8 @@ Kilted Kaiju 完整变更日志
 `tracetools_read <https://github.com/ros2/ros2_tracing/tree/kilted/tracetools_read/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Improve Python typing annotations (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
-* Expose types for tracing tools (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
+* 改进 Python 类型标注 (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
+* 公开跟踪工具使用的类型 (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
 * 贡献者： Christophe Bedard, Michael Carlstrom
 
 
@@ -3188,8 +3188,8 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Fix or ignore new mypy issues (`#161 <https://github.com/ros2/ros2_tracing/issues/161>`__)
-* Improve Python typing annotations (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
-* Expose types for tracing tools (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
+* 改进 Python 类型标注 (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
+* 公开跟踪工具使用的类型 (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
 * Run relevant test_tracetools tests with all instrumented rmw impls (`#116 <https://github.com/ros2/ros2_tracing/issues/116>`__)
 * 贡献者： Christophe Bedard, Michael Carlstrom
 
@@ -3198,11 +3198,11 @@ Kilted Kaiju 完整变更日志
 `tracetools_trace <https://github.com/ros2/ros2_tracing/tree/kilted/tracetools_trace/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Improve Python typing annotations (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
-* Expose types for tracing tools (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
+* 改进 Python 类型标注 (`#152 <https://github.com/ros2/ros2_tracing/issues/152>`__)
+* 公开跟踪工具使用的类型 (`#153 <https://github.com/ros2/ros2_tracing/issues/153>`__)
 * Remove unnecessary 'type: ignore' comments in tracetools_trace (`#151 <https://github.com/ros2/ros2_tracing/issues/151>`__)
 * 为客户端和服务端添加跟踪点，以便端到端跟踪请求与响应 (`#145 <https://github.com/ros2/ros2_tracing/issues/145>`__)
-* Allow enabling syscalls through ``ros2 trace`` or the Trace action (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
+* 支持通过 ``ros2 trace`` 或 Trace 动作启用系统调用跟踪 (`#137 <https://github.com/ros2/ros2_tracing/issues/137>`__)
 * 贡献者： Christophe Bedard, Michael Carlstrom
 
 
@@ -3228,7 +3228,7 @@ Kilted Kaiju 完整变更日志
 `type_description_interfaces <https://github.com/ros2/rcl_interfaces/tree/kilted/type_description_interfaces/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add missing build_export_depend on rosidl_core_runtime (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
+* 补充对 rosidl_core_runtime 的 build_export_depend 声明 (`#165 <https://github.com/ros2/rcl_interfaces/issues/165>`__)
 * 贡献者： Scott K Logan
 
 
@@ -3236,7 +3236,7 @@ Kilted Kaiju 完整变更日志
 `unique_identifier_msgs <https://github.com/ros2/unique_identifier_msgs/tree/kilted/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add missing build_export_depend on rosidl_core_runtime (`#30 <https://github.com/ros2/unique_identifier_msgs/issues/30>`__)
+* 补充对 rosidl_core_runtime 的 build_export_depend 声明 (`#30 <https://github.com/ros2/unique_identifier_msgs/issues/30>`__)
 * 贡献者： Scott K Logan
 
 
