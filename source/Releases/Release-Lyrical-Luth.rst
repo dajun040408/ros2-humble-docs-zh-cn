@@ -213,7 +213,7 @@ ROS 支持替换日志后端，但以前必须从源码重新构建 ``rcl`` 才�
 
 * ``rcl_logging_spdlog``
 * ``rcl_logging_noop``
-* or your own custom logging implementation!
+* 或你自己的自定义日志实现！
 
 如果未指定该变量，ROS 默认使用 ``rcl_logging_spdlog``。
 
@@ -533,9 +533,9 @@ URDF 改进
 
 URDF 新增了几项功能：
 
-* Quaternions
-* Capsule geometry
-* Acceleration, deceleration, and jerk limits
+* 四元数
+* 胶囊几何体
+* 加速度、减速度和加加速度（jerk）限制
 
 在机器人描述中添加 ``version="1.2"`` 即可启用这些功能。
 
@@ -575,13 +575,13 @@ URDF 新增了几项功能：
 请注意，Robot Model 插件`目前尚不支持胶囊几何体 <https://github.com/ros2/rviz/issues/1734>`_。
 欢迎为该功能提交 Pull Request！
 
-``robot_state_publisher`` can read the robot description from a topic
+``robot_state_publisher`` 可以从话题读取机器人描述
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 在大多数 ROS 系统中，``robot_state_publisher`` 节点主要执行两项工作：
 
-* It publishes the ``robot_description`` on a topic, and
-* It publishes TF transforms given joint positions.
+* 在话题上发布 ``robot_description``；
+* 根据关节位置发布 TF 变换。
 
 如果你曾尝试为具有内部机器人模型的框架添加 ROS 接口，可能会希望这两项工作能够由两个独立工具完成。
 现在可以实现了！
@@ -601,9 +601,9 @@ ROS Lyrical 提供了通用的 ``resource_retriever_service``，使任何节点�
 .. code-block:: c++
 
     resource_retriever::RetrieverVec plugins = resource_retriever::default_plugins();
-    // Create a RosServiceResourceRetriever plugin
+    // 创建 RosServiceResourceRetriever 插件
     plugins.push_back(std::make_shared<RosServiceResourceRetriever>(*node));
-    // Give that plugin to your Retriever instance
+    // 将该插件传递给 Retriever 实例
     resource_retriever::Retriever retriever(plugins);
 
 更多信息请参阅 `ros2/rviz#1698 <https://github.com/ros2/rviz/pull/1698>`_。
