@@ -7,11 +7,11 @@
 从节点录制 bag（Python）
 ====================================
 
-**Goal:** Record data from your own Python node to a bag.
+**目标：** 将自己的 Python 节点数据录制到 bag。
 
-**Tutorial level:** Advanced
+**教程级别：** 高级
 
-**Time:** 20 minutes
+**预计时间：** 20 分钟
 
 .. contents:: Contents
    :depth: 2
