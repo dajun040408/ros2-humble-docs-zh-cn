@@ -658,3 +658,13 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - 本项目原页面已有完整中文主体；本轮再次校订用语并保持上游章节结构、图片引用、内部链接及技术名称，未改动 GIF 等资源路径。
 - 修订提交：`ac1baf31c1732501d12f88fa458308b0760d018e`。
 - 本次修订已推送至 `main`，需以该提交触发的最新 GitHub Actions build/deploy 结果确认上线。页面在本站的对应地址为 `https://dajun040408.github.io/ros2-humble-docs-zh-cn/humble/About-ROS.html`。
+
+
+## 2026-12-10 Humble 页面正文补译批次
+
+- `source/The-ROS2-Project/Contributing/Source-Control-Best-Practices.rst`：对照 Humble 上游全文补齐 colcon 构建产物、Python/IDE/操作系统临时文件、仓库级与全局 `.gitignore`、凭据助手、共享机器人 SSH agent 转发和官方参考链接。保留命令、文件名、工具名及链接。提交：`ac799ce8b8f39e4bce0aff644faf8a0ebecdc90b`。
+- `source/Tutorials/Demos/Content-Filtering-Subscription.rst`：将原先约 2.5 KB 的摘要扩展为完整教程，补齐 RMW 支持矩阵、DDS 过滤表达式说明、发布者/订阅者 C++ 示例、运行命令与输出、RMW 不支持时的行为和相关资源。提交：`1d38b9ded566701a1f7c4913bb7e0f5c93a685c5`。
+- `source/How-To-Guides/Installation-Troubleshooting.rst`：补齐 Linux、macOS、Windows 的故障排查章节，包括组播、防火墙、rclpy 导入、Python 解释器、内存不足、conda/apt 冲突、Qt/OpenCV/Homebrew、Xcode、rosdep、DLL、CMake、Windows 长路径、Chocolatey、Fast RTPS、WSL2/RViz 等问题。保留命令、错误输出和平台专属条件。提交：`79b71ea5d94e8abae0ec1bab9801f5ee68b6a398`。
+- `source/The-ROS2-Project/Adopters/Add-Your-Project.rst`：恢复此前摘要版遗漏的完整 HTML 表单，翻译表单标签、提示、占位文本、领域选项显示名称及按钮；保留表单字段 ID、YAML 枚举值、JavaScript 依赖的 DOM 标识和提交流程。提交：`a0ee1f240d356c62a87047300d56a768421fa2e5`。
+- 本批修改已推送到 `main`。最新一次统一构建和 Pages 部署须以包含本批最后提交的 GitHub Actions 结果为准；中间提交触发的工作流若被取消，不视为构建失败或部署成功。
+- 本批为基于页面内容缺口的优先补译，不代表全站 297 篇页面已完成逐句审校。仍需继续核对其他明显短于 Humble 上游的页面，并完成全站 Sphinx 警告、链接和资源验收。
