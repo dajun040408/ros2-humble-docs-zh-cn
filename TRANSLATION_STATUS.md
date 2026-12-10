@@ -689,3 +689,13 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `source/index.rst`：对照 Humble 上游补齐首页内容，完整恢复 ROS 社区资源、ROS 基础设施、REP、ROS Robots、活动日历、社交媒体、捐赠和已弃用资源等条目；翻译顶部导航、入门链接、ROS 2 项目链接及所有首页说明。保留 Humble 专用 ROS Index 和包文档链接，保留原有 `Docs-Guide` 重定向及 `rep-index` 锚点。提交：`f054bed9a36e0d3b040c00ba42af9df8aebe5bcd`、`bbe40036d0f577c712e5a357fe34cb0a9645d4b8`、`83ff4b66cb08c65ab10ca69db98c07781c1e78bd`。
 
 - `source/index.rst`：补齐 Humble 文档首页中此前遗漏的社区资源、ROS Build Farm、Bloom/Colcon、REP、ROS Robots、活动日历、社交媒体、捐赠渠道及已弃用资源等内容；修复并翻译顶部 toctree 导航和首页各栏目链接，保留 `Docs-Guide` 重定向与 `rep-index` 锚点。提交：`f054bed9a36e0d3b040c00ba42af9df8aebe5bcd`、`bbe40036d0f577c712e5a357fe34cb0a9645d4b8`、`83ff4b66cb08c65ab10ca69db98c07781c1e78bd`。
+
+
+## 2026-12-10 发行说明补译批次
+
+- `source/Releases/Release-Lyrical-Luth.rst`：将原约 753 字节的摘要扩展为完整 Lyrical 发行说明，翻译长期支持周期、安装/时间线/平台入口、Callback Group Events Executor、参数数组范围约束、rclpy AsyncNode、`rosidl::Buffer` 零拷贝数据、YAML 类型标签、launch 日志级别和替换表达式、运行时日志后端、rosbag2 远程录制与 Python 播放控制、循环录制、分片命名、消息丢失统计、fish shell、ros2 param/doctor/service/topic CLI、URDF 1.2、robot_state_publisher、资源检索服务、ament/CMake、rcl/rcutils API、class_loader 和 ros2_tracing 等新功能。保留上游 C++/Python/XML/YAML/CLI 示例、图片、链接和全部 30 个代码块；标题层级与图片/链接数量核对一致。提交：`98e7d063d532ecbef5eedfac4d308ca7b823a8be`、`946b71a22b7cc552326dab8141653d293214ab40`、`c739a2d59c4cfc2b6f2b0726e7eeaceab57b1e60`。
+- `source/Releases/lyrical/supported-platforms.rst`：补齐 Lyrical 支持平台矩阵、Tier 1/2/3 说明、提前 EOL 日期、C++20/C17/Python 3.12–3.14 最低语言要求、CMake/EmPY/Gazebo/NumPy/Ogre/OpenCV/OpenSSL/Python/Qt/PCL 依赖版本矩阵、RMW 版本和支持等级、架构兼容性及脚注。修复此前只有 533 字节摘要的问题。保留所有版本号和平台矩阵数据。提交：`0d0556db8c4649ecf622d5f24f653243609283b4`、`1adb33d84060622479226eb1d11ced5916fb22ba`、`393b587111fea0685e71e53c801b71590434e975`、`3caaf394ac48148f0ffcb148c3cab3214ce983b6`。
+- `source/Releases/lyrical/release-timeline.rst`：完整翻译 Lyrical 的平台迁移、Alpha/RMW freeze、Freeze、Branch、Beta、教程测试活动、Release Candidate、Distro Freeze、GA 和 2031 年 EOL 时间线。保留日期、延期标注和项目链接。提交：`3f4890133a8a06239cc48bc10c4640e4e3796f49`。
+- `source/Releases/Release-Kilted-Kaiju.rst`：将原约 819 字节摘要扩展为完整发行说明，补齐平台支持矩阵、中间件支持、语言与依赖版本、包管理器和构建系统、Gazebo Ionic、RMW 隔离测试、nav_msgs/Goals、Action introspection、rclcpp 通用客户端、rclpy 静态类型与泛型、EventsExecutor、rosbag2 多项功能、rosidl_rust、Windows Pixi/Conda、DDS Topic Instances，以及自 Jazzy 以来的 common_interfaces、Subordinate nodes、Connext Micro 弃用、float128 移除、Fast-DDS 命名、ament_target_dependencies 弃用、PathJoinSubstitution、rmw_zenoh Tier 1 和发行时间线。保留原有 7 个代码块、全部 14 个链接和 49 个标题分隔结构。提交：`ecf9b3ea7f9a9d51086ff26e7baea85b5a3411d9`、`fb4d33b08e3bafc41c7156c5a08d10e4ae4513ab`、`fe6037b11323d5bfcb5d185527a1fd767bdee78c`、`f721392a2d20a5e45905b4f0907c26c82667e441`。
+- 本批发行说明文件已推送到 `main`。尚未将其标记为最终部署验收通过；须以包含本批最后提交的 GitHub Actions Build/Deploy 结果为准。
+- 仍有 Galactic、Iron、Jazzy 等发行说明及各发行版完整变更日志需要逐项审校；本批完成不代表发行版文档全量汉化完成。
