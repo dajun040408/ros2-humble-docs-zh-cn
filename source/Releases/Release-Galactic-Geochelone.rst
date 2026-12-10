@@ -132,17 +132,17 @@ Tier 3 平台：
 +------------+----------------------------+--------------------------------------------------------------------------------+
 
 \" \* \" means that this is not the upstream version (available on the
-official Operating System repositories) but a package distributed by
+表示该版本不是上游版本（即操作系统官方软件仓库中提供的版本），而是由
 OSRF 或社区通过自定义软件仓库构建和分发的软件包。
 
 
 \" \*\* \" Rolling distributions will see multiple version changes of
-these dependencies during their lifetime. The versions shown for
+在支持周期内可能会发生变化。表中所示版本
 OpenEmbedded 中的版本由 3.1 Dunfell 发行系列提供；
-versions provided by the other supported release series are listed here:
+列出了其他受支持发行系列所提供的版本：
 <https://github.com/ros/meta-ros/wiki/Package-Version-Differences> .
 请注意，ROS 发行版支持的 OpenEmbedded 发行系列
-support will change during its support time frame, as per the
+其支持状态会在支持周期内根据以下政策发生变化：
 此处展示 OpenEmbedded 支持政策：
 <https://github.com/ros/meta-ros/wiki/Policies#openembedded-release-series-support>
 . However, it will always be supported by least one stable OpenEmbedded
@@ -525,7 +525,7 @@ Galactic 新增了提供 Python API 的软件包 ``rosbag2_py``。
 在 Galactic 初始发行版中，该 API 尚未暴露 ``rosbag2_cpp`` API 的全部功能；不过，``ros2 bag`` 命令行工具完全通过它连接，因此已经可以使用相当多的功能。
 
 
-performance testing package and performance improvements
+性能测试软件包及性能改进
 """"""""""""""""""""""""""""""""""""""""""""""""""""""""
 
 自 Foxy 发行版以来，rosbag2 开展了一项全面的性能分析工作。
@@ -792,7 +792,7 @@ Waitable API
   const char *my_const_char_string format = "Foo";
   RCLCPP_DEBUG(get_logger(), my_const_char_string);
 
-you should now replace it with:
+现在应将其替换为：
 
 .. code-block::
 
@@ -816,7 +816,7 @@ or:
   std::string my_std_string = "Foo";
   RCLCPP_DEBUG(get_logger(), my_std_string);
 
-you should now replace it with:
+现在应将其替换为：
 
 .. code-block::
 
@@ -986,7 +986,7 @@ rosidl_typesupport_introspection_c
 
 更多详情请参阅 `ros2/rosidl#531 <https://github.com/ros2/rosidl/pull/531>`_。
 
-rcl_lifecycle and rclcpp_lifecycle
+rcl_lifecycle 和 rclcpp_lifecycle
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 RCL 生命周期状态机新增初始化 API
@@ -1038,7 +1038,7 @@ RCLCPP 生命周期节点新增不创建服务的选项
 
 相关 PR：`ros2/rcl#882 <https://github.com/ros2/rcl/pull/882>`_ 和 `ros2/rclcpp#1507 <https://github.com/ros2/rclcpp/pull/1507>`_
 
-rcl_lifecycle and rclcpp_lifecycle
+rcl_lifecycle 和 rclcpp_lifecycle
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 录制 - 按时间拆分
@@ -1092,35 +1092,35 @@ RViz2 面板关闭按钮为空白
 发行前时间线
 ---------------------------
 
-    Mon. March 22, 2021 - Alpha
-        Preliminary testing and stabilization of ROS Core [1]_ packages.
+    2021 年 3 月 22 日，星期一 - Alpha 阶段
+        对 ROS Core [1]_ 软件包进行初步测试和稳定性处理。
 
-    Mon. April 5, 2021 - Freeze
-        API and feature freeze for ROS Core [1]_ packages in Rolling Ridley.
-        Note that this includes ``rmw``, which is a recursive dependency of ``ros_core``.
-        Only bug fix releases should be made after this point.
-        New packages can be released independently.
+    2021 年 4 月 5 日，星期一 - 冻结
+        冻结 Rolling Ridley 中 ROS Core [1]_ 软件包的 API 和功能。
+        请注意，这也包括 ``rmw``，它是 ``ros_core`` 的递归依赖项。
+        此后仅允许发布缺陷修复版本。
+        新软件包仍可独立发布。
 
-    Mon. April 19, 2021 - Branch
-        Branch from Rolling Ridley.
-        ``rosdistro`` is reopened for Rolling PRs for ROS Core [1]_ packages.
-        Galactic development shifts from ``ros-rolling-*`` packages to ``ros-galactic-*`` packages.
+    2021 年 4 月 19 日，星期一 - 分支
+        从 Rolling Ridley 创建发行分支。
+        重新开放 ``rosdistro``，允许提交面向 Rolling 的 ROS Core [1]_ 软件包 PR。
+        Galactic 开发从 ``ros-rolling-*`` 软件包切换到 ``ros-galactic-*`` 软件包。
 
-    Mon. April 26, 2021 - Beta
-        Updated releases of ROS Desktop [2]_ packages available.
-        Call for general testing.
+    2021 年 4 月 26 日，星期一 - Beta 阶段
+        提供更新后的 ROS Desktop [2]_ 软件包。
+        开始征集社区进行全面测试。
 
-    Mon. May 17, 2021 - RC
-      Release Candidate packages are built.
-        Updated releases of ROS Desktop [2]_ packages available.
+    2021 年 5 月 17 日，星期一 - 发布候选版本（RC）
+      构建发布候选软件包。
+        提供更新后的 ROS Desktop [2]_ 软件包。
 
-    Thu. May 20, 2021 - Distro Freeze
-        Freeze rosdistro.
-        No PRs for Galactic on the ``rosdistro`` repo will be merged (reopens after the release announcement).
+    2021 年 5 月 20 日，星期四 - 发行版冻结
+        冻结 rosdistro。
+        不再合并 ``rosdistro`` 仓库中针对 Galactic 的 PR（发行公告发布后重新开放）。
 
-    Sun. May 23, 2021 - General Availability
-      Release announcement.
-        ``rosdistro`` is reopened for Galactic PRs.
+    2021 年 5 月 23 日，星期日 - 正式发布（GA）
+      发布发行公告。
+        重新开放 ``rosdistro``，接受针对 Galactic 的 PR。
 
-.. [1] The ``ros_core`` variant is described in `REP 2001 (ros-core) <https://reps.openrobotics.org/rep-2001/#ros-core>`_.
-.. [2] The ``desktop`` variant is described in `REP 2001 (desktop-variants) <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_.
+.. [1] ``ros_core`` 变体的说明请参阅 `REP 2001（ros-core） <https://reps.openrobotics.org/rep-2001/#ros-core>`_。
+.. [2] ``desktop`` 变体的说明请参阅 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
