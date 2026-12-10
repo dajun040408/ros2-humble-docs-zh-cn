@@ -63,23 +63,23 @@
      <div class="form-group">
        <label>领域 * <span class="form-hint"A（可选择一个或多个）</span></label>
        <div class="domain-checkboxes">
-         <labelA<input type="checkbox" name="domain" value="Agriculture"A 农业</label>
-         <labelA<input type="checkbox" name="domain" value="Aerial/Drone"A 航空/无人机</label>
-         <labelA<input type="checkbox" name="domain" value="Automotive"A 汽车</label>
-         <labelA<input type="checkbox" name="domain" value="Components"A 机器人组件</label>
-         <labelA<input type="checkbox" name="domain" value="Construction"A 工程建设</label>
-         <labelA<input type="checkbox" name="domain" value="Consumer Robot"A 消费级机器人</label>
-         <labelA<input type="checkbox" name="domain" value="Defense/Government"A 国防/政府</label>
-         <labelA<input type="checkbox" name="domain" value="Education"A 教育</label>
-         <labelA<input type="checkbox" name="domain" value="Energy"A 能源</label>
-         <labelA<input type="checkbox" name="domain" value="Healthcare/Medical"A 医疗健康</label>
-         <labelA<input type="checkbox" name="domain" value="Humanoid"A 人形机器人</label>
-         <labelA<input type="checkbox" name="domain" value="Logistics/Warehouse"A 物流/仓储</label>
-         <labelA<input type="checkbox" name="domain" value="Manufacturing"A 制造业</label>
-         <labelA<input type="checkbox" name="domain" value="Marine"A 海洋</label>
-         <labelA<input type="checkbox" name="domain" value="Research"A 科研</label>
-         <labelA<input type="checkbox" name="domain" value="Space"A 航天</label>
-         <labelA<input type="checkbox" name="domain" value="Service Robot"A 服务机器人</label>
+         <label><input type="checkbox" name="domain" value="Agriculture"> 农业</label>
+         <label><input type="checkbox" name="domain" value="Aerial/Drone"> 航空/无人机</label>
+         <label><input type="checkbox" name="domain" value="Automotive"> 汽车</label>
+         <label><input type="checkbox" name="domain" value="Components"> 机器人组件</label>
+         <label><input type="checkbox" name="domain" value="Construction"> 工程建设</label>
+         <label><input type="checkbox" name="domain" value="Consumer Robot"> 消费级机器人</label>
+         <label><input type="checkbox" name="domain" value="Defense/Government"> 国防/政府</label>
+         <label><input type="checkbox" name="domain" value="Education"> 教育</label>
+         <label><input type="checkbox" name="domain" value="Energy"> 能源</label>
+         <label><input type="checkbox" name="domain" value="Healthcare/Medical"> 医疗健康</label>
+         <label><input type="checkbox" name="domain" value="Humanoid"> 人形机器人</label>
+         <label><input type="checkbox" name="domain" value="Logistics/Warehouse"> 物流/仓储</label>
+         <label><input type="checkbox" name="domain" value="Manufacturing"> 制造业</label>
+         <label><input type="checkbox" name="domain" value="Marine"> 海洋</label>
+         <label><input type="checkbox" name="domain" value="Research"> 科研</label>
+         <label><input type="checkbox" name="domain" value="Space"> 航天</label>
+         <label><input type="checkbox" name="domain" value="Service Robot"> 服务机器人</label>
        </div>
      </div>
 
