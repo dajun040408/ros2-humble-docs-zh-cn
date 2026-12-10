@@ -3,7 +3,7 @@
 .. _lyrical-release:
 
 Lyrical Luth（代号 ``lyrical``；2026 年 5 月）
-============================================
+==============================================
 
 .. toctree::
    :hidden:
@@ -25,7 +25,7 @@ Lyrical 新功能
 本节介绍 ROS Lyrical 中的一些重要新功能。
 如需查看全部变更，请参阅 :doc:`ROS Lyrical 完整变更日志 <Lyrical-Luth-Complete-Changelog>`。
 
-.. contents:: Table of Contents
+.. contents:: 目录
    :depth: 1
    :local:
 
@@ -162,7 +162,7 @@ Lyrical 新功能
 更多信息请参阅 `ros2/rcl#1275 <https://github.com/ros2/rcl/pull/1275>`_。
 
 在 launch 文件中设置每条日志消息的严重级别
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ROS Lyrical 现在支持在 launch 文件中为每条日志消息设置严重级别。
 这使得调试时可以更容易地从日志文件中查找重要消息，或忽略不重要的消息。
@@ -511,8 +511,8 @@ ROS 支持替换日志后端，但以前必须从源码重新构建 ``rcl`` 才�
 
 更多信息请参阅 `ros2/ros2cli#916 <https://github.com/ros2/ros2cli/pull/916>`_、`ros2/rclpy#1307 <https://github.com/ros2/rclpy/pull/1307>`_ 和 `ros2/rclcpp#2569 <https://github.com/ros2/rclcpp/pull/2569>`_。
 
-``ros2 topic bw`` multiple topics at once
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+使用 ``ros2 topic bw`` 同时查看多个话题的带宽
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 是否想知道哪些话题占用了最多网络带宽？
 现在可以同时对多个话题使用 ``ros2 topic bw``。
@@ -620,7 +620,7 @@ ROS Lyrical 提供了通用的 ``resource_retriever_service``，使任何节点�
 更多信息请参阅 `ament/ament_cmake#587 <https://github.com/ament/ament_cmake/pull/587>`_。
 
 新增 CMake target：``ament_cmake_ros_core::ament_ros_defaults``
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 是否厌倦了在不同分支中分别指定不同的 C 和 C++ 标准版本？
 现在可以使用新的 CMake target ``ament_cmake_ros_core::ament_ros_defaults`` 自动完成设置。
