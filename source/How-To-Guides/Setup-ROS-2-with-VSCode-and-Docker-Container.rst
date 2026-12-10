@@ -153,7 +153,7 @@
 
 使用 ``Ctrl+F`` 打开查找和替换面板。
 搜索 ``YOUR_USERNAME``，并将其替换为你的 Linux 用户名。
-如果不知道用户名，可以在终端中运行 ``echo $USER`` 查看。
+如果不知道用户名，可以在终端中运行 ``echo $USERNAME`` 查看。
 
 
 编辑 ``Dockerfile``
