@@ -92,19 +92,19 @@
 本地开发时自动重新加载
 ^^^^^^^^^^^^^^^^^^^^^^
 
-在反复修改文档时，如果每次修改后都重新运行 `make html` 并手动刷新浏览器，会比较繁琐。
+在反复修改文档时，如果每次修改后都重新运行 ``make html`` 并手动刷新浏览器，会比较繁琐。
 此时可以使用 `sphinx-autobuild <https://github.com/sphinx-doc/sphinx-autobuild>`__ 监视源文件，在文件保存时增量重新构建，并自动刷新浏览器中显示的页面。
 
-`sphinx-autobuild` 已作为 `requirements.txt` 的一部分安装。
+``sphinx-autobuild`` 已作为 ``requirements.txt`` 的一部分安装。
 使用以下命令启动实时服务器：
 
 .. code-block:: console
 
    $ make serve
 
-然后在浏览器中打开 `http://localhost:2022`。
+然后在浏览器中打开 ``http://localhost:2022``。
 
-默认情况下，`serve` 构建目标会绑定到 `0.0.0.0:2022`，因此可以通过 devcontainer 或端口转发访问该服务器。
+默认情况下，``serve`` 构建目标会绑定到 ``0.0.0.0:2022``，因此可以通过 devcontainer 或端口转发访问该服务器。
 如有需要，可以覆盖绑定地址或端口：
 
 .. code-block:: console
@@ -154,7 +154,7 @@
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 对于 ROS 2 文档中的小型修改，可以使用 GitHub Actions 生成的构建产物，查看修改后渲染出的 HTML。
-`build` action 会生成整个 ROS 文档网站，并打包为 ZIP 文件，其中包含 `docs.ros.org <https://docs.ros.org/>`_ 的全部 HTML 页面。
+``build`` action 会生成整个 ROS 文档网站，并打包为 ZIP 文件，其中包含 `docs.ros.org <https://docs.ros.org/>`_ 的全部 HTML 页面。
 该构建 action 会在 test action 和 lint action 均通过后触发。
 
 如需下载并查看修改后的页面，请先进入自己的 Pull Request 页面，然后点击标题下方的“Checks”选项卡。
@@ -168,17 +168,17 @@
 构建所有分支的网站
 ^^^^^^^^^^^^^^^^^^
 
-如果要构建所有分支的网站，请在 `rolling` 分支上运行 `make multiversion`。
+如果要构建所有分支的网站，请在 ``rolling`` 分支上运行 ``make multiversion``。
 这种方式有两个缺点：
 
 #. multiversion 插件不支持增量构建，因此每次都会重新构建所有内容。
    这可能需要较长时间。
 
-#. 运行 `make multiversion` 时，插件始终会检出 `conf.py` 文件中列出的分支。
+#. 运行 ``make multiversion`` 时，插件始终会检出 ``conf.py`` 文件中列出的分支。
    这意味着本地修改不会显示在构建结果中。
 
 如果希望在 multiversion 构建结果中显示本地修改，必须先将修改提交到本地分支。
-然后编辑 `conf.py <https://github.com/ros2/ros2_documentation/blob/rolling/conf.py>`_ 文件，将 `smv_branch_whitelist` 变量修改为指向自己的分支。
+然后编辑 `conf.py <https://github.com/ros2/ros2_documentation/blob/rolling/conf.py>`_ 文件，将 ``smv_branch_whitelist`` 变量修改为指向自己的分支。
 
 检查失效链接
 ^^^^^^^^^^^^
@@ -189,14 +189,14 @@
 
    $ make linkcheck
 
-该命令会检查整个网站中的链接，并将结果输出到屏幕以及 `build/linkcheck` 目录。
+该命令会检查整个网站中的链接，并将结果输出到屏幕以及 ``build/linkcheck`` 目录。
 
 .. _spelling-check:
 
 拼写检查
 ^^^^^^^^
 
-`make spellcheck` 命令会扫描文档文件，并标记拼写错误。
+``make spellcheck`` 命令会扫描文档文件，并标记拼写错误。
 如果检测到错误，请检查工具给出的建议，并根据需要更新 Pull Request。
 
 某些词语（例如技术术语或专有名称）可能会被误判为拼写错误。
@@ -210,7 +210,7 @@
    lets
    ws
 
-如果希望添加由 `codespell` 自动应用的自定义拼写修正，可以将规则添加到 `codespell_dictionary <https://github.com/ros2/ros2_documentation/blob/{REPOS_FILE_BRANCH}/codespell_dictionary.txt>`_ 文件中，例如：
+如果希望添加由 ``codespell`` 自动应用的自定义拼写修正，可以将规则添加到 `codespell_dictionary <https://github.com/ros2/ros2_documentation/blob/{REPOS_FILE_BRANCH}/codespell_dictionary.txt>`_ 文件中，例如：
 
 .. code-block:: text
 
@@ -219,9 +219,9 @@
    rosabg->rosbag
    rosdistroy->rosdistro
 
-可以运行 `make check-dictionaries` 命令检查这些词典。
+可以运行 ``make check-dictionaries`` 命令检查这些词典。
 该命令会检查词典文件中的空行以及行首、行尾空格。
-如果检查提示词典存在问题，可以运行 `make sort-dictionaries` 命令。
+如果检查提示词典存在问题，可以运行 ``make sort-dictionaries`` 命令。
 该命令会在发现问题时自动修改词典文件。
 
 从 ROS Wiki 迁移页面
@@ -253,9 +253,9 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
    如果要将页面迁移到本网站托管的官方文档中，则应克隆 https://github.com/ros2/ros2_documentation。
 
 #. 为迁移页面创建一个新的 GitHub 分支。
-   建议使用类似 `pagename-migration` 的分支名称。
+   建议使用类似 ``pagename-migration`` 的分支名称。
 
-#. 使用 wget 或类似工具将对应的 ROS Wiki 页面下载为 HTML 文件（例如 `wget -O urdf.html https://wiki.ros.org/urdf`）。
+#. 使用 wget 或类似工具将对应的 ROS Wiki 页面下载为 HTML 文件（例如 ``wget -O urdf.html https://wiki.ros.org/urdf``）。
    也可以使用 Web 浏览器保存页面的 HTML。
 
 #. 接下来，需要删除下载文件中多余的 HTML 内容。
@@ -267,7 +267,7 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
 #. 运行 PanDoc，将 HTML 文件转换为 reStructuredText。
    以下命令可以将 HTML 文件转换为对应的 reStructuredText 文件：`pandoc -f html -t rst urdf.html > URDF.rst`。
 
-#. 使用 `make html` 命令尝试构建新文档。
+#. 使用 ``make html`` 命令尝试构建新文档。
    构建过程中可能会出现需要处理的错误和警告。
 
 #. **务必仔细**阅读整个页面，确保内容符合当前 ROS 2 版本。
@@ -309,7 +309,7 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
 
 随后，浏览器会跳转到 Codespaces 页面，在那里可以查看 Codespaces 的创建进度。
 创建完成后，浏览器中会打开一个 Visual Studio Code 标签页。
-可以点击顶部面板中的“Terminal”标签打开终端，也可以按 :kbd:`Ctrl-J`。
+可以点击顶部面板中的“Terminal”标签打开终端，也可以按 :kbd:``Ctrl-J``。
 
 在该终端中可以运行任意命令，例如，运行以下命令即可构建当前分支的网站：
 
@@ -317,7 +317,7 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
 
    $ make html
 
-最后，点击右下方面板中的“Go Live”按钮，即可在新的浏览器标签页中打开网站（需要浏览到 `build/html` 文件夹）。
+最后，点击右下方面板中的“Go Live”按钮，即可在新的浏览器标签页中打开网站（需要浏览到 ``build/html`` 文件夹）。
 
 .. image:: images/live_server.png
    :width: 100%
@@ -326,10 +326,10 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
 使用 Devcontainer 构建网站
 --------------------------
 
-`ROS 2 文档 GitHub 仓库 <https://github.com/ros2/ros2_documentation>`__ 也支持在 Visual Studio Code 中使用 `Devcontainer` 开发环境。
+`ROS 2 文档 GitHub 仓库 <https://github.com/ros2/ros2_documentation>`__ 也支持在 Visual Studio Code 中使用 ``Devcontainer`` 开发环境。
 这样无需更换操作系统，就能更方便地构建文档。
 
-在执行以下步骤之前，请参阅 :doc:`../../How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container`，安装 VS Code 和 Docker。
+在执行以下步骤之前，请参阅 :doc:``../../How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container``，安装 VS Code 和 Docker。
 
 克隆仓库并启动 VS Code：
 
@@ -339,13 +339,13 @@ PanDoc 支持大多数现代操作系统，可以按照其官方网站提供的�
    $ cd ./ros2_documentation
    $ code .
 
-要使用 `Devcontainer`，需要在 VS Code 扩展市场中安装“Remote Development”扩展（在扩展视图中按 CTRL+SHIFT+X 搜索）。
+要使用 ``Devcontainer``，需要在 VS Code 扩展市场中安装“Remote Development”扩展（在扩展视图中按 CTRL+SHIFT+X 搜索）。
 
-然后，使用 `View->Command Palette...` 或 `Ctrl+Shift+P` 打开命令面板。
-搜索 `Dev Containers: Reopen in Container` 命令并执行。
+然后，使用 `View->Command Palette...` 或 ``Ctrl+Shift+P`` 打开命令面板。
+搜索 ``Dev Containers: Reopen in Container`` 命令并执行。
 VS Code 会自动为你构建开发用 Docker 容器。
 
-要构建文档，请在 VS Code 中通过 `View->Terminal` 或 `Ctrl+Shift+` 打开终端，然后选择 `New Terminal`。
+要构建文档，请在 VS Code 中通过 `View->Terminal` 或 ``Ctrl+Shift+`` 打开终端，然后选择 ``New Terminal``。
 在终端中运行以下命令构建文档：
 
 .. code-block:: console
@@ -359,9 +359,9 @@ VS Code 会自动为你构建开发用 Docker 容器。
 编写文档页面
 ------------
 
-ROS 2 文档网站使用 `reStructuredText` 格式，这是 Sphinx 默认使用的纯文本标记语言。
-本节简要介绍 `reStructuredText` 的概念、语法和最佳实践。
-**格式化 `reStructuredText` 文件时，请确保每行只写一个句子**，这样更便于审查和修改文件。
+ROS 2 文档网站使用 ``reStructuredText`` 格式，这是 Sphinx 默认使用的纯文本标记语言。
+本节简要介绍 ``reStructuredText`` 的概念、语法和最佳实践。
+**格式化 ``reStructuredText`` 文件时，请确保每行只写一个句子**，这样更便于审查和修改文件。
 同时，请注意文件中的空白字符！
 ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
 如果编辑器支持，建议启用自动空白字符高亮和清理功能。
@@ -371,8 +371,8 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
 目录
 ^^^^
 
-用于生成目录的指令有两种：`.. toctree::` 和 `.. contents::`。
-`.. toctree::` 用于 `Tutorials.rst` 等顶层页面，以设置子页面的顺序和可见性。
+用于生成目录的指令有两种：``.. toctree::`` 和 ``.. contents::``。
+``.. toctree::`` 用于 ``Tutorials.rst`` 等顶层页面，以设置子页面的顺序和可见性。
 该指令会为所列子页面同时生成左侧导航栏和页面内导航链接。
 它有助于读者理解不同文档章节的结构，并在页面之间导航。
 
@@ -381,12 +381,12 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
    .. toctree::
       :maxdepth: 1
 
-`.. contents::` 指令用于为当前页面生成目录。
+``.. contents::`` 指令用于为当前页面生成目录。
 它会解析页面中所有现有标题，并生成页面内嵌套目录。
 这有助于读者了解页面内容概览，并在页面内部导航。
 
-`.. contents::` 指令支持设置嵌套目录的最大深度。
-使用 `:depth: 2` 时，目录只显示章节和小节。
+``.. contents::`` 指令支持设置嵌套目录的最大深度。
+使用 ``:depth: 2`` 时，目录只显示章节和小节。
 
 .. code-block:: rst
 
@@ -419,7 +419,7 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
 列表
 ^^^^
 
-无序列表使用星号 `*` 作为项目符号，有序列表使用数字标记 `#.`。
+无序列表使用星号 ``*`` 作为项目符号，有序列表使用数字标记 ``#.``。
 两种列表都支持嵌套定义，并会按相应层级进行渲染。
 
 .. code-block:: rst
@@ -439,14 +439,14 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
 代码格式
 ^^^^^^^^
 
-可以使用反引号 `backticks` 为行内代码添加高亮格式。
+可以使用反引号 ``backticks`` 为行内代码添加高亮格式。
 
 .. code-block:: rst
 
    可以使用 ``backticks`` 为行内代码添加 ``highlighted`` 高亮格式。
 
-页面中的代码块需要使用 `.. code-block::` `指令 <https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block>`_。
-`.. code-block::` 支持 `C++`、`YAML`、`console`、`bash` 等多种语法的代码高亮。
+页面中的代码块需要使用 ``.. code-block::`` `指令 <https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-code-block>`_。
+``.. code-block::`` 支持 ``C++``、``YAML``、``console``、``bash`` 等多种语法的代码高亮。
 指令中的代码内容需要正确缩进。
 
 .. code-block:: rst
@@ -461,14 +461,14 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
          return 0;
       }
 
-代码块：`bash` 与 `console` 的区别
+代码块：``bash`` 与 ``console`` 的区别
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-`bash` 和 `console` 看起来相似，但用途不同。
+``bash`` 和 ``console`` 看起来相似，但用途不同。
 选择正确的类型很重要，这会影响内容的格式，以及复制按钮复制的内容。
 下面分别介绍二者；本节末尾还列出了不同使用场景及对应示例。
 
-`bash` 用于脚本，例如 Bash 脚本文件中的命令。
+``bash`` 用于脚本，例如 Bash 脚本文件中的命令。
 示例：
 
 .. code-block:: bash
@@ -476,12 +476,12 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
    export ROS_DOMAIN_ID=42
    ros2 run turtlesim turtlesim_node
 
-`console` 用于在终端中执行的命令，也可以包含命令输出。
+``console`` 用于在终端中执行的命令，也可以包含命令输出。
 这种格式可以明确告诉读者，所列命令需要在终端中运行。
-它还允许使用 `$` 或 `#` 等提示符区分命令行和输出行。
+它还允许使用 ``$`` 或 ``#`` 等提示符区分命令行和输出行。
 命令行会按照 Bash 命令格式显示，而输出行会按照普通文本格式显示。
 提示符不可选中，点击右上角的复制按钮时，只会复制*命令*，不会复制输出内容或提示符。
-这意味着，如果 `console` 代码块中没有任何 `$` 提示符，复制按钮将不会复制任何行。
+这意味着，如果 ``console`` 代码块中没有任何 ``$`` 提示符，复制按钮将不会复制任何行。
 示例：
 
 .. code-block:: console
@@ -491,7 +491,7 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
    [INFO] [1742150439.022947971] [my_turtle]: Starting turtlesim with node name /my_turtle
    [INFO] [1742150439.026043867] [my_turtle]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
 
-将上面的内容与 `bash` 代码块进行比较：
+将上面的内容与 ``bash`` 代码块进行比较：
 
 .. code-block:: bash
 
@@ -500,12 +500,12 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
    [INFO] [1742150439.022947971] [my_turtle]: Starting turtlesim with node name /my_turtle
    [INFO] [1742150439.026043867] [my_turtle]: Spawning turtle [turtle1] at x=[5.544445], y=[5.544445], theta=[0.000000]
 
-为了简化代码块，如果终端命令对应的代码块不包含任何输出行，也可以使用不带 `$` 的 `bash` 类型。
-为了帮助选择 `bash` 或 `console`，下面列出了不同使用场景及对应示例：
+为了简化代码块，如果终端命令对应的代码块不包含任何输出行，也可以使用不带 ``$`` 的 ``bash`` 类型。
+为了帮助选择 ``bash`` 或 ``console``，下面列出了不同使用场景及对应示例：
 
 #. 需要复制到脚本文件中的命令
 
-   * 使用不带 `$` 的 `.. code-block:: bash`：
+   * 使用不带 ``$`` 的 ``.. code-block:: bash``：
 
       .. code-block:: bash
 
@@ -514,7 +514,7 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
 
 #. 需要在终端中运行的命令
 
-   * 强烈建议使用 `.. code-block:: console`，并在所有命令行前添加 `$`，以保持一致性和清晰度。
+   * 强烈建议使用 ``.. code-block:: console``，并在所有命令行前添加 ``$``，以保持一致性和清晰度。
      如果需要展示输出内容，请将输出包含在同一个代码块中：
 
       .. code-block:: console
@@ -526,22 +526,22 @@ ROS 2 文档检查工具不接受包含行尾空格的 Pull Request。
 
       .. note::
 
-         如果某些输出行以 `#` 开头，必须将命令与输出分开，因为 `#` 符号用于表示命令。
-         因此，应将输出放在单独的 `.. code-block:: text` 代码块中。
+         如果某些输出行以 ``#`` 开头，必须将命令与输出分开，因为 ``#`` 符号用于表示命令。
+         因此，应将输出放在单独的 ``.. code-block:: text`` 代码块中。
 
 图片
 ^^^^
 
-可以使用 `.. image::` 指令插入图片。
+可以使用 ``.. image::`` 指令插入图片。
 
 .. code-block:: rst
 
    .. image:: images/turtlesim_follow1.png
 
-在此示例中，图片文件（`turtlesim_follow1.png`）位于使用该图片的 `.rst` 文件所在目录下的 `images/` 目录中。
+在此示例中，图片文件（``turtlesim_follow1.png``）位于使用该图片的 ``.rst`` 文件所在目录下的 ``images/`` 目录中。
 
-不过，所有图片文件最终都会放在文档根目录下的 `_images/` 目录中。
-因此，如果使用 `:target:` 为图片添加超链接，应使用相对路径，先返回文档根目录，再进入 `_images/` 目录。
+不过，所有图片文件最终都会放在文档根目录下的 ``_images/`` 目录中。
+因此，如果使用 ``:target:`` 为图片添加超链接，应使用相对路径，先返回文档根目录，再进入 ``_images/`` 目录。
 
 .. code-block:: rst
 
@@ -573,7 +573,7 @@ ROS 2 文档现在支持使用 `Mermaid Charts <https://mermaid.js.org/intro/>`_
 内部链接
 ~~~~~~~~
 
-`:doc:` 指令用于创建指向其他文档页面的行内链接。
+``:doc:`` 指令用于创建指向其他文档页面的行内链接。
 
 .. code-block:: rst
 
@@ -581,11 +581,11 @@ ROS 2 文档现在支持使用 `Mermaid Charts <https://mermaid.js.org/intro/>`_
 
 请注意，这里使用的是目标文件的相对路径。
 
-`ref` 指令用于创建指向页面特定位置的链接。
+``ref`` 指令用于创建指向页面特定位置的链接。
 这些位置可以是当前页面或其他页面中的标题、图片或代码段。
 
 必须在目标对象之前定义显式 target。
-在下面的示例中，target 定义为 `_talker-listener`，位于标题 `尝试一些示例` 的前一行。
+在下面的示例中，target 定义为 ``_talker-listener``，位于标题 ``尝试一些示例`` 的前一行。
 
 .. code-block:: rst
 
@@ -600,7 +600,7 @@ ROS 2 文档现在支持使用 `Mermaid Charts <https://mermaid.js.org/intro/>`_
 
    :ref:`talker-listener 演示 <talker-listener>`
 
-该链接会导航到目标页面，并带有 HTML 锚点 `#talker-listener`。
+该链接会导航到目标页面，并带有 HTML 锚点 ``#talker-listener``。
 
 宏
 ~~
@@ -608,7 +608,7 @@ ROS 2 文档现在支持使用 `Mermaid Charts <https://mermaid.js.org/intro/>`_
 宏可用于简化面向多个 ROS 发行版的文档编写。
 
 使用宏时，将宏名称放在花括号中。
-例如，在 `rolling` 分支上生成 Rolling 版本的文档时：
+例如，在 ``rolling`` 分支上生成 Rolling 版本的文档时：
 
 .. list-table::
    :header-rows: 1
