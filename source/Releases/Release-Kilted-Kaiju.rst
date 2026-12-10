@@ -132,7 +132,7 @@ Tier 3 平台：
 
 \" \* \" means that this is not the upstream version (available on the
 表示该版本不是上游版本（即操作系统官方软件仓库中提供的版本），而是由
-OSRF 或社区分发的软件包（通过自定义软件仓库构建和分发）。
+OSRF 或社区通过自定义软件仓库构建和分发的软件包。
 
 
 \" \*\* \" 表示该依赖项可能发生多次版本变化，
@@ -483,13 +483,13 @@ CMake 宏 ``ament_target_dependencies()`` 已弃用，建议改用现代 CMake t
 ``rmw_zenoh_cpp`` 现在被列为 Tier 1。
 ROS 2 核心软件包中为实现这一目标合并了许多 PR（汇总见 `ros2/rmw_zenoh#265 <https://github.com/ros2/rmw_zenoh/issues/265>`__），例如：
 
-  * Make the rmw pass all core tests.
-  * Implement and document security
-  * Make it work in the Tier 1 platforms.
-  * Added Quality declarations
-  * Added to REP 2005
-  * A dedicated nightly CI job
-  * Among others
+  * 使该 RMW 通过所有核心测试。
+  * 实现安全功能并补充相关文档。
+  * 确保其能够在 Tier 1 平台上运行。
+  * 添加 Quality 声明。
+  * 纳入 REP 2005。
+  * 增加专用的 nightly CI 任务。
+  * 以及其他改进。
 
 更多信息请参阅 https://github.com/ros2/rmw_zenoh/issues/265。
 
