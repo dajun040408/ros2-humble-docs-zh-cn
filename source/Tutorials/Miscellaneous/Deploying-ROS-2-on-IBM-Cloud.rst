@@ -7,7 +7,7 @@
 =========================================================
 
 
-.. contents:: 目录
+.. contents:: Table of Contents
    :depth: 3
    :local:
 
@@ -28,7 +28,7 @@
 
 ROS 2 是新一代 ROS 框架，能够更灵活地控制多机器人编队。
 随着云计算技术的发展，云机器人正变得越来越重要。
-In this tutorial, we will go through a short introduction on running 在 IBM Cloud 上运行 ROS 2.
+本教程将简要介绍如何在 IBM Cloud 上运行 ROS 2。
 完成本教程后，你将能够创建自己的 ROS 2 功能包，
 并使用 Docker 文件将其部署到云端。
 
@@ -41,8 +41,8 @@ Ubuntu 18.04（Bionic Beaver）上测试。
 在介绍具体流程之前，首先确认所需软件均已正确安装。
 我们会提供相应的软件安装来源，并重点说明本示例涉及的配置。
 
-a) 什么是 Docker 文件？
-^^^^^^^^^^^^^^^^^^^^^^
+a) Docker 文件是什么？
+^^^^^^^^^^^^^^^^
 
 Docker 容器可以独立于主机系统运行，
 因此你可以配置并运行多个不同的
@@ -90,10 +90,10 @@ ROS
 `announced <https://discourse.openrobotics.org/t/announcing-official-docker-images-for-ros2/7381/2>`__
 于 2019 年 1 月宣布为多个 ROS 发行版提供官方 Docker 镜像。
 有关 ROS 2 Docker 镜像的详细使用说明，请参阅
-`此处 <https://hub.docker.com/_/ros/>`__.
+`here <https://hub.docker.com/_/ros/>`__.
 
 这里不再展开介绍，直接开始创建本地 ROS 2 Docker 镜像。我们将
-
+创建本地 ROS 2 Docker 镜像。
 我们将自行编写 Dockerfile，而不是直接使用
 现成镜像，因为后续在 IBM Cloud 上部署时也需要采用这种方式。
 首先，创建一个新目录，用于存放 Dockerfile 以及后续需要的
@@ -110,7 +110,7 @@ ROS
    $ $EDITOR Dockerfile
 
 将以下内容写入 *Dockerfile* 并保存（也可以在
-`此处 <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/ros2_basic/Dockerfile>`__):
+`here <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/ros2_basic/Dockerfile>`__):
 
 .. code-block:: bash
 
@@ -130,16 +130,16 @@ ROS
 - **FROM**：基于 ``ros:foxy`` Docker 镜像创建一个镜像层。
 - **RUN**：通过在容器中安装 vim 并创建
   ``/ros2_home`` 目录来构建容器。
--  **WORKDIR**: informs the container w此处 the working directory should
+- **WORKDIR**：指定容器中的工作目录。
 
 
 当然，你可以更换 ROS 发行版（此处使用的是 *foxy*），
-此处) or change the directory name.
+也可以修改目录名称。
 上述 Dockerfile 配置了 ROS Foxy，并安装 C++ 和 Python 演示节点。
 随后启动一个 launch 文件，同时运行 talker 和 listener 节点。
 稍后会看到实际运行效果，其工作方式与 ROS 教程中的
-发布者—订阅者示例非常相似： `ROS
-wiki <https://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29>`__
+发布者—订阅者示例非常相似，相关教程位于 `ROS
+Wiki <https://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29>`__。
 
 现在可以构建 Docker 镜像，并在其中运行 ROS 2（整个过程就是这么简单）。
 
@@ -150,12 +150,12 @@ wiki <https://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28c%2B%2B%29
 
    $ docker build .
 
-   执行 Dockerfile 中的指令时会输出多行日志，最后应看到类似以下内容：
+   ~ You will see a bunch of lines that execute the docker file instructions followed by:
 
    Successfully built 0dc6ce7cb487
 
 你得到的镜像 ID 很可能与 *0dc6ce7cb487* 不同，请记录该 ID，
-it and copy it somew此处 for reference.
+并将其复制到方便查阅的位置。
 之后也可以使用以下命令查看
 系统中已有的 Docker 镜像：
 
@@ -186,7 +186,7 @@ it and copy it somew此处 for reference.
    [listener-2] [INFO] [1603852912.250212678] [listener]: I heard: [Hello World: 6]
 
 如果运行正常，你应该会看到类似上述内容的输出。
-As can be seen, t此处 are two ROS nodes (a publisher and a
+可以看到，当前有两个 ROS 节点（一个发布者和一个
 订阅者）正在运行，其输出通过 ROS INFO 日志显示。
 
 步骤 2：在 IBM Cloud 上运行镜像
@@ -211,7 +211,7 @@ ibmcloud CLI。
 
    $ ibmcloud login --sso
 
-From 此处, let's create a container registry name-space.
+接下来创建一个容器镜像仓库命名空间。
 请使用唯一且能够说明用途的名称。
 本示例使用的名称是 *ros2nasr*。
 
@@ -258,7 +258,7 @@ IBM Cloud 提供了许多便捷命令，可以帮助我们快速将容器部署�
 
    $ docker run -v -it registry.ng.bluemix.net/ros2nasr/ros2foxy:1
 
-W此处 *ros2nasr* is the name of the registry you created and
+其中，*ros2nasr* 是你创建的仓库名称，
 *ros2foxy:1* 是 Docker 镜像的标签和版本号，正如前面
 所述。
 
@@ -272,9 +272,9 @@ W此处 *ros2nasr* is the name of the registry you created and
 但是，如果我们想使用自己或他人创建的一组自定义功能包，该怎么办？
 
 这取决于 Dockerfile 的配置方式。
-我们使用 ROS 2 提供的 `此处 <https://hub.docker.com/_/ros/>`__.
-示例。新建一个目录并创建 Dockerfile（也可以覆盖现有文件），然后写入以下内容（也可以下载该文件：
-`此处 <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/git_pkgs_docker/Dockerfile>`__)
+我们使用 ROS 2 提供的 `Docker 官方镜像示例 <https://hub.docker.com/_/ros/>`__。
+新建一个目录并创建 Dockerfile（也可以覆盖现有文件），然后写入以下内容（也可以下载该文件：
+`here <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/dockers/git_pkgs_docker/Dockerfile>`__)
 
 .. code-block:: bash
 
@@ -423,7 +423,7 @@ W此处 *ros2nasr* is the name of the registry you created and
    $ docker run -v -it registry.ng.bluemix.net/ros2nasr/ros2foxy:2
 
 你应该再次看到类似的运行输出。
-However, this time we did it through custom packages from github, which allows us to utilize our personally created packages for 在 IBM Cloud 上运行 ROS 2.
+不过，这一次我们使用了来自 GitHub 的自定义功能包，因此可以在 IBM Cloud 上运行自己创建的 ROS 2 功能包。
 
 补充：删除 Docker 镜像
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -432,9 +432,9 @@ However, this time we did it through custom packages from github, which allows u
 可以按照以下步骤操作。
 
 1. 列出所有镜像，找到镜像名称与
-   *IMAGE* 名称相同的镜像，例如
-   本示例中的 *registry.ng.bluemix.net/ros2nasr/ros2foxy:2*。
-   然后使用对应的 *NAMES* 删除它们。
+   *IMAGE* name corresponding to
+   *registry.ng.bluemix.net/ros2nasr/ros2foxy:2* (in my case).
+   Then delete them using their *NAMES*
 
 .. code-block:: console
 
@@ -453,7 +453,7 @@ a) 创建集群
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 通过 IBM Cloud 控制台创建集群。
-具体说明请参阅 `此处 <https://cloud.ibm.com/docs/containers?topic=containers-clusters#clusters_ui>`__.
+The instructions are found `here <https://cloud.ibm.com/docs/containers?topic=containers-clusters#clusters_ui>`__.
 下面列出本示例使用的设置。
 这些设置仅供参考，你可以根据需要进行修改。
 但请确保理解每项选择可能带来的影响：
@@ -493,7 +493,7 @@ a) 创建集群
 - 标签：*version:1*
 
 创建集群后，页面会显示如何配置 CLI 工具以及如何访问集群。
-请按照页面说明操作（也可以参阅 `此处 <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/Kubernetes-Cluster-Set-up.md>`__)
+Please follow these instructions (or check the instructions `here <https://github.com/mm-nasr/ros2_ibmcloud/blob/main/Kubernetes-Cluster-Set-up.md>`__)
 并等待进度条显示你创建的工作节点
 已就绪，即集群名称旁显示 *Normal*。
 也可以从 IBM Cloud 控制台的 Kubernetes 页面进入该界面。
@@ -523,10 +523,10 @@ b) 部署 Docker 镜像（终于到了这一步！）
        spec:
          containers:
          - name: <app_name>
-           镜像： <region>.icr.io/<namespace>/<image>:<tag>
+           image: <region>.icr.io/<namespace>/<image>:<tag>
 
 请按照
-`此处 <https://cloud.ibm.com/docs/containers?topic=containers-images#namespace>`__.
+`here <https://cloud.ibm.com/docs/containers?topic=containers-images#namespace>`__.
 本示例中的文件内容如下：
 
 .. code-block:: bash
@@ -547,7 +547,7 @@ b) 部署 Docker 镜像（终于到了这一步！）
        spec:
          containers:
          - name: ros2-ibmcloud
-           镜像： us.icr.io/ros2nasr/ros2foxy:2
+           image: us.icr.io/ros2nasr/ros2foxy:2
 
 使用以下命令部署该文件：
 
@@ -587,5 +587,5 @@ b) 部署 Docker 镜像（终于到了这一步！）
 至此，你已经掌握了如何使用 GitHub 上的 ROS 2 功能包创建自己的 Docker 镜像。
 稍作修改后，也可以使用本地 ROS 2 功能包。
 这部分内容可以留待另一篇文章介绍。
-不过，建议查看以下 `Dockerfile <https://github.com/mm-nasr/ros2_ibmcloud/tree/main/dockers/local_pkgs_docker>`__ 该 Dockerfile 使用 demos 仓库的本地副本。
+However, you are encouraged to check out the following `Dockerfile <https://github.com/mm-nasr/ros2_ibmcloud/tree/main/dockers/local_pkgs_docker>`__ which uses a local copy of the demos repository.
 同样，你也可以使用自己的本地功能包。
