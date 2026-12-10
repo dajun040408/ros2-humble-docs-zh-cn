@@ -1,14 +1,14 @@
 .. _galactic-release:
 
 Galactic Geochelone（``galactic``）
-==================================
+===================================
 
 .. toctree::
    :hidden:
 
    Galactic-Geochelone-Complete-Changelog
 
-.. contents:: Table of Contents
+.. contents:: 目录
    :depth: 2
    :local:
 
@@ -19,7 +19,7 @@ Galactic Geochelone（``galactic``）
 支持的平台
 -------------------
 
-根据`平台支持等级 <../The-ROS2-Project/Platform-Support-Tiers>`，Galactic Geochelone 支持以下平台：
+根据 :doc:`平台支持等级 <../The-ROS2-Project/Platform-Support-Tiers>`，Galactic Geochelone 支持以下平台：
 
 Tier 1 平台：
 
@@ -39,16 +39,37 @@ Tier 3 平台：
 
 目标平台：
 
-+--------------+------------------+--------------+------------------+-----------+-----------------+-----------------+
-| Architecture | Ubuntu Focal     | Windows 10   | RHEL 8           | macOS     | Debian Bullseye | OpenEmbedded /  |
-|              | (20.04)          | (VS2019)     |                  |           | (11)            | webOS OSE       |
-+==============+==================+==============+==================+===========+=================+=================+
-| amd64        | Tier 1 [d][a][s] | Tier 1 [a][s]| Tier 2 [d][a][s] | Tier 3 [s]| Tier 3 [s]      |                 |
-+--------------+------------------+--------------+------------------+-----------+-----------------+-----------------+
-| arm64        | Tier 1 [d][a][s] |              |                  |           | Tier 3 [s]      | Tier 3 [s]      |
-+--------------+------------------+--------------+------------------+-----------+-----------------+-----------------+
-| arm32        | Tier 3 [s]       |              |                  |           | Tier 3 [s]      | Tier 3 [s]      |
-+--------------+------------------+--------------+------------------+-----------+-----------------+-----------------+
+.. list-table::
+   :header-rows: 1
+
+   * - 架构
+     - Ubuntu Focal (20.04)
+     - Windows 10 (VS2019)
+     - RHEL 8
+     - macOS
+     - Debian Bullseye (11)
+     - OpenEmbedded / webOS OSE
+   * - amd64
+     - Tier 1 [d][a][s]
+     - Tier 1 [a][s]
+     - Tier 2 [d][a][s]
+     - Tier 3 [s]
+     - Tier 3 [s]
+     -
+   * - arm64
+     - Tier 1 [d][a][s]
+     -
+     -
+     -
+     - Tier 3 [s]
+     - Tier 3 [s]
+   * - arm32
+     - Tier 3 [s]
+     -
+     -
+     -
+     - Tier 3 [s]
+     - Tier 3 [s]
 
 
 以下标记表示各平台可用的软件交付方式：
@@ -57,28 +78,46 @@ Tier 3 平台：
 \" \[d\] \" 表示该平台会为提交到 rosdistro 的软件包提供特定发行版格式的软件包（Debian、RPM 等）。
 
 
-\" \[a\] \" 表示该平台会提供单个二进制归档文件，其中包含 Galactic ROS 2 repos 文件[^10]中的全部软件包。
+\" \[a\] \" 表示该平台会提供单个二进制归档文件，其中包含  `ROS 2 源码仓库清单 <https://github.com/ros2/ros2/blob/galactic/ros2.repos>`_ 中的全部软件包。
 
 
 \" \[s\] \" 表示需要从源码编译。
 
 中间件实现支持情况：
 
-+--------------------------+-------------------------+---------------+----------------------------+------------------------------+
-| Middleware Library       | Middleware Provider     | Support Level | Platforms                  | Architectures                |
-+==========================+=========================+===============+============================+==============================+
-| rmw_cyclonedds_cpp*      | Eclipse Cyclone DDS     | Tier 1        | All Platforms              | All Architectures            |
-+--------------------------+-------------------------+---------------+----------------------------+------------------------------+
-| rmw_fastrtps_cpp         | eProsima Fast-DDS       | Tier 1        | All Platforms              | All Architectures            |
-+--------------------------+-------------------------+---------------+----------------------------+------------------------------+
-| rmw_connextdds           | RTI Connext             | Tier 1        | Ubuntu, Windows, and macOS | All Architectures except     |
-|                          |                         |               |                            | arm64                        |
-+--------------------------+-------------------------+---------------+----------------------------+------------------------------+
-| rmw_fastrtps_dynamic_cpp | eProsima Fast-DDS       | Tier 2        | All Platforms              | All Architectures            |
-+--------------------------+-------------------------+---------------+----------------------------+------------------------------+
-| rmw_gurumdds_cpp         | GurumNetworks GurumDDS  | Tier 3        | Ubuntu and Windows         | All Architectures except     |
-|                          |                         |               |                            | arm32                        |
-+--------------------------+-------------------------+---------------+----------------------------+------------------------------+
+.. list-table::
+   :header-rows: 1
+
+   * - 中间件库
+     - 提供方
+     - 支持等级
+     - 平台
+     - 架构
+   * - rmw_cyclonedds_cpp*
+     - Eclipse Cyclone DDS
+     - Tier 1
+     - 所有平台
+     - 所有架构
+   * - rmw_fastrtps_cpp
+     - eProsima Fast-DDS
+     - Tier 1
+     - 所有平台
+     - 所有架构
+   * - rmw_connextdds
+     - RTI Connext
+     - Tier 1
+     - Ubuntu、Windows 和 macOS
+     - 除 arm64 外的所有架构
+   * - rmw_fastrtps_dynamic_cpp
+     - eProsima Fast-DDS
+     - Tier 2
+     - 所有平台
+     - 所有架构
+   * - rmw_gurumdds_cpp
+     - GurumNetworks GurumDDS
+     - Tier 3
+     - Ubuntu 和 Windows
+     - 除 arm32 外的所有架构
 
 \" \* \" 表示默认 RMW 实现。
 
@@ -94,9 +133,9 @@ Tier 3 平台：
 依赖项版本要求：
 
 +------------+----------------------------+--------------------------------------------------------------------------------+
-|            | Required Support           | Recommended Support                                                            |
+|            | 必需支持                   | 建议支持                                                                       |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
-| Package    | Ubuntu Focal| Windows 10** | RHEL 8   | macOS**  | Debian Bullseye | OpenEmbedded**                         |
+| 软件包     | Ubuntu Focal| Windows 10** | RHEL 8   | macOS**  | Debian Bullseye | OpenEmbedded**                         |
 +============+=============+==============+==========+==========+=================+========================================+
 | CMake      | 3.16.3      | 3.19.1       | 3.18.2   | 3.14.4   | 3.18.4          | 3.16.1 / 3.12.2****                    |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
@@ -116,11 +155,11 @@ Tier 3 平台：
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
 | Qt         | 5.12.5      | 5.12.10      | 5.12.5   | 5.12.3   | 5.15.2          | 5.14.1 / 5.12.5****                    |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
-|                                         | **Linux only**                                                                 |
+|                                         | **仅限 Linux**                                                                 |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
 | PCL        | 1.10.0      | N/A          | 1.11.1   | N/A      | 1.11.1          | 1.10.0                                 |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
-| **RMW DDS Middleware Providers**                                                                                         |
+| **RMW DDS 中间件提供方**                                                                                                 |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
 | Cyclone DDS| 0.8.x (Réplique)                                                                                            |
 +------------+-------------+--------------+----------+----------+-----------------+----------------------------------------+
@@ -131,22 +170,10 @@ Tier 3 平台：
 | Gurum DDS  | 2.7.x                      | N/A                                                                            |
 +------------+----------------------------+--------------------------------------------------------------------------------+
 
-\" \* \" means that this is not the upstream version (available on the
-表示该版本不是上游版本（即操作系统官方软件仓库中提供的版本），而是由
-OSRF 或社区通过自定义软件仓库构建和分发的软件包。
+``*`` 表示该版本由 OSRF 或社区构建，并通过自定义仓库分发。
 
 
-\" \*\* \" Rolling distributions will see multiple version changes of
-在支持周期内可能会发生变化。表中所示版本
-OpenEmbedded 中的版本由 3.1 Dunfell 发行系列提供；
-列出了其他受支持发行系列所提供的版本：
-<https://github.com/ros/meta-ros/wiki/Package-Version-Differences> .
-请注意，ROS 发行版支持的 OpenEmbedded 发行系列
-其支持状态会在支持周期内根据以下政策发生变化：
-此处展示 OpenEmbedded 支持政策：
-<https://github.com/ros/meta-ros/wiki/Policies#openembedded-release-series-support>
-. However, it will always be supported by least one stable OpenEmbedded
-即对应发行系列。
+``**`` 表示滚动发行版在支持期内可能多次更新依赖。表中 OpenEmbedded 的版本对应 3.1 Dunfell。其他受支持系列的版本见 `软件包版本差异 <https://github.com/ros/meta-ros/wiki/Package-Version-Differences>`_。根据 `OpenEmbedded 支持政策 <https://github.com/ros/meta-ros/wiki/Policies#openembedded-release-series-support>`_，支持的系列会随时间调整，但始终至少有一个稳定系列支持该 ROS 发行版。
 
 \" \*\*\*\* \" 表示 webOS OSE 提供了不同版本。
 
@@ -233,7 +260,7 @@ OpenEmbedded 中的版本由 3.1 Dunfell 发行系列提供；
   geometry_msgs/Accel accel
   EOF
 
-it is easy to generate C, C++, and Python support source code:
+可以用下面的命令生成 C、C++ 和 Python 的支持代码：
 
 .. code-block:: console
 
@@ -487,7 +514,7 @@ Rosbag2 新功能
 ros2 bag list
 """""""""""""
 
-This new command lists installed plugins of various types that rosbag2 uses.
+该命令列出 rosbag2 使用的各类已安装插件。
 
 .. code-block:: console
 
@@ -740,7 +767,7 @@ Python ``TransformListener`` 现在会在全局命名空间中订阅 ``/tf`` 和
 
   $ ros2 run tf2_ros tf2_echo --ros-args -r __ns:=/test -- odom base_link
 
-will subscribe to ``/tf`` and ``/tf_static``, as ``ros2 topic list`` will show.
+运行后，节点会订阅 ``/tf`` 和 ``/tf_static``。可以使用 ``ros2 topic list`` 查看这两个话题。
 
 相关 PR：`ros2/geometry2#390 <https://github.com/ros2/geometry2/pull/390>`_
 
@@ -1053,7 +1080,7 @@ ros2cli
 ^^^^^^^
 
 Windows 上 Daemon 会降低 CLI 速度
-""""""""""""""""""""""""""""""""
+"""""""""""""""""""""""""""""""""
 
 作为临时解决方法，可以不使用 daemon 执行 CLI 命令，例如：
 
