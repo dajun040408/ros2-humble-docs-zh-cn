@@ -131,7 +131,7 @@ Tier 3 平台：
 +---------------+---------------------------------------------------------------------------------------------+
 
 \" \* \" means that this is not the upstream version (available on the
-official Operating System repositories) but a package distributed by
+表示该版本不是上游版本（即操作系统官方软件仓库中提供的版本），而是由
 OSRF 或社区分发的软件包（通过自定义软件仓库构建和分发）。
 
 
@@ -503,40 +503,40 @@ ROS 2 核心软件包中为实现这一目标合并了许多 PR（汇总见 `ros
 发行时间线
 ----------------
 
-    December, 2024 - Platform decisions
-        REP 2000 is updated with the target platforms and major dependency versions.
+    2024 年 12 月 - 平台决策
+        更新 REP 2000，明确目标平台和主要依赖项版本。
 
-    Mon. April 7, 2025 - Alpha + RMW freeze
-        Preliminary testing and stabilization of ROS Base [1]_ packages, and API and feature freeze for RMW provider packages.
+    2025 年 4 月 7 日，星期一 - Alpha 阶段及 RMW 冻结
+        对 ROS Base [1]_ 软件包进行初步测试和稳定性处理，并冻结 RMW 提供方软件包的 API 和功能。
 
-    Mon. April 14, 2025 - Freeze
-        API and feature freeze for ROS Base [1]_ packages in Rolling Ridley.
-        Only bug fix releases should be made after this point.
-        New packages can be released independently.
+    2025 年 4 月 14 日，星期一 - 冻结
+        冻结 Rolling Ridley 中 ROS Base [1]_ 软件包的 API 和功能。
+        此后仅允许发布缺陷修复版本。
+        新软件包仍可独立发布。
 
-    Mon. April 21, 2025 - Branch
-        Branch from Rolling Ridley.
-        ``rosdistro`` is reopened for Rolling PRs for ROS Base [1]_ packages.
-        Kilted development shifts from ``ros-rolling-*`` packages to ``ros-kilted-*`` packages.
+    2025 年 4 月 21 日，星期一 - 分支
+        从 Rolling Ridley 创建发行分支。
+        重新开放 ``rosdistro``，允许提交面向 Rolling 的 ROS Base [1]_ 软件包 PR。
+        Kilted 开发从 ``ros-rolling-*`` 软件包切换到 ``ros-kilted-*`` 软件包。
 
-    Mon. April 28, 2025 - Beta
-        Updated releases of ROS Desktop [2]_ packages available.
-        Call for general testing.
+    2025 年 4 月 28 日，星期一 - Beta 阶段
+        提供更新后的 ROS Desktop [2]_ 软件包。
+        开始征集社区进行全面测试。
 
-    Thu, May 1, 2025 - Kick off of Tutorial Party
-        Tutorials hosted at https://github.com/ros2/kilted_tutorial_party are open for community testing.
+    2025 年 5 月 1 日，星期四 - 教程测试活动启动
+        托管在 https://github.com/ros2/kilted_tutorial_party 的教程开放给社区测试。
 
-    Mon. May 12, 2025 - Release Candidate
-        Release Candidate packages are built.
-        Updated releases of ROS Desktop [2]_ packages available.
+    2025 年 5 月 12 日，星期一 - 发布候选版本（RC）
+        构建发布候选软件包。
+        提供更新后的 ROS Desktop [2]_ 软件包。
 
-    Mon. May 19, 2025 - Distro Freeze
-        Freeze all Kilted branches on all `ROS 2 desktop packages <https://reps.openrobotics.org/rep-2001/#kilted-kaiju-may-2025-november-2026>`__ and ``rosdistro``.
-        No pull requests for any ``kilted`` branch or targeting ``kilted/distribution.yaml`` in ``rosdistro`` repo will be merged.
+    2025 年 5 月 19 日，星期一 - 发行版冻结
+        冻结所有 `ROS 2 Desktop 软件包 <https://reps.openrobotics.org/rep-2001/#kilted-kaiju-may-2025-november-2026>`__ 的 Kilted 分支以及 ``rosdistro``。
+        不再合并针对任何 ``kilted`` 分支，或针对 ``rosdistro`` 仓库中 ``kilted/distribution.yaml`` 的 Pull Request。
 
-    Fri. May 23, 2025 - General Availability
-        Release announcement.
-        `ROS 2 desktop packages <https://reps.openrobotics.org/rep-2001/#kilted-kaiju-may-2025-november-2026>`__ source freeze is lifted and ``rosdistro`` is reopened for Kilted pull requests.
+    2025 年 5 月 23 日，星期五 - 正式发布（GA）
+        发布发行公告。
+        解除 `ROS 2 Desktop 软件包 <https://reps.openrobotics.org/rep-2001/#kilted-kaiju-may-2025-november-2026>`__ 的源码冻结，并重新开放 ``rosdistro`` 中针对 Kilted 的 Pull Request。
 
 .. [1] ``ros_base`` 变体的说明请参阅 `REP 2001（ros-base） <https://reps.openrobotics.org/rep-2001/#ros-base>`_。
 .. [2] ``desktop`` 变体的说明请参阅 `REP 2001（desktop-variants） <https://reps.openrobotics.org/rep-2001/#desktop-variants>`_。
