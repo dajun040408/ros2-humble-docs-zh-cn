@@ -1204,7 +1204,7 @@ Galactic Geochelone 完整变更日志
 `geometry2 <https://github.com/ros2/geometry2/tree/galactic/geometry2/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Port eigen_kdl.h/cpp to ROS2 (`#311 <https://github.com/ros2/geometry2/issues/311>`__)
+* 将 eigen_kdl.h 和 eigen_kdl.cpp 移植到 ROS 2 (`#311 <https://github.com/ros2/geometry2/issues/311>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 贡献者： Chris Lalancette, Jafar Abdi
 
@@ -3153,7 +3153,7 @@ Galactic Geochelone 完整变更日志
 * 添加变更日志 (`#636 <https://github.com/ros2/ros2cli/issues/636>`__)
 * Ensure only one daemon can run at a time. (`#622 <https://github.com/ros2/ros2cli/issues/622>`__)
 * 移除维护者 (`#597 <https://github.com/ros2/ros2cli/issues/597>`__)
-* Add option to support use_sim_time. (`#581 <https://github.com/ros2/ros2cli/issues/581>`__)
+* 添加启用 use_sim_time 的选项 (`#581 <https://github.com/ros2/ros2cli/issues/581>`__)
 * Bugfix for `#563 <https://github.com/ros2/ros2cli/issues/563>`__. (`#570 <https://github.com/ros2/ros2cli/issues/570>`__)
 * 将 Audrow 加入维护者名单 (`#591 <https://github.com/ros2/ros2cli/issues/591>`__)
 * Support Python 3.8-provided importlib.metadata. (`#585 <https://github.com/ros2/ros2cli/issues/585>`__)
@@ -3358,22 +3358,22 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 添加变更日志 (`#636 <https://github.com/ros2/ros2cli/issues/636>`__)
-* Add verbose info for topic list. (`#351 <https://github.com/ros2/ros2cli/issues/351>`__)
+* 为话题列表添加详细信息 (`#351 <https://github.com/ros2/ros2cli/issues/351>`__)
 * 移除维护者 (`#597 <https://github.com/ros2/ros2cli/issues/597>`__)
-* Add option to support use_sim_time. (`#581 <https://github.com/ros2/ros2cli/issues/581>`__)
+* 添加启用 use_sim_time 的选项 (`#581 <https://github.com/ros2/ros2cli/issues/581>`__)
 * 将 Audrow 加入维护者名单 (`#591 <https://github.com/ros2/ros2cli/issues/591>`__)
-* Add filter option to ros2topic . (`#575 <https://github.com/ros2/ros2cli/issues/575>`__)
+* 为 ros2topic 添加过滤选项 (`#575 <https://github.com/ros2/ros2cli/issues/575>`__)
 * 更新已弃用的 QoS 策略值名称 (`#571 <https://github.com/ros2/ros2cli/issues/571>`__)
 * 更新维护者名单 (`#568 <https://github.com/ros2/ros2cli/issues/568>`__)
-* Fix the test to use the topic name. (`#566 <https://github.com/ros2/ros2cli/issues/566>`__)
-* Improve the error message for invalid message types. (`#558 <https://github.com/ros2/ros2cli/issues/558>`__)
-* Use reliable QoS for ros2topic tests. (`#555 <https://github.com/ros2/ros2cli/issues/555>`__)
-* Add option to echo serialized messages. (`#470 <https://github.com/ros2/ros2cli/issues/470>`__)
-* Enable --no-daemon flag for some cli tools. (`#514 <https://github.com/ros2/ros2cli/issues/514>`__)
-* Use transient_local and longer keep-alive for pub tests. (`#546 <https://github.com/ros2/ros2cli/issues/546>`__)
-* Add --keep-alive option to 'topic pub'. (`#544 <https://github.com/ros2/ros2cli/issues/544>`__)
-* Add option to ros2 topic echo to report lost messages. (`#542 <https://github.com/ros2/ros2cli/issues/542>`__)
-* Support QoS Depth and History via ros2 topic pub/echo. (`#528 <https://github.com/ros2/ros2cli/issues/528>`__)
+* 修正测试，使其使用话题名称 (`#566 <https://github.com/ros2/ros2cli/issues/566>`__)
+* 改进消息类型无效时的错误提示 (`#558 <https://github.com/ros2/ros2cli/issues/558>`__)
+* 在 ros2topic 测试中使用可靠传输 QoS (`#555 <https://github.com/ros2/ros2cli/issues/555>`__)
+* 添加输出序列化消息的选项 (`#470 <https://github.com/ros2/ros2cli/issues/470>`__)
+* 在部分命令行工具中启用 --no-daemon 选项 (`#514 <https://github.com/ros2/ros2cli/issues/514>`__)
+* 在发布测试中使用 transient_local 持久性策略，并延长发布后的存活时间 (`#546 <https://github.com/ros2/ros2cli/issues/546>`__)
+* 为 topic pub 添加 --keep-alive 选项 (`#544 <https://github.com/ros2/ros2cli/issues/544>`__)
+* 允许 ros2 topic echo 报告丢失的消息 (`#542 <https://github.com/ros2/ros2cli/issues/542>`__)
+* 支持通过 ros2 topic pub 和 echo 设置 QoS 队列深度与历史策略 (`#528 <https://github.com/ros2/ros2cli/issues/528>`__)
 * 贡献者： Audrow Nash, ChenYing Kuo, Chris Lalancette, Claire Wang, Dereck Wonnacott, Dirk Thomas, Ivan Santiago Paunovic, Jacob Perron, Scott K Logan, Tomoya Fujita, tomoya
 
 
@@ -4634,7 +4634,7 @@ Galactic Geochelone 完整变更日志
 * Move previous maintainer to <author>
 * 在 package.xml 中更新 Open Robotics 维护者名单
 * Handle any substitution types for SetParameter name argument (`#182 <https://github.com/ros2/launch_ros/issues/182>`__)
-* Address security bug in yaml loading (`#175 <https://github.com/ros2/launch_ros/issues/175>`__)
+* 修复加载 YAML 时的安全问题 (`#175 <https://github.com/ros2/launch_ros/issues/175>`__)
 * Resolve TODO in test (`#172 <https://github.com/ros2/launch_ros/issues/172>`__)
 * Fix case where list of composable nodes is zero (`#173 <https://github.com/ros2/launch_ros/issues/173>`__)
 * Do not use event handler for loading composable nodes (`#170 <https://github.com/ros2/launch_ros/issues/170>`__)
@@ -4771,11 +4771,11 @@ Galactic Geochelone 完整变更日志
 
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 启用常用编译器警告并修复错误 (`#270 <https://github.com/ros2/geometry2/issues/270>`__)
-* Fix a TOCTTOU race in tf2. (`#307 <https://github.com/ros2/geometry2/issues/307>`__)
-* Fixed memory leak in Buffer::waitForTransform (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
+* 修复 tf2 中检查与使用之间的竞态条件 (`#307 <https://github.com/ros2/geometry2/issues/307>`__)
+* 修复 Buffer::waitForTransform 中的内存泄漏 (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
 * relax test timings to pass with Connext (`#304 <https://github.com/ros2/geometry2/issues/304>`__)
 * Explicitly initialize instances of tf2::Duration (`#291 <https://github.com/ros2/geometry2/issues/291>`__)
-* Generate callbacks after updating message\_ (`#274 <https://github.com/ros2/geometry2/issues/274>`__)
+* 在更新 message_ 后再生成回调 (`#274 <https://github.com/ros2/geometry2/issues/274>`__)
 * fix test_static_publisher in macos (`#284 <https://github.com/ros2/geometry2/issues/284>`__)
 * Fix up the dependencies in test_tf2. (`#277 <https://github.com/ros2/geometry2/issues/277>`__)
 * 将 tf2_ros 拆分为 tf2_ros 和 tf2_ros_py (`#210 <https://github.com/ros2/geometry2/issues/210>`__)
@@ -4788,13 +4788,13 @@ Galactic Geochelone 完整变更日志
 
 * 将 index.ros.org 链接更新为 docs.ros.org (`#394 <https://github.com/ros2/geometry2/issues/394>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
-* Active usual compiler warnings in tf2 (`#322 <https://github.com/ros2/geometry2/issues/322>`__)
-* Cleanups in buffer_core.cpp. (`#301 <https://github.com/ros2/geometry2/issues/301>`__)
-* Add PoseWithCovarianceStamped transform support (`#312 <https://github.com/ros2/geometry2/issues/312>`__)
-* Fix a TOCTTOU race in tf2. (`#307 <https://github.com/ros2/geometry2/issues/307>`__)
-* Fixed memory leak in Buffer::waitForTransform (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
-* Add common linters to tf2. (`#258 <https://github.com/ros2/geometry2/issues/258>`__)
-* Provide more available error messaging for nonexistent and invalid frames in canTransform (`ros2 #187 <https://github.com/ros2/geometry2/issues/187>`__)
+* 在 tf2 中启用常用编译器警告 (`#322 <https://github.com/ros2/geometry2/issues/322>`__)
+* 整理 buffer_core.cpp (`#301 <https://github.com/ros2/geometry2/issues/301>`__)
+* 支持对 PoseWithCovarianceStamped 进行坐标变换 (`#312 <https://github.com/ros2/geometry2/issues/312>`__)
+* 修复 tf2 中检查与使用之间的竞态条件 (`#307 <https://github.com/ros2/geometry2/issues/307>`__)
+* 修复 Buffer::waitForTransform 中的内存泄漏 (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
+* 为 tf2 添加通用静态检查工具 (`#258 <https://github.com/ros2/geometry2/issues/258>`__)
+* 当坐标系不存在或无效时，让 canTransform 提供更详细的错误信息（`ros2 #187 <https://github.com/ros2/geometry2/issues/187>`__）
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Ivan Santiago Paunovic, Joshua Whitley, Martin Ganeff
 
 
@@ -4804,7 +4804,7 @@ Galactic Geochelone 完整变更日志
 
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 启用常用编译器警告并修复错误 (`#270 <https://github.com/ros2/geometry2/issues/270>`__)
-* Suppress compiler warning on Centos (`#290 <https://github.com/ros2/geometry2/issues/290>`__)
+* 抑制 CentOS 上的编译器警告 (`#290 <https://github.com/ros2/geometry2/issues/290>`__)
 * 贡献者： Chris Lalancette, Ivan Santiago Paunovic, Michael Carroll
 
 
@@ -4812,9 +4812,9 @@ Galactic Geochelone 完整变更日志
 `tf2_eigen <https://github.com/ros2/geometry2/tree/galactic/tf2_eigen/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix linter errors (`#385 <https://github.com/ros2/geometry2/issues/385>`__)
-* Fix up the style in tf2_eigen. (`#378 <https://github.com/ros2/geometry2/issues/378>`__)
-* Fix doTransform with Eigen Quaternion (`#369 <https://github.com/ros2/geometry2/issues/369>`__)
+* 修复静态检查错误 (`#385 <https://github.com/ros2/geometry2/issues/385>`__)
+* 整理 tf2_eigen 的代码格式 (`#378 <https://github.com/ros2/geometry2/issues/378>`__)
+* 修复 Eigen 四元数的 doTransform 变换 (`#369 <https://github.com/ros2/geometry2/issues/369>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 启用常用编译器警告并修复错误 (`#270 <https://github.com/ros2/geometry2/issues/270>`__)
 * 贡献者： Audrow Nash, Bjar Ne, Chris Lalancette, Ivan Santiago Paunovic
@@ -4824,9 +4824,9 @@ Galactic Geochelone 完整变更日志
 `tf2_eigen_kdl <https://github.com/ros2/geometry2/tree/galactic/tf2_eigen_kdl/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* fix order of find eigen3_cmake_module & find eigen3 (`#344 <https://github.com/ros2/geometry2/issues/344>`__)
-* Update package.xml (`#333 <https://github.com/ros2/geometry2/issues/333>`__)
-* Port eigen_kdl.h/cpp to ROS2 (`#311 <https://github.com/ros2/geometry2/issues/311>`__)
+* 修正 eigen3_cmake_module 与 Eigen3 的查找顺序 (`#344 <https://github.com/ros2/geometry2/issues/344>`__)
+* 更新 package.xml (`#333 <https://github.com/ros2/geometry2/issues/333>`__)
+* 将 eigen_kdl.h 和 eigen_kdl.cpp 移植到 ROS 2 (`#311 <https://github.com/ros2/geometry2/issues/311>`__)
 * 贡献者： Ahmed Sobhy, Jafar Abdi
 
 
@@ -4834,11 +4834,11 @@ Galactic Geochelone 完整变更日志
 `tf2_geometry_msgs <https://github.com/ros2/geometry2/tree/galactic/tf2_geometry_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix doTransform with Eigen Quaternion (`#369 <https://github.com/ros2/geometry2/issues/369>`__)
+* 修复 Eigen 四元数的 doTransform 变换 (`#369 <https://github.com/ros2/geometry2/issues/369>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 启用常用编译器警告并修复错误 (`#270 <https://github.com/ros2/geometry2/issues/270>`__)
-* Add PoseWithCovarianceStamped transform support (`#312 <https://github.com/ros2/geometry2/issues/312>`__)
-* Don't install python tf2_geometry_msgs (`#299 <https://github.com/ros2/geometry2/issues/299>`__) It hasn't been ported yet. Closes https://github.com/ros2/geometry2/issues/285
+* 支持对 PoseWithCovarianceStamped 进行坐标变换 (`#312 <https://github.com/ros2/geometry2/issues/312>`__)
+* 停止安装 Python 版 tf2_geometry_msgs (`#299 <https://github.com/ros2/geometry2/issues/299>`__) It hasn't been ported yet. Closes https://github.com/ros2/geometry2/issues/285
 * 将 tf2_ros 拆分为 tf2_ros 和 tf2_ros_py (`#210 <https://github.com/ros2/geometry2/issues/210>`__) * Split tf2_ros in tf2_ros and tf2_ros_py
 * 贡献者： Alejandro Hernández Cordero, Bjar Ne, Chris Lalancette, Ivan Santiago Paunovic, Joshua Whitley, Shane Loretz
 
@@ -4866,9 +4866,9 @@ Galactic Geochelone 完整变更日志
 `tf2_py <https://github.com/ros2/geometry2/tree/galactic/tf2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Adapt to Python 3.9 (`#362 <https://github.com/ros2/geometry2/issues/362>`__)
+* 适配 Python 3.9 (`#362 <https://github.com/ros2/geometry2/issues/362>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
-* Add in pytest.ini so tests succeed locally. (`#280 <https://github.com/ros2/geometry2/issues/280>`__)
+* 添加 pytest.ini，使测试能在本地通过 (`#280 <https://github.com/ros2/geometry2/issues/280>`__)
 * 贡献者： Chris Lalancette, Homalozoa X
 
 
@@ -4876,30 +4876,30 @@ Galactic Geochelone 完整变更日志
 `tf2_ros <https://github.com/ros2/geometry2/tree/galactic/tf2_ros/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Guard against access to null node pointer (`#393 <https://github.com/ros2/geometry2/issues/393>`__)
-* Allow to reconfigure durability for /tf topic broadcaster/listener (`#383 <https://github.com/ros2/geometry2/issues/383>`__)
-* Fix the rcl type used in the time jump. (`#391 <https://github.com/ros2/geometry2/issues/391>`__)
-* Fix linter errors (`#385 <https://github.com/ros2/geometry2/issues/385>`__)
-* fix accessing freed resources (`#386 <https://github.com/ros2/geometry2/issues/386>`__)
-* Allow reconfiguring qos of tf and tf_static topics through parameters (`#381 <https://github.com/ros2/geometry2/issues/381>`__)
-* Replace ROS\_* logging macros and use RCLCPP\_* instead (`#380 <https://github.com/ros2/geometry2/issues/380>`__)
-* Improve message filters error messages (`#364 <https://github.com/ros2/geometry2/issues/364>`__)
-* Clarify the role of child_frame_id and header.frame_id in the documentation. (`#345 <https://github.com/ros2/geometry2/issues/345>`__)
-* Remove usage of deprecated rclcpp::Duration constructor (`#340 <https://github.com/ros2/geometry2/issues/340>`__)
-* Remove messages_count member from tf2_ros::MessageFilter. (`#335 <https://github.com/ros2/geometry2/issues/335>`__)
-* Style fixup in tf2_ros. (`#325 <https://github.com/ros2/geometry2/issues/325>`__)
+* 防止访问空节点指针 (`#393 <https://github.com/ros2/geometry2/issues/393>`__)
+* 允许重新配置 /tf 话题广播器和监听器的持久性策略 (`#383 <https://github.com/ros2/geometry2/issues/383>`__)
+* 修正时间跳变处理中使用的 rcl 类型 (`#391 <https://github.com/ros2/geometry2/issues/391>`__)
+* 修复静态检查错误 (`#385 <https://github.com/ros2/geometry2/issues/385>`__)
+* 修复访问已释放资源的问题 (`#386 <https://github.com/ros2/geometry2/issues/386>`__)
+* 允许通过参数配置 tf 和 tf_static 话题的 QoS (`#381 <https://github.com/ros2/geometry2/issues/381>`__)
+* 使用 RCLCPP 系列日志宏替换 ROS 系列日志宏 (`#380 <https://github.com/ros2/geometry2/issues/380>`__)
+* 改进消息过滤器的错误提示 (`#364 <https://github.com/ros2/geometry2/issues/364>`__)
+* 在文档中说明 child_frame_id 与 header.frame_id 各自的作用 (`#345 <https://github.com/ros2/geometry2/issues/345>`__)
+* 停止使用已弃用的 rclcpp::Duration 构造函数 (`#340 <https://github.com/ros2/geometry2/issues/340>`__)
+* 移除 tf2_ros::MessageFilter 的 messages_count 成员 (`#335 <https://github.com/ros2/geometry2/issues/335>`__)
+* 整理 tf2_ros 的代码格式 (`#325 <https://github.com/ros2/geometry2/issues/325>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
 * 更新目标响应回调的函数签名 (`#323 <https://github.com/ros2/geometry2/issues/323>`__)
 * 启用常用编译器警告并修复错误 (`#270 <https://github.com/ros2/geometry2/issues/270>`__)
-* Fixed memory leak in Buffer::waitForTransform (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
-* fix time-reset test with Connext (`#306 <https://github.com/ros2/geometry2/issues/306>`__)
-* reenable FrameGraph server (`#198 <https://github.com/ros2/geometry2/issues/198>`__)
-* Use the usual style of parameters for static_transform_program (`#300 <https://github.com/ros2/geometry2/issues/300>`__)
-* Make static_transform_broadcaster consistent with its command line description (`#294 <https://github.com/ros2/geometry2/issues/294>`__)
-* Avoid using invalid std::list iterators (`#293 <https://github.com/ros2/geometry2/issues/293>`__)
-* Generate callbacks after updating message\_ (`#274 <https://github.com/ros2/geometry2/issues/274>`__)
-* Moved unique_lock of messages_mutex\_ to guarantee pointer (`#279 <https://github.com/ros2/geometry2/issues/279>`__)
-* Fix dependencies in tf2_ros. (`#269 <https://github.com/ros2/geometry2/issues/269>`__)
+* 修复 Buffer::waitForTransform 中的内存泄漏 (`#281 <https://github.com/ros2/geometry2/issues/281>`__)
+* 修复在 Connext 下运行的时间重置测试 (`#306 <https://github.com/ros2/geometry2/issues/306>`__)
+* 重新启用 FrameGraph 服务端 (`#198 <https://github.com/ros2/geometry2/issues/198>`__)
+* 将 static_transform_program 的参数调整为常用形式 (`#300 <https://github.com/ros2/geometry2/issues/300>`__)
+* 使 static_transform_broadcaster 的行为与命令行说明一致 (`#294 <https://github.com/ros2/geometry2/issues/294>`__)
+* 避免使用已失效的 std::list 迭代器 (`#293 <https://github.com/ros2/geometry2/issues/293>`__)
+* 在更新 message_ 后再生成回调 (`#274 <https://github.com/ros2/geometry2/issues/274>`__)
+* 调整获取 messages_mutex_ 的 unique_lock 的位置，保证指针有效 (`#279 <https://github.com/ros2/geometry2/issues/279>`__)
+* 修正 tf2_ros 的依赖声明 (`#269 <https://github.com/ros2/geometry2/issues/269>`__)
 * 将 tf2_ros 拆分为 tf2_ros 和 tf2_ros_py (`#210 <https://github.com/ros2/geometry2/issues/210>`__)
 * 贡献者： Alejandro Hernández Cordero, Audrow Nash, Chris Lalancette, Dirk Thomas, Hunter L. Allen, Ivan Santiago Paunovic, Jacob Perron, Kazunari Tanaka, Martin Ganeff, Michael Carroll, Vikas Dhiman, ymd-stella
 
@@ -4909,16 +4909,16 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 在 setup.cfg 中使用下划线替换连字符 (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
-* Use global namespace for TransformListener topics (`#390 <https://github.com/ros2/geometry2/issues/390>`__)
-* Fix indentation of a comment in buffer.py (`#371 <https://github.com/ros2/geometry2/issues/371>`__)
-* Update rclpy.Rate TODO with url to issue (`#324 <https://github.com/ros2/geometry2/issues/324>`__)
+* 让 TransformListener 的话题使用全局命名空间 (`#390 <https://github.com/ros2/geometry2/issues/390>`__)
+* 修正 buffer.py 中一处注释的缩进 (`#371 <https://github.com/ros2/geometry2/issues/371>`__)
+* 在 rclpy.Rate 的待办注释中补充对应问题的链接 (`#324 <https://github.com/ros2/geometry2/issues/324>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
-* Add deprecation warnings to lookup_transform to handle the passing of the incorrect Time object. (`#319 <https://github.com/ros2/geometry2/issues/319>`__)
-* change signature to show true arguments (`#321 <https://github.com/ros2/geometry2/issues/321>`__)
-* Handle when None passed to qos argument in the constructor of TransformBroadcaster. (`#320 <https://github.com/ros2/geometry2/issues/320>`__)
-* Add type hints to tf2_ros_py code(`#275 <https://github.com/ros2/geometry2/issues/275>`__) (`#315 <https://github.com/ros2/geometry2/issues/315>`__)
-* Clear callbacks_to_remove variable after removing (`#303 <https://github.com/ros2/geometry2/issues/303>`__)
-* Fix cache_time None check in buffer.py (`#297 <https://github.com/ros2/geometry2/issues/297>`__)
+* 向 lookup_transform 传入错误类型的 Time 对象时发出弃用警告 (`#319 <https://github.com/ros2/geometry2/issues/319>`__)
+* 修改函数签名以显示实际参数 (`#321 <https://github.com/ros2/geometry2/issues/321>`__)
+* 处理向 TransformBroadcaster 构造函数的 qos 参数传入 None 的情况 (`#320 <https://github.com/ros2/geometry2/issues/320>`__)
+* 为 tf2_ros_py 添加类型提示(`#275 <https://github.com/ros2/geometry2/issues/275>`__) (`#315 <https://github.com/ros2/geometry2/issues/315>`__)
+* 移除回调后清空 callbacks_to_remove (`#303 <https://github.com/ros2/geometry2/issues/303>`__)
+* 修正 buffer.py 中对 cache_time 是否为 None 的判断 (`#297 <https://github.com/ros2/geometry2/issues/297>`__)
 * 将 tf2_ros 拆分为 tf2_ros 和 tf2_ros_py (`#210 <https://github.com/ros2/geometry2/issues/210>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Jacob Perron, Matthijs den Toom, ScottMcMichael, surfertas
 
@@ -4938,10 +4938,10 @@ Galactic Geochelone 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 在 setup.cfg 中使用下划线替换连字符 (`#403 <https://github.com/ros2/geometry2/issues/403>`__) (`#404 <https://github.com/ros2/geometry2/issues/404>`__)
-* Add wait time option to view_frames (`#374 <https://github.com/ros2/geometry2/issues/374>`__)
-* Cleanup tf2_tools to be more modern. (`#351 <https://github.com/ros2/geometry2/issues/351>`__)
+* 为 view_frames 添加等待时长选项 (`#374 <https://github.com/ros2/geometry2/issues/374>`__)
+* 更新 tf2_tools 的实现 (`#351 <https://github.com/ros2/geometry2/issues/351>`__)
 * 更新 ros2/geometry2 派生仓库的维护者名单 (`#328 <https://github.com/ros2/geometry2/issues/328>`__)
-* Address security bug in yaml loading (`#313 <https://github.com/ros2/geometry2/issues/313>`__)
+* 修复加载 YAML 时的安全问题 (`#313 <https://github.com/ros2/geometry2/issues/313>`__)
 * 将 tf2_ros 拆分为 tf2_ros 和 tf2_ros_py (`#210 <https://github.com/ros2/geometry2/issues/210>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Jacob Perron, Víctor Mayoral Vilches
 

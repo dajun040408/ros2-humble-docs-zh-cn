@@ -581,8 +581,8 @@ Kilted Kaiju 完整变更日志
 `examples_tf2_py <https://github.com/ros2/geometry2/tree/kilted/examples_tf2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in test_xmllint for geometry2 python packages. (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
-* Switch to using a context manager for the python examples. (`#700 <https://github.com/ros2/geometry2/issues/700>`__) That way we can be sure to always clean up, but use less code doing so.
+* 为 geometry2 的 Python 功能包添加 test_xmllint 检查 (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
+* 将 Python 示例改为使用上下文管理器 (`#700 <https://github.com/ros2/geometry2/issues/700>`__) That way we can be sure to always clean up, but use less code doing so.
 * 贡献者： Chris Lalancette
 
 
@@ -1451,7 +1451,7 @@ Kilted Kaiju 完整变更日志
 * remove mock_compat (`#1357 <https://github.com/ros2/rclpy/issues/1357>`__)
 * Executors types (`#1345 <https://github.com/ros2/rclpy/issues/1345>`__)
 * Add types to Action Server and Action Client (`#1349 <https://github.com/ros2/rclpy/issues/1349>`__)
-* Remove TODO for OpenSplice DDS issue. (`#1354 <https://github.com/ros2/rclpy/issues/1354>`__)
+* 移除与 OpenSplice DDS 问题有关的待办注释 (`#1354 <https://github.com/ros2/rclpy/issues/1354>`__)
 * Add types to parameter_client.py (`#1348 <https://github.com/ros2/rclpy/issues/1348>`__)
 * Add types to Node.py (`#1346 <https://github.com/ros2/rclpy/issues/1346>`__)
 * Add types to signals.py (`#1344 <https://github.com/ros2/rclpy/issues/1344>`__)
@@ -1868,7 +1868,7 @@ Kilted Kaiju 完整变更日志
 * replace removeprefix with string slicing. (`#953 <https://github.com/ros2/ros2cli/issues/953>`__)
 * Fix instability in the ros2 daemon. (`#947 <https://github.com/ros2/ros2cli/issues/947>`__)
 * Drop dependency on python3-pkg-resources (`#946 <https://github.com/ros2/ros2cli/issues/946>`__)
-* NodeStrategy supports node name argument. (`#941 <https://github.com/ros2/ros2cli/issues/941>`__)
+* 让 NodeStrategy 支持节点名称参数 (`#941 <https://github.com/ros2/ros2cli/issues/941>`__)
 * Switch to using the rclpy.init context manager. (`#920 <https://github.com/ros2/ros2cli/issues/920>`__)
 * 贡献者： Chris Lalancette, Michael Carroll, Scott K Logan, Tomoya Fujita
 
@@ -1979,22 +1979,22 @@ Kilted Kaiju 完整变更日志
 `ros2topic <https://github.com/ros2/ros2cli/tree/kilted/ros2topic/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Custom Completion Finder for fetching topic prototype (`#995 <https://github.com/ros2/ros2cli/issues/995>`__)
-* Documented now and auto keywords (`#1008 <https://github.com/ros2/ros2cli/issues/1008>`__)
-* Conditional deserialization of message for ``ros2 topic hz`` (`#1005 <https://github.com/ros2/ros2cli/issues/1005>`__)
-* Enable ``ros2 topic echo`` with entries of array fields (`#996 <https://github.com/ros2/ros2cli/issues/996>`__)
+* 添加自定义命令行补全器，用于获取话题消息原型 (`#995 <https://github.com/ros2/ros2cli/issues/995>`__)
+* 补充 now 和 auto 关键字的说明 (`#1008 <https://github.com/ros2/ros2cli/issues/1008>`__)
+* 让 ``ros2 topic hz`` 仅在需要时反序列化消息 (`#1005 <https://github.com/ros2/ros2cli/issues/1005>`__)
+* 让 ``ros2 topic echo`` 支持读取数组字段中的元素 (`#996 <https://github.com/ros2/ros2cli/issues/996>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* Adapt tests to Zenoh (`#988 <https://github.com/ros2/ros2cli/issues/988>`__)
-* Adjust topic hz and bw command description (`#987 <https://github.com/ros2/ros2cli/issues/987>`__)
-* Add support for topic QOS for ros2topic bw, delay and hz (`#935 <https://github.com/ros2/ros2cli/issues/935>`__)
-* Start the simulation from 1 second for the test (`#975 <https://github.com/ros2/ros2cli/issues/975>`__)
+* 调整测试以适配 Zenoh (`#988 <https://github.com/ros2/ros2cli/issues/988>`__)
+* 修订 topic hz 和 bw 命令的说明 (`#987 <https://github.com/ros2/ros2cli/issues/987>`__)
+* 允许为 ros2 topic bw、delay 和 hz 配置话题 QoS (`#935 <https://github.com/ros2/ros2cli/issues/935>`__)
+* 在测试中让仿真时间从第 1 秒开始 (`#975 <https://github.com/ros2/ros2cli/issues/975>`__)
 * 允许通过 ``ros2 service call`` 设置 QoS 选项 (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
-* Support ros2 topic pub yaml file input (`#925 <https://github.com/ros2/ros2cli/issues/925>`__)
-* support multiple fields in ros2topic echo (`#964 <https://github.com/ros2/ros2cli/issues/964>`__)
-* NodeStrategy supports node name argument. (`#941 <https://github.com/ros2/ros2cli/issues/941>`__)
-* feat(echo --clear): add --clear option to echo (`#819 <https://github.com/ros2/ros2cli/issues/819>`__)
-* Support multiple topics via ros2 topic hz. (`#929 <https://github.com/ros2/ros2cli/issues/929>`__)
-* Remove TODO for OpenSplice DDS issue. (`#928 <https://github.com/ros2/ros2cli/issues/928>`__)
+* 允许 ros2 topic pub 从 YAML 文件读取输入 (`#925 <https://github.com/ros2/ros2cli/issues/925>`__)
+* 允许 ros2 topic echo 同时显示多个字段 (`#964 <https://github.com/ros2/ros2cli/issues/964>`__)
+* 让 NodeStrategy 支持节点名称参数 (`#941 <https://github.com/ros2/ros2cli/issues/941>`__)
+* 为 echo 添加 --clear 选项 (`#819 <https://github.com/ros2/ros2cli/issues/819>`__)
+* 支持通过 ros2 topic hz 同时查看多个话题的频率 (`#929 <https://github.com/ros2/ros2cli/issues/929>`__)
+* 移除与 OpenSplice DDS 问题有关的待办注释 (`#928 <https://github.com/ros2/ros2cli/issues/928>`__)
 * 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Alejandro Hernández Cordero, Anthony Welte, Chris Lalancette, Fabian Thomsen, Florencia, Guillaume Beuzeboc, Kostubh Khandelwal, Leander Stephen D'Souza, Martin Pecka, Michael Carroll, SangtaekLee, Tomoya Fujita
 
@@ -2944,9 +2944,9 @@ Kilted Kaiju 完整变更日志
 
 * 统一最低 CMake 版本要求 (`#764 <https://github.com/ros2/geometry2/issues/764>`__)
 * 添加 ``rclcpp::shutdown`` (`#762 <https://github.com/ros2/geometry2/issues/762>`__)
-* Remove many extra conversions from Matrix3x3 to Quaternion (`#741 <https://github.com/ros2/geometry2/issues/741>`__) Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Katherine Scott <katherineAScott@gmail.com>
+* 移除多余的 Matrix3x3 到 Quaternion 转换 (`#741 <https://github.com/ros2/geometry2/issues/741>`__) Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Katherine Scott <katherineAScott@gmail.com>
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
-* Switch to using a context manager for the python examples. (`#700 <https://github.com/ros2/geometry2/issues/700>`__) That way we can be sure to always clean up, but use less code doing so.
+* 将 Python 示例改为使用上下文管理器 (`#700 <https://github.com/ros2/geometry2/issues/700>`__) That way we can be sure to always clean up, but use less code doing so.
 * 贡献者： Chris Lalancette, Lucas Wendland, Yuyuan Yuan, kyle-basis, mosfet80
 
 
@@ -2979,20 +2979,20 @@ Kilted Kaiju 完整变更日志
 `tf2 <https://github.com/ros2/geometry2/tree/kilted/tf2/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add isnan support (`#780 <https://github.com/ros2/geometry2/issues/780>`__)
-* Overflow Issue in durationFromSec() Function when Handling Extremely Large or Small Values (`#785 <https://github.com/ros2/geometry2/issues/785>`__)
-* Do not clobber callback handles when cancelling pending transformable requests (`#779 <https://github.com/ros2/geometry2/issues/779>`__)
+* 添加对 isnan 的支持 (`#780 <https://github.com/ros2/geometry2/issues/780>`__)
+* 修复 durationFromSec() 处理极大值或极小值时的溢出问题 (`#785 <https://github.com/ros2/geometry2/issues/785>`__)
+* 取消待处理的变换请求时保留回调句柄 (`#779 <https://github.com/ros2/geometry2/issues/779>`__)
 * 统一最低 CMake 版本要求 (`#764 <https://github.com/ros2/geometry2/issues/764>`__)
-* Remove many extra conversions from Matrix3x3 to Quaternion (`#741 <https://github.com/ros2/geometry2/issues/741>`__) Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Katherine Scott <katherineAScott@gmail.com>
-* Cleanup deprecation warnings. (`#744 <https://github.com/ros2/geometry2/issues/744>`__) The deprecation warnings were not printing out properly on GCC, at least; it would warn that #warning was not standard, and it would also not print out the actual warning.  Also "deprecated" was spelled wrong.  Fix all of these issues here.
+* 移除多余的 Matrix3x3 到 Quaternion 转换 (`#741 <https://github.com/ros2/geometry2/issues/741>`__) Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Katherine Scott <katherineAScott@gmail.com>
+* 消除弃用警告 (`#744 <https://github.com/ros2/geometry2/issues/744>`__) The deprecation warnings were not printing out properly on GCC, at least; it would warn that #warning was not standard, and it would also not print out the actual warning.  Also "deprecated" was spelled wrong.  Fix all of these issues here.
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
-* Removed unused var in tf2 (`#735 <https://github.com/ros2/geometry2/issues/735>`__)
-* Error String Filled (`#715 <https://github.com/ros2/geometry2//issues/715>`__)
-* Removed deprecated enuns (`#699 <https://github.com/ros2/geometry2//issues/699>`__)
-* [TimeCache] Improve performance for insertData() and pruneList() (`#680 <https://github.com/ros2/geometry2/issues/680>`__) Co-authored-by: Chris Lalancette <clalancette@gmail.com>
+* 移除 tf2 中未使用的变量 (`#735 <https://github.com/ros2/geometry2/issues/735>`__)
+* 补全错误信息字符串 (`#715 <https://github.com/ros2/geometry2//issues/715>`__)
+* 移除已弃用的枚举 (`#699 <https://github.com/ros2/geometry2//issues/699>`__)
+* [TimeCache] 改进 insertData() 和 pruneList() 的性能 (`#680 <https://github.com/ros2/geometry2/issues/680>`__) Co-authored-by: Chris Lalancette <clalancette@gmail.com>
 * 消除警告 (`#682 <https://github.com/ros2/geometry2/issues/682>`__)
-* Add cache_benchmark (`#679 <https://github.com/ros2/geometry2/issues/679>`__) * Add cache_benchmark Co-authored-by: Chris Lalancette <clalancette@gmail.com>
-* [cache_unittest] Add direct implementation testing on ordering, pruning (`#678 <https://github.com/ros2/geometry2/issues/678>`__) * [cache_unittest] Add direct implementation testing on ordering, pruning * do getAllItems() approach * Return a reference instead. * mark getAllItems as internal * Fix warning on Windows. Co-authored-by: Chris Lalancette <clalancette@gmail.com>
+* 添加 cache_benchmark 缓存基准测试 (`#679 <https://github.com/ros2/geometry2/issues/679>`__) * Add cache_benchmark Co-authored-by: Chris Lalancette <clalancette@gmail.com>
+* [cache_unittest] 针对排序和过期数据清理添加直接测试 (`#678 <https://github.com/ros2/geometry2/issues/678>`__) * [cache_unittest] Add direct implementation testing on ordering, pruning * do getAllItems() approach * Return a reference instead. * mark getAllItems as internal * Fix warning on Windows. Co-authored-by: Chris Lalancette <clalancette@gmail.com>
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Eric Cousineau, Lucas Wendland, Michael Carlstrom, Timo Röhling, cramke, kyle-basis, mosfet80
 
 
@@ -3027,10 +3027,10 @@ Kilted Kaiju 完整变更日志
 `tf2_geometry_msgs <https://github.com/ros2/geometry2/tree/kilted/tf2_geometry_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove many extra conversions from Matrix3x3 to Quaternion (`#741 <https://github.com/ros2/geometry2/issues/741>`__) Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Katherine Scott <katherineAScott@gmail.com>
+* 移除多余的 Matrix3x3 到 Quaternion 转换 (`#741 <https://github.com/ros2/geometry2/issues/741>`__) Co-authored-by: jmachowinski <jmachowinski@users.noreply.github.com> Co-authored-by: Katherine Scott <katherineAScott@gmail.com>
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
-* Add a python3-dev dependency to tf2_py. (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
-* Fix tf2_geometry_msgs_INCLUDE_DIRS. (`#729 <https://github.com/ros2/geometry2/issues/729>`__)
+* 为 tf2_py 添加 python3-dev 依赖 (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
+* 修正 tf2_geometry_msgs_INCLUDE_DIRS (`#729 <https://github.com/ros2/geometry2/issues/729>`__)
 * 停止使用 python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
 * 贡献者： Chris Lalancette, Lucas Wendland, kyle-basis, rkeating-planted
 
@@ -3041,7 +3041,7 @@ Kilted Kaiju 完整变更日志
 
 * 统一最低 CMake 版本要求 (`#764 <https://github.com/ros2/geometry2/issues/764>`__)
 * 修复外部文档映射 (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
-* tf2_kdl: add python_orocos_kdl_vendor dependency (`#745 <https://github.com/ros2/geometry2/issues/745>`__) * tf2_kdl: add python_orocos_kdl_vendor dependency The tf2_kdl Python API depends on PyKDL, which is provided by python_orocos_kdl_vendor. * tf2_kdl: remove tf2_msgs test dependency This dependency is not needed.
+* tf2_kdl：添加 python_orocos_kdl_vendor 依赖 (`#745 <https://github.com/ros2/geometry2/issues/745>`__) * tf2_kdl: add python_orocos_kdl_vendor dependency The tf2_kdl Python API depends on PyKDL, which is provided by python_orocos_kdl_vendor. * tf2_kdl: remove tf2_msgs test dependency This dependency is not needed.
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
 * 贡献者： Ben Wolsieffer, Emmanuel, Lucas Wendland, mosfet80
 
@@ -3059,7 +3059,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
-* Add a python3-dev dependency to tf2_py. (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
+* 为 tf2_py 添加 python3-dev 依赖 (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
 * 停止使用 python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
 * 贡献者： Chris Lalancette, Lucas Wendland
 
@@ -3072,12 +3072,12 @@ Kilted Kaiju 完整变更日志
 * 添加 ``rclcpp::shutdown`` (`#762 <https://github.com/ros2/geometry2/issues/762>`__)
 * 修复外部文档映射 (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
-* specified quaternion order to be xyzw (`#718 <https://github.com/ros2/geometry2/issues/718>`__)
-* Add configurable TF topics (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
-* Adding static transform listener (`#673 <https://github.com/ros2/geometry2/issues/673>`__)
+* 明确四元数分量按 x、y、z、w 排列 (`#718 <https://github.com/ros2/geometry2/issues/718>`__)
+* 允许配置 TF 话题名称 (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
+* 添加静态坐标变换监听器 (`#673 <https://github.com/ros2/geometry2/issues/673>`__)
 * 更新已弃用的消息过滤器头文件 (`#702 <https://github.com/ros2/geometry2/issues/702>`__)
-* Update qos for deprecation (`#695 <https://github.com/ros2/geometry2/issues/695>`__)
-* Cli tools documentation (`#653 <https://github.com/ros2/geometry2/issues/653>`__)
+* 调整 QoS 配置以适应相关接口的弃用 (`#695 <https://github.com/ros2/geometry2/issues/695>`__)
+* 补充命令行工具文档 (`#653 <https://github.com/ros2/geometry2/issues/653>`__)
 * 贡献者： Abhishek Kashyap, Alejandro Hernández Cordero, Emmanuel, Lucas Wendland, Ryan, Tom Moore, Yuyuan Yuan, mosfet80
 
 
@@ -3086,12 +3086,12 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 修复外部文档映射 (`#757 <https://github.com/ros2/geometry2/issues/757>`__)
-* Add in the linters for tf2_ros_py. (`#740 <https://github.com/ros2/geometry2/issues/740>`__)
-* Adding StaticTransformListener in Python (`#719 <https://github.com/ros2/geometry2/issues/719>`__)
-* Add in test_xmllint for geometry2 python packages. (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
-* Add configurable TF topics (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
-* Fix the time_jump_callback signature. (`#711 <https://github.com/ros2/geometry2//issues/711>`__)
-* Switch to using a context manager for the python examples. (`#700 <https://github.com/ros2/geometry2/issues/700>`__) That way we can be sure to always clean up, but use less code doing so.
+* 为 tf2_ros_py 添加静态检查工具 (`#740 <https://github.com/ros2/geometry2/issues/740>`__)
+* 在 Python 中添加 StaticTransformListener (`#719 <https://github.com/ros2/geometry2/issues/719>`__)
+* 为 geometry2 的 Python 功能包添加 test_xmllint 检查 (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
+* 允许配置 TF 话题名称 (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
+* 修正 time_jump_callback 的函数签名 (`#711 <https://github.com/ros2/geometry2//issues/711>`__)
+* 将 Python 示例改为使用上下文管理器 (`#700 <https://github.com/ros2/geometry2/issues/700>`__) That way we can be sure to always clean up, but use less code doing so.
 * 贡献者： Chris Lalancette, Emmanuel, Lucas Wendland, Ryan
 
 
@@ -3100,7 +3100,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 弃用 C 头文件 (`#720 <https://github.com/ros2/geometry2/issues/720>`__)
-* Add a python3-dev dependency to tf2_py. (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
+* 为 tf2_py 添加 python3-dev 依赖 (`#733 <https://github.com/ros2/geometry2/issues/733>`__)
 * 停止使用 python_cmake_module (`#651 <https://github.com/ros2/geometry2//issues/651>`__)
 * 贡献者： Chris Lalancette, Lucas Wendland
 
@@ -3109,9 +3109,9 @@ Kilted Kaiju 完整变更日志
 `tf2_tools <https://github.com/ros2/geometry2/tree/kilted/tf2_tools/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add in test_xmllint for geometry2 python packages. (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
-* Add configurable TF topics (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
-* [view_frames] log filenames after it's been determined (`#674 <https://github.com/ros2/geometry2/issues/674>`__)
+* 为 geometry2 的 Python 功能包添加 test_xmllint 检查 (`#725 <https://github.com/ros2/geometry2/issues/725>`__)
+* 允许配置 TF 话题名称 (`#709 <https://github.com/ros2/geometry2//issues/709>`__)
+* [view_frames] 确定文件名后将其写入日志 (`#674 <https://github.com/ros2/geometry2/issues/674>`__)
 * 贡献者： Chris Lalancette, Mikael Arguedas, Ryan
 
 

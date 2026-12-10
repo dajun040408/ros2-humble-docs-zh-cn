@@ -2380,7 +2380,7 @@ Iron Irwini 完整变更日志
 `ros2param <https://github.com/ros2/ros2cli/tree/iron/ros2param/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* remove deprecated options (`#824 <https://github.com/ros2/ros2cli/issues/824>`__)
+* 移除已弃用的选项 (`#824 <https://github.com/ros2/ros2cli/issues/824>`__)
 * 在纯 Python 功能包中将所有依赖声明为 exec_depend (`#823 <https://github.com/ros2/ros2cli/issues/823>`__)
 * add timeout option for ros2param to find node. (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
 * Fix printing of integer and double arrays. (`#804 <https://github.com/ros2/ros2cli/issues/804>`__)
@@ -2432,26 +2432,26 @@ Iron Irwini 完整变更日志
 `ros2topic <https://github.com/ros2/ros2cli/tree/iron/ros2topic/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* remove deprecated options (`#824 <https://github.com/ros2/ros2cli/issues/824>`__)
+* 移除已弃用的选项 (`#824 <https://github.com/ros2/ros2cli/issues/824>`__)
 * 在纯 Python 功能包中将所有依赖声明为 exec_depend (`#823 <https://github.com/ros2/ros2cli/issues/823>`__)
-* Expect type hash cli output in test (`#822 <https://github.com/ros2/ros2cli/issues/822>`__)
-* Fix the type annotation in pub.py. (`#814 <https://github.com/ros2/ros2cli/issues/814>`__)
-* Switch to using new event_handler instead of qos_event. (`#787 <https://github.com/ros2/ros2cli/issues/787>`__)
-* avoid flaky test that subscriber might not receive the message (`#810 <https://github.com/ros2/ros2cli/issues/810>`__)
-* Adds a ``--max-wait-time`` option to ``ros2 topic pub``  (`#800 <https://github.com/ros2/ros2cli/issues/800>`__)
-* Fix some flake8 warnings related to style. (`#805 <https://github.com/ros2/ros2cli/issues/805>`__)
-* Adds a timeout feature to rostopic echo (`#792 <https://github.com/ros2/ros2cli/issues/792>`__)
-* Refactor common types (`#791 <https://github.com/ros2/ros2cli/issues/791>`__)
-* Allow configuring liveliness in ros2 topic echo and pub (`#788 <https://github.com/ros2/ros2cli/issues/788>`__)
-* Extend timeout to shutdown the command line process. (`#783 <https://github.com/ros2/ros2cli/issues/783>`__)
+* 在测试中检查命令行是否输出类型哈希 (`#822 <https://github.com/ros2/ros2cli/issues/822>`__)
+* 修正 pub.py 中的类型标注 (`#814 <https://github.com/ros2/ros2cli/issues/814>`__)
+* 改用新的 event_handler，替换 qos_event (`#787 <https://github.com/ros2/ros2cli/issues/787>`__)
+* 修复订阅者可能收不到消息而导致测试偶发失败的问题 (`#810 <https://github.com/ros2/ros2cli/issues/810>`__)
+* 为 ``ros2 topic pub`` 添加 ``--max-wait-time`` 选项 (`#800 <https://github.com/ros2/ros2cli/issues/800>`__)
+* 修复 flake8 报告的代码风格警告 (`#805 <https://github.com/ros2/ros2cli/issues/805>`__)
+* 为话题 echo 命令添加超时功能 (`#792 <https://github.com/ros2/ros2cli/issues/792>`__)
+* 重构通用类型 (`#791 <https://github.com/ros2/ros2cli/issues/791>`__)
+* 允许在 ros2 topic echo 和 pub 中配置 QoS 活跃性策略 (`#788 <https://github.com/ros2/ros2cli/issues/788>`__)
+* 延长等待命令行进程关闭的超时期限 (`#783 <https://github.com/ros2/ros2cli/issues/783>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
-* a couple of typo fixes. (`#774 <https://github.com/ros2/ros2cli/issues/774>`__)
-* Add support use_sim_time for ros2 topic hz/bw/pub. (`#754 <https://github.com/ros2/ros2cli/issues/754>`__)
-* Use set_message_fields from rosidl_runtime_py (`#761 <https://github.com/ros2/ros2cli/issues/761>`__)
-* Expand auto to the current time when passed to a Header field (`#749 <https://github.com/ros2/ros2cli/issues/749>`__)
-* Add verbose option to echo that also prints the associated message info (`#707 <https://github.com/ros2/ros2cli/issues/707>`__)
-* update docs for bandwidth functions. (`#709 <https://github.com/ros2/ros2cli/issues/709>`__)
-* Split the bandwidth functions into a get and print. (`#708 <https://github.com/ros2/ros2cli/issues/708>`__)
+* 修正几处拼写错误 (`#774 <https://github.com/ros2/ros2cli/issues/774>`__)
+* 为 ros2 topic hz、bw 和 pub 添加 use_sim_time 支持 (`#754 <https://github.com/ros2/ros2cli/issues/754>`__)
+* 使用 rosidl_runtime_py 提供的 set_message_fields (`#761 <https://github.com/ros2/ros2cli/issues/761>`__)
+* 向 Header 字段传入 auto 时，自动填入当前时间 (`#749 <https://github.com/ros2/ros2cli/issues/749>`__)
+* 为 echo 添加详细输出选项，同时显示消息的关联信息 (`#707 <https://github.com/ros2/ros2cli/issues/707>`__)
+* 更新带宽计算函数的文档 (`#709 <https://github.com/ros2/ros2cli/issues/709>`__)
+* 将获取带宽与打印带宽拆分成两个函数 (`#708 <https://github.com/ros2/ros2cli/issues/708>`__)
 * 贡献者： Arjo Chakravarty, Audrow Nash, Chen Lihui, Chris Lalancette, Emerson Knapp, Esteve Fernandez, Ivan Santiago Paunovic, Lei Liu, Tomoya Fujita
 
 
@@ -3188,7 +3188,7 @@ Iron Irwini 完整变更日志
 
 * 让类型描述支持嵌套类型 (`#101 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/101>`__)
 * Type hashes on typesupport (rep2011) (`#98 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/98>`__)
-* Depend on ament_cmake_ros to default SHARED to ON (`#99 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/99>`__)
+* 依赖 ament_cmake_ros，使共享库构建默认启用 (`#99 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/99>`__)
 * Expose type hash to typesupport structs (rep2011) (`#95 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/95>`__)
 * 将基准测试中的 _ 标记为 UNUSED (`#96 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/96>`__)
 * 支持服务内省 (`#92 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/92>`__)
@@ -3913,12 +3913,12 @@ Iron Irwini 完整变更日志
 `tf2 <https://github.com/ros2/geometry2/tree/iron/tf2/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix error code returned in BufferCore::walkToTopParent (`#602 <https://github.com/ros2/geometry2/issues/602>`__)
-* Depend on ament_cmake_ros to default SHARED to ON (`#591 <https://github.com/ros2/geometry2/issues/591>`__)
-* Fix a potential crash in TimeCache::findClosest (`#592 <https://github.com/ros2/geometry2/issues/592>`__)
-* Extend TimeCache API to provide rich ExtrapolationException infos (`#586 <https://github.com/ros2/geometry2/issues/586>`__)
+* 修正 BufferCore::walkToTopParent 返回的错误码 (`#602 <https://github.com/ros2/geometry2/issues/602>`__)
+* 依赖 ament_cmake_ros，使共享库构建默认启用 (`#591 <https://github.com/ros2/geometry2/issues/591>`__)
+* 修复 TimeCache::findClosest 可能导致崩溃的问题 (`#592 <https://github.com/ros2/geometry2/issues/592>`__)
+* 扩展 TimeCache API，使 ExtrapolationException 提供更详细的异常信息 (`#586 <https://github.com/ros2/geometry2/issues/586>`__)
 * 将 geometry2 更新到 C++17 (`#584 <https://github.com/ros2/geometry2/issues/584>`__)
-* Include required header Scalar.h (`#559 <https://github.com/ros2/geometry2/issues/559>`__)
+* 包含所需的 Scalar.h 头文件 (`#559 <https://github.com/ros2/geometry2/issues/559>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Patrick Roncagliolo, Shane Loretz, Tyler Weaver
 
@@ -3955,10 +3955,10 @@ Iron Irwini 完整变更日志
 `tf2_geometry_msgs <https://github.com/ros2/geometry2/tree/iron/tf2_geometry_msgs/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add do_transform_polygon_stamped (`#582 <https://github.com/ros2/geometry2/issues/582>`__)
+* 添加 do_transform_polygon_stamped (`#582 <https://github.com/ros2/geometry2/issues/582>`__)
 * 将演示程序更新到 C++17 (`#578 <https://github.com/ros2/geometry2/issues/578>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* Add torque due to force offset (`#538 <https://github.com/ros2/geometry2/issues/538>`__)
+* 计入力的作用点偏移产生的力矩 (`#538 <https://github.com/ros2/geometry2/issues/538>`__)
 * 使用 orocos_kdl_vendor 和 orocos-kdl 目标 (`#534 <https://github.com/ros2/geometry2/issues/534>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Paul Gesel, Scott K Logan, Tony Najjar
 
@@ -3996,16 +3996,16 @@ Iron Irwini 完整变更日志
 `tf2_ros <https://github.com/ros2/geometry2/tree/iron/tf2_ros/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Destroy callback group before node (`#595 <https://github.com/ros2/geometry2/issues/595>`__)
-* Enable TransformListener node-based constructor in Intra-process enabled components (`#572 <https://github.com/ros2/geometry2/issues/572>`__)
-* Fix use-after-free bug in BufferServer::cancelCB (`#579 <https://github.com/ros2/geometry2/issues/579>`__)
+* 先销毁回调组，再销毁节点 (`#595 <https://github.com/ros2/geometry2/issues/595>`__)
+* 允许启用进程内通信的组件使用接收节点参数的 TransformListener 构造函数 (`#572 <https://github.com/ros2/geometry2/issues/572>`__)
+* 修复 BufferServer::cancelCB 访问已释放内存的问题 (`#579 <https://github.com/ros2/geometry2/issues/579>`__)
 * 将演示程序更新到 C++17 (`#578 <https://github.com/ros2/geometry2/issues/578>`__)
-* add constructor to static tf broadcaster accepting node interfaces (`#576 <https://github.com/ros2/geometry2/issues/576>`__)
+* 为静态 TF 广播器添加接收节点接口的构造函数 (`#576 <https://github.com/ros2/geometry2/issues/576>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* Switching from sstream to c string formatting to fix ros arg issue (`#557 <https://github.com/ros2/geometry2/issues/557>`__)
-* allow construction of tf broadcaster from node object (not a pointer) (`#555 <https://github.com/ros2/geometry2/issues/555>`__)
-* Allow to construct ``TransformBroadcaster`` and ``TransformListener`` from node interfaces (`#552 <https://github.com/ros2/geometry2/issues/552>`__)
-* Suppress spam from calling canTransform (`#529 <https://github.com/ros2/geometry2/issues/529>`__)
+* 将 sstream 格式化改为 C 字符串格式化，以修复 ROS 参数问题 (`#557 <https://github.com/ros2/geometry2/issues/557>`__)
+* 允许直接用节点对象构造 TF 广播器 (`#555 <https://github.com/ros2/geometry2/issues/555>`__)
+* 允许使用节点接口构造 ``TransformBroadcaster`` 和 ``TransformListener`` (`#552 <https://github.com/ros2/geometry2/issues/552>`__)
+* 减少调用 canTransform 时重复产生的日志 (`#529 <https://github.com/ros2/geometry2/issues/529>`__)
 * 贡献者： Alberto Soragna, Alexander Hans, Audrow Nash, Chris Lalancette, Gonzo, Michael Carroll, Patrick Roncagliolo
 
 
@@ -4013,10 +4013,10 @@ Iron Irwini 完整变更日志
 `tf2_ros_py <https://github.com/ros2/geometry2/tree/iron/tf2_ros_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update sys.path with wokring directory (`#594 <https://github.com/ros2/geometry2/issues/594>`__)
+* 将工作目录加入 sys.path (`#594 <https://github.com/ros2/geometry2/issues/594>`__)
 * 支持使用 rosdoc2 为 ament_python 功能包生成文档 (`#587 <https://github.com/ros2/geometry2/issues/587>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* Use pytest rather than unittest to enable repeat (`#558 <https://github.com/ros2/geometry2/issues/558>`__)
+* 将测试从 unittest 迁移到 pytest，以支持重复运行 (`#558 <https://github.com/ros2/geometry2/issues/558>`__)
 * 贡献者： Audrow Nash, Michael Carroll, Yadu
 
 
@@ -4026,10 +4026,10 @@ Iron Irwini 完整变更日志
 
 * 将演示程序更新到 C++17 (`#578 <https://github.com/ros2/geometry2/issues/578>`__)
 * 更新维护者名单 (`#560 <https://github.com/ros2/geometry2/issues/560>`__)
-* feat: export tf2 sensor msgs target (`#536 <https://github.com/ros2/geometry2/issues/536>`__)
-* tf2_sensor_msgs find the right Python executable. (`#525 <https://github.com/ros2/geometry2/issues/525>`__)
-* Add missing ament_cmake_pytest package needed because of newly-enabled test (`#520 <https://github.com/ros2/geometry2/issues/520>`__)
-* Port point cloud transformation to numpy (`#507 <https://github.com/ros2/geometry2/issues/507>`__)
+* 导出 tf2_sensor_msgs 的构建目标 (`#536 <https://github.com/ros2/geometry2/issues/536>`__)
+* 修正 tf2_sensor_msgs 查找 Python 解释器的逻辑 (`#525 <https://github.com/ros2/geometry2/issues/525>`__)
+* 补充新启用的测试所需的 ament_cmake_pytest 依赖 (`#520 <https://github.com/ros2/geometry2/issues/520>`__)
+* 改用 NumPy 实现点云坐标变换 (`#507 <https://github.com/ros2/geometry2/issues/507>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Daisuke Nishimatsu, Florian Vahl, Jorge Perez, Michael Jeronimo
 
 

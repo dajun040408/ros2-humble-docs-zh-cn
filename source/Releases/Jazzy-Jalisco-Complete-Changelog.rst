@@ -1579,7 +1579,7 @@ Jazzy Jalisco 完整变更日志
 * Fix _list_parameters_callback & test (`#1161 <https://github.com/ros2/rclpy/issues/1161>`__)
 * add list_parameters & test (`#1124 <https://github.com/ros2/rclpy/issues/1124>`__)
 * Support to get remapped service name (`#1156 <https://github.com/ros2/rclpy/issues/1156>`__)
-* a couple of typo fixes. (`#1158 <https://github.com/ros2/rclpy/issues/1158>`__)
+* 修正几处拼写错误 (`#1158 <https://github.com/ros2/rclpy/issues/1158>`__)
 * Fix get_type_description service bug and add a unit test (`#1155 <https://github.com/ros2/rclpy/issues/1155>`__)
 * Fix an inherent race in execution vs. destruction. (`#1150 <https://github.com/ros2/rclpy/issues/1150>`__)
 * Cleanup of test_node.py. (`#1153 <https://github.com/ros2/rclpy/issues/1153>`__)
@@ -1855,8 +1855,8 @@ Jazzy Jalisco 完整变更日志
 * catch ExternalShutdownException ros2cli main. (`#854 <https://github.com/ros2/ros2cli/issues/854>`__)
 * 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
-* Add marshalling functions for rclpy.type_hash.TypeHash (rep2011) (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
-* [service introspection] ros2 service echo (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
+* 为 rclpy.type_hash.TypeHash 添加编组转换函数（REP-2011） (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
+* 支持使用 ros2 service echo 查看服务内省事件 (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Chen Lihui, Chris Lalancette, Emerson Knapp, Hans-Joachim Krauch, Laurenz, Lee, Minju, Tomoya Fujita, akssri-sony, ymd-stella
 
 
@@ -1921,7 +1921,7 @@ Jazzy Jalisco 完整变更日志
 * Add ros2 service info (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
 * 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
-* [service introspection] ros2 service echo (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
+* 支持使用 ros2 service echo 查看服务内省事件 (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Emerson Knapp, Lee, Minju, ymd-stella
 
 
@@ -1929,10 +1929,10 @@ Jazzy Jalisco 完整变更日志
 `ros2topic <https://github.com/ros2/ros2cli/tree/jazzy/ros2topic/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove parentheses from assert statement. (`#878 <https://github.com/ros2/ros2cli/issues/878>`__)
+* 移除 assert 语句中多余的括号 (`#878 <https://github.com/ros2/ros2cli/issues/878>`__)
 * 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
-* Add marshalling functions for rclpy.type_hash.TypeHash (rep2011) (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
-* [service introspection] ros2 service echo (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
+* 为 rclpy.type_hash.TypeHash 添加编组转换函数（REP-2011） (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
+* 支持使用 ros2 service echo 查看服务内省事件 (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Chris Lalancette, Hans-Joachim Krauch, ymd-stella
 
 
@@ -3000,9 +3000,9 @@ Jazzy Jalisco 完整变更日志
 `test_tf2 <https://github.com/ros2/geometry2/tree/jazzy/test_tf2/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Compile fix for upcomming changes to rclcpp::Executor (`#668 <https://github.com/ros2/geometry2/issues/668>`__)
+* 修复与 rclcpp::Executor 即将引入的变更有关的编译问题 (`#668 <https://github.com/ros2/geometry2/issues/668>`__)
 * Adding addition BUILD_TESTING requirement (`#660 <https://github.com/ros2/geometry2/issues/660>`__)
-* normalize quaternions on tf2_eigen (`#644 <https://github.com/ros2/geometry2/issues/644>`__)
+* 在 tf2_eigen 中对四元数进行归一化 (`#644 <https://github.com/ros2/geometry2/issues/644>`__)
 * 贡献者： Lucas Wendland, Paul Gesel, jmachowinski
 
 
@@ -3042,12 +3042,12 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
-* Warning Message Intervals for canTransform (`#663 <https://github.com/ros2/geometry2/issues/663>`__)
-* Nacho/minor fixes tf2 cache (`#658 <https://github.com/ros2/geometry2/issues/658>`__)
-* Removing console_bridge (`#655 <https://github.com/ros2/geometry2/issues/655>`__)
-* Fix constantly increasing memory in std::list (`#636 <https://github.com/ros2/geometry2/issues/636>`__)
-* Update the tf2 documentation (`#638 <https://github.com/ros2/geometry2/issues/638>`__)
-* Fix error code returned in BufferCore::walkToTopParent (`#601 <https://github.com/ros2/geometry2/issues/601>`__)
+* 为 canTransform 的警告消息设置输出间隔 (`#663 <https://github.com/ros2/geometry2/issues/663>`__)
+* 小幅修正 tf2 缓存 (`#658 <https://github.com/ros2/geometry2/issues/658>`__)
+* 移除 console_bridge (`#655 <https://github.com/ros2/geometry2/issues/655>`__)
+* 修复 std::list 占用内存持续增长的问题 (`#636 <https://github.com/ros2/geometry2/issues/636>`__)
+* 更新 tf2 文档 (`#638 <https://github.com/ros2/geometry2/issues/638>`__)
+* 修正 BufferCore::walkToTopParent 返回的错误码 (`#601 <https://github.com/ros2/geometry2/issues/601>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Ignacio Vizzo, Lucas Wendland, Patrick Roncagliolo
 
 
@@ -3064,9 +3064,9 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
-* normalize quaternions on tf2_eigen (`#644 <https://github.com/ros2/geometry2/issues/644>`__)
-* Fix clang build warnings. (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
-* Add another reference for twist transformation. Comment correction. (`#620 <https://github.com/ros2/geometry2/issues/620>`__)
+* 在 tf2_eigen 中对四元数进行归一化 (`#644 <https://github.com/ros2/geometry2/issues/644>`__)
+* 修复 Clang 构建警告 (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
+* 为速度旋量变换补充参考资料，并修正注释 (`#620 <https://github.com/ros2/geometry2/issues/620>`__)
 * 贡献者： Alejandro Hernández Cordero, AndyZe, Chris Lalancette, Paul Gesel
 
 
@@ -3074,9 +3074,9 @@ Jazzy Jalisco 完整变更日志
 `tf2_eigen_kdl <https://github.com/ros2/geometry2/tree/jazzy/tf2_eigen_kdl/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix installation directory of .dll files in tf2_eigen_kdl (`#657 <https://github.com/ros2/geometry2/issues/657>`__)
-* Remove unnecessary use of ament_target_dependencies. (`#637 <https://github.com/ros2/geometry2/issues/637>`__) We can just use target_link_libraries instead.
-* Fix clang build warnings. (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
+* 修正 tf2_eigen_kdl 中 DLL 文件的安装目录 (`#657 <https://github.com/ros2/geometry2/issues/657>`__)
+* 移除不必要的 ament_target_dependencies 调用 (`#637 <https://github.com/ros2/geometry2/issues/637>`__) We can just use target_link_libraries instead.
+* 修复 Clang 构建警告 (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
 * 贡献者： Chris Lalancette, Silvio Traversaro
 
 
@@ -3086,7 +3086,7 @@ Jazzy Jalisco 完整变更日志
 
 * 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
 * 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
-* Add doTransform support for Point32, Polygon and PolygonStamped (backport `#616 <https://github.com/ros2/geometry2/issues/616>`__) (`#619 <https://github.com/ros2/geometry2/issues/619>`__)
+* 让 doTransform 支持 Point32、Polygon 和 PolygonStamped（回移 `#616 <https://github.com/ros2/geometry2/issues/616>`__） (`#619 <https://github.com/ros2/geometry2/issues/619>`__)
 * 贡献者： Alejandro Hernández Cordero, mergify[bot]
 
 
@@ -3110,16 +3110,16 @@ Jazzy Jalisco 完整变更日志
 `tf2_ros <https://github.com/ros2/geometry2/tree/jazzy/tf2_ros/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Compile fix for upcomming changes to rclcpp::Executor (`#668 <https://github.com/ros2/geometry2/issues/668>`__)
+* 修复与 rclcpp::Executor 即将引入的变更有关的编译问题 (`#668 <https://github.com/ros2/geometry2/issues/668>`__)
 * 启用 Twist 插值器 (`#646 <https://github.com/ros2/geometry2/issues/646>`__) Co-authored-by: Tully Foote <tullyfoote@intrinsic.ai>
-* Adding NodeInterfaces to Buffer (`#656 <https://github.com/ros2/geometry2/issues/656>`__)
-* Reformat some code to make uncrustify happier. (`#654 <https://github.com/ros2/geometry2/issues/654>`__)
-* Enable intra-process (`#649 <https://github.com/ros2/geometry2/issues/649>`__) (`#642 <https://github.com/ros2/geometry2/issues/642>`__)
-* Avoid unecessary time conversions. (`#635 <https://github.com/ros2/geometry2/issues/635>`__)
-* Expose TF2 listener CB (`#632 <https://github.com/ros2/geometry2/issues/632>`__)
-* Fix invalid timer handle exception (`#474 <https://github.com/ros2/geometry2/issues/474>`__)
-* Fix for `#589 <https://github.com/ros2/geometry2/issues/589>`__ - Should be able to transform with default timeout (`#593 <https://github.com/ros2/geometry2/issues/593>`__)
-* Enable StaticTransformBroadcaster in Intra-process enabled components (`#607 <https://github.com/ros2/geometry2/issues/607>`__)
+* 为 Buffer 添加 NodeInterfaces 支持 (`#656 <https://github.com/ros2/geometry2/issues/656>`__)
+* 调整部分代码的格式，使其通过 uncrustify 检查 (`#654 <https://github.com/ros2/geometry2/issues/654>`__)
+* 启用进程内通信 (`#649 <https://github.com/ros2/geometry2/issues/649>`__) (`#642 <https://github.com/ros2/geometry2/issues/642>`__)
+* 避免不必要的时间转换 (`#635 <https://github.com/ros2/geometry2/issues/635>`__)
+* 公开 TF2 监听器回调 (`#632 <https://github.com/ros2/geometry2/issues/632>`__)
+* 修复定时器句柄无效导致的异常 (`#474 <https://github.com/ros2/geometry2/issues/474>`__)
+* 修复 `#589 <https://github.com/ros2/geometry2/issues/589>`__，使默认超时设置下也能执行坐标变换 (`#593 <https://github.com/ros2/geometry2/issues/593>`__)
+* 允许在启用进程内通信的组件中使用 StaticTransformBroadcaster (`#607 <https://github.com/ros2/geometry2/issues/607>`__)
 * 贡献者： AiVerisimilitude, Alejandro Hernández Cordero, Chris Lalancette, Cliff Wu, Lucas Wendland, Patrick Roncagliolo, Steve Macenski, jmachowinski, vineet131
 
 
@@ -3127,10 +3127,10 @@ Jazzy Jalisco 完整变更日志
 `tf2_ros_py <https://github.com/ros2/geometry2/tree/jazzy/tf2_ros_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Transform Data Callback Python (`#664 <https://github.com/ros2/geometry2/issues/664>`__)
-* Make sure to cache transforms in tf2_ros_py. (`#634 <https://github.com/ros2/geometry2/issues/634>`__)
-* Remove 'efficient copy' prints (`#625 <https://github.com/ros2/geometry2/issues/625>`__)
-* Add time jump callback (`#608 <https://github.com/ros2/geometry2/issues/608>`__)
+* 为 Python 添加变换数据回调 (`#664 <https://github.com/ros2/geometry2/issues/664>`__)
+* 确保 tf2_ros_py 缓存坐标变换 (`#634 <https://github.com/ros2/geometry2/issues/634>`__)
+* 移除“efficient copy”调试输出 (`#625 <https://github.com/ros2/geometry2/issues/625>`__)
+* 添加时间跳变回调 (`#608 <https://github.com/ros2/geometry2/issues/608>`__)
 * 贡献者： Chris Lalancette, Erich L Foster, Lucas Wendland, Matthijs van der Burgh
 
 
@@ -3139,7 +3139,7 @@ Jazzy Jalisco 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 移除过时的头文件 (`#645 <https://github.com/ros2/geometry2/issues/645>`__)
-* Fix clang build warnings. (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
+* 修复 Clang 构建警告 (`#628 <https://github.com/ros2/geometry2/issues/628>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette
 
 
@@ -3147,8 +3147,8 @@ Jazzy Jalisco 完整变更日志
 `tf2_tools <https://github.com/ros2/geometry2/tree/jazzy/tf2_tools/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* [view_frames] log filenames after it's been determined (`#674 <https://github.com/ros2/geometry2/issues/674>`__) (`#675 <https://github.com/ros2/geometry2/issues/675>`__) (cherry picked from commit 24643fce510d8cc836fe6e5277a1d3f86a21af04) Co-authored-by: Mikael Arguedas <mikael.arguedas@gmail.com>
-* Add in tests for tf2_tools. (`#647 <https://github.com/ros2/geometry2/issues/647>`__)
+* [view_frames] 确定文件名后将其写入日志 (`#674 <https://github.com/ros2/geometry2/issues/674>`__) (`#675 <https://github.com/ros2/geometry2/issues/675>`__) (cherry picked from commit 24643fce510d8cc836fe6e5277a1d3f86a21af04) Co-authored-by: Mikael Arguedas <mikael.arguedas@gmail.com>
+* 为 tf2_tools 添加测试 (`#647 <https://github.com/ros2/geometry2/issues/647>`__)
 * 贡献者： Chris Lalancette, mergify[bot]
 
 
