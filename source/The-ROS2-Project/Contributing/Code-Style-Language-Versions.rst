@@ -79,20 +79,20 @@ C++
 函数和方法命名
 ~~~~~~~~~~~~~~
 
-* Google 风格指南建议使用 `CamelCase`，但也允许使用 C++ 标准库风格的 `snake_case`。
+* Google 风格指南建议使用 ``CamelCase``，但也允许使用 C++ 标准库风格的 ``snake_case``。
 
-  * 原因：ROS 2 核心功能包目前使用 `snake_case`。
+  * 原因：ROS 2 核心功能包目前使用 ``snake_case``。
     * 原因：这可能是历史疏忽，也可能是个人偏好，且当时没有被代码检查工具发现。
     * 不修改的原因：追溯性地更改命名会造成过大的干扰。
   * 其他考虑因素：
-    * `cpplint.py` 不会检查这种情况（除代码审查外，很难强制执行）。
-    * `snake_case` 有助于提高不同编程语言之间的一致性。
+    * ``cpplint.py`` 不会检查这种情况（除代码审查外，很难强制执行）。
+    * ``snake_case`` 有助于提高不同编程语言之间的一致性。
   * 具体建议：
     * 对于现有项目，优先沿用已有风格。
     * 对于新项目，两种风格均可接受，但建议与相关现有项目保持一致。
     * 最终决定由开发者自行作出。
       * 函数指针、可调用类型等特殊情况可能需要灵活处理。
-    * 请注意，类名默认仍应使用 `CamelCase`。
+    * 请注意，类名默认仍应使用 ``CamelCase``。
 
 访问控制
 ~~~~~~~~
@@ -117,7 +117,7 @@ C++
 函数式对象
 ~~~~~~~~~~
 
-* 对 Lambda、`std::function` 或 `std::bind` 不作限制。
+* 对 Lambda、``std::function`` 或 ``std::bind`` 不作限制。
 
 Boost
 ~~~~~
@@ -127,23 +127,23 @@ Boost
 注释和文档注释
 ~~~~~~~~~~~~~~
 
-* 文档用途使用 `///` 和 `/** */` 注释；说明和一般性注释使用 `//` 注释。
-  * 类和函数的文档注释应使用 `///` 或 `/** */` 风格。
+* 文档用途使用 ``///`` 和 ``/** */`` 注释；说明和一般性注释使用 ``//`` 注释。
+  * 类和函数的文档注释应使用 ``///`` 或 ``/** */`` 风格。
   * 原因：这是 Doxygen 和 Sphinx 在 C/C++ 中推荐的注释方式。
-  * 原因：混合使用 `/* */` 和 `//`，便于将包含注释的代码块整体注释掉。
-  * 对代码工作原理的说明，或类和函数内部的备注，应使用 `//` 风格注释。
+  * 原因：混合使用 ``/* */`` 和 ``//``，便于将包含注释的代码块整体注释掉。
+  * 对代码工作原理的说明，或类和函数内部的备注，应使用 ``//`` 风格注释。
 
 指针语法对齐
 ~~~~~~~~~~~~
 
-* 使用 `char * c;`，而不是 `char* c;` 或 `char *c;`，原因是存在以下情况：`char* c, *d, *e;`。
+* 使用 ``char * c;``，而不是 ``char* c;`` 或 ``char *c;``，原因是存在以下情况：``char* c, *d, *e;``。
 
 类访问控制关键字
 ~~~~~~~~~~~~~~~~
 
-* 在 `public:`、`private:` 或 `protected:` 前不要缩进一个空格，这样可以确保所有缩进都是 2 的倍数。
+* 在 ``public:``、``private:`` 或 ``protected:`` 前不要缩进一个空格，这样可以确保所有缩进都是 2 的倍数。
   * 原因：大多数编辑器不喜欢不符合（软）制表符宽度倍数的缩进。
-  * `public:`、`private:` 或 `protected:` 前应使用零个或两个空格。
+  * ``public:``、``private:`` 或 ``protected:`` 前应使用零个或两个空格。
   * 如果使用两个空格，则类中的其他语句也应额外缩进两个空格。
   * 优先使用零个空格，即让这些访问控制关键字与类定义处于同一列。
 
@@ -156,18 +156,18 @@ Boost
 始终使用花括号
 ~~~~~~~~~~~~~~
 
-* 在 `if`、`else`、`do`、`while` 和 `for` 后始终使用花括号，即使代码体只有一行也不例外。
+* 在 ``if``、``else``、``do``、``while`` 和 ``for`` 后始终使用花括号，即使代码体只有一行也不例外。
   * 原因：这样可以减少视觉歧义，也能降低代码体中使用宏时产生问题的可能性。
 
 左大括号与同行大括号
 ~~~~~~~~~~~~~~~~~~~~
 
-* `function`、`class`、`enum` 和 `struct` 定义使用左大括号另起一行的风格；`if`、`else`、`while`、`for` 等语句使用左大括号与语句同行的风格。
-  * 例外：如果 `if`（或 `while` 等）条件过长，需要换行，则应使用左大括号另起一行的风格。
+* ``function``、``class``、``enum`` 和 ``struct`` 定义使用左大括号另起一行的风格；``if``、``else``、``while``、``for`` 等语句使用左大括号与语句同行的风格。
+  * 例外：如果 ``if``（或 ``while`` 等）条件过长，需要换行，则应使用左大括号另起一行的风格。
 * 如果函数调用无法放在一行中，应在左括号处换行（不要在参数之间换行），并从下一行开始缩进两个空格。
   后续参数行也继续缩进两个空格。
   （请注意，`Google 风格指南 <https://google.github.io/styleguide/cppguide.html#Function_Calls>`__ 在这一点上的规定存在内部矛盾。）
-  * 对于过长而无法放在一行中的 `if`（以及 `while` 等）条件，也采用相同的换行方式。
+  * 对于过长而无法放在一行中的 ``if``（以及 ``while`` 等）条件，也采用相同的换行方式。
 
 示例
 ~~~~
@@ -279,13 +279,13 @@ Boost
 * `ament_cpplint <https://github.com/ament/ament_lint/blob/{REPOS_FILE_BRANCH}/ament_cpplint/doc/index.rst>`__
 * `ament_uncrustify <https://github.com/ament/ament_lint/blob/{REPOS_FILE_BRANCH}/ament_uncrustify/doc/index.rst>`__：`配置文件 <https://github.com/ament/ament_lint/blob/{REPOS_FILE_BRANCH}/ament_uncrustify/ament_uncrustify/configuration/ament_code_style.cfg>`__
 
-某些格式化工具（例如 ament_uncrustify 和 ament_clang_format）支持 `--reformat` 选项，可以直接在原文件中应用格式修改。
+某些格式化工具（例如 ament_uncrustify 和 ament_clang_format）支持 ``--reformat`` 选项，可以直接在原文件中应用格式修改。
 
 我们还会运行其他工具，尽可能发现并消除警告。
 以下是我们尝试在所有功能包中使用的其他工具列表，并非完整清单：
 
-* 使用 `-Wall -Wextra -Wpedantic` 等编译器标志。
-* 运行 `cppcheck` 等静态代码分析工具；我们已将其集成到 `ament_cppcheck <https://github.com/ament/ament_lint/blob/{REPOS_FILE_BRANCH}/ament_cppcheck/doc/index.rst>`__ 中。
+* 使用 ``-Wall -Wextra -Wpedantic`` 等编译器标志。
+* 运行 ``cppcheck`` 等静态代码分析工具；我们已将其集成到 `ament_cppcheck <https://github.com/ament/ament_lint/blob/{REPOS_FILE_BRANCH}/ament_cppcheck/doc/index.rst>`__ 中。
 
 Python
 ------
@@ -320,7 +320,7 @@ Python
       List,
     )
 
-应在单元测试和/或编辑器集成中使用 `(ament_)pycodestyle` 等 Python 工具检查 Python 代码风格。
+应在单元测试和/或编辑器集成中使用 ``(ament_)pycodestyle`` 等 Python 工具检查 Python 代码风格。
 
 代码检查工具使用的 pycodestyle 配置位于 `此处 <https://github.com/ament/ament_lint/blob/{REPOS_FILE_BRANCH}/ament_pycodestyle/ament_pycodestyle/configuration/ament_pycodestyle.ini>`__。
 
@@ -345,14 +345,14 @@ CMake
 
 由于目前没有现成的 CMake 风格指南，因此我们制定以下规范：
 
-* 使用小写命令名称（使用 `find_package`，而不是 `FIND_PACKAGE`）。
-* 标识符（变量、函数、宏）使用 `snake_case`。
-* 使用空的 `else()` 和 `end...()` 命令。
-* 左括号 `(` 前不添加空格。
+* 使用小写命令名称（使用 ``find_package``，而不是 ``FIND_PACKAGE``）。
+* 标识符（变量、函数、宏）使用 ``snake_case``。
+* 使用空的 ``else()`` 和 ``end...()`` 命令。
+* 左括号 ``(`` 前不添加空格。
 * 使用两个空格缩进，不使用制表符。
 * 多行宏调用的参数不要使用对齐缩进，只使用两个空格缩进。
-* 优先使用带有 `set(PARENT_SCOPE)` 的函数，而不是宏。
-* 使用宏时，为局部变量添加 `_` 或其他合理前缀。
+* 优先使用带有 ``set(PARENT_SCOPE)`` 的函数，而不是宏。
+* 使用宏时，为局部变量添加 ``_`` 或其他合理前缀。
 
 Markdown / reStructuredText / 文档注释
 --------------------------------------
@@ -381,19 +381,19 @@ Markdown 或 RST
   * 原因：空白字符仅在围栏代码块的正前方和正后方具有特殊意义。
     遵循这些要求可以确保语法高亮正常且一致。
 
-* 代码块应指定语法类型（例如 `bash`）。
+* 代码块应指定语法类型（例如 ``bash``）。
 
 仅适用于 RST
 ^^^^^^^^^^^^
 
 * reStructuredText 标题应遵循 `Sphinx 风格指南 <https://documentation-style-guide-sphinx.readthedocs.io/en/latest/style-guide.html#headings>`__ 中描述的层级：
 
-  * `#`，带上划线（仅使用一次，用于文档标题）。
-  * `*`，带上划线。
-  * `=`
-  * `-`
-  * `^`
-  * `"`
+  * ``#``，带上划线（仅使用一次，用于文档标题）。
+  * ``*``，带上划线。
+  * ``=``
+  * ``-``
+  * ``^``
+  * ``"``
 
   * 原因：统一的层级结构有助于浏览文档时快速了解嵌套层级。
 
@@ -402,7 +402,7 @@ Markdown 或 RST
 
 * Markdown 标题应遵循 `Markdown 语法文档 <https://daringfireball.net/projects/markdown/syntax#header>`__ 中描述的 ATX 风格。
 
-  * ATX 风格标题在行首使用 1 到 6 个井号（`#`）表示 1 到 6 级标题。
-  * 井号和标题文本之间应添加一个空格（例如 `# 一级标题`），以便在视觉上清楚地区分。
+  * ATX 风格标题在行首使用 1 到 6 个井号（``#``）表示 1 到 6 级标题。
+  * 井号和标题文本之间应添加一个空格（例如 ``# 一级标题``），以便在视觉上清楚地区分。
   * 优先选择 ATX 风格的理由参见 `Google Markdown 风格指南 <https://github.com/google/styleguide/blob/gh-pages/docguide/style.md#atx-style-headings>`__。
   * 原因：ATX 风格标题更容易搜索和维护，并且前两级标题与其他层级保持一致。
