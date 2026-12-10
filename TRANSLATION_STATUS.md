@@ -649,3 +649,12 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `The-ROS2-Project/Contributing/Code-Style-Language-Versions.rst`：补齐原中文摘要中缺失的 C++ 命名、访问控制、异常、Lambda/Boost、注释、指针声明、类访问关键字、嵌套模板、花括号、格式示例与代码检查工具；补齐 Python PEP 8 细则和编辑器集成、CMake 版本/风格，以及 Markdown、RST、文档注释格式规范。保留所有示例代码、工具名和规范链接。对照上游检查：33 个标题层级、5 个代码块。提交：`7e0a4543c33b12c8a86eab22c2eeb99f0e1a20c4`。
 
 - `Releases/Release-Jazzy-Jalisco.rst`：将原先约 1.5 KB 的简略页面扩展为完整发行说明的主要内容。补齐 Jazzy 支持平台、交付等级、RMW 支持矩阵、C++17/Python 3.8 要求、依赖版本表和包管理器；翻译 ROS 2 与 Gazebo Harmonic 集成方式，以及 common_interfaces、image_transport、message_filters、rcl/rclcpp/rclpy、ros2cli、rosbag2、rosidl、RViz、rcpputils、rcutils 新功能；补齐相较 Iron 的 geometry2、rcl、rclcpp、rclpy、rosbag2、rqt_bag 变更、开发进度、已知问题占位和发行时间线。提交：`38271e588de4a2fe6bf5acbcbdce6defab4ee475`、`8fea0c23634af10a537936eaf5004bf7553aa018`、`2a8f8dc6004a26ffd78b7deaef2e90d4cbeb0355`、`bb871cfec9b90bc0495e637330a20e04bfe06ea3`。
+
+
+## 2026-12-10 About ROS 页面汉化复核
+
+- 用户指定页面：`https://docs.ros.org/en/humble/About-ROS.html`，对应 ROS 2 Humble 上游源文件 `source/About-ROS.rst`。
+- 已逐段对照 `ros2/ros2_documentation` 仓库 `humble` 分支原文，核对概述、生态系统、框架、工具、能力、社区、集成、ROS 发行版及支持系统等全部章节。
+- 本项目原页面已有完整中文主体；本轮再次校订用语并保持上游章节结构、图片引用、内部链接及技术名称，未改动 GIF 等资源路径。
+- 修订提交：`ac1baf31c1732501d12f88fa458308b0760d018e`。
+- 本次修订已推送至 `main`，需以该提交触发的最新 GitHub Actions build/deploy 结果确认上线。页面在本站的对应地址为 `https://dajun040408.github.io/ros2-humble-docs-zh-cn/humble/About-ROS.html`。
