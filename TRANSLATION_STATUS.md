@@ -686,3 +686,4 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `source/How-To-Guides/Configure-ZeroCopy-loaned-messages.rst`：对照上游恢复完整零拷贝借用消息说明，补齐 POD 与非 POD 消息区别、借用内存及所有权转移的 C++ 代码注释、RMW 支持表、运行示例、RMW 不支持时的本地分配行为，以及发布者/订阅者通过 `ROS_DISABLE_LOANED_MESSAGES` 环境变量启用或禁用借用消息的 Linux/macOS/Windows 配置步骤。代码块 15 个、tabs 2 个、标题层级 7 个，与上游一致。提交：`8423a44641bf543f61619bd5fcd9081afabacdfb`、`570da8fa7287b2a1c9b76f6dcf6f7b2887b4f728`。
 - 本批所有文件已推送至 `main`。中间提交触发的 Actions 可能被后续提交取消；最终上线状态须以包含本批最新提交的统一 Build/Deploy 工作流为准。
 - 本批属于按上游内容缺口进行的重点补译，不代表全站 297 篇 Humble 页面已逐句验收。完整变更日志、发行说明和其他候选页面仍需继续核对。
+- `source/index.rst`：对照 Humble 上游补齐首页内容，完整恢复 ROS 社区资源、ROS 基础设施、REP、ROS Robots、活动日历、社交媒体、捐赠和已弃用资源等条目；翻译顶部导航、入门链接、ROS 2 项目链接及所有首页说明。保留 Humble 专用 ROS Index 和包文档链接，保留原有 `Docs-Guide` 重定向及 `rep-index` 锚点。提交：`f054bed9a36e0d3b040c00ba42af9df8aebe5bcd`、`bbe40036d0f577c712e5a357fe34cb0a9645d4b8`、`83ff4b66cb08c65ab10ca69db98c07781c1e78bd`。
