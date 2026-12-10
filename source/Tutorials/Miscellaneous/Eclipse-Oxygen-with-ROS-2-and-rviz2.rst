@@ -3,115 +3,228 @@
     Eclipse-Oxygen-with-ROS-2-and-rviz2
     Tutorials/Eclipse-Oxygen-with-ROS-2-and-rviz2
 
-在 Eclipse Oxygen 中使用 rviz2（社区贡献）
-==========================================
+在 Eclipse Oxygen 中使用 ``rviz2``（社区贡献）
+===========================================================
 
-.. contents:: 目录
+.. contents:: Table of Contents
    :depth: 1
    :local:
 
 环境准备
---------
+-----
 
-本教程假设已经安装 Eclipse Oxygen、Git 和 EGit 插件。
+本教程假设已经安装 Eclipse Oxygen、Git 和 `EGit <http://www.eclipse.org/egit/download/>`_ 插件。
 
-教程中将 Eclipse 工作空间命名为与 ROS 2 功能包相同的名称，但这并非强制要求。示例采用嵌套项目结构，每个 ROS 2 功能包使用一个 Eclipse 工作空间。
+在本教程中，我们将 Eclipse 工作空间命名为与 ROS 2 功能包相同的名称，但这并非强制要求。
 
-创建 C++ 项目
--------------
-
-在 Eclipse 中创建 C++ Project。项目名称使用 ROS 2 功能包名称，项目类型选择 Makefile Project，并选择 Other Toolchain。
+提示：本教程采用嵌套项目结构，每个 ROS 2 功能包使用一个 Eclipse 工作空间。
 
 .. image:: images/eclipse-oxygen-01.png
 
+
+创建一个 C++ 项目。
+
 .. image:: images/eclipse-oxygen-02.png
+
+
 
 .. image:: images/eclipse-oxygen-03.png
 
-完成创建后，项目应显示在 Project Explorer 中。
+
+将 ROS 2 功能包名称用作项目名称。
+项目类型选择 Makefile Project，并选择 Other Toolchain。
 
 .. image:: images/eclipse-oxygen-04.png
 
-在项目中创建 ``src`` 目录。
 
-导入 Git 仓库
--------------
+单击 Finish（完成）。
 
-使用 Import 功能导入 Git 仓库，填写仓库 URL。目标目录应使用前面创建的项目源码目录。
+.. image:: images/eclipse-oxygen-05.png
+
+
+创建完成后，项目应显示在“Project Explorer”（项目资源管理器）中。
+
+.. image:: images/eclipse-oxygen-06.png
+
+
+在项目中创建一个名为 ``src`` 的文件夹。
+
+.. image:: images/eclipse-oxygen-07.png
+
+
+导入 Git 仓库。
 
 .. image:: images/eclipse-oxygen-08.png
 
+
+填写仓库 URL。
+
 .. image:: images/eclipse-oxygen-09.png
 
-.. note::
 
-   目标目录应指向之前创建项目的源码目录。如果 Eclipse 对话框无法选择目标路径，可能需要在名称字段中填写项目名称。
+重要：将之前创建的项目源码目录用作目标目录。
 
-使用 New Project Wizard 导入仓库，并创建 General → Project。项目名称使用 Git 仓库名称，Location 选择刚才克隆仓库所在目录。
+提示：如果无法选择目标目录路径，可能是因为 Eclipse 对话框要求在名称字段中填写名称。
+
+.. image:: images/eclipse-oxygen-10.png
+
+
+使用新建项目向导导入仓库。
 
 .. image:: images/eclipse-oxygen-11.png
 
+
+选择 General → Project，创建一个通用项目。
+
 .. image:: images/eclipse-oxygen-12.png
+
+
+将 Git 仓库名称用作项目名称。
+重要：将克隆 Git 仓库时使用的文件夹设置为项目的“Location”（位置）。
 
 .. image:: images/eclipse-oxygen-13.png
 
-Project Explorer 中会同时显示 Git 项目和新建项目。相同文件可能出现多次，但只有一个项目与 EGit 关联。
 
-对 ``pluginlib`` 和 ``tinyxml2_vendor`` 仓库重复上述导入步骤。最终 Project Explorer 中应包含主项目和相关依赖项目。
+此时，Git 项目和新建项目都应显示在 Project Explorer 视图中。
+相同文件可能会被列出多次，但只有一个项目与 EGit 关联。
 
-项目视图
---------
+.. image:: images/eclipse-oxygen-14.png
 
-Project Explorer 右上角可以将 Project Presentation 切换为 Hierarchical。该视图更接近硬盘上的 ROS 2 项目目录结构，但会失去 EGit 关联。因此，如果需要查看文件作者和代码行修改记录，建议使用 Flat Project Presentation。
 
-配置构建命令
-------------
+再次重复上述操作。
+导入 ``pluginlib`` Git 仓库。
 
-打开项目属性中的 C/C++ Build 部分，将 Build command 设置为 ``ament``。
+.. image:: images/eclipse-oxygen-15.png
 
-在 Behavior 选项卡中取消选择 ``clean``，并将 Build 文本框设置为 ``build``。
 
-在执行 Build project 之前，需要关闭 Eclipse。打开 Shell，source ROS 2 的 ``setup.bash``，进入 Eclipse 项目目录，然后从该目录启动 Eclipse。
+重要：将源码目录中的一个子文件夹用作“Destination → Directory”（目标目录）。
+
+.. image:: images/eclipse-oxygen-16.png
+
+
+重要：将克隆 Git 仓库时使用的文件夹设置为新项目的位置。
+
+.. image:: images/eclipse-oxygen-17.png
+
+
+对 ``tinyxml2_vendor`` Git 仓库执行相同的操作。
+
+.. image:: images/eclipse-oxygen-18.png
+
+
+重要：同样使用源码目录中的一个子文件夹。
+
+.. image:: images/eclipse-oxygen-19.png
+
+
+重要：将克隆仓库所在的目录用作新项目目录。
+
+.. image:: images/eclipse-oxygen-20.png
+
+
+现在，Project Explorer 视图中应显示全部四个项目。
+
+.. image:: images/eclipse-oxygen-21.png
+
+
+单击 Project Explorer 视图右上角的菜单，可以将 Project Presentation（项目呈现方式）切换为 Hierarchical（层级）视图。
+切换后，项目结构看起来会更接近 ROS 2 项目在硬盘上的实际目录结构。
+但是，该视图会失去与 EGit 的关联，因此建议使用 Flat Project Presentation（平面项目呈现方式）。
+保留 EGit 关联后，可以查看每一行代码的作者等信息。
+
+.. image:: images/eclipse-oxygen-22.png
+
+
+进入“C/C++ Build”部分，将“Build command”设置为 ``ament``。
 
 .. image:: images/eclipse-oxygen-23.png
 
-完成后，代码补全、EGit 注释和 Eclipse C/C++ 工具应能够正常工作。
 
-配置 Eclipse Indexer
---------------------
+进入“Behavior”选项卡，取消选择 ``clean``，并在 Build 文本框中填写 ``build``。
 
-打开 rviz2 的 ``main.cpp`` 时，可能会出现大量 unresolved inclusion 警告。可以在 Project → Properties → C/C++ General → Paths and Symbols 中进行配置。
+.. image:: images/eclipse-oxygen-24.png
 
-在 References 选项卡中选择 ``ros2_ws``。随后进入 Source locations 选项卡，使用 Link folder 添加 Qt5 include 目录。
+
+在“Build project”（构建项目）能够正常工作之前，需要先关闭 Eclipse。
+打开 Shell，source ROS 2 的 ``setup.bash`` 文件，然后进入 Eclipse 项目目录（本例为 ``/home/ubu/rviz2_ws/rviz2_ws``），并从该目录中启动 Eclipse。
+
+.. image:: images/eclipse-oxygen-25.png
+
+
+完成上述操作后，代码补全、EGit 注释以及 Eclipse C/C++ Tools 等功能都应能够正常工作。
+
+.. image:: images/eclipse-oxygen-26.png
+
+
+Eclipse 索引器配置
+---------------
+
+打开 rviz2 的 ``main.cpp`` 时，可能会出现大量“unresolved inclusion”（无法解析包含项）警告。
+要解决此问题，请进入 Project → Properties → C/C++ General → Paths and Symbols。
+单击“References”（引用）选项卡，并选择 ``ros2_ws``。
+
 
 .. image:: images/eclipse-oxygen-27.png
 
-建议在 Source locations 中添加排除目录，避免对 Build 和 Install 等目录建立索引。
 
-在 C/C++ General → Preprocessor includes 中选择 ``CDT GCC Built in compiler settings [Shared]``，并在编译器规格命令中加入：
+进入 C/C++ General → Paths and Symbols，单击“Source locations”（源位置）选项卡，然后单击“Link folder”（链接文件夹）。
+选择 Qt5 头文件所在目录。
+
+
+.. image:: images/eclipse-oxygen-28.png
+
+
+此时应显示如下图所示的界面。
+建议在源位置中添加排除目录，避免对某些目录（例如 ``Build`` 和 ``Install``）建立索引。
+
+
+.. image:: images/eclipse-oxygen-29.png
+
+
+进入 C/C++ General → Preprocessor includes，选择“CDT GCC Built in compiler settings [Shared]”，并在“command to get compiler specs”（获取编译器规格的命令）文本框中输入：
 
 .. code-block:: bash
 
    -std=c++14
 
-随后在 C/C++ General → Indexer 中配置索引选项，并对 rviz2 项目执行 Indexer → Rebuild。
+
+.. image:: images/eclipse-oxygen-30.png
+
+
+进入“C/C++ General → Indexer”（索引器），按照下图进行选择。
+例如，可以启用“index unused headers as c files”（将未使用的头文件作为 C 文件建立索引），以解决 ``QApplication`` 等符号无法解析的问题，因为 ``QApplication`` 相关头文件的内容可能只有 ``#include "qapplication.h"``。
+
 
 .. image:: images/eclipse-oxygen-31.png
 
-调试 Eclipse 项目
------------------
 
-在 C/C++ Build 中为构建命令添加：
+索引器运行后（该步骤稍后才会执行，因此结果也会在后面显示），可以查看它添加的内容。
+
+
+.. image:: images/eclipse-oxygen-32.png
+
+
+随后，右键单击 rviz2 项目并选择“Indexer → Rebuild”（索引器 → 重建），开始重新建立索引。右下角会显示进度图标。
+索引重建完成后，所有 include 项都应能够正常解析。
+
+
+.. image:: images/eclipse-oxygen-33.png
+
+
+使用 Eclipse 调试
+----------------------
+
+进入“C/C++ Build”，在构建命令中添加：
 
 .. code-block:: bash
 
    -DCMAKE_BUILD_TYPE=Debug
 
-然后在 Eclipse 中打开 Run → Debug Configurations，创建调试配置并启动调试。
 
 .. image:: images/eclipse-oxygen-34.png
 
-总结
-----
 
-本教程介绍了如何在 Eclipse Oxygen 中导入 ROS 2 Git 仓库、配置 CMake 构建命令、设置代码索引和调试环境，以便使用 Eclipse 开发 RViz 及其他 ROS 2 C++ 项目。
+然后在 Eclipse 中进入“Run → Debug Configurations”（运行 → 调试配置），按照下图添加配置，并单击“Debug”（调试）。
+
+
+.. image:: images/eclipse-oxygen-35.png
