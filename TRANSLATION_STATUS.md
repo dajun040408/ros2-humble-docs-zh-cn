@@ -671,3 +671,5 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `source/Tutorials/Demos/Rosbag-with-ROS1-Bridge.rst`：将 ROS 1 bridge 与 rosbag 配合录制、回放数据的社区教程正文翻译为中文，保留 Linux/macOS 终端选项、ROS 1/ROS 2 环境加载命令、Python 模拟节点代码、录制/回放命令和原始输出。该教程使用 Ardent/Kinetic 等历史发行版命令，属于历史兼容性资料，未将其误改为 Humble 新命令。提交：`d78d730e3516d0df71db8e60b76825e3c5cbb56a`。
 - `Content-Filtering-Subscription.rst`：再次对照上游，补齐示例输出中省略的日志行，并修正三处时间戳抄录偏差。提交：`8235fc8845d2157f0e7509806f571bdf98a0256f`。
 - `source/How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container.rst`：恢复上游完整教程结构，补齐工作空间创建、Dev Container 扩展配置、VS Code 插件列表、挂载参数、postCreateCommand、完整 Dockerfile、用户权限、RViz/X11 显示测试和故障提示；保留 JSON、Dockerfile、shell 命令及配置键。提交：`29488e1616a53a0cd318a26adaaafd6e6e5ddaa1`、`cf8c85a44332af84fa5a05f4fd8881b25f51919d`。
+
+- `source/The-ROS2-Project/Adopters/Add-Your-Project.rst`：复核恢复的 raw HTML 表单，修复链接和表单标签的结束分隔符，确认字段 ID、checkbox 的 YAML 原始值及按钮事件 ID 未改变。修复提交：`10361e4872170d4f946f109915c3f5e309fe08c7`、`287595ac1b34a1da8b1f425905911389c7aba5ca`、`7e66a65b1c528d48521f9247f541e58015649ffe`、`4bcebf84131d349cf7d9c5e7db9a57ae1ffddf82`。
