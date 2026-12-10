@@ -2231,33 +2231,33 @@ Iron Irwini 完整变更日志
 `ros2bag <https://github.com/ros2/rosbag2/tree/iron/ros2bag/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Cleanup the help text for ros2 bag record. (`#1329 <https://github.com/ros2/rosbag2/issues/1329>`__) (`#1333 <https://github.com/ros2/rosbag2/issues/1333>`__)
+* 整理 ros2 bag record 的帮助文本 (`#1329 <https://github.com/ros2/rosbag2/issues/1329>`__) (`#1333 <https://github.com/ros2/rosbag2/issues/1333>`__)
 * 支持使用 rosdoc2 为 ament_python 功能包生成文档 (`#1260 <https://github.com/ros2/rosbag2/issues/1260>`__)
-* CLI: Get storage-specific values from plugin (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
-* Fix up some of the wording in the record help text. (`#1228 <https://github.com/ros2/rosbag2/issues/1228>`__)
-* Add topic_name option to info verb (`#1217 <https://github.com/ros2/rosbag2/issues/1217>`__)
+* 让命令行工具从插件读取特定于存储后端的值 (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
+* 改进 record 帮助文本的措辞 (`#1228 <https://github.com/ros2/rosbag2/issues/1228>`__)
+* 为 info 子命令添加 topic_name 选项 (`#1217 <https://github.com/ros2/rosbag2/issues/1217>`__)
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
-* rosbag2_py: parametrize tests across storage plugins (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
-* Added option to change node name for the recorder from the Python API (`#1180 <https://github.com/ros2/rosbag2/issues/1180>`__)
+* rosbag2_py：使用参数化测试覆盖多个存储插件 (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
+* 允许通过 Python API 修改录制器节点名称 (`#1180 <https://github.com/ros2/rosbag2/issues/1180>`__)
 * rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
 * rosbag2_storage：通过方法公开默认存储 ID (`#1146 <https://github.com/ros2/rosbag2/issues/1146>`__)
-* Fix for ros2 bag play exit with non-zero code on SIGINT (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
-* ros2bag: move storage preset validation to sqlite3 plugin (`#1135 <https://github.com/ros2/rosbag2/issues/1135>`__)
-* Add option to prevent message loss while converting (`#1058 <https://github.com/ros2/rosbag2/issues/1058>`__)
+* 修复 ros2 bag play 收到 SIGINT 后以非零状态码退出的问题 (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
+* ros2bag：将存储预设的校验移到 sqlite3 插件 (`#1135 <https://github.com/ros2/rosbag2/issues/1135>`__)
+* 添加在转换过程中避免消息丢失的选项 (`#1058 <https://github.com/ros2/rosbag2/issues/1058>`__)
 * 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
 * 读取器和 info 命令支持直接接收单个 bag 存储文件，并自动识别其存储 ID (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
-* Add short -v option to ros2 bag list for verbose (`#1065 <https://github.com/ros2/rosbag2/issues/1065>`__)
+* 为 ros2 bag list 的详细输出添加短选项 -v (`#1065 <https://github.com/ros2/rosbag2/issues/1065>`__)
 * 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
-* Add additional mode of publishing sim time updates triggered by replayed messages (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
+* 支持由回放消息触发仿真时钟更新 (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
 * 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
-* Use first available writer in recording if default ``sqlite3`` not available. (`#1044 <https://github.com/ros2/rosbag2/issues/1044>`__)
+* 录制时若默认的 ``sqlite3`` 不可用，则使用第一个可用的写入器 (`#1044 <https://github.com/ros2/rosbag2/issues/1044>`__)
 * 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
 * 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
-* Fix incorrect boundary check for ``playback_duration`` and ``play_until_timestamp`` (`#1032 <https://github.com/ros2/rosbag2/issues/1032>`__)
+* 修正 ``playback_duration`` 和 ``play_until_timestamp`` 的边界检查 (`#1032 <https://github.com/ros2/rosbag2/issues/1032>`__)
 * 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
 * 为突发回放模式添加命令行子命令 (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
 * 支持按指定秒数回放 (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
-* Make unpublished topics unrecorded by default (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
+* 默认跳过没有发布者的话题 (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
 * 贡献者： Agustin Alba Chicar, Chris Lalancette, DensoADAS, Emerson Knapp, EsipovPA, Esteve Fernandez, Geoffrey Biggs, Hunter L.Allen, Keisuke Shima, Michael Orlov, Sean Kelly, Tony Peng, Yadu, james-rms, kylemarcey, mergify[bot], ricardo-manriquez
 
 
@@ -2267,8 +2267,8 @@ Iron Irwini 完整变更日志
 
 * Set automatically_declare_parameters_from_overrides in DirectNode. (`#813 <https://github.com/ros2/ros2cli/issues/813>`__)
 * 支持使用 rosdoc2 生成文档 (`#811 <https://github.com/ros2/ros2cli/issues/811>`__)
-* Fix linters (`#808 <https://github.com/ros2/ros2cli/issues/808>`__)
-* add timeout option for ros2param to find node. (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
+* 修复静态检查问题 (`#808 <https://github.com/ros2/ros2cli/issues/808>`__)
+* 为 ros2param 查找节点添加超时选项 (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
 * Save method list via connection check to XMLRPC server. (`#796 <https://github.com/ros2/ros2cli/issues/796>`__)
 * ZSH argcomplete: call compinit only if needed (`#750 <https://github.com/ros2/ros2cli/issues/750>`__)
 * Fix network aware node issue (`#785 <https://github.com/ros2/ros2cli/issues/785>`__)
@@ -2301,8 +2301,8 @@ Iron Irwini 完整变更日志
 
 * 支持使用 rosdoc2 生成文档 (`#811 <https://github.com/ros2/ros2cli/issues/811>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
-* Fix the component load help to mention load, not unload. (`#756 <https://github.com/ros2/ros2cli/issues/756>`__)
-* Remove unused arguments from ros2 component types. (`#711 <https://github.com/ros2/ros2cli/issues/711>`__)
+* 修正 component load 的帮助文本，使其描述加载操作 (`#756 <https://github.com/ros2/ros2cli/issues/756>`__)
+* 移除 ros2 component types 未使用的参数 (`#711 <https://github.com/ros2/ros2cli/issues/711>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Yadu
 
 
@@ -2310,7 +2310,7 @@ Iron Irwini 完整变更日志
 `ros2doctor <https://github.com/ros2/ros2cli/tree/iron/ros2doctor/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Shutdown ros2doctor hello when ctrl-c is received (`#829 <https://github.com/ros2/ros2cli/issues/829>`__)
+* 收到 Ctrl+C 时关闭 ros2doctor hello (`#829 <https://github.com/ros2/ros2cli/issues/829>`__)
 * 在纯 Python 功能包中将所有依赖声明为 exec_depend (`#823 <https://github.com/ros2/ros2cli/issues/823>`__)
 * 支持使用 rosdoc2 生成文档 (`#811 <https://github.com/ros2/ros2cli/issues/811>`__) * Fix warnings for ros2component, ros2doctor, ros2interface, and ros2node
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
@@ -2369,10 +2369,10 @@ Iron Irwini 完整变更日志
 
 * 在纯 Python 功能包中将所有依赖声明为 exec_depend (`#823 <https://github.com/ros2/ros2cli/issues/823>`__)
 * 支持使用 rosdoc2 生成文档 (`#811 <https://github.com/ros2/ros2cli/issues/811>`__) * Fix warnings for ros2component, ros2doctor, ros2interface, and ros2node
-* Fix linters (`#808 <https://github.com/ros2/ros2cli/issues/808>`__)
-* add timeout option for ros2param to find node. (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
+* 修复静态检查问题 (`#808 <https://github.com/ros2/ros2cli/issues/808>`__)
+* 为 ros2param 查找节点添加超时选项 (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
-* Updated wording in list.py (`#775 <https://github.com/ros2/ros2cli/issues/775>`__)
+* 更新 list.py 中的提示文字 (`#775 <https://github.com/ros2/ros2cli/issues/775>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Cristóbal Arroyo, Michael Wrock, Tomoya Fujita, Yadu
 
 
@@ -2382,10 +2382,10 @@ Iron Irwini 完整变更日志
 
 * 移除已弃用的选项 (`#824 <https://github.com/ros2/ros2cli/issues/824>`__)
 * 在纯 Python 功能包中将所有依赖声明为 exec_depend (`#823 <https://github.com/ros2/ros2cli/issues/823>`__)
-* add timeout option for ros2param to find node. (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
-* Fix printing of integer and double arrays. (`#804 <https://github.com/ros2/ros2cli/issues/804>`__)
+* 为 ros2param 查找节点添加超时选项 (`#802 <https://github.com/ros2/ros2cli/issues/802>`__)
+* 修正整数数组和双精度浮点数组的打印格式 (`#804 <https://github.com/ros2/ros2cli/issues/804>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
-* refactor: make ros2param use rclpy.parameter_client (`#716 <https://github.com/ros2/ros2cli/issues/716>`__)
+* 重构 ros2param，使用 rclpy.parameter_client (`#716 <https://github.com/ros2/ros2cli/issues/716>`__)
 * 贡献者： Audrow Nash, Brian, Chris Lalancette, Tomoya Fujita
 
 
@@ -2393,10 +2393,10 @@ Iron Irwini 完整变更日志
 `ros2pkg <https://github.com/ros2/ros2cli/tree/iron/ros2pkg/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix typo in ros2pkg warning message. (`#828 <https://github.com/ros2/ros2cli/issues/828>`__)
+* 修正 ros2pkg 警告信息中的拼写错误 (`#828 <https://github.com/ros2/ros2cli/issues/828>`__)
 * 在纯 Python 功能包中将所有依赖声明为 exec_depend (`#823 <https://github.com/ros2/ros2cli/issues/823>`__)
-* resolve `#790 <https://github.com/ros2/ros2cli/issues/790>`__ (`#801 <https://github.com/ros2/ros2cli/issues/801>`__)
-* Add alias library targets for CMake (`#718 <https://github.com/ros2/ros2cli/issues/718>`__)
+* 解决 `#790 <https://github.com/ros2/ros2cli/issues/790>`__ (`#801 <https://github.com/ros2/ros2cli/issues/801>`__)
+* 为 CMake 添加库的别名目标 (`#718 <https://github.com/ros2/ros2cli/issues/718>`__)
 * [rolling] 更新维护者名单（2022-11-07） (`#776 <https://github.com/ros2/ros2cli/issues/776>`__)
 * 贡献者： Audrow Nash, Chris Lalancette, Kenji Brameld, RFRIEDM-Trimble, Tomoya Fujita
 
@@ -2497,7 +2497,7 @@ Iron Irwini 完整变更日志
 * 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
 * 为存储插件接口添加 ``update_metadata(BagMetadata)`` API (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
 * 添加逆序读取 API，并实现 SQLite 存储后端的逆序读取 (`#1083 <https://github.com/ros2/rosbag2/issues/1083>`__)
-* Add option to prevent message loss while converting (`#1058 <https://github.com/ros2/rosbag2/issues/1058>`__)
+* 添加在转换过程中避免消息丢失的选项 (`#1058 <https://github.com/ros2/rosbag2/issues/1058>`__)
 * set default metadata of compressed message (in case compressor does not set it) (`#1060 <https://github.com/ros2/rosbag2/issues/1060>`__)
 * 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
 * 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
@@ -2633,8 +2633,8 @@ Iron Irwini 完整变更日志
 * Expose more Writer methods in python interface (`#1220 <https://github.com/ros2/rosbag2/issues/1220>`__)
 * rosbag2_storage：将 MCAP 设为默认存储插件 (`#1160 <https://github.com/ros2/rosbag2/issues/1160>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* rosbag2_py: parametrize tests across storage plugins (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
-* Added option to change node name for the recorder from the Python API (`#1180 <https://github.com/ros2/rosbag2/issues/1180>`__)
+* rosbag2_py：使用参数化测试覆盖多个存储插件 (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
+* 允许通过 Python API 修改录制器节点名称 (`#1180 <https://github.com/ros2/rosbag2/issues/1180>`__)
 * 调整 db3、db 和 database 相关表述 (`#1194 <https://github.com/ros2/rosbag2/issues/1194>`__)
 * 移除代码中对 sqlite3 的显式引用 (`#1166 <https://github.com/ros2/rosbag2/issues/1166>`__)
 * Move python get_default_storage_id to storage module instead of writer (`#1165 <https://github.com/ros2/rosbag2/issues/1165>`__)
@@ -2644,14 +2644,14 @@ Iron Irwini 完整变更日志
 * expose py Reader metadata, improve ``rosbag2_py.BagMetadata`` usability (`#1082 <https://github.com/ros2/rosbag2/issues/1082>`__)
 * 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
 * 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
-* Add additional mode of publishing sim time updates triggered by replayed messages (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
+* 支持由回放消息触发仿真时钟更新 (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
 * 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
 * 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
 * 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
 * 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
 * 为突发回放模式添加命令行子命令 (`#980 <https://github.com/ros2/rosbag2/issues/980>`__)
 * 支持按指定秒数回放 (`#960 <https://github.com/ros2/rosbag2/issues/960>`__)
-* Make unpublished topics unrecorded by default (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
+* 默认跳过没有发布者的话题 (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
 * Fix test rosbag2_py test compatibility with Python < 3.8 (`#987 <https://github.com/ros2/rosbag2/issues/987>`__)
 * 贡献者： Agustin Alba Chicar, Chris Lalancette, Daisuke Nishimatsu, Emerson Knapp, Esteve Fernandez, Geoffrey Biggs, Hunter L. Allen, Michael Orlov, Scott K Logan, Sean Kelly, Tony Peng, james-rms, kylemarcey, mergify[bot], ricardo-manriquez
 
@@ -2708,7 +2708,7 @@ Iron Irwini 完整变更日志
 * rosbag2_cpp：将本地消息定义的数据源移出 MCAP 插件 (`#1265 <https://github.com/ros2/rosbag2/issues/1265>`__)
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
-* CLI: Get storage-specific values from plugin (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
+* 让命令行工具从插件读取特定于存储后端的值 (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
 * rosbag2_cpp：在测试中覆盖多种存储插件 (`#1196 <https://github.com/ros2/rosbag2/issues/1196>`__)
 * 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
@@ -2773,13 +2773,13 @@ Iron Irwini 完整变更日志
 * rosbag2_cpp：将本地消息定义的数据源移出 MCAP 插件 (`#1265 <https://github.com/ros2/rosbag2/issues/1265>`__)
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
-* CLI: Get storage-specific values from plugin (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
+* 让命令行工具从插件读取特定于存储后端的值 (`#1209 <https://github.com/ros2/rosbag2/issues/1209>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
 * Remove sqlite3-specific info from main README, make it more storage agnostic and point to plugin-specific README (`#1193 <https://github.com/ros2/rosbag2/issues/1193>`__)
 * 让 set_read_order 返回表示成功的结果 (`#1177 <https://github.com/ros2/rosbag2/issues/1177>`__)
 * 为存储插件接口添加 ``update_metadata(BagMetadata)`` API (`#1149 <https://github.com/ros2/rosbag2/issues/1149>`__)
 * Store db schema version and ROS_DISTRO name in db3 files (`#1156 <https://github.com/ros2/rosbag2/issues/1156>`__)
-* ros2bag: move storage preset validation to sqlite3 plugin (`#1135 <https://github.com/ros2/rosbag2/issues/1135>`__)
+* ros2bag：将存储预设的校验移到 sqlite3 插件 (`#1135 <https://github.com/ros2/rosbag2/issues/1135>`__)
 * 将 sqlite3 存储实现移入 rosbag2_storage_sqlite3 包 (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
 * 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
 * 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
@@ -2795,8 +2795,8 @@ Iron Irwini 完整变更日志
 * 将 rosbag2 更新到 C++17 (`#1238 <https://github.com/ros2/rosbag2/issues/1238>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#1202 <https://github.com/ros2/rosbag2/issues/1202>`__)
 * 将 Michael Orlov 加入 rosbag2 各包的维护者名单 (`#1215 <https://github.com/ros2/rosbag2/issues/1215>`__)
-* rosbag2_py: parametrize tests across storage plugins (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
-* Fix for ros2 bag play exit with non-zero code on SIGINT (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
+* rosbag2_py：使用参数化测试覆盖多个存储插件 (`#1203 <https://github.com/ros2/rosbag2/issues/1203>`__)
+* 修复 ros2 bag play 收到 SIGINT 后以非零状态码退出的问题 (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
 * Split up the include of rclcpp.hpp (`#1027 <https://github.com/ros2/rosbag2/issues/1027>`__)
 * 贡献者： Chris Lalancette, Daisuke Nishimatsu, Michael Orlov, james-rms, mergify[bot]
 
@@ -2823,7 +2823,7 @@ Iron Irwini 完整变更日志
 * Parametrize all rosbag2_tests for both supported storage plugins (`#1221 <https://github.com/ros2/rosbag2/issues/1221>`__)
 * Make rosbag2_tests agnostic to storage implementation (`#1192 <https://github.com/ros2/rosbag2/issues/1192>`__)
 * Get rid from attempt to open DB file in ``wait_for_db()`` test fixture (`#1141 <https://github.com/ros2/rosbag2/issues/1141>`__)
-* Fix for ros2 bag play exit with non-zero code on SIGINT (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
+* 修复 ros2 bag play 收到 SIGINT 后以非零状态码退出的问题 (`#1126 <https://github.com/ros2/rosbag2/issues/1126>`__)
 * 将 sqlite3 存储实现移入 rosbag2_storage_sqlite3 包 (`#1113 <https://github.com/ros2/rosbag2/issues/1113>`__)
 * 读取器和 info 命令支持直接接收单个 bag 存储文件，并自动识别其存储 ID (`#1072 <https://github.com/ros2/rosbag2/issues/1072>`__)
 * 允许在 metadata.yaml 的 custom 字段中记录任意键值对 (`#1038 <https://github.com/ros2/rosbag2/issues/1038>`__)
@@ -2862,13 +2862,13 @@ Iron Irwini 完整变更日志
 * Fix hangout in rosbag2 player and recorder when pressing ``CTRL+C`` (`#1081 <https://github.com/ros2/rosbag2/issues/1081>`__)
 * 支持使用正则表达式排除话题 (`#1046 <https://github.com/ros2/rosbag2/issues/1046>`__)
 * 使用同一个变量计算过滤用的正则表达式 (`#1053 <https://github.com/ros2/rosbag2/issues/1053>`__)
-* Add additional mode of publishing sim time updates triggered by replayed messages (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
+* 支持由回放消息触发仿真时钟更新 (`#1050 <https://github.com/ros2/rosbag2/issues/1050>`__)
 * 通过常量消息写入优化性能，为无复制发布和订阅做准备 (`#1010 <https://github.com/ros2/rosbag2/issues/1010>`__)
 * 将 Player 中的 --topics-regex 更名为 --regex，短选项为 -e，与 Recorder 保持一致 (`#1045 <https://github.com/ros2/rosbag2/issues/1045>`__)
 * Refactor play until and duration tests (`#1024 <https://github.com/ros2/rosbag2/issues/1024>`__)
 * 回放时支持使用正则表达式筛选话题 (`#1034 <https://github.com/ros2/rosbag2/issues/1034>`__)
 * Adds stop operation for rosbag2::Player (`#1007 <https://github.com/ros2/rosbag2/issues/1007>`__)
-* Fix incorrect boundary check for ``playback_duration`` and ``play_until_timestamp`` (`#1032 <https://github.com/ros2/rosbag2/issues/1032>`__)
+* 修正 ``playback_duration`` 和 ``play_until_timestamp`` 的边界检查 (`#1032 <https://github.com/ros2/rosbag2/issues/1032>`__)
 * Split up the include of rclcpp.hpp (`#1027 <https://github.com/ros2/rosbag2/issues/1027>`__)
 * Notification of significant events during bag recording and playback (`#908 <https://github.com/ros2/rosbag2/issues/908>`__)
 * 支持回放到指定时间戳 (`#1005 <https://github.com/ros2/rosbag2/issues/1005>`__)
@@ -2880,7 +2880,7 @@ Iron Irwini 完整变更日志
 * Add debug instrumentation for ``test_play_services`` (`#1013 <https://github.com/ros2/rosbag2/issues/1013>`__)
 * Fix for rosbag2::Player freeze when pressing ctrl+c in pause mode (`#1002 <https://github.com/ros2/rosbag2/issues/1002>`__)
 * Add the /bigobj flag to Windows Debug builds. (`#1009 <https://github.com/ros2/rosbag2/issues/1009>`__)
-* Make unpublished topics unrecorded by default (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
+* 默认跳过没有发布者的话题 (`#968 <https://github.com/ros2/rosbag2/issues/968>`__)
 * Make peek_next_message_from_queue return a SharedPtr. (`#993 <https://github.com/ros2/rosbag2/issues/993>`__)
 * Change the topic names in test_record.cpp (`#988 <https://github.com/ros2/rosbag2/issues/988>`__)
 * 贡献者： Agustin Alba Chicar, Bernardo Taveira, Brian, Chris Lalancette, Cristóbal Arroyo, Daisuke Nishimatsu, DensoADAS, Emerson Knapp, Esteve Fernandez, Geoffrey Biggs, Jorge Perez, Joshua Hampp, Michael Orlov, Misha Shalem, Sean Kelly, Tony Peng, james-rms, kylemarcey, mergify[bot], rshanor

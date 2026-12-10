@@ -1824,13 +1824,13 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* Support 'ros2 action echo' (`#978 <https://github.com/ros2/ros2cli/issues/978>`__)
-* Correct the license content (`#979 <https://github.com/ros2/ros2cli/issues/979>`__)
-* Maintaining consistency of automatically putting time stamps in the service and action calls similiar to publishing in rostopics. (`#961 <https://github.com/ros2/ros2cli/issues/961>`__)
-* ros2action: add SIGINT handler to manage cancel request. (`#956 <https://github.com/ros2/ros2cli/issues/956>`__)
-* node name print bug fix with ros2 action info. (`#926 <https://github.com/ros2/ros2cli/issues/926>`__)
+* 支持 ros2 action echo (`#978 <https://github.com/ros2/ros2cli/issues/978>`__)
+* 修正许可证内容 (`#979 <https://github.com/ros2/ros2cli/issues/979>`__)
+* 在服务和动作调用中自动填写时间戳，与发布话题时的行为保持一致 (`#961 <https://github.com/ros2/ros2cli/issues/961>`__)
+* ros2action：添加 SIGINT 处理程序以处理取消请求 (`#956 <https://github.com/ros2/ros2cli/issues/956>`__)
+* 修复 ros2 action info 输出节点名称时的问题 (`#926 <https://github.com/ros2/ros2cli/issues/926>`__)
 * 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
-* support 'ros2 action find'. (`#917 <https://github.com/ros2/ros2cli/issues/917>`__)
+* 支持 ros2 action find (`#917 <https://github.com/ros2/ros2cli/issues/917>`__)
 * 贡献者： Barry Xu, Chris Lalancette, Michael Carroll, Sukhvansh Jain, Tomoya Fujita
 
 
@@ -1840,22 +1840,22 @@ Kilted Kaiju 完整变更日志
 
 * 支持回放动作 (`#1955 <https://github.com/ros2/rosbag2/issues/1955>`__)
 * 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
-* Fix for failing test_record_qos_profiles on Windows (`#1949 <https://github.com/ros2/rosbag2/issues/1949>`__)
-* Progress bar for ros2 bag play (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
-* Update CLI play verb metavar (`#1906 <https://github.com/ros2/rosbag2/issues/1906>`__)
-* Add test_xmllint.py to python packages. (`#1879 <https://github.com/ros2/rosbag2/issues/1879>`__)
-* Add support for replaying based on publication timestamp (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
-* Publish clock after delay is over and disable delay on next loops (`#1861 <https://github.com/ros2/rosbag2/issues/1861>`__)
+* 修复 Windows 上 test_record_qos_profiles 测试失败的问题 (`#1949 <https://github.com/ros2/rosbag2/issues/1949>`__)
+* 为 ros2 bag play 添加进度条 (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
+* 更新 play 子命令在帮助信息中显示的参数占位符 (`#1906 <https://github.com/ros2/rosbag2/issues/1906>`__)
+* 为 Python 功能包添加 test_xmllint.py (`#1879 <https://github.com/ros2/rosbag2/issues/1879>`__)
+* 支持按消息发布时的时间戳回放 (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
+* 在延迟结束后发布时钟，并跳过后续循环的启动延迟 (`#1861 <https://github.com/ros2/rosbag2/issues/1861>`__)
 * 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
-* Rename rclpy.qos.QoS*Policy to rclpy.qos.*Policy (`#1832 <https://github.com/ros2/rosbag2/issues/1832>`__)
-* Add "--sort" CLI option to the "ros2 bag info" command (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
+* 将 rclpy.qos.QoS*Policy 更名为 rclpy.qos.*Policy (`#1832 <https://github.com/ros2/rosbag2/issues/1832>`__)
+* 为 ros2 bag info 添加 --sort 排序选项 (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
 * 添加 compression-threads-priority 命令行选项 (`#1768 <https://github.com/ros2/rosbag2/issues/1768>`__)
 * 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
-* fix(start-offset): allow specifying a start offset of 0 (`#1682 <https://github.com/ros2/rosbag2/issues/1682>`__)
-* Exclude recorded /clock topic when --clock option is specified (`#1646 <https://github.com/ros2/rosbag2/issues/1646>`__)
-* Sweep cleanup in rosbag2 recorder CLI args verification code (`#1633 <https://github.com/ros2/rosbag2/issues/1633>`__)
-* Add --log-level to ros2 bag play and record (`#1625 <https://github.com/ros2/rosbag2/issues/1625>`__)
-* Add optional  '--topics' CLI argument for 'ros2 bag record' (`#1632 <https://github.com/ros2/rosbag2/issues/1632>`__)
+* 允许将起始偏移量设为 0 (`#1682 <https://github.com/ros2/rosbag2/issues/1682>`__)
+* 指定 --clock 时排除 bag 中已录制的 /clock 话题 (`#1646 <https://github.com/ros2/rosbag2/issues/1646>`__)
+* 整理 rosbag2 录制器的命令行参数校验代码 (`#1633 <https://github.com/ros2/rosbag2/issues/1633>`__)
+* 为 ros2 bag play 和 record 添加 --log-level 选项 (`#1625 <https://github.com/ros2/rosbag2/issues/1625>`__)
+* 为 ros2 bag record 添加可选的 --topics 参数 (`#1632 <https://github.com/ros2/rosbag2/issues/1632>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Christophe Bedard, Kosuke Takeuchi, Michael Orlov, Nicola Loi, Patrick Roncagliolo, Rein Appeldoorn, Roman, Sanoronas
 
 
@@ -1867,9 +1867,9 @@ Kilted Kaiju 完整变更日志
 * Rename the test\_{daemon,direct}.py tests. (`#959 <https://github.com/ros2/ros2cli/issues/959>`__)
 * replace removeprefix with string slicing. (`#953 <https://github.com/ros2/ros2cli/issues/953>`__)
 * Fix instability in the ros2 daemon. (`#947 <https://github.com/ros2/ros2cli/issues/947>`__)
-* Drop dependency on python3-pkg-resources (`#946 <https://github.com/ros2/ros2cli/issues/946>`__)
+* 移除对 python3-pkg-resources 的依赖 (`#946 <https://github.com/ros2/ros2cli/issues/946>`__)
 * 让 NodeStrategy 支持节点名称参数 (`#941 <https://github.com/ros2/ros2cli/issues/941>`__)
-* Switch to using the rclpy.init context manager. (`#920 <https://github.com/ros2/ros2cli/issues/920>`__)
+* 改用 rclpy.init 上下文管理器 (`#920 <https://github.com/ros2/ros2cli/issues/920>`__)
 * 贡献者： Chris Lalancette, Michael Carroll, Scott K Logan, Tomoya Fujita
 
 
@@ -1878,10 +1878,10 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* Skip QoS compatibility test on Zenoh (`#985 <https://github.com/ros2/ros2cli/issues/985>`__)
-* New flag and code update for its use (`#942 <https://github.com/ros2/ros2cli/issues/942>`__)
+* 在 Zenoh 上跳过 QoS 兼容性测试 (`#985 <https://github.com/ros2/ros2cli/issues/985>`__)
+* 添加新选项，并更新使用该选项的代码 (`#942 <https://github.com/ros2/ros2cli/issues/942>`__)
 * 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
-* Revamp how we get network information in ros2doctor. (`#910 <https://github.com/ros2/ros2cli/issues/910>`__)
+* 重构 ros2doctor 获取网络信息的方式 (`#910 <https://github.com/ros2/ros2cli/issues/910>`__)
 * 贡献者： Alejandro Hernández Cordero, Angel LoGa, Chris Lalancette, Michael Carroll
 
 
@@ -1916,7 +1916,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* ros2node requires fully qualified node name. (`#923 <https://github.com/ros2/ros2cli/issues/923>`__)
+* 要求 ros2node 使用完全限定的节点名称 (`#923 <https://github.com/ros2/ros2cli/issues/923>`__)
 * 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Chris Lalancette, Michael Carroll, Tomoya Fujita
 
@@ -1925,9 +1925,9 @@ Kilted Kaiju 完整变更日志
 `ros2param <https://github.com/ros2/ros2cli/tree/kilted/ros2param/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix loading parameter behavior from yaml file (`#864 <https://github.com/ros2/ros2cli/issues/864>`__)
+* 修复从 YAML 文件加载参数时的行为 (`#864 <https://github.com/ros2/ros2cli/issues/864>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* cosmetic fixes for ros2param dump command. (`#933 <https://github.com/ros2/ros2cli/issues/933>`__)
+* 整理 ros2 param dump 的输出格式 (`#933 <https://github.com/ros2/ros2cli/issues/933>`__)
 * 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Chris Lalancette, Michael Carroll, Tomoya Fujita
 
@@ -1936,13 +1936,13 @@ Kilted Kaiju 完整变更日志
 `ros2pkg <https://github.com/ros2/ros2cli/tree/kilted/ros2pkg/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Use modern C++17 syntax. (`#982 <https://github.com/ros2/ros2cli/issues/982>`__)
+* 使用 C++17 语法 (`#982 <https://github.com/ros2/ros2cli/issues/982>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#973 <https://github.com/ros2/ros2cli/issues/973>`__)
-* Try to use the git global user.name for maintainer-name (`#968 <https://github.com/ros2/ros2cli/issues/968>`__)
-* Update minimum CMake version CMakeLists.txt.em (`#969 <https://github.com/ros2/ros2cli/issues/969>`__)
-* Add ament_xmllint test by default to ament_python packages. (`#957 <https://github.com/ros2/ros2cli/issues/957>`__)
-* Drop dependency on python3-pkg-resources (`#946 <https://github.com/ros2/ros2cli/issues/946>`__)
-* Support empy4 and empy3 (`#921 <https://github.com/ros2/ros2cli/issues/921>`__)
+* 尝试使用 Git 全局配置 user.name 作为维护者名称 (`#968 <https://github.com/ros2/ros2cli/issues/968>`__)
+* 更新 CMakeLists.txt.em 中要求的最低 CMake 版本 (`#969 <https://github.com/ros2/ros2cli/issues/969>`__)
+* 默认为 ament_python 功能包添加 ament_xmllint 测试 (`#957 <https://github.com/ros2/ros2cli/issues/957>`__)
+* 移除对 python3-pkg-resources 的依赖 (`#946 <https://github.com/ros2/ros2cli/issues/946>`__)
+* 同时支持 EmPy 4 和 EmPy 3 (`#921 <https://github.com/ros2/ros2cli/issues/921>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Larry Gezelius, Scott K Logan, Sebastian Castro, Shane Loretz, Shynur
 
 
@@ -1950,7 +1950,7 @@ Kilted Kaiju 完整变更日志
 `ros2run <https://github.com/ros2/ros2cli/tree/kilted/ros2run/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add signal handler SIGIN/SIGTERM to ros2run (`#899 <https://github.com/ros2/ros2cli/issues/899>`__)
+* 为 ros2run 添加中断和终止信号处理 (`#899 <https://github.com/ros2/ros2cli/issues/899>`__)
 * 贡献者： Tomoya Fujita
 
 
@@ -1958,11 +1958,11 @@ Kilted Kaiju 完整变更日志
 `ros2service <https://github.com/ros2/ros2cli/tree/kilted/ros2service/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Use ``get_service`` in ``ros2service call`` (`#994 <https://github.com/ros2/ros2cli/issues/994>`__)
+* 在服务调用命令中使用 ``get_service`` (`#994 <https://github.com/ros2/ros2cli/issues/994>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
 * 允许通过 ``ros2 service call`` 设置 QoS 选项 (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
-* Maintaining consistency of automatically putting time stamps in the service and action calls similiar to publishing in rostopics. (`#961 <https://github.com/ros2/ros2cli/issues/961>`__)
-* Switch to using the rclpy.init context manager. (`#920 <https://github.com/ros2/ros2cli/issues/920>`__)
+* 在服务和动作调用中自动填写时间戳，与发布话题时的行为保持一致 (`#961 <https://github.com/ros2/ros2cli/issues/961>`__)
+* 改用 rclpy.init 上下文管理器 (`#920 <https://github.com/ros2/ros2cli/issues/920>`__)
 * 改用 rclpy.init 上下文管理器 (`#918 <https://github.com/ros2/ros2cli/issues/918>`__)
 * 贡献者： Chris Lalancette, Michael Carlstrom, Michael Carroll, Sukhvansh Jain, Tomoya Fujita
 
@@ -2075,7 +2075,7 @@ Kilted Kaiju 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * avoid using internal modules for examples. (`#1905 <https://github.com/ros2/rosbag2/issues/1905>`__)
-* Add test_xmllint.py to python packages. (`#1879 <https://github.com/ros2/rosbag2/issues/1879>`__)
+* 为 Python 功能包添加 test_xmllint.py (`#1879 <https://github.com/ros2/rosbag2/issues/1879>`__)
 * simple_bag_reader.py should publish the data for each timer callback. (`#1767 <https://github.com/ros2/rosbag2/issues/1767>`__)
 * Change the python examples to use the rclpy context manager. (`#1758 <https://github.com/ros2/rosbag2/issues/1758>`__)
 * Add rosbag2_examples_cpp/simple_bag_reader.cpp. (`#1683 <https://github.com/ros2/rosbag2/issues/1683>`__)
@@ -2091,12 +2091,12 @@ Kilted Kaiju 完整变更日志
 * 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
 * Add bindings to close method in PyReader and PyCompressionReader (`#1935 <https://github.com/ros2/rosbag2/issues/1935>`__)
 * Remove SHARED from pybind11_add_module (`#1929 <https://github.com/ros2/rosbag2/issues/1929>`__)
-* Progress bar for ros2 bag play (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
+* 为 ros2 bag play 添加进度条 (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
 * 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
-* Add support for replaying based on publication timestamp (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
+* 支持按消息发布时的时间戳回放 (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
 * 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)
 * Add in python3-dev build dependency. (`#1863 <https://github.com/ros2/rosbag2/issues/1863>`__)
-* Add "--sort" CLI option to the "ros2 bag info" command (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
+* 为 ros2 bag info 添加 --sort 排序选项 (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
 * 停止使用 python_cmake_module (`#1570 <https://github.com/ros2/rosbag2/issues/1570>`__)
 * Added method to introspect QoS in Python (`#1648 <https://github.com/ros2/rosbag2/issues/1648>`__)
 * Update CI scripts to use Ubuntu Noble distros and bump action scripts to latest versions (`#1709 <https://github.com/ros2/rosbag2/issues/1709>`__)
@@ -2104,7 +2104,7 @@ Kilted Kaiju 完整变更日志
 * 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
 * Bugfix for wrong timestamps in ros2 bag info (`#1745 <https://github.com/ros2/rosbag2/issues/1745>`__)
 * Add bindings for LocalMessageDefinitionSource (`#1697 <https://github.com/ros2/rosbag2/issues/1697>`__)
-* Add --log-level to ros2 bag play and record (`#1625 <https://github.com/ros2/rosbag2/issues/1625>`__)
+* 为 ros2 bag play 和 record 添加 --log-level 选项 (`#1625 <https://github.com/ros2/rosbag2/issues/1625>`__)
 * Included to_rclcpp_qos_vector to Python wrappers (`#1642 <https://github.com/ros2/rosbag2/issues/1642>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Christophe Bedard, Michael Orlov, Nicola Loi, Roman, Sanoronas, Silvio Traversaro, methylDragon, Øystein Sture
 
@@ -2172,16 +2172,16 @@ Kilted Kaiju 完整变更日志
 * 支持录制动作，并显示已录制动作的信息 (`#1939 <https://github.com/ros2/rosbag2/issues/1939>`__)
 * 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Increase timeout to 180s for test_rosbag2_record_end_to_end (`#1889 <https://github.com/ros2/rosbag2/issues/1889>`__)
-* Add "--sort" CLI option to the "ros2 bag info" command (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
+* 为 ros2 bag info 添加 --sort 排序选项 (`#1804 <https://github.com/ros2/rosbag2/issues/1804>`__)
 * Improve the reliability of rosbag2 tests (`#1796 <https://github.com/ros2/rosbag2/issues/1796>`__)
 * Small cleanups to the rosbag2 tests. (`#1792 <https://github.com/ros2/rosbag2/issues/1792>`__)
 * 为 info 子命令添加存储空间占用量计算 (`#1726 <https://github.com/ros2/rosbag2/issues/1726>`__)
 * Bugfix for wrong timestamps in ros2 bag info (`#1745 <https://github.com/ros2/rosbag2/issues/1745>`__)
 * Fix for a false negative integration test with bag split in recorder (`#1743 <https://github.com/ros2/rosbag2/issues/1743>`__)
 * Propagate "custom_data" and "ros_distro" in to the metadata.yaml file during re-indexing (`#1700 <https://github.com/ros2/rosbag2/issues/1700>`__)
-* Sweep cleanup in rosbag2 recorder CLI args verification code (`#1633 <https://github.com/ros2/rosbag2/issues/1633>`__)
+* 整理 rosbag2 录制器的命令行参数校验代码 (`#1633 <https://github.com/ros2/rosbag2/issues/1633>`__)
 * Fix for regression in ``open_succeeds_twice`` and ``minimal_writer_example`` tests (`#1667 <https://github.com/ros2/rosbag2/issues/1667>`__)
-* Add optional  '--topics' CLI argument for 'ros2 bag record' (`#1632 <https://github.com/ros2/rosbag2/issues/1632>`__)
+* 为 ros2 bag record 添加可选的 --topics 参数 (`#1632 <https://github.com/ros2/rosbag2/issues/1632>`__)
 * Bugfix for writer not being able to open again after closing (`#1599 <https://github.com/ros2/rosbag2/issues/1599>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Chris Lalancette, Cole Tucker, Michael Orlov, Nicola Loi, Sanoronas, yadunund, yschulz
 
@@ -2197,13 +2197,13 @@ Kilted Kaiju 完整变更日志
 * Fix: QoS incompatibilities are not expected with rmw_zenoh_cpp (`#1936 <https://github.com/ros2/rosbag2/issues/1936>`__)
 * Address windows warnings in the progress bar class (`#1927 <https://github.com/ros2/rosbag2/issues/1927>`__)
 * Don't delete existing subscription if failed to create a new one (`#1923 <https://github.com/ros2/rosbag2/issues/1923>`__)
-* Progress bar for ros2 bag play (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
+* 为 ros2 bag play 添加进度条 (`#1836 <https://github.com/ros2/rosbag2/issues/1836>`__)
 * 引入 Apex.AI 的第一批质量改进 (`#1903 <https://github.com/ros2/rosbag2/issues/1903>`__)
 * Use tmpfs in rosbag2 temporary_directory_fixture (`#1901 <https://github.com/ros2/rosbag2/issues/1901>`__)
 * Bugfix: Recorder discovery does not restart after being stopped (`#1894 <https://github.com/ros2/rosbag2/issues/1894>`__)
 * Bugfix. Event publisher not starting for second run after stop (`#1888 <https://github.com/ros2/rosbag2/issues/1888>`__)
-* Add support for replaying based on publication timestamp (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
-* Publish clock after delay is over and disable delay on next loops (`#1861 <https://github.com/ros2/rosbag2/issues/1861>`__)
+* 支持按消息发布时的时间戳回放 (`#1876 <https://github.com/ros2/rosbag2/issues/1876>`__)
+* 在延迟结束后发布时钟，并跳过后续循环的启动延迟 (`#1861 <https://github.com/ros2/rosbag2/issues/1861>`__)
 * Add PlayerClock::wakeup() to interrupt sleeping (`#1869 <https://github.com/ros2/rosbag2/issues/1869>`__)
 * Add debug information for flaky can_record_again_after_stop test (`#1871 <https://github.com/ros2/rosbag2/issues/1871>`__)
 * 支持同时回放多个 bag (`#1848 <https://github.com/ros2/rosbag2/issues/1848>`__)

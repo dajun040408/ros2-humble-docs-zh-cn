@@ -699,3 +699,19 @@ Humble 是本项目发行版对应的重点文档，其逐包文本已全部翻�
 - `source/Releases/Release-Kilted-Kaiju.rst`：将原约 819 字节摘要扩展为完整发行说明，补齐平台支持矩阵、中间件支持、语言与依赖版本、包管理器和构建系统、Gazebo Ionic、RMW 隔离测试、nav_msgs/Goals、Action introspection、rclcpp 通用客户端、rclpy 静态类型与泛型、EventsExecutor、rosbag2 多项功能、rosidl_rust、Windows Pixi/Conda、DDS Topic Instances，以及自 Jazzy 以来的 common_interfaces、Subordinate nodes、Connext Micro 弃用、float128 移除、Fast-DDS 命名、ament_target_dependencies 弃用、PathJoinSubstitution、rmw_zenoh Tier 1 和发行时间线。保留原有 7 个代码块、全部 14 个链接和 49 个标题分隔结构。提交：`ecf9b3ea7f9a9d51086ff26e7baea85b5a3411d9`、`fb4d33b08e3bafc41c7156c5a08d10e4ae4513ab`、`fe6037b11323d5bfcb5d185527a1fd767bdee78c`、`f721392a2d20a5e45905b4f0907c26c82667e441`。
 - 本批发行说明文件已推送到 `main`。尚未将其标记为最终部署验收通过；须以包含本批最后提交的 GitHub Actions Build/Deploy 结果为准。
 - 仍有 Galactic、Iron、Jazzy 等发行说明及各发行版完整变更日志需要逐项审校；本批完成不代表发行版文档全量汉化完成。
+
+## 发行说明和逐包变更日志复核
+
+Iron 与 Jazzy 的发行说明各保留了与 Humble 上游相同的章节分隔符数量和 7 个代码块，平台矩阵已改用列表表格。Humble 本版变更日志的 33 个分片合计有 2,180 个顶层列表项，与上游数量一致。
+
+下列五份变更日志已收录上游的逐包记录。已核对顶层列表项数量及链接顺序，并完成这些日志中 TF2 系列包和 ros2topic、ros2bag、ros2node、ros2param、ros2service、ros2action、ros2interface、ros2doctor、ros2lifecycle、ros2component、ros2run、ros2pkg 的顶层变更标题翻译。
+
+| 变更日志 | 仍为英文的顶层技术条目 |
+| --- | ---: |
+| Iron Irwini | 963 |
+| Jazzy Jalisco | 942 |
+| Kilted Kaiju | 902 |
+| Lyrical Luth | 1199 |
+| Galactic Geochelone | 1967 |
+
+计数忽略贡献者行和纯版本号，仅统计仍然没有中文且含英文单词的顶层技术条目。跨包重复出现的同一变更按各自的出现次数计算。内嵌子列表、混合语言句子和全站其他页面仍需单独审校。

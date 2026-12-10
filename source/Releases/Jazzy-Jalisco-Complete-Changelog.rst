@@ -1817,8 +1817,8 @@ Jazzy Jalisco 完整变更日志
 `ros2action <https://github.com/ros2/ros2cli/tree/jazzy/ros2action/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* call get_action_interfaces() properly. (`#898 <https://github.com/ros2/ros2cli/issues/898>`__) (`#900 <https://github.com/ros2/ros2cli/issues/900>`__) (cherry picked from commit 305ef763b83e42ebddc4802ac788869d178b6e93) Co-authored-by: Tomoya Fujita <Tomoya.Fujita@sony.com>
-* support ``ros2 action type <action name>``. (`#894 <https://github.com/ros2/ros2cli/issues/894>`__) * support ``ros2 action type <action name>``. * add review comments. ---------
+* 修正 get_action_interfaces() 的调用方式 (`#898 <https://github.com/ros2/ros2cli/issues/898>`__) (`#900 <https://github.com/ros2/ros2cli/issues/900>`__) (cherry picked from commit 305ef763b83e42ebddc4802ac788869d178b6e93) Co-authored-by: Tomoya Fujita <Tomoya.Fujita@sony.com>
+* 支持 ``ros2 action type <action name>`` 命令 (`#894 <https://github.com/ros2/ros2cli/issues/894>`__) * support ``ros2 action type <action name>``. * add review comments. ---------
 * 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
 * 贡献者： Tomoya Fujita, mergify[bot], ymd-stella
 
@@ -1827,19 +1827,19 @@ Jazzy Jalisco 完整变更日志
 `ros2bag <https://github.com/ros2/rosbag2/tree/jazzy/ros2bag/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add option to disable recorder keyboard controls (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
+* 允许禁用录制器的键盘控制 (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 为录制添加 exclude-topic-types 选项 (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
-* Overhaul in the rosbag2_transport::TopicFilter class and relevant tests (`#1585 <https://github.com/ros2/rosbag2/issues/1585>`__)
+* 重构 rosbag2_transport::TopicFilter 类及相关测试 (`#1585 <https://github.com/ros2/rosbag2/issues/1585>`__)
 * 按类型筛选话题 (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
 * 支持录制服务并显示已录制服务的信息 (`#1480 <https://github.com/ros2/rosbag2/issues/1480>`__)
-* Add python3-yaml as a dependency (`#1490 <https://github.com/ros2/rosbag2/issues/1490>`__)
-* Fix the description of paramter '--topics' for play (`#1426 <https://github.com/ros2/rosbag2/issues/1426>`__)
-* When using sim time, wait for /clock before beginning recording (`#1378 <https://github.com/ros2/rosbag2/issues/1378>`__)
-* Revert "Don't record sim-time messages before first /clock (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)" (`#1377 <https://github.com/ros2/rosbag2/issues/1377>`__)
-* Don't record sim-time messages before first /clock (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)
-* Fix wrong descritpion for '--ignore-leaf-topics' (`#1344 <https://github.com/ros2/rosbag2/issues/1344>`__)
-* Cleanup the help text for ros2 bag record. (`#1329 <https://github.com/ros2/rosbag2/issues/1329>`__)
+* 添加 python3-yaml 依赖 (`#1490 <https://github.com/ros2/rosbag2/issues/1490>`__)
+* 修正 play 子命令中 --topics 参数的说明 (`#1426 <https://github.com/ros2/rosbag2/issues/1426>`__)
+* 使用仿真时间时，等待收到 /clock 后再开始录制 (`#1378 <https://github.com/ros2/rosbag2/issues/1378>`__)
+* 撤销“在第一条 /clock 消息到达前跳过仿真时间消息”的修改 (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)" (`#1377 <https://github.com/ros2/rosbag2/issues/1377>`__)
+* 第一条 /clock 消息到达前不录制使用仿真时间的消息 (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)
+* 修正 --ignore-leaf-topics 选项的说明 (`#1344 <https://github.com/ros2/rosbag2/issues/1344>`__)
+* 整理 ros2 bag record 的帮助文本 (`#1329 <https://github.com/ros2/rosbag2/issues/1329>`__)
 * 贡献者： Alejandro Hernández Cordero, Barry Xu, Bernd Pfrommer, Chris Lalancette, Emerson Knapp, Michael Orlov, Michal Sojka
 
 
@@ -1851,10 +1851,10 @@ Jazzy Jalisco 完整变更日志
 * Fix the SIGTERM handling in the ros2 daemon. (`#887 <https://github.com/ros2/ros2cli/issues/887>`__)
 * Replace unmaintained ``netifaces`` library to avoid local wheel builds (`#875 <https://github.com/ros2/ros2cli/issues/875>`__)
 * make handles not inheritable to prevent from blocking durning tab-completion (`#852 <https://github.com/ros2/ros2cli/issues/852>`__)
-* Add ros2 service info (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
+* 添加 ros2 service info 命令 (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
 * catch ExternalShutdownException ros2cli main. (`#854 <https://github.com/ros2/ros2cli/issues/854>`__)
 * 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
-* Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
+* 修复同时存在 get_type_description 服务和参数时的测试 (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
 * 为 rclpy.type_hash.TypeHash 添加编组转换函数（REP-2011） (`#816 <https://github.com/ros2/ros2cli/issues/816>`__)
 * 支持使用 ros2 service echo 查看服务内省事件 (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Chen Lihui, Chris Lalancette, Emerson Knapp, Hans-Joachim Krauch, Laurenz, Lee, Minju, Tomoya Fujita, akssri-sony, ymd-stella
@@ -1872,7 +1872,7 @@ Jazzy Jalisco 完整变更日志
 `ros2component <https://github.com/ros2/ros2cli/tree/jazzy/ros2component/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Warning: get_parameter_value() is deprecated. (`#866 <https://github.com/ros2/ros2cli/issues/866>`__)
+* 为已弃用的 get_parameter_value() 添加警告 (`#866 <https://github.com/ros2/ros2cli/issues/866>`__)
 * 贡献者： Tomoya Fujita
 
 
@@ -1880,9 +1880,9 @@ Jazzy Jalisco 完整变更日志
 `ros2doctor <https://github.com/ros2/ros2cli/tree/jazzy/ros2doctor/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove references to https://index.ros.org (`#897 <https://github.com/ros2/ros2cli/issues/897>`__)
-* (ros2doctor) fix PackageCheck (`#860 <https://github.com/ros2/ros2cli/issues/860>`__) * (ros2doctor)(package) improve result string generation
-* Shutdown ros2doctor hello when ctrl-c is received (`#826 <https://github.com/ros2/ros2cli/issues/826>`__)
+* 移除对 https://index.ros.org 的引用 (`#897 <https://github.com/ros2/ros2cli/issues/897>`__)
+* 修复 ros2doctor 中的 PackageCheck (`#860 <https://github.com/ros2/ros2cli/issues/860>`__) * (ros2doctor)(package) improve result string generation
+* 收到 Ctrl+C 时关闭 ros2doctor hello (`#826 <https://github.com/ros2/ros2cli/issues/826>`__)
 * 贡献者： Chris Lalancette, Matthijs van der Burgh, Michael Carroll
 
 
@@ -1890,7 +1890,7 @@ Jazzy Jalisco 完整变更日志
 `ros2interface <https://github.com/ros2/ros2cli/tree/jazzy/ros2interface/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add interface type filters to ros2 interface package (`#765 <https://github.com/ros2/ros2cli/issues/765>`__)
+* 为 ros2 interface package 添加接口类型过滤选项 (`#765 <https://github.com/ros2/ros2cli/issues/765>`__)
 * 贡献者： David V. Lu!!
 
 
@@ -1898,10 +1898,10 @@ Jazzy Jalisco 完整变更日志
 `ros2param <https://github.com/ros2/ros2cli/tree/jazzy/ros2param/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* ros2 param dump should handle empty list as exception. (`#881 <https://github.com/ros2/ros2cli/issues/881>`__)
-* Warning: get_parameter_value() is deprecated. (`#866 <https://github.com/ros2/ros2cli/issues/866>`__)
-* Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
-* Update ros2 param dump dosctring. (`#837 <https://github.com/ros2/ros2cli/issues/837>`__)
+* 让 ros2 param dump 处理空列表异常 (`#881 <https://github.com/ros2/ros2cli/issues/881>`__)
+* 为已弃用的 get_parameter_value() 添加警告 (`#866 <https://github.com/ros2/ros2cli/issues/866>`__)
+* 修复同时存在 get_type_description 服务和参数时的测试 (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
+* 更新 ros2 param dump 的文档字符串 (`#837 <https://github.com/ros2/ros2cli/issues/837>`__)
 * 贡献者： Emerson Knapp, Murilo M Marinho, Tomoya Fujita
 
 
@@ -1909,8 +1909,8 @@ Jazzy Jalisco 完整变更日志
 `ros2pkg <https://github.com/ros2/ros2cli/tree/jazzy/ros2pkg/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Update the package template for our new include directories. (`#847 <https://github.com/ros2/ros2cli/issues/847>`__)
-* Fix typo in ros2pkg warning message. (`#827 <https://github.com/ros2/ros2cli/issues/827>`__)
+* 更新功能包模板以适配新的头文件目录 (`#847 <https://github.com/ros2/ros2cli/issues/847>`__)
+* 修正 ros2pkg 警告信息中的拼写错误 (`#827 <https://github.com/ros2/ros2cli/issues/827>`__)
 * 贡献者： Chris Lalancette, Tomoya Fujita
 
 
@@ -1918,9 +1918,9 @@ Jazzy Jalisco 完整变更日志
 `ros2service <https://github.com/ros2/ros2cli/tree/jazzy/ros2service/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add ros2 service info (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
+* 添加 ros2 service info 命令 (`#771 <https://github.com/ros2/ros2cli/issues/771>`__)
 * 从标准输入读取消息、服务请求或动作目标 (`#844 <https://github.com/ros2/ros2cli/issues/844>`__)
-* Fix tests with get_type_description service and param present (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
+* 修复同时存在 get_type_description 服务和参数时的测试 (`#838 <https://github.com/ros2/ros2cli/issues/838>`__)
 * 支持使用 ros2 service echo 查看服务内省事件 (`#745 <https://github.com/ros2/ros2cli/issues/745>`__)
 * 贡献者： Brian, Emerson Knapp, Lee, Minju, ymd-stella
 
@@ -2040,7 +2040,7 @@ Jazzy Jalisco 完整变更日志
 `rosbag2_py <https://github.com/ros2/rosbag2/tree/jazzy/rosbag2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add option to disable recorder keyboard controls (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
+* 允许禁用录制器的键盘控制 (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
 * Switch rclpy to be an exec_depend here. (`#1606 <https://github.com/ros2/rosbag2/issues/1606>`__)
@@ -2169,7 +2169,7 @@ Jazzy Jalisco 完整变更日志
 
 * Removed warnings - unqualified-std-cast-call (`#1618 <https://github.com/ros2/rosbag2/issues/1618>`__) (`#1622 <https://github.com/ros2/rosbag2/issues/1622>`__)
 * Add node name to the Read(Write)SplitEvent message (`#1609 <https://github.com/ros2/rosbag2/issues/1609>`__)
-* Add option to disable recorder keyboard controls (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
+* 允许禁用录制器的键盘控制 (`#1607 <https://github.com/ros2/rosbag2/issues/1607>`__)
 * 服务支持（2/2）：使用 rosbag2 回放服务 (`#1481 <https://github.com/ros2/rosbag2/issues/1481>`__)
 * 录制时使用 message_info 中由中间件提供的发送和接收时间戳 (`#1531 <https://github.com/ros2/rosbag2/issues/1531>`__)
 * 将 yaml-cpp 更新到 0.8.0 (`#1605 <https://github.com/ros2/rosbag2/issues/1605>`__)
@@ -2177,7 +2177,7 @@ Jazzy Jalisco 完整变更日志
 * 为录制添加 exclude-topic-types 选项 (`#1582 <https://github.com/ros2/rosbag2/issues/1582>`__)
 * 使用 std::filesystem 替换 rcpputils::fs (`#1576 <https://github.com/ros2/rosbag2/issues/1576>`__)
 * Add transactional state mutex for RecorderImpl class. (`#1547 <https://github.com/ros2/rosbag2/issues/1547>`__)
-* Overhaul in the rosbag2_transport::TopicFilter class and relevant tests (`#1585 <https://github.com/ros2/rosbag2/issues/1585>`__)
+* 重构 rosbag2_transport::TopicFilter 类及相关测试 (`#1585 <https://github.com/ros2/rosbag2/issues/1585>`__)
 * 按类型筛选话题 (`#1577 <https://github.com/ros2/rosbag2/issues/1577>`__)
 * fix: use size_t instead of uint64_t in play_options YAML converter (`#1575 <https://github.com/ros2/rosbag2/issues/1575>`__)
 * 适配较新版本的 uncrustify (`#1578 <https://github.com/ros2/rosbag2/issues/1578>`__)
@@ -2200,10 +2200,10 @@ Jazzy Jalisco 完整变更日志
 * Fix uninitialized value pointed out by clang static analysis. (`#1440 <https://github.com/ros2/rosbag2/issues/1440>`__)
 * Fix the build with rmw_fastrtps_dynamic. (`#1416 <https://github.com/ros2/rosbag2/issues/1416>`__)
 * Fix for rosbag2_transport::Recorder failures due to the unhandled exceptions (`#1382 <https://github.com/ros2/rosbag2/issues/1382>`__)
-* When using sim time, wait for /clock before beginning recording (`#1378 <https://github.com/ros2/rosbag2/issues/1378>`__)
+* 使用仿真时间时，等待收到 /clock 后再开始录制 (`#1378 <https://github.com/ros2/rosbag2/issues/1378>`__)
 * Fix for possible freeze in Recorder::stop() (`#1381 <https://github.com/ros2/rosbag2/issues/1381>`__)
-* Revert "Don't record sim-time messages before first /clock (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)" (`#1377 <https://github.com/ros2/rosbag2/issues/1377>`__)
-* Don't record sim-time messages before first /clock (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)
+* 撤销“在第一条 /clock 消息到达前跳过仿真时间消息”的修改 (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)" (`#1377 <https://github.com/ros2/rosbag2/issues/1377>`__)
+* 第一条 /clock 消息到达前不录制使用仿真时间的消息 (`#1354 <https://github.com/ros2/rosbag2/issues/1354>`__)
 * Fix a clang warning about uninitialized variable. (`#1370 <https://github.com/ros2/rosbag2/issues/1370>`__)
 * [bugfix] for parameters not passing to recorder's node from child component (`#1360 <https://github.com/ros2/rosbag2/issues/1360>`__)
 * Change subscriptions from GenericSubscripton to SubscriptionBase (`#1337 <https://github.com/ros2/rosbag2/issues/1337>`__)

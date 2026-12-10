@@ -2347,24 +2347,24 @@ Lyrical Luth 完整变更日志
 `ros2action <https://github.com/ros2/ros2cli/tree/lyrical/ros2action/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix ``flake8`` (`#1215 <https://github.com/ros2/ros2cli/issues/1215>`__)
+* 修复 ``flake8`` 检查问题 (`#1215 <https://github.com/ros2/ros2cli/issues/1215>`__)
 * 为 ``ros2 service call``、``ros2 action send_goal``、``ros2 component``、``ros2 lifecycle`` 和 ``ros2 param`` 添加超时参数 (`#1185 <https://github.com/ros2/ros2cli/issues/1185>`__)
-* add osrf_pycommon depend for test_exec. (`#1120 <https://github.com/ros2/ros2cli/issues/1120>`__)
+* 为 test_exec 添加 osrf_pycommon 依赖 (`#1120 <https://github.com/ros2/ros2cli/issues/1120>`__)
 * 清理隔离运行的 ros2daemon (`#1098 <https://github.com/ros2/ros2cli/issues/1098>`__)
 * 在 launch 测试结束后恢复环境变量 (`#1086 <https://github.com/ros2/ros2cli/issues/1086>`__)
 * 使用 rmw_test_fixture 隔离 ros2cli 测试 (`#1062 <https://github.com/ros2/ros2cli/issues/1062>`__)
 * 修复 setuptools 弃用警告 (`#1066 <https://github.com/ros2/ros2cli/issues/1066>`__)
-* fix ros2action send_goal signal handling. (`#1072 <https://github.com/ros2/ros2cli/issues/1072>`__)
-* Fujitatomoya/ros2 action send goal timeout (`#1067 <https://github.com/ros2/ros2cli/issues/1067>`__)
+* 修复 ros2 action send_goal 的信号处理 (`#1072 <https://github.com/ros2/ros2cli/issues/1072>`__)
+* 为 ros2 action send_goal 添加超时处理 (`#1067 <https://github.com/ros2/ros2cli/issues/1067>`__)
 * 确保安装 py.typed 文件 (`#1058 <https://github.com/ros2/ros2cli/issues/1058>`__)
 * 将匹配条件从完全匹配放宽为部分匹配 (`#1055 <https://github.com/ros2/ros2cli/issues/1055>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
 * 将 QoS 方法从 ros2topic.api 移到 ros2cli.qos (`#1053 <https://github.com/ros2/ros2cli/issues/1053>`__)
-* remove unnecessary '/' from ros2 action info. (`#1049 <https://github.com/ros2/ros2cli/issues/1049>`__)
-* add QoS option to ros2service/ros2action echo commands. (`#1036 <https://github.com/ros2/ros2cli/issues/1036>`__)
+* 移除 ros2 action info 输出中多余的斜杠 (`#1049 <https://github.com/ros2/ros2cli/issues/1049>`__)
+* 为服务和动作的 echo 命令添加 QoS 选项 (`#1036 <https://github.com/ros2/ros2cli/issues/1036>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* Support 'ros2 action echo' (`#978 <https://github.com/ros2/ros2cli/issues/978>`__)
-* Correct the license content (`#979 <https://github.com/ros2/ros2cli/issues/979>`__)
+* 支持 ros2 action echo (`#978 <https://github.com/ros2/ros2cli/issues/978>`__)
+* 修正许可证内容 (`#979 <https://github.com/ros2/ros2cli/issues/979>`__)
 * 贡献者： Barry Xu, Christophe Bedard, Michael Carlstrom, Michael Carroll, Scott K Logan, Tomoya Fujita, mosfet80
 
 
@@ -2372,20 +2372,20 @@ Lyrical Luth 完整变更日志
 `ros2bag <https://github.com/ros2/rosbag2/tree/lyrical/ros2bag/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add ``--repeat-all-transient-local`` flag for automatic transient-local topic detection (`#2391 <https://github.com/ros2/rosbag2/issues/2391>`__)
-* Repeat transient-local topics: Recorder, CLI, and Python bindings (`#2387 <https://github.com/ros2/rosbag2/issues/2387>`__)
-* Suppress multi-threaded process warning from rosbag2 flake8 (`#2329 <https://github.com/ros2/rosbag2/issues/2329>`__)
-* Remove deprecated arguments and options from ``ros2bag`` (`#2328 <https://github.com/ros2/rosbag2/issues/2328>`__)
+* 添加 ``--repeat-all-transient-local`` 选项以自动检测使用本地瞬态持久性策略的话题 (`#2391 <https://github.com/ros2/rosbag2/issues/2391>`__)
+* 支持重复发布本地瞬态话题，并更新录制器、命令行和 Python 绑定 (`#2387 <https://github.com/ros2/rosbag2/issues/2387>`__)
+* 抑制 rosbag2 的 flake8 检查中与多线程进程有关的警告 (`#2329 <https://github.com/ros2/rosbag2/issues/2329>`__)
+* 从 ``ros2bag`` 移除已弃用的参数和选项 (`#2328 <https://github.com/ros2/rosbag2/issues/2328>`__)
 * 支持按分片文件数量循环录制（``--max-bag-files``） (`#2218 <https://github.com/ros2/rosbag2/issues/2218>`__)
 * 提高 ``ros2 bag convert`` 截取片段的性能，并添加 ``--input-options`` 选项 (`#2325 <https://github.com/ros2/rosbag2/issues/2325>`__)
 * 为录制器添加静态话题支持 (`#2319 <https://github.com/ros2/rosbag2/issues/2319>`__)
 * 添加 ``--max-cache-duration`` 选项，按时长限制快照缓存 (`#2289 <https://github.com/ros2/rosbag2/issues/2289>`__)
-* Add ``rosbag2_storage_default_plugins`` to ``exec_depend`` of ``ros2bag`` (`#2227 <https://github.com/ros2/rosbag2/issues/2227>`__)
+* 将 ``rosbag2_storage_default_plugins`` 加入 ``ros2bag`` 的 ``exec_depend`` (`#2227 <https://github.com/ros2/rosbag2/issues/2227>`__)
 * 在 ``RecordOptions`` 中添加 ``input_serialization_format`` 和 ``output_serialization_format``，并弃用 ``rmw_serialization_format`` (`#2215 <https://github.com/ros2/rosbag2/issues/2215>`__)
 * 将消息丢失统计发布到 events/messages_lost 话题 (`#2150 <https://github.com/ros2/rosbag2/issues/2150>`__)
-* Expose more of the player and recorder API to Python, and improve signal handling (`#2062 <https://github.com/ros2/rosbag2/issues/2062>`__)
+* 向 Python 公开更多播放器和录制器 API，并改进信号处理 (`#2062 <https://github.com/ros2/rosbag2/issues/2062>`__)
 * 修复 setuptools 弃用警告 (`#2087 <https://github.com/ros2/rosbag2/issues/2087>`__)
-* Refactor Python player and recorder APIs into classes (`#2047 <https://github.com/ros2/rosbag2/issues/2047>`__)
+* 将 Python 播放器和录制器 API 重构为类 (`#2047 <https://github.com/ros2/rosbag2/issues/2047>`__)
 * 引入 Apex.AI 的第二批质量改进 (`#1924 <https://github.com/ros2/rosbag2/issues/1924>`__)
 * 贡献者： Christophe Bedard, Luke Sy, Michael Orlov, Tomoya Fujita, Tony Najjar, mosfet80
 
@@ -2396,21 +2396,21 @@ Lyrical Luth 完整变更日志
 
 * Add RMW isolation fixture to enable discovery for ``rmw_zenoh_cpp`` tests (`#1216 <https://github.com/ros2/ros2cli/issues/1216>`__)
 * Add support for fish (`#1211 <https://github.com/ros2/ros2cli/issues/1211>`__)
-* Fix ``flake8`` (`#1215 <https://github.com/ros2/ros2cli/issues/1215>`__)
+* 修复 ``flake8`` 检查问题 (`#1215 <https://github.com/ros2/ros2cli/issues/1215>`__)
 * 修复与后续 flake8 版本有关的回归问题 (`#1196 <https://github.com/ros2/ros2cli//issues/1196>`__)
 * fix deprecated warning for action graph APIs. (`#1188 <https://github.com/ros2/ros2cli//issues/1188>`__)
 * Enable always complete (`#1190 <https://github.com/ros2/ros2cli//issues/1190>`__)
 * 为 ros2cli 命令添加基于 fzf 的交互式选择 (`#1151 <https://github.com/ros2/ros2cli//issues/1151>`__)
 * check for invalid ROS discovery configuration and print warning if ne… (`#1178 <https://github.com/ros2/ros2cli//issues/1178>`__)
 * skip history and depth check for rmw_connextdds. (`#1064 <https://github.com/ros2/ros2cli/issues/1064>`__)
-* Remove importlib packages (`#1117 <https://github.com/ros2/ros2cli/issues/1117>`__)
-* add verbose in service-info verb (`#916 <https://github.com/ros2/ros2cli//issues/916>`__)
+* 移除 importlib 相关软件包 (`#1117 <https://github.com/ros2/ros2cli/issues/1117>`__)
+* 为 service info 添加详细输出模式 (`#916 <https://github.com/ros2/ros2cli//issues/916>`__)
 * Fix handling of empty ROS_DOMAIN_ID in ros2cli (`#1112 <https://github.com/ros2/ros2cli//issues/1112>`__)
 * fix: Also catch a TimeoutError (`#1092 <https://github.com/ros2/ros2cli/issues/1092>`__)
-* [ros2doctor] Add Action Report (`#1076 <https://github.com/ros2/ros2cli/issues/1076>`__)
+* 在 ros2doctor 中添加动作报告 (`#1076 <https://github.com/ros2/ros2cli/issues/1076>`__)
 * 使用 rmw_test_fixture 隔离 ros2cli 测试 (`#1062 <https://github.com/ros2/ros2cli/issues/1062>`__)
 * 修复 setuptools 弃用警告 (`#1066 <https://github.com/ros2/ros2cli/issues/1066>`__)
-* Add Service report similar to topic report (`#1059 <https://github.com/ros2/ros2cli/issues/1059>`__)
+* 参照话题报告添加服务报告 (`#1059 <https://github.com/ros2/ros2cli/issues/1059>`__)
 * 确保安装 py.typed 文件 (`#1058 <https://github.com/ros2/ros2cli/issues/1058>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
 * 将 QoS 方法从 ros2topic.api 移到 ros2cli.qos (`#1053 <https://github.com/ros2/ros2cli/issues/1053>`__)
@@ -2441,7 +2441,7 @@ Lyrical Luth 完整变更日志
 `ros2component <https://github.com/ros2/ros2cli/tree/lyrical/ros2component/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix ``flake8`` (`#1215 <https://github.com/ros2/ros2cli/issues/1215>`__)
+* 修复 ``flake8`` 检查问题 (`#1215 <https://github.com/ros2/ros2cli/issues/1215>`__)
 * 为 ``ros2 service call``、``ros2 action send_goal``、``ros2 component``、``ros2 lifecycle`` 和 ``ros2 param`` 添加超时参数 (`#1185 <https://github.com/ros2/ros2cli/issues/1185>`__)
 * 修复与后续 flake8 版本有关的回归问题 (`#1196 <https://github.com/ros2/ros2cli//issues/1196>`__)
 * 修复 setuptools 弃用警告 (`#1066 <https://github.com/ros2/ros2cli/issues/1066>`__)
@@ -2455,22 +2455,22 @@ Lyrical Luth 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 修复与后续 flake8 版本有关的回归问题 (`#1196 <https://github.com/ros2/ros2cli//issues/1196>`__)
-* Remove importlib packages (`#1117 <https://github.com/ros2/ros2cli/issues/1117>`__)
-* Harden ros2doctor system calls. (`#1118 <https://github.com/ros2/ros2cli/issues/1118>`__)
-* Add error handling when parsing package locally (`#1108 <https://github.com/ros2/ros2cli//issues/1108>`__)
+* 移除 importlib 相关软件包 (`#1117 <https://github.com/ros2/ros2cli/issues/1117>`__)
+* 增强 ros2doctor 调用系统命令时的健壮性 (`#1118 <https://github.com/ros2/ros2cli/issues/1118>`__)
+* 为本地解析功能包添加错误处理 (`#1108 <https://github.com/ros2/ros2cli//issues/1108>`__)
 * 清理隔离运行的 ros2daemon (`#1098 <https://github.com/ros2/ros2cli/issues/1098>`__)
-* [ros2doctor] Environment Report (`#1045 <https://github.com/ros2/ros2cli/issues/1045>`__)
+* 在 ros2doctor 中添加环境报告 (`#1045 <https://github.com/ros2/ros2cli/issues/1045>`__)
 * 在 launch 测试结束后恢复环境变量 (`#1086 <https://github.com/ros2/ros2cli/issues/1086>`__)
-* add warning notice for ros2 doctor --report. (`#1079 <https://github.com/ros2/ros2cli/issues/1079>`__)
-* [ros2doctor] Add Action Report (`#1076 <https://github.com/ros2/ros2cli/issues/1076>`__)
+* 为 ros2 doctor --report 添加警告提示 (`#1079 <https://github.com/ros2/ros2cli/issues/1079>`__)
+* 在 ros2doctor 中添加动作报告 (`#1076 <https://github.com/ros2/ros2cli/issues/1076>`__)
 * 使用 rmw_test_fixture 隔离 ros2cli 测试 (`#1062 <https://github.com/ros2/ros2cli/issues/1062>`__)
 * 修复 setuptools 弃用警告 (`#1066 <https://github.com/ros2/ros2cli/issues/1066>`__)
-* Add Service report similar to topic report (`#1059 <https://github.com/ros2/ros2cli/issues/1059>`__)
+* 参照话题报告添加服务报告 (`#1059 <https://github.com/ros2/ros2cli/issues/1059>`__)
 * 确保安装 py.typed 文件 (`#1058 <https://github.com/ros2/ros2cli/issues/1058>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
-* Fix stringifying InterfaceFlags when the flags are empty. (`#1026 <https://github.com/ros2/ros2cli/issues/1026>`__)
+* 修复标志位为空时 InterfaceFlags 的字符串转换 (`#1026 <https://github.com/ros2/ros2cli/issues/1026>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
-* Skip QoS compatibility test on Zenoh (`#985 <https://github.com/ros2/ros2cli/issues/985>`__)
+* 在 Zenoh 上跳过 QoS 兼容性测试 (`#985 <https://github.com/ros2/ros2cli/issues/985>`__)
 * 贡献者： Alejandro Hernández Cordero, Chris Lalancette, Christophe Bedard, Michael Carlstrom, Michael Carroll, Scott K Logan, Tomoya Fujita, mini-1235, mosfet80
 
 
@@ -2500,7 +2500,7 @@ Lyrical Luth 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为 ``ros2 service call``、``ros2 action send_goal``、``ros2 component``、``ros2 lifecycle`` 和 ``ros2 param`` 添加超时参数 (`#1185 <https://github.com/ros2/ros2cli/issues/1185>`__)
-* ros2interface output the contents for each node. (`#1163 <https://github.com/ros2/ros2cli//issues/1163>`__)
+* 让 ros2interface 输出各节点的内容 (`#1163 <https://github.com/ros2/ros2cli//issues/1163>`__)
 * 清理隔离运行的 ros2daemon (`#1098 <https://github.com/ros2/ros2cli/issues/1098>`__)
 * 在 launch 测试结束后恢复环境变量 (`#1086 <https://github.com/ros2/ros2cli/issues/1086>`__)
 * 使用 rmw_test_fixture 隔离 ros2cli 测试 (`#1062 <https://github.com/ros2/ros2cli/issues/1062>`__)
@@ -2551,15 +2551,15 @@ Lyrical Luth 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为 ``ros2 service call``、``ros2 action send_goal``、``ros2 component``、``ros2 lifecycle`` 和 ``ros2 param`` 添加超时参数 (`#1185 <https://github.com/ros2/ros2cli/issues/1185>`__)
-* ros2 param set /node_name <param1 value1 param2 value2...> support. (`#1204 <https://github.com/ros2/ros2cli//issues/1204>`__)
-* ros2 param get /node_name <param1 param2 param3...> support. (`#1203 <https://github.com/ros2/ros2cli//issues/1203>`__)
-* Add per-node timeout option to ros2 param list (`#1170 <https://github.com/ros2/ros2cli//issues/1170>`__)
-* Fix Bash completion (`#1182 <https://github.com/ros2/ros2cli//issues/1182>`__)
+* 支持在同一次 ros2 param set 调用中为一个节点设置多个参数 (`#1204 <https://github.com/ros2/ros2cli//issues/1204>`__)
+* 支持在同一次 ros2 param get 调用中读取一个节点的多个参数 (`#1203 <https://github.com/ros2/ros2cli//issues/1203>`__)
+* 为 ros2 param list 添加逐节点超时选项 (`#1170 <https://github.com/ros2/ros2cli//issues/1170>`__)
+* 修复 Bash 命令行补全 (`#1182 <https://github.com/ros2/ros2cli//issues/1182>`__)
 * 为 ros2cli 命令添加基于 fzf 的交互式选择 (`#1151 <https://github.com/ros2/ros2cli//issues/1151>`__)
-* Support "ros2 param get <parameter>" across all nodes. (`#1174 <https://github.com/ros2/ros2cli//issues/1174>`__)
-* Fix ParameterNameCompleter. (`#1172 <https://github.com/ros2/ros2cli//issues/1172>`__)
-* Output node parameters upon each receipt (`#1162 <https://github.com/ros2/ros2cli//issues/1162>`__)
-* skip test_verb_load_wildcard for rmw_connextdds. (`#1150 <https://github.com/ros2/ros2cli/issues/1150>`__)
+* 支持使用 ros2 param get 跨所有节点查询指定名称的参数 (`#1174 <https://github.com/ros2/ros2cli//issues/1174>`__)
+* 修复 ParameterNameCompleter 参数名补全器 (`#1172 <https://github.com/ros2/ros2cli//issues/1172>`__)
+* 每次收到节点的参数时立即输出 (`#1162 <https://github.com/ros2/ros2cli//issues/1162>`__)
+* 在 rmw_connextdds 上跳过 test_verb_load_wildcard (`#1150 <https://github.com/ros2/ros2cli/issues/1150>`__)
 * 清理隔离运行的 ros2daemon (`#1098 <https://github.com/ros2/ros2cli/issues/1098>`__)
 * 在 launch 测试结束后恢复环境变量 (`#1086 <https://github.com/ros2/ros2cli/issues/1086>`__)
 * 使用 rmw_test_fixture 隔离 ros2cli 测试 (`#1062 <https://github.com/ros2/ros2cli/issues/1062>`__)
@@ -2567,10 +2567,10 @@ Lyrical Luth 完整变更日志
 * 确保安装 py.typed 文件 (`#1058 <https://github.com/ros2/ros2cli/issues/1058>`__)
 * 将匹配条件从完全匹配放宽为部分匹配 (`#1055 <https://github.com/ros2/ros2cli/issues/1055>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
-* fix misspelling. (`#1035 <https://github.com/ros2/ros2cli/issues/1035>`__)
-* catch ConnectionRefusedError, so that it can fall back to DirectNode. (`#1014 <https://github.com/ros2/ros2cli/issues/1014>`__)
-* fails the test properly to avoid TypeError exception. (`#1016 <https://github.com/ros2/ros2cli/issues/1016>`__)
-* Fix loading parameter behavior from yaml file (`#864 <https://github.com/ros2/ros2cli/issues/864>`__)
+* 修正拼写错误 (`#1035 <https://github.com/ros2/ros2cli/issues/1035>`__)
+* 捕获 ConnectionRefusedError，以便回退到 DirectNode (`#1014 <https://github.com/ros2/ros2cli/issues/1014>`__)
+* 修正测试失败时的处理，避免引发 TypeError (`#1016 <https://github.com/ros2/ros2cli/issues/1016>`__)
+* 修复从 YAML 文件加载参数时的行为 (`#864 <https://github.com/ros2/ros2cli/issues/864>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
 * 贡献者： Barry Xu, Christophe Bedard, Michael Carlstrom, Michael Carroll, Scott K Logan, Taiga Arai, Tomoya Fujita, Tony Najjar, mosfet80
 
@@ -2579,20 +2579,20 @@ Lyrical Luth 完整变更日志
 `ros2pkg <https://github.com/ros2/ros2cli/tree/lyrical/ros2pkg/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Remove "rclrs" duplicate dependency (`#1197 <https://github.com/ros2/ros2cli//issues/1197>`__)
+* 移除重复声明的 rclrs 依赖 (`#1197 <https://github.com/ros2/ros2cli//issues/1197>`__)
 * 修复与后续 flake8 版本有关的回归问题 (`#1196 <https://github.com/ros2/ros2cli//issues/1196>`__)
-* Add Native ROS2 Rust Package Create Capability (`#1107 <https://github.com/ros2/ros2cli/issues/1107>`__)
-* Remove importlib packages (`#1117 <https://github.com/ros2/ros2cli/issues/1117>`__)
-* add mypy (`#1109 <https://github.com/ros2/ros2cli//issues/1109>`__)
+* 支持直接创建 ROS 2 Rust 功能包 (`#1107 <https://github.com/ros2/ros2cli/issues/1107>`__)
+* 移除 importlib 相关软件包 (`#1117 <https://github.com/ros2/ros2cli/issues/1117>`__)
+* 添加 mypy 类型检查 (`#1109 <https://github.com/ros2/ros2cli//issues/1109>`__)
 * 修复 CMake 弃用警告 (`#1082 <https://github.com/ros2/ros2cli/issues/1082>`__)
 * 修复 setuptools 弃用警告 (`#1066 <https://github.com/ros2/ros2cli/issues/1066>`__)
 * 确保安装 py.typed 文件 (`#1058 <https://github.com/ros2/ros2cli/issues/1058>`__)
-* Reduce boilerplate in install(TARGETS for library (`#1056 <https://github.com/ros2/ros2cli/issues/1056>`__)
+* 简化库目标的 install(TARGETS ...) 安装配置 (`#1056 <https://github.com/ros2/ros2cli/issues/1056>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
-* Use modern C++17 syntax. (`#982 <https://github.com/ros2/ros2cli/issues/982>`__)
+* 使用 C++17 语法 (`#982 <https://github.com/ros2/ros2cli/issues/982>`__)
 * 改用 target_link_libraries 链接依赖，替换 ament_target_dependencies (`#973 <https://github.com/ros2/ros2cli/issues/973>`__)
-* Try to use the git global user.name for maintainer-name (`#968 <https://github.com/ros2/ros2cli/issues/968>`__)
-* Update minimum CMake version CMakeLists.txt.em (`#969 <https://github.com/ros2/ros2cli/issues/969>`__)
+* 尝试使用 Git 全局配置 user.name 作为维护者名称 (`#968 <https://github.com/ros2/ros2cli/issues/968>`__)
+* 更新 CMakeLists.txt.em 中要求的最低 CMake 版本 (`#969 <https://github.com/ros2/ros2cli/issues/969>`__)
 * 贡献者： Bartlomiej Styczen, Christophe Bedard, Larry Gezelius, Michael Carlstrom, Parth Patel, Sebastian Castro, Shane Loretz, Shynur, Silvio Traversaro, mosfet80
 
 
@@ -2610,12 +2610,12 @@ Lyrical Luth 完整变更日志
 `ros2run <https://github.com/ros2/ros2cli/tree/lyrical/ros2run/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Fix Bash completion (`#1182 <https://github.com/ros2/ros2cli//issues/1182>`__)
+* 修复 Bash 命令行补全 (`#1182 <https://github.com/ros2/ros2cli//issues/1182>`__)
 * 为 ros2cli 命令添加基于 fzf 的交互式选择 (`#1151 <https://github.com/ros2/ros2cli//issues/1151>`__)
 * 修复 setuptools 弃用警告 (`#1066 <https://github.com/ros2/ros2cli/issues/1066>`__)
 * 确保安装 py.typed 文件 (`#1058 <https://github.com/ros2/ros2cli/issues/1058>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
-* Add signal handler SIGIN/SIGTERM to ros2run (`#899 <https://github.com/ros2/ros2cli/issues/899>`__)
+* 为 ros2run 添加中断和终止信号处理 (`#899 <https://github.com/ros2/ros2cli/issues/899>`__)
 * 贡献者： Christophe Bedard, Michael Carlstrom, Tomoya Fujita, Tony Najjar, mosfet80
 
 
@@ -2624,9 +2624,9 @@ Lyrical Luth 完整变更日志
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * 为 ``ros2 service call``、``ros2 action send_goal``、``ros2 component``、``ros2 lifecycle`` 和 ``ros2 param`` 添加超时参数 (`#1185 <https://github.com/ros2/ros2cli/issues/1185>`__)
-* Fix Bash completion (`#1182 <https://github.com/ros2/ros2cli//issues/1182>`__)
+* 修复 Bash 命令行补全 (`#1182 <https://github.com/ros2/ros2cli//issues/1182>`__)
 * 为 ros2cli 命令添加基于 fzf 的交互式选择 (`#1151 <https://github.com/ros2/ros2cli//issues/1151>`__)
-* add verbose in service-info verb (`#916 <https://github.com/ros2/ros2cli//issues/916>`__)
+* 为 service info 添加详细输出模式 (`#916 <https://github.com/ros2/ros2cli//issues/916>`__)
 * 清理隔离运行的 ros2daemon (`#1098 <https://github.com/ros2/ros2cli/issues/1098>`__)
 * 在 launch 测试结束后恢复环境变量 (`#1086 <https://github.com/ros2/ros2cli/issues/1086>`__)
 * 使用 rmw_test_fixture 隔离 ros2cli 测试 (`#1062 <https://github.com/ros2/ros2cli/issues/1062>`__)
@@ -2635,8 +2635,8 @@ Lyrical Luth 完整变更日志
 * 将匹配条件从完全匹配放宽为部分匹配 (`#1055 <https://github.com/ros2/ros2cli/issues/1055>`__)
 * 导出类型信息 (`#1041 <https://github.com/ros2/ros2cli/issues/1041>`__)
 * 将 QoS 方法从 ros2topic.api 移到 ros2cli.qos (`#1053 <https://github.com/ros2/ros2cli/issues/1053>`__)
-* add QoS option to ros2service/ros2action echo commands. (`#1036 <https://github.com/ros2/ros2cli/issues/1036>`__)
-* Use ``get_service`` in ``ros2service call`` (`#994 <https://github.com/ros2/ros2cli/issues/994>`__)
+* 为服务和动作的 echo 命令添加 QoS 选项 (`#1036 <https://github.com/ros2/ros2cli/issues/1036>`__)
+* 在服务调用命令中使用 ``get_service`` (`#994 <https://github.com/ros2/ros2cli/issues/994>`__)
 * 允许 Zenoh 测试使用组播 (`#992 <https://github.com/ros2/ros2cli/issues/992>`__)
 * 允许通过 ``ros2 service call`` 设置 QoS 选项 (`#966 <https://github.com/ros2/ros2cli/issues/966>`__)
 * 贡献者： Christophe Bedard, Lee, Michael Carlstrom, Michael Carroll, Minju, Scott K Logan, Tomoya Fujita, Tony Najjar, mosfet80
@@ -2852,8 +2852,8 @@ Lyrical Luth 完整变更日志
 `rosbag2_py <https://github.com/ros2/rosbag2/tree/lyrical/rosbag2_py/CHANGELOG.rst>`__
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-* Add ``--repeat-all-transient-local`` flag for automatic transient-local topic detection (`#2391 <https://github.com/ros2/rosbag2/issues/2391>`__)
-* Repeat transient-local topics: Recorder, CLI, and Python bindings (`#2387 <https://github.com/ros2/rosbag2/issues/2387>`__)
+* 添加 ``--repeat-all-transient-local`` 选项以自动检测使用本地瞬态持久性策略的话题 (`#2391 <https://github.com/ros2/rosbag2/issues/2391>`__)
+* 支持重复发布本地瞬态话题，并更新录制器、命令行和 Python 绑定 (`#2387 <https://github.com/ros2/rosbag2/issues/2387>`__)
 * 支持按分片文件数量循环录制（``--max-bag-files``） (`#2218 <https://github.com/ros2/rosbag2/issues/2218>`__)
 * Move to ``build_depend`` (`#2332 <https://github.com/ros2/rosbag2/issues/2332>`__)
 * 提高 ``ros2 bag convert`` 截取片段的性能，并添加 ``--input-options`` 选项 (`#2325 <https://github.com/ros2/rosbag2/issues/2325>`__)
@@ -2866,9 +2866,9 @@ Lyrical Luth 完整变更日志
 * Ensure test topic discovery by recorder in ``rosbag2_py`` test (`#2132 <https://github.com/ros2/rosbag2/issues/2132>`__)
 * Fix CMake list append for env vars in rosbag2_py with clang (`#2116 <https://github.com/ros2/rosbag2/issues/2116>`__)
 * Add public API for player's starting time and playback duration (`#2095 <https://github.com/ros2/rosbag2/issues/2095>`__)
-* Expose more of the player and recorder API to Python, and improve signal handling (`#2062 <https://github.com/ros2/rosbag2/issues/2062>`__)
+* 向 Python 公开更多播放器和录制器 API，并改进信号处理 (`#2062 <https://github.com/ros2/rosbag2/issues/2062>`__)
 * Add ``send_timestamp`` to Python interface for reading serialized messages (`#2061 <https://github.com/ros2/rosbag2/issues/2061>`__)
-* Refactor Python player and recorder APIs into classes (`#2047 <https://github.com/ros2/rosbag2/issues/2047>`__)
+* 将 Python 播放器和录制器 API 重构为类 (`#2047 <https://github.com/ros2/rosbag2/issues/2047>`__)
 * Fix service/action message definition issue (`#2041 <https://github.com/ros2/rosbag2/issues/2041>`__)
 * 引入 Apex.AI 的第二批质量改进 (`#1924 <https://github.com/ros2/rosbag2/issues/1924>`__)
 * Bugfix: ``ros2 bag convert`` dropping messages with compression mode message (`#1975 <https://github.com/ros2/rosbag2/issues/1975>`__)
@@ -2969,7 +2969,7 @@ Lyrical Luth 完整变更日志
 * 在 ``RecordOptions`` 中添加 ``input_serialization_format`` 和 ``output_serialization_format``，并弃用 ``rmw_serialization_format`` (`#2215 <https://github.com/ros2/rosbag2/issues/2215>`__)
 * 增大缓存以减少录制器测试偶发失败 (`#2203 <https://github.com/ros2/rosbag2/issues/2203>`__)
 * Use ``rclcpp typesupport helpers`` in ``rosbag2_cpp`` (`#2017 <https://github.com/ros2/rosbag2/issues/2017>`__)
-* Expose more of the player and recorder API to Python, and improve signal handling (`#2062 <https://github.com/ros2/rosbag2/issues/2062>`__)
+* 向 Python 公开更多播放器和录制器 API，并改进信号处理 (`#2062 <https://github.com/ros2/rosbag2/issues/2062>`__)
 * 修复 CMake 弃用警告 (`#2067 <https://github.com/ros2/rosbag2/issues/2067>`__)
 * Fix deadlocks in Rosbag2 player when calling stop API (`#2057 <https://github.com/ros2/rosbag2/issues/2057>`__)
 * 为 ``BaseWriteInterface`` 添加可返回操作状态的 ``write_messages`` 和 ``write_message`` 方法，并弃用旧的写入 API (`#2030 <https://github.com/ros2/rosbag2/issues/2030>`__)
@@ -2987,8 +2987,8 @@ Lyrical Luth 完整变更日志
 * Fix QoS overrides ignored when topic name has no leading slash (`#2394 <https://github.com/ros2/rosbag2/issues/2394>`__)
 * Refactor transient-local topic detection and logging in RecorderImpl (`#2395 <https://github.com/ros2/rosbag2/issues/2395>`__)
 * Fix race condition in ``RecordSrvsSimTimeTest`` by waiting for clock subscriber (`#2396 <https://github.com/ros2/rosbag2/issues/2396>`__)
-* Add ``--repeat-all-transient-local`` flag for automatic transient-local topic detection (`#2391 <https://github.com/ros2/rosbag2/issues/2391>`__)
-* Repeat transient-local topics: Recorder, CLI, and Python bindings (`#2387 <https://github.com/ros2/rosbag2/issues/2387>`__)
+* 添加 ``--repeat-all-transient-local`` 选项以自动检测使用本地瞬态持久性策略的话题 (`#2391 <https://github.com/ros2/rosbag2/issues/2391>`__)
+* 支持重复发布本地瞬态话题，并更新录制器、命令行和 Python 绑定 (`#2387 <https://github.com/ros2/rosbag2/issues/2387>`__)
 * Implement ``transient-local topic`` repetition for Writer API and split/snapshot integration (`#2386 <https://github.com/ros2/rosbag2/issues/2386>`__)
 * Add ``TransientLocalMessagesCache`` and ``RecordOptions`` for repeating transient-local topics (`#2385 <https://github.com/ros2/rosbag2/issues/2385>`__)
 * 使用新的 ROSIDL 聚合 CMake 目标 (`#2384 <https://github.com/ros2/rosbag2/issues/2384>`__)
