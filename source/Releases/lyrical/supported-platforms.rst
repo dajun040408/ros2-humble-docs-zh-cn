@@ -1,7 +1,7 @@
 Lyrical Luth 支持的平台
 ================================
 
-ROS Lyrical supports the following platforms according to :doc:`the platform support tiers <../../The-ROS2-Project/Platform-Support-Tiers>`:
+根据 :doc:`平台支持等级 <../../The-ROS2-Project/Platform-Support-Tiers>`，ROS Lyrical 支持以下平台：
 
 +--------------+-------------------+-------------------+---------------+-------------------+-----------+-----------------+----------------+
 | 架构        | Ubuntu Resolute   | Ubuntu Noble*     | Windows 11    | RHEL 10           | macOS     | Debian Trixie*  | OpenEmbedded / |
@@ -96,9 +96,9 @@ ROS Lyrical 的默认中间件是 **rmw_fastrtps_cpp**。
 +---------------------------+-------------------------+---------------+-------------------------------+
 | rmw_cyclonedds_cpp        | Eclipse Cyclone DDS     | Tier 1        | 所有架构             |
 +---------------------------+-------------------------+---------------+-------------------------------+
-| rmw_zenoh_cpp             | Eclipse Zenoh           | Tier 1        | All Architectures             |
+| rmw_zenoh_cpp             | Eclipse Zenoh           | Tier 1        | 所有架构             |
 +---------------------------+-------------------------+---------------+-------------------------------+
-| rmw_fastrtps_dynamic_cpp  | eProsima Fast-DDS       | Tier 2        | All Architectures             |
+| rmw_fastrtps_dynamic_cpp  | eProsima Fast-DDS       | Tier 2        | 所有架构             |
 +---------------------------+-------------------------+---------------+-------------------------------+
 
 中间件实现的支持等级取决于平台本身的支持等级。
