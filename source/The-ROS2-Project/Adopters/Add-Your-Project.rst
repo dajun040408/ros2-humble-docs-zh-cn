@@ -33,87 +33,87 @@
 
 .. raw:: html
 
-   <div class="adopters-form-container"A
-   <form id="adopters-yaml-form"A
+   <div class="adopters-form-container">
+   <form id="adopters-yaml-form">
 
-     <div class="form-group"A
-       <label for="field-organization"A组织/机构 *</labelA
-       <span class="form-hint"A公司或机构名称</spanA
-       <input type="text" id="field-organization" placeholder="例如：某某机器人有限公司"A
-     </divA
+     <div class="form-group">
+       <label for="field-organization">组织/机构 *</label>
+       <span class="form-hint">公司或机构名称</span>
+       <input type="text" id="field-organization" placeholder="例如：某某机器人有限公司">
+     </div>
 
-     <div class="form-group"A
-       <label for="field-organization-url"A组织网址</labelA
-       <span class="form-hint"A可选</spanA
-       <input type="url" id="field-organization-url" placeholder="https://www.example.com"A
-     </divA
+     <div class="form-group">
+       <label for="field-organization-url">组织网址</label>
+       <span class="form-hint">可选</span>
+       <input type="url" id="field-organization-url" placeholder="https://www.example.com">
+     </div>
 
-     <div class="form-group"A
-       <label for="field-project"A项目 *</labelA
-       <span class="form-hint"A使用 ROS 的具体项目</spanA
-       <input type="text" id="field-project" placeholder="例如：自主叉车"A
-     </divA
+     <div class="form-group">
+       <label for="field-project">项目 *</label>
+       <span class="form-hint">使用 ROS 的具体项目</span>
+       <input type="text" id="field-project" placeholder="例如：自主叉车">
+     </div>
 
-     <div class="form-group"A
-       <label for="field-project-url"A项目网址</labelA
-       <span class="form-hint"A可选</spanA
-       <input type="url" id="field-project-url" placeholder="https://www.example.com/project"A
-     </divA
+     <div class="form-group">
+       <label for="field-project-url">项目网址</label>
+       <span class="form-hint">可选</span>
+       <input type="url" id="field-project-url" placeholder="https://www.example.com/project">
+     </div>
 
-     <div class="form-group"A
-       <labelA领域 * <span class="form-hint"A（可选择一个或多个）</spanA</labelA
-       <div class="domain-checkboxes"A
-         <labelA<input type="checkbox" name="domain" value="Agriculture"A 农业</labelA
-         <labelA<input type="checkbox" name="domain" value="Aerial/Drone"A 航空/无人机</labelA
-         <labelA<input type="checkbox" name="domain" value="Automotive"A 汽车</labelA
-         <labelA<input type="checkbox" name="domain" value="Components"A 机器人组件</labelA
-         <labelA<input type="checkbox" name="domain" value="Construction"A 工程建设</labelA
-         <labelA<input type="checkbox" name="domain" value="Consumer Robot"A 消费级机器人</labelA
-         <labelA<input type="checkbox" name="domain" value="Defense/Government"A 国防/政府</labelA
-         <labelA<input type="checkbox" name="domain" value="Education"A 教育</labelA
-         <labelA<input type="checkbox" name="domain" value="Energy"A 能源</labelA
-         <labelA<input type="checkbox" name="domain" value="Healthcare/Medical"A 医疗健康</labelA
-         <labelA<input type="checkbox" name="domain" value="Humanoid"A 人形机器人</labelA
-         <labelA<input type="checkbox" name="domain" value="Logistics/Warehouse"A 物流/仓储</labelA
-         <labelA<input type="checkbox" name="domain" value="Manufacturing"A 制造业</labelA
-         <labelA<input type="checkbox" name="domain" value="Marine"A 海洋</labelA
-         <labelA<input type="checkbox" name="domain" value="Research"A 科研</labelA
-         <labelA<input type="checkbox" name="domain" value="Space"A 航天</labelA
-         <labelA<input type="checkbox" name="domain" value="Service Robot"A 服务机器人</labelA
-       </divA
-     </divA
+     <div class="form-group">
+       <label>领域 * <span class="form-hint"A（可选择一个或多个）</span></label>
+       <div class="domain-checkboxes">
+         <labelA<input type="checkbox" name="domain" value="Agriculture"A 农业</label>
+         <labelA<input type="checkbox" name="domain" value="Aerial/Drone"A 航空/无人机</label>
+         <labelA<input type="checkbox" name="domain" value="Automotive"A 汽车</label>
+         <labelA<input type="checkbox" name="domain" value="Components"A 机器人组件</label>
+         <labelA<input type="checkbox" name="domain" value="Construction"A 工程建设</label>
+         <labelA<input type="checkbox" name="domain" value="Consumer Robot"A 消费级机器人</label>
+         <labelA<input type="checkbox" name="domain" value="Defense/Government"A 国防/政府</label>
+         <labelA<input type="checkbox" name="domain" value="Education"A 教育</label>
+         <labelA<input type="checkbox" name="domain" value="Energy"A 能源</label>
+         <labelA<input type="checkbox" name="domain" value="Healthcare/Medical"A 医疗健康</label>
+         <labelA<input type="checkbox" name="domain" value="Humanoid"A 人形机器人</label>
+         <labelA<input type="checkbox" name="domain" value="Logistics/Warehouse"A 物流/仓储</label>
+         <labelA<input type="checkbox" name="domain" value="Manufacturing"A 制造业</label>
+         <labelA<input type="checkbox" name="domain" value="Marine"A 海洋</label>
+         <labelA<input type="checkbox" name="domain" value="Research"A 科研</label>
+         <labelA<input type="checkbox" name="domain" value="Space"A 航天</label>
+         <labelA<input type="checkbox" name="domain" value="Service Robot"A 服务机器人</label>
+       </div>
+     </div>
 
-     <div class="form-group"A
-       <label for="field-date-added"A添加日期 *</labelA
-       <span class="form-hint"A自动生成（YYYY-MM-DD）</spanA
-       <input type="text" id="field-date-added" readonly style="width: 120px; background: #e9ecef;"A
-     </divA
+     <div class="form-group">
+       <label for="field-date-added">添加日期 *</label>
+       <span class="form-hint">自动生成（YYYY-MM-DD）</span>
+       <input type="text" id="field-date-added" readonly style="width: 120px; background: #e9ecef;">
+     </div>
 
-     <div class="form-group"A
-       <label for="field-country"A国家/地区 *</labelA
-       <span class="form-hint"A选择一个或多个国家/地区</spanA
-       <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;"A
-         <select id="field-country" style="width: 280px;"A
-           <option value=""A-- 请选择国家/地区 --</optionA
-         </selectA
-         <button type="button" id="adopters-add-country-btn" class="btn btn-secondary" style="margin-top: 0;"AAdd</buttonA
-       </divA
-       <div id="adopters-selected-countries" class="adopters-country-tags"A</divA
-     </divA
+     <div class="form-group">
+       <label for="field-country">国家/地区 *</label>
+       <span class="form-hint">选择一个或多个国家/地区</span>
+       <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+         <select id="field-country" style="width: 280px;">
+           <option value=""A-- 请选择国家/地区 --</option>
+         </select>
+         <button type="button" id="adopters-add-country-btn" class="btn btn-secondary" style="margin-top: 0;"AAdd</button>
+       </div>
+       <div id="adopters-selected-countries" class="adopters-country-tags"></div>
+     </div>
 
-     <div class="form-group"A
-       <label for="field-description"A项目描述 *</labelA
-       <span class="form-hint"A简要说明你如何使用 ROS</spanA
-       <textarea id="field-description" placeholder="例如：使用 ROS 2 和 Nav2 实现仓储物流自主导航。"A</textareaA
-     </divA
+     <div class="form-group">
+       <label for="field-description">项目描述 *</label>
+       <span class="form-hint">简要说明你如何使用 ROS</span>
+       <textarea id="field-description" placeholder="例如：使用 ROS 2 和 Nav2 实现仓储物流自主导航。"></textarea>
+     </div>
 
-     <div id="adopters-form-errors" style="display: none;"A</divA
+     <div id="adopters-form-errors" style="display: none;"></div>
 
-     <button type="button" id="adopters-generate-btn" class="btn btn-primary"A生成 YAML</buttonA
-     <button type="button" id="adopters-copy-btn" class="btn btn-secondary" style="display: none;"A复制到剪贴板</buttonA
-     <button type="button" id="adopters-open-pr-btn" class="btn btn-success" style="display: none;"A在 GitHub 上创建 PR</buttonA
+     <button type="button" id="adopters-generate-btn" class="btn btn-primary">生成 YAML</button>
+     <button type="button" id="adopters-copy-btn" class="btn btn-secondary" style="display: none;">复制到剪贴板</button>
+     <button type="button" id="adopters-open-pr-btn" class="btn btn-success" style="display: none;">在 GitHub 上创建 PR</button>
 
-     <pre id="adopters-yaml-output" style="display: none;"A</preA
+     <pre id="adopters-yaml-output" style="display: none;"></pre>
 
-   </formA
-   </divA
+   </form>
+   </div>
