@@ -764,7 +764,7 @@ Action 客户端可以在发送目标请求之前，确认服务器是否在线�
     class MyPluginWithConstructor
     {
     public:
-      // constructor parameters for the base class do not need to match the derived classes
+      // 基类构造函数参数不必与派生类构造函数参数相同
       explicit MyPluginWithConstructor(std::string) {}
       virtual ~MyPluginWithConstructor() = default;
 
@@ -774,7 +774,7 @@ Action 客户端可以在发送目标请求之前，确认服务器是否在线�
     template<>
     struct class_loader::InterfaceTraits<MyPluginWithConstructor>
     {
-      // Define constructor arguments that you must pass to instantiate a plugin
+      // 定义实例化插件时必须传递的构造函数参数
       using constructor_parameters = class_loader::ConstructorParameters<std::string,
           std::unique_ptr<int>>;
     };
@@ -785,7 +785,7 @@ Action 客户端可以在发送目标请求之前，确认服务器是否在线�
 运行时跟踪退出机制
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-`Removing the built-in tracing instrumentation from ROS 2 <https://github.com/ros2/ros2_tracing/blob/lyrical/README.md#removing-the-instrumentation>`_ or `excluding tracepoints from the instrumentation <https://github.com/ros2/ros2_tracing/blob/lyrical/README.md#excluding-tracepoints>`_ have so far been build-time options only.
+此前，`从 ROS 2 中移除内置跟踪插桩 <https://github.com/ros2/ros2_tracing/blob/lyrical/README.md#removing-the-instrumentation>`_ 或 `从插桩中排除跟踪点 <https://github.com/ros2/ros2_tracing/blob/lyrical/README.md#excluding-tracepoints>`_ 都只能在构建时配置。
 Linux 二进制版本默认启用上述功能。
 
 如果不希望在运行时加载跟踪器（从而禁用所有插桩），请将 ``TRACETOOLS_RUNTIME_DISABLE`` 环境变量设置为 ``1``：
@@ -809,14 +809,14 @@ Linux 二进制版本默认启用上述功能。
 当内存缓冲区写满时，最旧的数据会被丢弃，从而保留滚动历史记录；可以通过配置子缓冲区大小控制历史记录的容量。
 这种“飞行记录器”模式适合仅在出现值得关注的事件时捕获跟踪数据，避免持续写入磁盘，从而进一步降低运行时性能开销。
 
-`Snapshot mode tracing <https://github.com/ros2/ros2_tracing/tree/lyrical#tracing-in-snapshot-mode>`_ is available in ``ros2_tracing`` through the `ros2 trace command <https://github.com/ros2/ros2_tracing/tree/lyrical#trace-command-1>`_ and the `Trace launch file action <https://github.com/ros2/ros2_tracing/tree/lyrical#launch-file-trace-action-1>`_.
+``ros2_tracing`` 可以通过 `ros2 trace 命令 <https://github.com/ros2/ros2_tracing/tree/lyrical#trace-command-1>`_ 和 `Trace launch 文件 action <https://github.com/ros2/ros2_tracing/tree/lyrical#launch-file-trace-action-1>`_ 使用`快照模式跟踪 <https://github.com/ros2/ros2_tracing/tree/lyrical#tracing-in-snapshot-mode>`_。
 
 更多信息请参阅 `ros2/ros2_tracing#195 <https://github.com/ros2/ros2_tracing/pull/195>`_ 和 `ros2/ros2_tracing#206 <https://github.com/ros2/ros2_tracing/pull/206>`_。
 
 双会话跟踪
 """"""""""""""""""""
 
-`Dual session mode <https://github.com/ros2/ros2_tracing/tree/lyrical#dual-session-tracing>`_ solves the problem of losing initialization trace data by using two separate tracing sessions: one for initialization events in snapshot mode, and another normal tracing session for runtime events.
+`双会话模式 <https://github.com/ros2/ros2_tracing/tree/lyrical#dual-session-tracing>`_ 使用两个独立的跟踪会话解决初始化跟踪数据丢失的问题：一个会话以快照模式记录初始化事件，另一个普通跟踪会话记录运行时事件。
 这样便可以在任意时刻开始主动记录跟踪数据，同时不会丢失初始化阶段的数据。
 
 使用 ``dual_session=True`` 的 ``Trace`` action，以快照模式启动初始化数据会话。
