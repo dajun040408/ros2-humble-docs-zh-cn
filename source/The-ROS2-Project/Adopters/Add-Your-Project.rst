@@ -61,7 +61,7 @@
      </div>
 
      <div class="form-group">
-       <label>领域 * <span class="form-hint"A（可选择一个或多个）</span></label>
+       <label>领域 * <span class="form-hint">（可选择一个或多个）</span></label>
        <div class="domain-checkboxes">
          <label><input type="checkbox" name="domain" value="Agriculture"> 农业</label>
          <label><input type="checkbox" name="domain" value="Aerial/Drone"> 航空/无人机</label>
@@ -94,7 +94,7 @@
        <span class="form-hint">选择一个或多个国家/地区</span>
        <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
          <select id="field-country" style="width: 280px;">
-           <option value=""A-- 请选择国家/地区 --</option>
+           <option value="">-- 请选择国家/地区 --</option>
          </select>
          <button type="button" id="adopters-add-country-btn" class="btn btn-secondary" style="margin-top: 0;"AAdd</button>
        </div>
