@@ -24,10 +24,10 @@ RMW 支持情况
 
 借用消息需要 RMW 实现提供支持。
 
-.. list-table::  Loaned Messages Support Status
+.. list-table:: 借用消息支持状态
    :widths: 25 25 25
 
-   * - RMW Implementation
+   * - RMW 实现
      - Support Status
      - Documentation
    * - rmw_fastrtps
